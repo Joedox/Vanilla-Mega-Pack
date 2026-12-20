@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN:
+  <li>r_roleName(p=4)->[firstPart][secondPart]</li>
+  <li>r_roleName(p=1)->chief engineer</li>
+  <li>r_roleName(p=1)->systems mechanic</li>
+  <li>r_roleName(p=1)->gravship technician</li>
+  <li>firstPart->tech</li>
+  <li>firstPart->gear</li>
+  <li>firstPart->grav</li>
+  <li>firstPart->struct</li>
+  <li>firstPart->mech</li>
+  <li>firstPart->servo</li>
+  <li>firstPart->spark</li>
+  <li>firstPart->circuit</li>
+  <li>firstPart->forge</li>
+  <li>firstPart->engine</li>
+  <li>secondPart(p=4)->wright</li>
+  <li>secondPart(p=3)->smith</li>
+  <li>secondPart(p=3)->hand</li>
+  <li>secondPart(p=2)->fixer</li>
+  <li>secondPart(p=2)->tinker</li>
+  <li>secondPart(p=2)->mason</li>
+  <li>secondPart(p=1)->builder</li>
+  <li>secondPart(p=1)->keeper</li>
+-->
+<VGE_NamerRoleEngineering.rulePack.rulesStrings>
+  <li>r_roleName(p=4)->[secondPart] [firstPart]</li>
+  <li>r_roleName(p=1)->ingénieur en chef</li>
+  <li>r_roleName(p=1)->mécanicien de systèmes</li>
+  <li>r_roleName(p=1)->technicien de vaisseau gravitationnel</li>
+  <li>firstPart->tech</li>
+  <li>firstPart->d'engrenages</li>
+  <li>firstPart->gravitationnel</li>
+  <li>firstPart->de structure</li>
+  <li>firstPart->méca</li>
+  <li>firstPart->servomoteur</li>
+  <li>firstPart->étincelle</li>
+  <li>firstPart->de circuit</li>
+  <li>firstPart->de forge</li>
+  <li>firstPart->moteur</li>
+  <li>secondPart(p=4)->artisan</li>
+  <li>secondPart(p=3)->forgeron</li>
+  <li>secondPart(p=3)->main</li>
+  <li>secondPart(p=2)->fixateur</li>
+  <li>secondPart(p=2)->bricoleur</li>
+  <li>secondPart(p=2)->maçon</li>
+  <li>secondPart(p=1)->constructeur</li>
+  <li>secondPart(p=1)->gardien</li>
+</VGE_NamerRoleEngineering.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>r_roleName(p=4)->[firstPart][secondPart]</li>
+  <li>r_roleName(p=1)->navigator</li>
+  <li>r_roleName(p=1)->stellar guide</li>
+  <li>r_roleName(p=1)->star seer</li>
+  <li>firstPart->astro</li>
+  <li>firstPart->star</li>
+  <li>firstPart->void</li>
+  <li>firstPart->grav</li>
+  <li>firstPart->cosmo</li>
+  <li>firstPart->celes</li>
+  <li>firstPart->orbit</li>
+  <li>firstPart->sky</li>
+  <li>firstPart->helm</li>
+  <li>secondPart(p=3)->reader</li>
+  <li>secondPart(p=3)->seer</li>
+  <li>secondPart(p=3)->finder</li>
+  <li>secondPart(p=2)->walker</li>
+  <li>secondPart(p=2)->pilot</li>
+  <li>secondPart(p=2)->chartist</li>
+  <li>secondPart(p=1)->sailer</li>
+  <li>secondPart(p=1)->gazer</li>
+-->
+<VGE_NamerRoleNavigator.rulePack.rulesStrings>
+  <li>r_roleName(p=4)->[secondPart] [firstPart]</li>
+  <li>r_roleName(p=1)->navigateur</li>
+  <li>r_roleName(p=1)->guide stellaire</li>
+  <li>r_roleName(p=1)->voyant des étoiles</li>
+  <li>firstPart->astro</li>
+  <li>firstPart->d'étoile</li>
+  <li>firstPart->du vide</li>
+  <li>firstPart->gravitationnel</li>
+  <li>firstPart->du cosmo</li>
+  <li>firstPart->céleste</li>
+  <li>firstPart->orbital</li>
+  <li>firstPart->du ciel</li>
+  <li>firstPart->de gouvernail</li>
+  <li>secondPart(p=3)->lecteur</li>
+  <li>secondPart(p=3)->voyant</li>
+  <li>secondPart(p=3)->chercheur</li>
+  <li>secondPart(p=2)->marcheur</li>
+  <li>secondPart(p=2)->pilote</li>
+  <li>secondPart(p=2)->chartiste</li>
+  <li>secondPart(p=1)->marin</li>
+  <li>secondPart(p=1)->observateur</li>
+</VGE_NamerRoleNavigator.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>r_roleName(p=4)->[firstPart][secondPart]</li>
+  <li>r_roleName(p=1)->pilot</li>
+  <li>r_roleName(p=1)->flight officer</li>
+  <li>r_roleName(p=1)->helmsman</li>
+  <li>firstPart->flight</li>
+  <li>firstPart->sky</li>
+  <li>firstPart->grav</li>
+  <li>firstPart->orb</li>
+  <li>firstPart->astro</li>
+  <li>firstPart->nav</li>
+  <li>firstPart->thruster</li>
+  <li>firstPart->course</li>
+  <li>firstPart->helm</li>
+  <li>firstPart->wing</li>
+  <li>secondPart(p=4)->master</li>
+  <li>secondPart(p=3)->rider</li>
+  <li>secondPart(p=3)->pilot</li>
+  <li>secondPart(p=2)->driver</li>
+  <li>secondPart(p=2)->runner</li>
+  <li>secondPart(p=2)->captain</li>
+  <li>secondPart(p=1)->keeper</li>
+-->
+<VGE_NamerRolePiloting.rulePack.rulesStrings>
+  <li>r_roleName(p=4)->[secondPart] [firstPart]</li>
+  <li>r_roleName(p=1)->pilote</li>
+  <li>r_roleName(p=1)->officier de bord</li>
+  <li>r_roleName(p=1)->timonier</li>
+  <li>firstPart->de vol</li>
+  <li>firstPart->des cieux</li>
+  <li>firstPart->gravitationnel</li>
+  <li>firstPart->orbital</li>
+  <li>firstPart->astro</li>
+  <li>firstPart->nav</li>
+  <li>firstPart->propulseur</li>
+  <li>firstPart->cours</li>
+  <li>firstPart->de gouvernail</li>
+  <li>firstPart->aile</li>
+  <li>secondPart(p=4)->maître</li>
+  <li>secondPart(p=3)->cavalier</li>
+  <li>secondPart(p=3)->pilote</li>
+  <li>secondPart(p=2)->conducteur</li>
+  <li>secondPart(p=2)->coureur</li>
+  <li>secondPart(p=2)->capitaine</li>
+  <li>secondPart(p=1)->gardien</li>
+</VGE_NamerRolePiloting.rulePack.rulesStrings>
+
+
+<!-- EN:
+  <li>terrain_word(p=4)->asteroid cluster</li>
+  <li>terrain_word->rock cluster</li>
+  <li>terrain_word->scattered satellites</li>
+  <li>terrain_word->dispersed planetoids</li>
+  <li>terrain_word->minor moons</li>
+-->
+<VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->amas d'astéroïdes</li>
+  <li>terrain_word->amas rocheux</li>
+  <li>terrain_word->satellites dispersés</li>
+  <li>terrain_word->planétoïdes dispersés</li>
+  <li>terrain_word->lunes mineures</li>
+</VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->asteroid field</li>
+-->
+<VGE_NamerWorldObject_AsteroidField.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->champ d'astéroïdes</li>
+</VGE_NamerWorldObject_AsteroidField.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->dense asteroid</li>
+  <li>terrain_word->dense rock</li>
+  <li>terrain_word->dense satellite</li>
+  <li>terrain_word->dense planetoid</li>
+  <li>terrain_word->dense moon</li>
+-->
+<VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->astéroïde dense</li>
+  <li>terrain_word->roche dense</li>
+  <li>terrain_word->satellite dense</li>
+  <li>terrain_word->planétoïde dense</li>
+  <li>terrain_word->lune dense</li>
+</VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->giant asteroid</li>
+  <li>terrain_word->giant rock</li>
+  <li>terrain_word->giant satellite</li>
+  <li>terrain_word->giant planetoid</li>
+  <li>terrain_word->giant moon</li>
+-->
+<VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->astéroïde géant</li>
+  <li>terrain_word->roche géante</li>
+  <li>terrain_word->satellite géant</li>
+  <li>terrain_word->planétoïde géant</li>
+  <li>terrain_word->lune géante</li>
+</VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->ice asteroid</li>
+  <li>terrain_word->icy rock</li>
+  <li>terrain_word->frozen satellite</li>
+  <li>terrain_word->frigid planetoid</li>
+  <li>terrain_word->gelid moon</li>
+-->
+<VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->astéroïde de glace</li>
+  <li>terrain_word->roche glacée</li>
+  <li>terrain_word->satellite gelé</li>
+  <li>terrain_word->planétoïde glacial</li>
+  <li>terrain_word->lune gelée</li>
+</VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->porous asteroid</li>
+  <li>terrain_word->honeycombed rock</li>
+  <li>terrain_word->perforated satellite</li>
+-->
+<VGE_NamerWorldObject_PorousAsteroid.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->astéroïde poreux</li>
+  <li>terrain_word->roche alvéolée</li>
+  <li>terrain_word->satellite perforé</li>
+</VGE_NamerWorldObject_PorousAsteroid.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->shattered asteroid</li>
+  <li>terrain_word->shattered rock</li>
+  <li>terrain_word->fractured satellite</li>
+  <li>terrain_word->sundered planetoid</li>
+  <li>terrain_word->ruptured moon</li>
+-->
+<VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->astéroïde brisé</li>
+  <li>terrain_word->roche brisée</li>
+  <li>terrain_word->satellite fracturé</li>
+  <li>terrain_word->planétoïde brisé</li>
+  <li>terrain_word->lune brisée</li>
+</VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>terrain_word(p=4)->small asteroid</li>
+  <li>terrain_word->small rock</li>
+  <li>terrain_word->small satellite</li>
+  <li>terrain_word->small planetoid</li>
+  <li>terrain_word->small moon</li>
+-->
+<VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings>
+  <li>terrain_word(p=4)->petit astéroïde</li>
+  <li>terrain_word->petite roche</li>
+  <li>terrain_word->petit satellite</li>
+  <li>terrain_word->petit planétoïde</li>
+  <li>terrain_word->petite lune</li>
+</VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings>
+
+
+</LanguageData>

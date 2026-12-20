@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- Autoclave -->
+
+
+<VCEUE_InsertCuringDesc>Choisir l’ingrédient brut pour le durcir en plastacier.</VCEUE_InsertCuringDesc>
+
+<VCEUE_StartCuringInsertion>Commencer</VCEUE_StartCuringInsertion>
+<VCEUE_StartCuringInsertionDesc>Commence le durcissement du plastacier dans l'autoclave.</VCEUE_StartCuringInsertionDesc>
+
+<VCEUE_CancelCuring>Annuler</VCEUE_CancelCuring>
+<VCEUE_CancelCuringDesc>Annule le durcissement du plastacier dans l'autoclave.</VCEUE_CancelCuringDesc>
+
+<VCEUE_CuringFailurePower>Le processus de durcissement a échoué en raison d'un manque d'énergie de l'autoclave.</VCEUE_CuringFailurePower>
+<VCEUE_CuringFailurePowerWarning>Le processus de durcissement risque d'échouer en raison d'un manque d'énergie de l'autoclave.</VCEUE_CuringFailurePowerWarning>
+
+<VCEUE_FinishedCuring>Le plastacier a terminé son processus de durcissement et est prêt à être récupéré.</VCEUE_FinishedCuring>
+
+<!-- Autoweave -->
+
+
+<VCEUE_InsertWeavingDesc>Choisir l’ingrédient brut pour le tisser en hyperfibre, synthé ou diabétoffe</VCEUE_InsertWeavingDesc>
+
+<VCEUE_StartWeavingInsertion>Commencer</VCEUE_StartWeavingInsertion>
+<VCEUE_StartWeavingInsertionDesc>Commence le tissage de la matière choisie dans l'auto-tissage.</VCEUE_StartWeavingInsertionDesc>
+
+<VCEUE_CancelWeaving>Annuler</VCEUE_CancelWeaving>
+<VCEUE_CancelWeavingDesc>Annule le tissage dans l'auto-tissage.</VCEUE_CancelWeavingDesc>
+
+<VCEUE_WeavingFailurePower>Le processus de tissage a échoué en raison d'un manque d'énergie de l'auto-tissage.</VCEUE_WeavingFailurePower>
+<VCEUE_WeavingFailurePowerWarning>Le processus de tissage risque d'échouer en raison d'un manque d'énergie de l'auto-tissage.</VCEUE_WeavingFailurePowerWarning>
+
+<VCEUE_FinishedWeaving>L'auto-tissage a terminé son tissage de la matière choisie et est prêt à être récupéré.</VCEUE_FinishedWeaving>
+
+
+</LanguageData>

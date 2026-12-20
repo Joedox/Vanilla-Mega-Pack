@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: {0} mode -->
+<VQE_BroadcasterMode>Mode : {0}</VQE_BroadcasterMode>
+<!-- EN: Autobroadcaster plays energetic music that makes everyone work a little bit harder. -->
+<VQE_BroadcasterModeDesc_Work>Le drone diffuse une musique entraînante qui donne à tout le monde l'envie de redoubler d'efforts.</VQE_BroadcasterModeDesc_Work>
+<!-- EN: Autobroadcaster plays soothing music that makes everyone a little bit more relaxed. -->
+<VQE_BroadcasterModeDesc_Relax>Le drone diffuse une musique apaisante qui aide tout le monde à se détendre un peu plus.</VQE_BroadcasterModeDesc_Relax>
+<!-- EN: Autobroadcaster plays propaganda messages aimed at prisoners with the purpose of lowering their resistance. -->
+<VQE_BroadcasterModeDesc_Recruitment>Le drone diffuse des messages de propagande destinés aux prisonniers dans le but de réduire leur résistance.</VQE_BroadcasterModeDesc_Recruitment>
+<!-- EN: Autobroadcaster plays ideological rhetoric aimed at prisoners with the purpose of lowering their certainty. -->
+<VQE_BroadcasterModeDesc_Conversion>Le drone diffuse des discours idéologiques destinés aux prisonniers dans le but de réduire leur croyance.</VQE_BroadcasterModeDesc_Conversion>
+<!-- EN: Shut down -->
+<VQE_Shutdown>Éteindre</VQE_Shutdown>
+<!-- EN: Shut down the drone permanently. -->
+<VQE_ShutdownDesc>Éteint de manière définitive le drone.</VQE_ShutdownDesc>
+<!-- EN: Reactivate -->
+<VQE_Reactivate>Réactiver</VQE_Reactivate>
+<!-- EN: Reactivate the drone. A colonist will need to approach the drone and flick it back on. -->
+<VQE_ReactivateDesc>Réactive le drone. Un colon devra s'approcher du drone et le remettre en marche d'un simple geste.</VQE_ReactivateDesc>
+<!-- EN: Standby -->
+<VQE_Standby>En veille</VQE_Standby>
+<!-- EN: Stand-by -->
+<VQE_EnterStandby>Veille</VQE_EnterStandby>
+<!-- EN: Initiate the stand-by mode. The drone will turn off, reducing the lifespan loss by 90%. It will not respond to any tasks or damage, and will need to be reactivated before it can engage again. -->
+<VQE_EnterStandbyDesc>Active le mode veille. Le drone s'éteindra, ce qui réduira la perte de durée de vie de 90%. Il ne répondra à aucune commande et ne subira aucun dommage, mais devra être réactivé avant de pouvoir reprendre son fonctionnement.</VQE_EnterStandbyDesc>
+<!-- EN: Cannot use while connection timed out -->
+<VQE_CannotUseConnectionTimedOut>Impossible pendant un délai de connexion dépassé.</VQE_CannotUseConnectionTimedOut>
+<!-- EN: Cannot use while overclocked -->
+<VQE_CannotUseOverclocked>Impossible pendant un surcadençage.</VQE_CannotUseOverclocked>
+<!-- EN: Cannot use while desynchronised -->
+<VQE_CannotUseDesynchronised>Impossible pendant une désynchronisation.</VQE_CannotUseDesynchronised>
+<!-- EN: Cannot use while rebooting -->
+<VQE_CannotUseRebooting>Impossible pendant un redémarrage.</VQE_CannotUseRebooting>
+<!-- EN: Cannot use during hardware failure -->
+<VQE_CannotUseHardwareFailure>Impossible pendant une panne matérielle.</VQE_CannotUseHardwareFailure>
+<!-- EN: Cannot use while indexing -->
+<VQE_CannotUseIndexing>Impossible pendant une indexation.</VQE_CannotUseIndexing>
+<!-- EN: Cannot use while in standby -->
+<VQE_CannotUseInStandby>Impossible pendant une mise en veille.</VQE_CannotUseInStandby>
+<!-- EN: Outside transmitter range -->
+<VQE_OutsideTransmitterRange>Hors de portée d'un transmetteur.</VQE_OutsideTransmitterRange>
+<!-- EN: {DRONE} is undergoing {1} malfunction -->
+<VQE_DroneMalfunction>Le {DRONE} subit un dysfonctionnement : {1}</VQE_DroneMalfunction>
+<!-- EN: Hardcrash: {DRONE} -->
+<VQE_HardcrashLetter>Plantage complet : {DRONE}</VQE_HardcrashLetter>
+<!-- EN: {DRONE} is undergoing the hardcrash malfunction.\n\nIt will try to clear sensor obstruction by repeatedly crashing into buildings and furniture, potentially destroying them in the process.\n\nThis has occurred because {DRONE} is reaching the end of its lifespan. -->
+<VQE_HardcrashLetterDesc>Le {DRONE} subit un dysfonctionnement de type plantage complet.\n\nIl va tenter de dégager les capteurs obstrués en percutant à plusieurs reprises les bâtiments et le mobilier, ce qui risque de les détruire.\n\nCe problème est survenu car le {DRONE} arrive en fin de vie.</VQE_HardcrashLetterDesc>
+<!-- EN: Killswitch: {DRONE} -->
+<VQE_KillswitchLetter>Arrêt d’urgence : {DRONE}</VQE_KillswitchLetter>
+<!-- EN: {DRONE} is undergoing the killswitch malfunction.\n\nIt will attack anyone that gets close to it.\n\nThis has occurred because {DRONE} is reaching the end of its lifespan. -->
+<VQE_KillswitchLetterDesc>Le {DRONE} subit un dysfonctionnement du dispositif d’arrêt d’urgence.\n\nIl attaquera toute personne qui s’en approche.\n\nCe problème est survenu car le {DRONE} arrive en fin de vie.</VQE_KillswitchLetterDesc>
+<!-- EN: Self-decommission: {DRONE} -->
+<VQE_SelfDecommissionLetter>Auto-désactivation : {DRONE}</VQE_SelfDecommissionLetter>
+<!-- EN: {DRONE} is undergoing the self-decommission malfunction.\n\nIt has determined that its service life has ended and will ignore all commands as it leaves the local area to shut down somewhere in the wild.\n\nThis has occurred because {DRONE} is reaching the end of its lifespan. -->
+<VQE_SelfDecommissionLetterDesc>Le {DRONE} subit un dysfonctionnement du dispositif d’auto-désactivation.\n\nIl a déterminé que sa durée de vie est terminée et ignorera toutes les commandes en se dirigeant vers une zone isolée pour s’éteindre.\n\nCe problème est survenu car le {DRONE} arrive en fin de vie.</VQE_SelfDecommissionLetterDesc>
+<!-- EN: , after which it will cease to work. -->
+<VQE_DroneMalfunction_Death>, après quoi il cessera de travailler.</VQE_DroneMalfunction_Death>
+<!-- EN: Indexing: {DRONE} -->
+<VQE_IndexingLetter>Indexation : {DRONE}</VQE_IndexingLetter>
+<!-- EN: {DRONE} is undergoing the indexing malfunction.\n\nIt will study another drone, or another colonist if drones are not present, and will code a special schematic onto a drone core. After the malfunction passes, a drone core will be produced. It can be decoded to permanently unlock a new drone type.\n\nThis has occurred because {DRONE} is programmed to undergo indexing malfunctions from time to time. -->
+<VQE_IndexingLetterDesc>Le {DRONE} subit un dysfonctionnement d'indexation.\n\nIl va analyser un autre drone, ou un colon s'il n'y a pas de drone à proximité, et encoder un schéma spécial dans un noyau de drone. Une fois le dysfonctionnement résolu, un noyau de drone sera généré. Il peut être décodé pour débloquer définitivement un nouveau type de drone.\n\nCe phénomène s'explique par le fait que le {DRONE} est programmé pour subir de temps à autre des dysfonctionnements d'indexation.</VQE_IndexingLetterDesc>
+<!-- EN: Extreme malfunction risk -->
+<VQE_ExtremeMalfunctionRisk>Risque extrême de dysfonctionnement</VQE_ExtremeMalfunctionRisk>
+<!-- EN: Some drones in your colony are close to the end of their lifespan. Consider shutting them down permanently, as they are at risk of extreme malfunctions.\n\nDrones at risk of extreme malfunction:\n\n{0} -->
+<VQE_ExtremeMalfunctionRiskDesc>Certains drones de votre colonie arrivent en fin de vie. Envisagez de les mettre définitivement hors service, car ils risquent de présenter des dysfonctionnements extrêmes.\n\nDrone présentant un risque de dysfonctionnement extrême :\n\n{0}</VQE_ExtremeMalfunctionRiskDesc>
+<!-- EN: Malfunction -->
+<VQE_Malfunction>Dysfonctionnement</VQE_Malfunction>
+<!-- EN: Decrypt {0} to unlock a new drone recipe -->
+<VQE_DecryptCore>Décrypter le {0} pour débloquer une nouvelle recette.</VQE_DecryptCore>
+<!-- EN: Drone unlocked: {0} -->
+<VQE_CoreDecryptedLetter>Drone débloqué : {0}</VQE_CoreDecryptedLetter>
+<!-- EN: Decoding the drone core unlocked a new drone schematic. From now on, you can craft the following drone type: {0}.\n\n{1}. -->
+<VQE_CoreDecryptedDesc>Le décodage du noyau de drone a permis de débloquer un nouveau schéma de drone. Vous pouvez désormais fabriquer le type de drone suivant : {0}\n\n{1}</VQE_CoreDecryptedDesc>
+<!-- EN: There are no more drone recipes left to decrypt! -->
+<VQE_NoUnlockableRecipes>Plus aucune recette de drone à décrypter !</VQE_NoUnlockableRecipes>
+<!-- EN: {0} construction completes in {1}. -->
+<VQE_DroneSpawningIn>La construction du {0} se termine dans {1}.</VQE_DroneSpawningIn>
+<!-- EN: Carry {0} to nearest transmitter -->
+<VQE_CarryDroneToTransmitter>Porter le {0} jusqu'au transmetteur le plus proche.</VQE_CarryDroneToTransmitter>
+<!-- EN: Transmitter radius -->
+<VQE_TransmitterRadius>Rayon du transmetteur</VQE_TransmitterRadius>
+<!-- EN: The radius around a transmitter in which drones that need it will be able to operate. 15 tiles by default (actually 14.9 due to the way the game works). -->
+<VQE_TransmitterRadiusDesc>Le rayon autour d'un transmetteur dans lequel les drones qui en ont besoin pourront fonctionner. 15 cases par défaut (en réalité 14,9 en raison du fonctionnement du jeu).</VQE_TransmitterRadiusDesc>
+<!-- EN: Reset -->
+<VQED_Reset>Réinitialiser</VQED_Reset>
+<!-- EN: Drone lifespan multiplier -->
+<VQE_LifespanMultiplier>Multiplicateur de la durée de vie des drones</VQE_LifespanMultiplier>
+<!-- EN: Drone lifespan multiplier in mod settings: {0} -->
+<VQE_LifespanMultiplierModOptions>Multiplicateur de la durée de vie du drone dans les paramètres du mod : {0}</VQE_LifespanMultiplierModOptions>
+<!-- EN: A multiplier on the lifespan of drones. For example, a value of x2 will double the lifespan of all drones. Bear in mind this will not change the current lifespan of already built drones. -->
+<VQE_LifespanMultiplierDesc>Un multiplicateur de la durée de vie des drones. Par exemple, une valeur de x2 doublera la durée de vie de tous les drones. Gardez à l'esprit que cela ne modifiera pas la durée de vie actuelle des drones déjà construits.</VQE_LifespanMultiplierDesc>
+<!-- EN: Consume lifespan when repairing drones -->
+<VQE_ConsumeLifespanOnRepair>Consommer la durée de vie lors de la réparation des drones</VQE_ConsumeLifespanOnRepair>
+<!-- EN: When enabled, repairing drones will consume their lifespan. Disable to prevent lifespan drain during repairs. -->
+<VQE_ConsumeLifespanOnRepairDesc>Si activé, la réparation des drones réduit leur durée de vie. Désactivez-la pour éviter que leur durée de vie ne diminue pendant les réparations.</VQE_ConsumeLifespanOnRepairDesc>
+<!-- EN: Raid: Ancient drones -->
+<VQE_DroneStockpileRaid>Raid : Anciens drones</VQE_DroneStockpileRaid>
+<!-- EN: Combat drones from the nearby drone stockpile have arrived nearby.\n\nThey are attacking immediately.\n\nDestroy the drone stockpile to stop the drones from attacking you. -->
+<VQE_DroneStockpileRaidDesc>Des drones de combat provenant du dépôt de drones voisin sont arrivés à proximité.\n\nIls attaquent immédiatement.\n\nDétruisez leur dépôt pour empêcher les drones de vous attaquer.</VQE_DroneStockpileRaidDesc>
+<!-- EN: Click to jump to the drone transmitter -->
+<VQE_JumpToDroneTransmitter>Cliquez pour vous rendre au transmetteur de drone.</VQE_JumpToDroneTransmitter>
+<!-- EN: Drone work speed offset -->
+<VQE_DroneWorkspeedStatOffset>Décalage de la vitesse de travail des drones</VQE_DroneWorkspeedStatOffset>
+
+
+</LanguageData>

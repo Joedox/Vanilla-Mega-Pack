@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: ancient orbital platform -->
+<VGE_AncientOrbitalPlatform.label>ancienne plateforme orbitale</VGE_AncientOrbitalPlatform.label>
+
+<!-- EN: asteroid ice -->
+<VGE_AsteroidIce.label>glace d'astéroïde</VGE_AsteroidIce.label>
+
+<!-- EN: compressed vacstone -->
+<VGE_Compressed_Vacstone_Floor.label>vaccolithe comprimé</VGE_Compressed_Vacstone_Floor.label>
+
+<!-- EN: damaged gravship substructure -->
+<VGE_DamagedSubstructure.label>sous-structure endommagée</VGE_DamagedSubstructure.label>
+<!-- EN: A warped and twisted section of gravship substructure. Once a solid truss with decking, it has been bent out of shape by heavy stress or impact. The grav engine’s levitation field still grips it, but its integrity is compromised: any further damage will cause this piece of substructure to collapse completely. -->
+<VGE_DamagedSubstructure.description>Une section déformée et tordue de la sous-structure d'un vaisseau gravitationnel. Autrefois solide charpente avec pontage, elle a été déformée par des contraintes ou des chocs importants. Le champ de lévitation du moteur à graviton la maintient toujours en place, mais son intégrité est compromise : tout dommage supplémentaire entraînera l'effondrement complet de cette partie de la sous-structure.</VGE_DamagedSubstructure.description>
+
+<!-- EN: fake terrain -->
+<VGE_FakeTerrain.label>faux terrain</VGE_FakeTerrain.label>
+<!-- EN: fake terrain -->
+<VGE_FakeTerrain.description>Un faux terrain.</VGE_FakeTerrain.description>
+
+<!-- EN: gravship subscaffold -->
+<VGE_GravshipSubscaffold.label>sous-échafaud de vaisseau</VGE_GravshipSubscaffold.label>
+<!-- EN: A scaffold layer built to support the framework of gravships. While part of the gravship’s structure, it cannot support buildings and slows movement significantly. It does not count toward the gravship’s substructure limit, making it ideal for walkways, access paths, or expansion staging areas. -->
+<VGE_GravshipSubscaffold.description>Une couche d'échafaudage construite pour soutenir la structure du vaisseau gravitationnel. Bien qu'elle fasse partie de la structure du vaisseau gravitationnel, elle ne peut pas soutenir de bâtiments et ralentit considérablement les déplacements. Elle n'est pas prise en compte dans la limite de la sous-structure du vaisseau gravitationnel, ce qui la rend idéale pour les passerelles, les chemins d'accès ou les zones de préparation à l'expansion.</VGE_GravshipSubscaffold.description>
+
+<!-- EN: mechanoid substructure -->
+<VGE_MechanoidSubstructure.label>sous-structure mécanoïde</VGE_MechanoidSubstructure.label>
+<!-- EN: A mechanoid-made lightweight truss structure with flooring on top that forms the deck of a swarmship. Only things on top of this substructure can be lifted by the grav engine's levitation field. -->
+<VGE_MechanoidSubstructure.description>Une structure légère en treillis fabriquée par des mécanoïdes, recouverte d'un plancher qui forme le pont d'un vaisseau essaim. Seuls les objets placés au-dessus de cette sous-structure peuvent être soulevés par le champ de lévitation du moteur à graviton.</VGE_MechanoidSubstructure.description>
+
+
+</LanguageData>

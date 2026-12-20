@@ -32,7 +32,7 @@
 <!-- EN: Not connected to {0}. -->
 <PipeSystem_NotConnected>Non connecté à {0}.</PipeSystem_NotConnected>
 <!-- EN: {0} net excess/stored in network: {1} {3}/d / {2} {3} -->
-<PipeSystem_ExcessStored>Excès {0} / Stock dans le réseau : {1} {3}j / {2} {3}</PipeSystem_ExcessStored>
+<PipeSystem_ExcessStored>Excès de {0} / Stock dans le réseau : {1} {3}/j / {2} {3}</PipeSystem_ExcessStored>
 <!-- EN: {0} stored in network: -->
 <PipeSystem_Stored>Stockage de {0} dans le réseau :</PipeSystem_Stored>
 
@@ -160,6 +160,19 @@
 <PipeSystem_CurrentNotReachedAwful>Le processus n'a pas encore atteint la qualité horrible.</PipeSystem_CurrentNotReachedAwful>
 <!-- EN: Extracting product at current quality -->
 <PipeSystem_ExtractingAtCurrent>Extraction du produit à la qualité actuelle.</PipeSystem_ExtractingAtCurrent>
+
+<!-- EN: Output factory hopper absent or not accepting item due to storage configuration. -->
+<PipeSystem_OutputFactoryHopperIncorrect>Trémie de sortie d'usine absente ou n'acceptant pas le produit en raison de la configuration du stockage.</PipeSystem_OutputFactoryHopperIncorrect>
+<!-- EN: Output factory hopper too full (max {0} units) -->
+<PipeSystem_OutputFactoryHopperFull>Trémie de sortie trop pleine ({0} unités max.)</PipeSystem_OutputFactoryHopperFull>
+
+<!-- EN: This processor is not situated in a room that counts as a {0}, and will receive a {1} penalty to its work speed. This will be recalculated once a process has started. -->
+<PipeSystem_NotInRoomExplanation>Ce processeur n'est pas situé dans une pièce considérée comme {0} et subira une pénalité de {1} sur sa vitesse de travail. Celle-ci sera recalculée une fois le processus lancé.</PipeSystem_NotInRoomExplanation>
+<!-- EN: work speed -->
+<PipeSystem_WorkSpeed>vitesse de travail</PipeSystem_WorkSpeed>
+
+<!-- EN: Can’t breed fish due to gill rot -->
+<PipeSystem_InterruptedByGillRot>Impossible de reproduire les poissons en raison d'une pourriture des branchies.</PipeSystem_InterruptedByGillRot>
 
 
 </LanguageData>

@@ -135,7 +135,7 @@
 <!-- EN: decreased -->
 <VME_CraftingQuality_Decreased.label>diminuée</VME_CraftingQuality_Decreased.label>
 <!-- EN: We don't care about artisanal work. Why create something when you can buy it or steal it from others?\n\n<color=#E5E54C>Gameplay effect:</color>\n - Decreases quality of items created on a worktable by 1, down to Awful. -->
-<VME_CraftingQuality_Decreased.description>Nous ne nous soucions pas du travail artisanal. Pourquoi créer quelque chose quand on peut l'acheter ou le voler à d'autres ?\n\n&lt;color=#E5E54C&gt;Effet de jeu :&lt;/color&gt;\n - Diminue la qualité des éléments créés de 1, jusqu'à horrible.</VME_CraftingQuality_Decreased.description>
+<VME_CraftingQuality_Decreased.description>Nous ne nous soucions pas du travail artisanal. Pourquoi créer quelque chose quand on peut l'acheter ou le voler à d'autres ?\n\n&lt;color=#E5E54C&gt;Effet de jeu :&lt;/color&gt;\n - Diminue la qualité des objets créés de 1, jusqu'à horrible.</VME_CraftingQuality_Decreased.description>
 
 <!-- EN: increased -->
 <VME_CraftingQuality_Increased.label>augmentée</VME_CraftingQuality_Increased.label>
@@ -143,13 +143,18 @@
 <VME_CraftingQuality_Increased.description>Nous sommes fiers de notre travail et ne prenons aucun raccourci pour atteindre la perfection.\n\n&lt;color=#E5E54C&gt;Effet de jeu :&lt;/color&gt;\n - Augmente la qualité des objets créés de 1, jusqu'à légendaire.</VME_CraftingQuality_Increased.description>
 
 
+<!-- EN: faster for manual -->
+<VME_CraftingSpeed_FasterForManual.label>manuel plus rapide</VME_CraftingSpeed_FasterForManual.label>
+<!-- EN: Manual labour is our expertise and we enjoy engaging in it.\n\n<color=#E5E54C>Stats:</color>\n - Non-electric work table speed: x125%. -->
+<VME_CraftingSpeed_FasterForManual.description>Le travail manuel est notre domaine d'expertise et nous aimons nous y consacrer.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Vitesse des établis non électriques: 125%.</VME_CraftingSpeed_FasterForManual.description>
+
 <!-- EN: slower -->
 <VME_CraftingSpeed_Slower.label>plus lente</VME_CraftingSpeed_Slower.label>
 <!-- EN: A craftmaster must never rush, lest the quality of the product suffer. -->
 <VME_CraftingSpeed_Slower.description>Un maître artisan ne doit jamais se précipiter, de peur que la qualité du produit n'en souffre.</VME_CraftingSpeed_Slower.description>
 
 <!-- EN: slower for manual -->
-<VME_CraftingSpeed_SlowerForManual.label>plus lente pour le manuel</VME_CraftingSpeed_SlowerForManual.label>
+<VME_CraftingSpeed_SlowerForManual.label>manuel plus lente</VME_CraftingSpeed_SlowerForManual.label>
 <!-- EN: Manual processes are unefficient. We can't waste our precious lives toiling away in mindless manual labour.\n\n<color=#E5E54C>Stats:</color>\n - Non-electric work table speed: -25%. -->
 <VME_CraftingSpeed_SlowerForManual.description>Les processus manuels sont inefficaces. Nous ne pouvons pas gaspiller nos précieuses vies à travailler dur dans un travail manuel insensé.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Vitesse des établis non électriques: -25%.</VME_CraftingSpeed_SlowerForManual.description>
 
@@ -1066,26 +1071,26 @@
 <!-- EN: It’s a simple-minded claim that this planet doesn’t have exotic and beautiful lands to appreciate and immerse oneself in. Traveling this world should be a priority. -->
 <VME_Travel_Desired.description>C'est une affirmation simple que cette planète n'a pas de terres exotiques et magnifiques pour apprécier et s'immerger. Voyager dans ce monde devrait être une priorité.</VME_Travel_Desired.description>
 <!-- EN: Traveled (less than 5 days ago) -->
-<VME_Travel_Desired.comps.0.thoughtStageDescriptions.0>A voyagé (il y a moins de 5 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.0>
+<VME_Travel_Desired.comps.0.thoughtStageDescriptions.0>A voyagé (moins de 5 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.0>
 <!-- EN: Traveled (less than 10 days ago) -->
-<VME_Travel_Desired.comps.0.thoughtStageDescriptions.1>A voyagé (il y a moins de 10 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.1>
+<VME_Travel_Desired.comps.0.thoughtStageDescriptions.1>A voyagé (moins de 10 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.1>
 <!-- EN: Traveled (less than 15 days ago) -->
-<VME_Travel_Desired.comps.0.thoughtStageDescriptions.2>A voyagé (il y a moins de 15 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.2>
+<VME_Travel_Desired.comps.0.thoughtStageDescriptions.2>A voyagé (moins de 15 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.2>
 <!-- EN: Traveled (less than 60 days ago) -->
-<VME_Travel_Desired.comps.0.thoughtStageDescriptions.3>A voyagé (il y a moins de 60 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.3>
+<VME_Travel_Desired.comps.0.thoughtStageDescriptions.3>A voyagé (moins de 60 jours)</VME_Travel_Desired.comps.0.thoughtStageDescriptions.3>
 
 <!-- EN: despised -->
 <VME_Travel_Despised.label>détestés</VME_Travel_Despised.label>
 <!-- EN: Every moment spent away from home is another moment running away from the inevitable. Time spent traveling can be spent more wisely at home building and defending it. -->
 <VME_Travel_Despised.description>Chaque moment passé loin de chez soi est un autre moment pour fuir l'inévitable. Le temps passé à voyager peut être consacré plus judicieusement à la construction et à la défense de sa colonie.</VME_Travel_Despised.description>
 <!-- EN: Traveled (less than 5 days ago) -->
-<VME_Travel_Despised.comps.0.thoughtStageDescriptions.0>A voyagé (il y a moins de 5 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.0>
+<VME_Travel_Despised.comps.0.thoughtStageDescriptions.0>A voyagé (moins de 5 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.0>
 <!-- EN: Traveled (less than 10 days ago) -->
-<VME_Travel_Despised.comps.0.thoughtStageDescriptions.1>A voyagé (il y a moins de 10 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.1>
+<VME_Travel_Despised.comps.0.thoughtStageDescriptions.1>A voyagé (moins de 10 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.1>
 <!-- EN: Traveled (less than 15 days ago) -->
-<VME_Travel_Despised.comps.0.thoughtStageDescriptions.2>A voyagé (il y a moins de 15 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.2>
+<VME_Travel_Despised.comps.0.thoughtStageDescriptions.2>A voyagé (moins de 15 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.2>
 <!-- EN: Traveled (less than 60 days ago) -->
-<VME_Travel_Despised.comps.0.thoughtStageDescriptions.3>A voyagé (il y a moins de 60 jours))</VME_Travel_Despised.comps.0.thoughtStageDescriptions.3>
+<VME_Travel_Despised.comps.0.thoughtStageDescriptions.3>A voyagé (moins de 60 jours)</VME_Travel_Despised.comps.0.thoughtStageDescriptions.3>
 
 
 <!-- EN: abhorrent -->

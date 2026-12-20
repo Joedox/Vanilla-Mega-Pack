@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: radioactive barrel -->
+<VEE_RadioactiveBarrel.label>baril radioactif</VEE_RadioactiveBarrel.label>
+<!-- EN: A rusted barrel leaking discarded nuclear fuel. -->
+<VEE_RadioactiveBarrel.description>Un baril rouillé qui fuit et contient du combustible nucléaire usagé.</VEE_RadioactiveBarrel.description>
+
+
+<!-- EN: cenote -->
+<VEE_Cenote.label>cénote</VEE_Cenote.label>
+<!-- EN: A deep, water filled sinkhole carved into the stone. The surface appears calm. Due to its depth, it can't be filled. -->
+<VEE_Cenote.description>Un gouffre profond rempli d'eau creusé dans la pierre. La surface semble calme. En raison de sa profondeur, il ne peut être comblé.</VEE_Cenote.description>
+
+<!-- EN: small cenote -->
+<VEE_Cenote_Small.label>petit cénote</VEE_Cenote_Small.label>
+<!-- EN: A deep, water filled sinkhole carved into the stone. The surface appears calm. Due to its depth, it can't be filled. -->
+<VEE_Cenote_Small.description>Un gouffre profond rempli d'eau creusé dans la pierre. La surface semble calme. En raison de sa profondeur, il ne peut être comblé.</VEE_Cenote_Small.description>
+
+<!-- EN: coral -->
+<VEE_Coral.label>corail</VEE_Coral.label>
+<!-- EN: A colorful, calcified colony of tiny marine organisms, forming intricate reef structures teeming with life. -->
+<VEE_Coral.description>Une colonie colorée et calcifiée de minuscules organismes marins, formant des structures récifales complexes grouillant de vie.</VEE_Coral.description>
+
+<!-- EN: deadlife geyser -->
+<VEE_DeadlifeVent.label>geyser de résurrection</VEE_DeadlifeVent.label>
+<!-- EN: A sinister geyser that exhales eerie, ash-like dust, capable of reawakening the dead under its influence. -->
+<VEE_DeadlifeVent.description>Un geyser sinistre qui exhale une poussière inquiétante semblable à de la cendre, capable de réveiller les morts sous son influence.</VEE_DeadlifeVent.description>
+
+<!-- EN: solid snow -->
+<VEE_DenseSnow.label>neige compacte</VEE_DenseSnow.label>
+<!-- EN: A heavy, compacted layer of snow that resists movement and muffles sound. Can be mined to remove it. -->
+<VEE_DenseSnow.description>Une couche de neige lourde et compactée qui résiste au mouvement et étouffe les sons. Elle peut être minée pour être retirée.</VEE_DenseSnow.description>
+
+<!-- EN: driftwood -->
+<VEE_DriftwoodChunk.label>bois flotté</VEE_DriftwoodChunk.label>
+<!-- EN: A sun-bleached fragment of wood, smoothed by waves and time, carried ashore from some distant and unknown origin. -->
+<VEE_DriftwoodChunk.description>Un fragment de bois blanchi par le soleil, lissé par les vagues et le temps, échoué sur le rivage depuis une origine lointaine et inconnue.</VEE_DriftwoodChunk.description>
+
+<!-- EN: dry wheat -->
+<VEE_DryWheat.label>blé sec</VEE_DryWheat.label>
+<!-- EN: An amber cereal plant that takes almost an entire growing season to come to fruition. This wheat has been subjected to drought conditions for too long and has wilted away. -->
+<VEE_DryWheat.description>Une plante céréalière ambrée qui met presque toute une saison de croissance pour arriver à maturité. Ce blé a été soumis à des conditions de sécheresse pendant trop longtemps et s'est fané.</VEE_DryWheat.description>
+
+<!-- EN: pit gate -->
+<VEE_InertPitGate.label>fosse</VEE_InertPitGate.label>
+<!-- EN: A massive, foreboding hole that connects the surface with a dark network of underground caves. It is possible to climb down into the caverns below. -->
+<VEE_InertPitGate.description>Gigantesque trou qui relie la surface à un sombre réseau de grottes souterraines. Permet d'accéder aux cavernes situées en dessous.</VEE_InertPitGate.description>
+<!-- EN: Fleshbeast lair -->
+<VEE_InertPitGate.portal.enteredLetterLabel>Repaire du monstre de chair</VEE_InertPitGate.portal.enteredLetterLabel>
+<!-- EN: In the depths of the pit gate, you have discovered a massive cavern system infested with fleshbeasts.\n\nThe cavern system is clogged with masses of living flesh that block your progress. Attack the fleshmass to destroy it.\n\nThe entire cavern system seems unstable. If you find what lies behind the fleshmass, you may be able to collapse the tunnels and close the pit gate. -->
+<VEE_InertPitGate.portal.enteredLetterText>Au fond du puits, vous avez découvert un immense système de cavernes infesté de monstres de chair. Le système de cavernes est obstrué par des masses de chair vivante qui bloquent votre progression. Attaquez les masses de chair pour les détruires. L'ensemble du système de cavernes semble instable. Si vous trouvez ce qui se cache derrière la masse de chair, vous pourriez peut-être faire s'effondrer les tunnels et fermer la porte du puits.</VEE_InertPitGate.portal.enteredLetterText>
+
+<!-- EN: jadeite chunk -->
+<VEE_JadeChunk.label>gravats en jadéite</VEE_JadeChunk.label>
+<!-- EN: A chunk of jadeite. It can be deconstructed to acquire some jade. -->
+<VEE_JadeChunk.description>Un morceau de jadéite. Il peut être démolit pour obtenir du jade.</VEE_JadeChunk.description>
+
+<!-- EN: advanced compacted machinery -->
+<VEE_MineableComponentSpacer.label>machinerie compactée avancée</VEE_MineableComponentSpacer.label>
+<!-- EN: Advanced ancient electronics, compacted over time. Can be mined for useful advanced components. -->
+<VEE_MineableComponentSpacer.description>Ancienne électronique avancée, compactée au fil du temps. Peut être minée pour obtenir des composants avancés utiles.</VEE_MineableComponentSpacer.description>
+
+<!-- EN: jadeite -->
+<VEE_MineableJadeite.label>jadéite</VEE_MineableJadeite.label>
+<!-- EN: A silicate mineral in the pyroxene family that is one of the two forms of jade. -->
+<VEE_MineableJadeite.description>Un minéral silicaté de la famille des pyroxènes qui est l'une des deux formes du jade.</VEE_MineableJadeite.description>
+
+<!-- EN: obsidian chunk -->
+<VEE_ObsidianChunk.label>gravats en obsidienne</VEE_ObsidianChunk.label>
+<!-- EN: A chunk of obsidian. It can be deconstructed to acquire some obsidian. -->
+<VEE_ObsidianChunk.description>Un morceau d'obsidienne. Il peut être démolit pour obtenir de l'obsidienne.</VEE_ObsidianChunk.description>
+
+<!-- EN: rotstink geyser -->
+<VEE_RotstinkVent.label>geyser de pestilence</VEE_RotstinkVent.label>
+<!-- EN: A foul geyser that intermittently belches clouds of corpse-born miasma, choking the air with the stench of decay. -->
+<VEE_RotstinkVent.description>Un geyser nauséabond qui crache par intermittence des nuages de miasmes provenant de cadavres, étouffant l'air avec une odeur de décomposition.</VEE_RotstinkVent.description>
+
+<!-- EN: sinkhole -->
+<VEE_Sinkhole.label>gouffre</VEE_Sinkhole.label>
+<!-- EN: A sudden collapse in the ground forming a deep, unstable pit, often exposing bare rock beneath the surface. -->
+<VEE_Sinkhole.description>Un effondrement soudain du sol formant une fosse profonde et instable, exposant souvent la roche nue sous la surface.</VEE_Sinkhole.description>
+
+<!-- EN: smoke geyser -->
+<VEE_SmokeVent.label>geyser de fumée</VEE_SmokeVent.label>
+<!-- EN: A smoldering fissure that intermittently exhales thick, acrid smoke, reducing visibility and choking the lungs. -->
+<VEE_SmokeVent.description>Une fissure fumante qui exhale par intermittence une fumée épaisse et âcre, réduisant la visibilité et asphyxiant les poumons.</VEE_SmokeVent.description>
+
+<!-- EN: smoothed jadeite -->
+<VEE_SmoothedJadeite.label>jadéite polie</VEE_SmoothedJadeite.label>
+<!-- EN: A silicate mineral in the pyroxene family that is one of the two forms of jade. -->
+<VEE_SmoothedJadeite.description>Un minéral silicaté de la famille des pyroxènes qui est l'une des deux formes du jade.</VEE_SmoothedJadeite.description>
+
+<!-- EN: sulfur fissure -->
+<VEE_SulfurVent.label>fissure de soufre</VEE_SulfurVent.label>
+<!-- EN: A naturally-occurring break in the ground from which sulfuric gases escape. The gas produced on these fissures stinks of rotten eggs. -->
+<VEE_SulfurVent.description>Une fissure naturelle dans le sol d'où s'échappent des gaz sulfuriques. Le gaz produit par ces fissures dégage une odeur d'œufs pourris.</VEE_SulfurVent.description>
+
+<!-- EN: toxic geyser -->
+<VEE_ToxicVent.label>geyser toxique</VEE_ToxicVent.label>
+<!-- EN: A volatile fissure that periodically spews noxious green gas, poisoning the air and sickening anything that breathes it. -->
+<VEE_ToxicVent.description>Une fissure instable qui crache régulièrement un gaz vert nocif, empoisonnant l'air et rendant malade tout ce qui le respire.</VEE_ToxicVent.description>
+
+
+<!-- EN: seashells -->
+<VEE_Filth_Seashells.label>coquillages</VEE_Filth_Seashells.label>
+
+
+<!-- EN: anima pearl -->
+<VEE_AnimaPearls.label>perle d'anima</VEE_AnimaPearls.label>
+<!-- EN: A smooth, lustrous pearl formed within anima blossoms, faintly humming with psychic resonance. Anima pearls can be consumed to increase psychic sensitivity for some time. -->
+<VEE_AnimaPearls.description>Une perle lisse et brillante se forme à l'intérieur des fleurs d'anima, émettant un léger bourdonnement de résonance psychique. Les perles d'anima peuvent être consommées pour augmenter la sensibilité psychique pendant un certain temps.</VEE_AnimaPearls.description>
+
+
+<!-- EN: dates -->
+<VEE_RawDates.label>datte</VEE_RawDates.label>
+<!-- EN: Raw dates. Nice to eat, even when raw. They are sweet, nutrient-rich fruit harvested from date palms. They keep well in warm climates and provide a reliable source of energy. -->
+<VEE_RawDates.description>Dattes crues. Délicieuses à manger, même crues. Ce sont des fruits sucrés et riches en nutriments récoltés sur des dattiers. Elles se conservent bien dans les climats chauds et constituent une source d'énergie fiable.</VEE_RawDates.description>
+
+
+<!-- EN: Mote -->
+<VEE_DeadlifeMote.label>Mote</VEE_DeadlifeMote.label>
+
+<!-- EN: Mote -->
+<VEE_RotstinkMote.label>Mote</VEE_RotstinkMote.label>
+
+<!-- EN: Mote -->
+<VEE_SmokeMote.label>Mote</VEE_SmokeMote.label>
+
+<!-- EN: Mote -->
+<VEE_ToxicMote.label>Mote</VEE_ToxicMote.label>
+
+
+<!-- EN: anima bell -->
+<VEE_Plant_AnimaBell.label>cloche d'anima</VEE_Plant_AnimaBell.label>
+<!-- EN: Clumps of vines that burst through the soil to bloom into beautiful flowers. Believed to be part of great collective roots that spread deep under the terrain which occasionally breach the surface to pollinate. The attractive qualities of the flowers encourage humans not to remove them. -->
+<VEE_Plant_AnimaBell.description>Des touffes de vignes qui jaillissent du sol pour s'épanouir en magnifiques fleurs. On pense qu'elles font partie d'un vaste réseau de racines qui s'étendent profondément sous le sol et qui remontent parfois à la surface pour polliniser. La beauté de ces fleurs incite les humains à ne pas les arracher.</VEE_Plant_AnimaBell.description>
+
+<!-- EN: anima brambles -->
+<VEE_Plant_AnimaBrambles.label>roncier d'anima</VEE_Plant_AnimaBrambles.label>
+<!-- EN: Thorny, fast-growing vines infused with faint anima energy. Their barbs are humming softly to the touch. -->
+<VEE_Plant_AnimaBrambles.description>Des vignes épineuses à croissance rapide imprégnées d'une faible énergie d'anima. Leurs épines émettent un léger bourdonnement au toucher.</VEE_Plant_AnimaBrambles.description>
+
+<!-- EN: anima bush -->
+<VEE_Plant_AnimaBush.label>buisson d'anima</VEE_Plant_AnimaBush.label>
+<!-- EN: A short shrub. Does talk, but only when you're not around. -->
+<VEE_Plant_AnimaBush.description>Un petit arbuste. Il parle, mais seulement quand vous n'êtes pas là.</VEE_Plant_AnimaBush.description>
+
+<!-- EN: anima heart blossom -->
+<VEE_Plant_AnimaHeartBlossom.label>cœur d'anima fleurir</VEE_Plant_AnimaHeartBlossom.label>
+<!-- EN: A delicate, softly glowing flower that blooms near anima trees, resonating faintly with psychic energy. Can be harvested to acquire anima pearls. -->
+<VEE_Plant_AnimaHeartBlossom.description>Une fleur délicate et légèrement lumineuse qui pousse près des arbres anima, émettant un faible rayonnement d'énergie psychique. Elle peut être récoltée pour obtenir des perles d'anima.</VEE_Plant_AnimaHeartBlossom.description>
+
+<!-- EN: anima husk -->
+<VEE_Plant_AnimaHusk.label>écorce d'anima</VEE_Plant_AnimaHusk.label>
+<!-- EN: A withered anima tree whose bark has hardened into a gray, lifeless shell under relentless pollution. Its psychic presence is muted and distorted, yet a stubborn echo of anima still clings to the husk, refusing to fully fade. -->
+<VEE_Plant_AnimaHusk.description>Un arbre anima flétri dont l'écorce s'est durcie pour former une coquille grise et sans vie sous l'effet d'une pollution incessante. Sa présence psychique est atténuée et déformée, mais un écho tenace d'anima s'accroche encore à l'écorce, refusant de disparaître complètement.</VEE_Plant_AnimaHusk.description>
+
+<!-- EN: anima root -->
+<VEE_Plant_AnimaRoot.label>racine d'anima</VEE_Plant_AnimaRoot.label>
+<!-- EN: Pale, twisting roots shot through with a soft inner glow, drawn from anima-touched soil. Can be harvested for wood. -->
+<VEE_Plant_AnimaRoot.description>Racines pâles et tortueuses, parcourues d'une douce lueur intérieure, tirées d'un sol touché par l'anima. Peuvent être récoltées pour leur bois.</VEE_Plant_AnimaRoot.description>
+
+<!-- EN: anima tree -->
+<VEE_Plant_FakeAnimaTree.label>arbre anima</VEE_Plant_FakeAnimaTree.label>
+<!-- EN: An anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life. -->
+<VEE_Plant_FakeAnimaTree.description>Un arbre touché par l'anima. Il n'a pas la puissance psychique d'un véritable arbre anima, mais il vibre tout de même faiblement d'une vie psychique.</VEE_Plant_FakeAnimaTree.description>
+
+<!-- EN: grand anima tree -->
+<VEE_Plant_GrandAnimaTree.label>grand arbre anima</VEE_Plant_GrandAnimaTree.label>
+<!-- EN: A grand anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life. -->
+<VEE_Plant_GrandAnimaTree.description>Un grand arbre touché par l'anima. Il n'a pas la puissance psychique d'un véritable arbre anima, mais il vibre tout de même faiblement d'une vie psychique.</VEE_Plant_GrandAnimaTree.description>
+
+<!-- EN: mystic cap -->
+<VEE_Plant_MysticCap.label>chapeau mystique</VEE_Plant_MysticCap.label>
+<!-- EN: A small, vividly colored mushroom with a faintly iridescent cap. Can be harvested for raw fungus. -->
+<VEE_Plant_MysticCap.description>Un petit champignon aux couleurs vives avec un chapeau légèrement irisé. Peut être récolté pour être consommé cru.</VEE_Plant_MysticCap.description>
+
+<!-- EN: ancient anima tree -->
+<VEE_Plant_TreeAnima_Ancient.label>ancien arbre anima</VEE_Plant_TreeAnima_Ancient.label>
+<!-- EN: A huge rare tree with warm, skin-smooth bark and long iridescent leaves. Infused with bioluminescent micro-organisms, ancient anima trees develop a unique form of psychic symbiosis with surrounding lifeforms.\n\nIf a person (psycaster or not) meditates near an ancient anima tree, it will grow anima grass around its base. Once enough grass is grown, it becomes possible to carry out a psychic linking ritual with the tree and upgrade a person's psychic powers. Only tribal peoples know the secret of this ritual. Tribal psycasters are also able to draw psyfocus from ancient anima trees while meditating to them.\n\nAncient anima trees' psychic properties are weakened if artificial structures are placed nearby. They refuse to be caged or studied, and must remain part of nature.\n\nMost tribes believe that ancient anima trees are not simply trees, but are rather the physical extremities of a single world spirit. -->
+<VEE_Plant_TreeAnima_Ancient.description>Un immense arbre rare à l'écorce lisse et aux longues feuilles irisées. Les anciens arbres anima développent une forme unique de symbiose psychique avec les formes de vie environnantes.\n\nLes peuples indigènes ont appris à se lier psychiquement avec les anciens arbres anima en se concentrant sur eux tout en méditant. Ce lien est affaibli si des structures artificielles sont placées à proximité.\n\nLa plupart des tribus croient que les anciens arbres anima ne sont pas simplement des arbres, mais plutôt l'expression physique d'un seul et même esprit planétaire.</VEE_Plant_TreeAnima_Ancient.description>
+<!-- EN: About: Ancient anima tree linking -->
+<VEE_Plant_TreeAnima_Ancient.comps.CompPsylinkable.enoughPlantsLetterLabel>À propos : lien avec l'ancien arbre anima</VEE_Plant_TreeAnima_Ancient.comps.CompPsylinkable.enoughPlantsLetterLabel>
+<!-- EN: The ancient anima tree now has {0} anima grass around it. This is enough for a tribal person to begin their first linking ritual!\n\nThe linking ritual gives a level of psylink and the ability to use psychic powers. Upgrading to a higher level requires 20 grass.\n\nThe anima grass requirements for linking rituals to upgrade psycasters are:\n\n{1}\n\nNote: Only those with the nature focus type can meditate to or link with ancient anima trees. You can see a person's focus types by looking at their info card with the 'i' button. -->
+<VEE_Plant_TreeAnima_Ancient.comps.CompPsylinkable.enoughPlantsLetterText>L'ancien arbre anima est maintenant entouré de {0} herbes anima. Cela est suffisant pour qu'une personne tribale puisse commencer son premier rituel de liaison !\n\nLe rituel de liaison donne un niveau de lien psychique et la capacité d'utiliser des capacités psychiques. La progression vers un niveau supérieur nécessite 20 herbes.\n\nLes exigences en matière d'herbes anima pour lier les rituels à la mise à niveau des psycho-sensibles sont les suivantes :\n\n{1}\n\nRemarque : seuls ceux qui ont un type de focalisation en lien avec la nature peuvent méditer ou se lier avec des anciens arbres anima. Vous pouvez voir les types de focalisation d'une personne en regardant sa fiche d'information à l'aide du bouton «i».</VEE_Plant_TreeAnima_Ancient.comps.CompPsylinkable.enoughPlantsLetterText>
+<!-- EN: The ancient anima tree has died and emitted a disturbing psychic scream. -->
+<VEE_Plant_TreeAnima_Ancient.comps.CompGiveThoughtToAllMapPawnsOnDestroy.message>L'ancien arbre anima est mort et a émis un hurlement psychique inquiétant.</VEE_Plant_TreeAnima_Ancient.comps.CompGiveThoughtToAllMapPawnsOnDestroy.message>
+
+<!-- EN: anima sapling -->
+<VEE_Plant_YoungAnimaTree.label>jeune arbre anima</VEE_Plant_YoungAnimaTree.label>
+<!-- EN: A small anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life. -->
+<VEE_Plant_YoungAnimaTree.description>Un petit arbre touché par l'anima. Il n'a pas la puissance psychique d'un véritable arbre anima, mais il vibre tout de même faiblement d'une vie psychique.</VEE_Plant_YoungAnimaTree.description>
+
+
+<!-- EN: fern -->
+<VEE_Plant_Fern.label>fougère</VEE_Plant_Fern.label>
+<!-- EN: A shade-loving plant with broad fronds that spreads across damp forest floors and sheltered ground. -->
+<VEE_Plant_Fern.description>Une plante qui aime l'ombre, avec de larges frondes, qui se répand sur les sols forestiers humides et les terrains abrités.</VEE_Plant_Fern.description>
+
+<!-- EN: juniper bush -->
+<VEE_Plant_JuniperBush.label>buisson de genévrier</VEE_Plant_JuniperBush.label>
+<!-- EN: A hardy, low-growing bush with aromatic needles and dense berries. Its branches twist and spread, enduring harsh winds and exposed conditions. -->
+<VEE_Plant_JuniperBush.description>Un buisson robuste à croissance lente, aux aiguilles aromatiques et aux baies denses. Ses branches s'entrelacent et s'étendent, résistant aux vents violents et aux conditions exposées.</VEE_Plant_JuniperBush.description>
+
+
+<!-- EN: barrel cactus -->
+<VEE_Plant_BarrelCactus.label>cactus tonneau</VEE_Plant_BarrelCactus.label>
+<!-- EN: A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood. -->
+<VEE_Plant_BarrelCactus.description>Un grand cactus originaire des environnements arides de la Terre. Bien qu'il ne s'agisse pas d'un arbre, il produit une petite quantité de matière fibreuse qui peut être utilisée comme du bois.</VEE_Plant_BarrelCactus.description>
+
+<!-- EN: beavertail cactus -->
+<VEE_Plant_BeavertailCactus.label>cactus queue de castor</VEE_Plant_BeavertailCactus.label>
+<!-- EN: A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood. -->
+<VEE_Plant_BeavertailCactus.description>Un grand cactus originaire des environnements arides de la Terre. Bien qu'il ne s'agisse pas d'un arbre, il produit une petite quantité de matière fibreuse qui peut être utilisée comme du bois.</VEE_Plant_BeavertailCactus.description>
+
+<!-- EN: cholla cactus -->
+<VEE_Plant_ChollaCactus.label>cactus cholla</VEE_Plant_ChollaCactus.label>
+<!-- EN: A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood. -->
+<VEE_Plant_ChollaCactus.description>Un grand cactus originaire des environnements arides de la Terre. Bien qu'il ne s'agisse pas d'un arbre, il produit une petite quantité de matière fibreuse qui peut être utilisée comme du bois.</VEE_Plant_ChollaCactus.description>
+
+<!-- EN: hedgehog cactus -->
+<VEE_Plant_HedgehogCactus.label>cactus hérisson</VEE_Plant_HedgehogCactus.label>
+<!-- EN: A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood. -->
+<VEE_Plant_HedgehogCactus.description>Un grand cactus originaire des environnements arides de la Terre. Bien qu'il ne s'agisse pas d'un arbre, il produit une petite quantité de matière fibreuse qui peut être utilisée comme du bois.</VEE_Plant_HedgehogCactus.description>
+
+<!-- EN: hoodia cactus -->
+<VEE_Plant_HoodiaCactus.label>cactus hoodia</VEE_Plant_HoodiaCactus.label>
+<!-- EN: A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood. -->
+<VEE_Plant_HoodiaCactus.description>Un grand cactus originaire des environnements arides de la Terre. Bien qu'il ne s'agisse pas d'un arbre, il produit une petite quantité de matière fibreuse qui peut être utilisée comme du bois.</VEE_Plant_HoodiaCactus.description>
+
+<!-- EN: organ pipe cactus -->
+<VEE_Plant_OrganPipeCactus.label>cactus orgue</VEE_Plant_OrganPipeCactus.label>
+<!-- EN: A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood. -->
+<VEE_Plant_OrganPipeCactus.description>Un grand cactus originaire des environnements arides de la Terre. Bien qu'il ne s'agisse pas d'un arbre, il produit une petite quantité de matière fibreuse qui peut être utilisée comme du bois.</VEE_Plant_OrganPipeCactus.description>
+
+
+<!-- EN: ligth-resistant boomshroom -->
+<VEE_DayBoomshroom.label>champlosion résistant à la lumière</VEE_DayBoomshroom.label>
+<!-- EN: These mushrooms produce volatile chemicals as a defensive measure. They can be harvested for chemfuel. However, this must be done with extreme caution, as the mushrooms can explode if they're destroyed.\n\nGlitterworld researchers have used genetic material from boomshrooms to bioengineer a number of chemfuel-producing animals. -->
+<VEE_DayBoomshroom.description>Ces champignons produisent des produits chimiques volatils comme mesure de défense. Ils peuvent être récoltés pour du chemfuel. Cependant, cela doit être fait avec une extrême prudence, car ces champignons peuvent exploser s'ils sont détruits.\n\nLes chercheurs des mondes avancés ont utilisé du matériel génétique de champlosions pour avoir recours à la bio-ingénierie et rendre ainsi plusieurs animaux producteurs de chemfuel.</VEE_DayBoomshroom.description>
+
+<!-- EN: ligth-resistant psilocap -->
+<VEE_DayPsilocap.label>psilocap résistant à la lumière</VEE_DayPsilocap.label>
+<!-- EN: A fungus that gives off hallucinogenic spores. Standing next to them is enough to produce mild hallucinations. Psilocaps can be harvested and ingested to produce a vivid sensory experience that increases the user's mood. -->
+<VEE_DayPsilocap.description>Un champignon qui dégage des spores hallucinogènes. Se tenir à côté suffit à produire de légères hallucinations. Les psilocaps peuvent être récoltés et ingérés pour produire une vive expérience sensorielle qui augmente l'humeur de l'utilisateur.</VEE_DayPsilocap.description>
+
+<!-- EN: ligth-resistant willowgill -->
+<VEE_DayWillowgill.label>champignon-saule résistant à la lumière</VEE_DayWillowgill.label>
+<!-- EN: A tall spindly slow-growing mushroom with gills that droop like a willow tree. -->
+<VEE_DayWillowgill.description>Un champignon grand et élancé à croissance lente dont les branchies pendent comme un saule. Il émet une douce lumière.</VEE_DayWillowgill.description>
+
+
+<!-- EN: buttercup -->
+<VEE_ButtercupFlower.label>bouton d'or</VEE_ButtercupFlower.label>
+<!-- EN: A beautiful wild flower. -->
+<VEE_ButtercupFlower.description>Une magnifique fleur sauvage.</VEE_ButtercupFlower.description>
+
+<!-- EN: forget-me-not -->
+<VEE_ForgetMeNot.label>myosotis</VEE_ForgetMeNot.label>
+<!-- EN: A beautiful wild flower. -->
+<VEE_ForgetMeNot.description>Une magnifique fleur sauvage.</VEE_ForgetMeNot.description>
+
+<!-- EN: gorse -->
+<VEE_Gorse.label>ajonc</VEE_Gorse.label>
+<!-- EN: A spiny, evergreen shrub covered in bright yellow flowers. Its thick, tangled branches provide shelter while resisting wind and harsh conditions. -->
+<VEE_Gorse.description>Un arbuste épineux à feuilles persistantes recouvert de fleurs jaune vif. Ses branches épaisses et enchevêtrées offrent un abri tout en résistant au vent et aux conditions difficiles.</VEE_Gorse.description>
+
+<!-- EN: heather -->
+<VEE_Heather.label>bruyère</VEE_Heather.label>
+<!-- EN: A low, flowering shrub with dense clusters of tiny blooms. It carpets the landscape with muted colors and weathers wind and exposure with ease. -->
+<VEE_Heather.description>Un arbuste bas et fleuri, avec des grappes denses de petites fleurs. Il tapisse le paysage de couleurs douces et résiste facilement au vent et à l'exposition.</VEE_Heather.description>
+
+<!-- EN: knapweed -->
+<VEE_Knapweed.label>centaurée</VEE_Knapweed.label>
+<!-- EN: A robust, weedy, wild plant. -->
+<VEE_Knapweed.description>Une plante sauvage robuste et envahissante.</VEE_Knapweed.description>
+
+<!-- EN: loosestrife -->
+<VEE_Loosestrife.label>salicaire</VEE_Loosestrife.label>
+<!-- EN: A beautiful herbaceous perennial wild plant. -->
+<VEE_Loosestrife.description>Une belle plante sauvage herbacée vivace.</VEE_Loosestrife.description>
+
+
+<!-- EN: date palm -->
+<VEE_Plant_DatePalm.label>dattier</VEE_Plant_DatePalm.label>
+<!-- EN: A tall palm thriving along warm coasts, bearing clusters of sweet, energy-rich fruit. Its deep roots and flexible trunk help it withstand salt spray and coastal winds. -->
+<VEE_Plant_DatePalm.description>Un grand palmier qui pousse le long des côtes chaudes, portant des grappes de fruits sucrés et riches en énergie. Ses racines profondes et son tronc flexible lui permettent de résister aux embruns salés et aux vents côtiers.</VEE_Plant_DatePalm.description>
+
+<!-- EN: firewood tree -->
+<VEE_Plant_Firewood.label>volcatier</VEE_Plant_Firewood.label>
+<!-- EN: A hardy tree adapted to grow on volcanic ground. It is among the first plants to colonize cooled lava, helping life return to the black stone. -->
+<VEE_Plant_Firewood.description>Un arbre robuste adapté à la croissance sur sol volcanique. Il fait partie des premières plantes à coloniser la lave refroidie, contribuant ainsi au retour de la vie sur la pierre noire.</VEE_Plant_Firewood.description>
+
+<!-- EN: chopped stump -->
+<VEE_Plant_Firewood_ChoppedStump.label>souche coupée</VEE_Plant_Firewood_ChoppedStump.label>
+<!-- EN: A stump left behind after a firewood tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Plant_Firewood_ChoppedStump.description>Souche laissée après l'abattage d'un volcatier. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Plant_Firewood_ChoppedStump.description>
+
+<!-- EN: smashed stump -->
+<VEE_Plant_Firewood_SmashedStump.label>souche brisée</VEE_Plant_Firewood_SmashedStump.label>
+<!-- EN: The remnants of a firewood tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Plant_Firewood_SmashedStump.description>Les restes d'un volcatier détruit par des dommages. C'est moche. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Plant_Firewood_SmashedStump.description>
+
+<!-- EN: gnarled pine tree -->
+<VEE_Plant_GnarledPine.label>pin noueux</VEE_Plant_GnarledPine.label>
+<!-- EN: A twisted, weathered pine shaped by wind and poor soil. Its gnarled branches and sparse needles give it a rugged, enduring appearance. -->
+<VEE_Plant_GnarledPine.description>Un pin tordu et patiné par les intempéries, façonné par le vent et un sol pauvre. Ses branches noueuses et ses aiguilles clairsemées lui confèrent une apparence robuste et résistante.</VEE_Plant_GnarledPine.description>
+
+<!-- EN: laurel tree -->
+<VEE_Plant_Laurel.label>laurier</VEE_Plant_Laurel.label>
+<!-- EN: An evergreen broadleaf tree with dense foliage and aromatic leaves, well adapted to mild, humid climates. -->
+<VEE_Plant_Laurel.description>Un arbre à feuilles persistantes, au feuillage dense et aux feuilles aromatiques, bien adapté aux climats doux et humides.</VEE_Plant_Laurel.description>
+
+<!-- EN: chopped stump -->
+<VEE_Plant_LaurelTree_ChoppedStump.label>souche coupée</VEE_Plant_LaurelTree_ChoppedStump.label>
+<!-- EN: A stump left behind after a laurel tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Plant_LaurelTree_ChoppedStump.description>Souche laissée après l'abattage d'un laurier. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Plant_LaurelTree_ChoppedStump.description>
+
+<!-- EN: smashed stump -->
+<VEE_Plant_LaurelTree_SmashedStump.label>souche brisée</VEE_Plant_LaurelTree_SmashedStump.label>
+<!-- EN: The remnants of a laurel tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Plant_LaurelTree_SmashedStump.description>Les restes d'un laurier détruit par des dommages. C'est moche. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Plant_LaurelTree_SmashedStump.description>
+
+<!-- EN: screw pine -->
+<VEE_Plant_ScrewPine.label>pandanier</VEE_Plant_ScrewPine.label>
+<!-- EN: A hardy coastal tree with spiraled leaves and exposed roots, adapted to wind, salt, and shifting sand. -->
+<VEE_Plant_ScrewPine.description>Un arbre côtier robuste aux feuilles spiralées et aux racines apparentes, adapté au vent, au sel et au sable mouvant.</VEE_Plant_ScrewPine.description>
+
+<!-- EN: chopped stump -->
+<VEE_Plant_ScrewPine_ChoppedStump.label>souche coupée</VEE_Plant_ScrewPine_ChoppedStump.label>
+<!-- EN: A stump left behind after a screw pine has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Plant_ScrewPine_ChoppedStump.description>Souche laissée après l'abattage d'un pandanier. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Plant_ScrewPine_ChoppedStump.description>
+
+<!-- EN: smashed stump -->
+<VEE_Plant_ScrewPine_SmashedStump.label>souche brisée</VEE_Plant_ScrewPine_SmashedStump.label>
+<!-- EN: The remnants of a screw pine destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Plant_ScrewPine_SmashedStump.description>Les restes d'un pandanier détruit par des dommages. C'est moche. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Plant_ScrewPine_SmashedStump.description>
+
+<!-- EN: auburn birch tree -->
+<VEE_Plant_TreeBirch_Auburn.label>bouleau rouge</VEE_Plant_TreeBirch_Auburn.label>
+<!-- EN: A temperate-biome tree known for its thin, white, paper-like bark. -->
+<VEE_Plant_TreeBirch_Auburn.description>Un arbre du biome tempéré connu pour son écorce fine, blanche et semblable à du papier.</VEE_Plant_TreeBirch_Auburn.description>
+
+<!-- EN: auburn maple tree -->
+<VEE_Plant_TreeMaple_Auburn.label>érable rouge</VEE_Plant_TreeMaple_Auburn.label>
+<!-- EN: A common medium-sized tree, easily identifiable by its distinct three-pointed leaf. -->
+<VEE_Plant_TreeMaple_Auburn.description>Un arbre commun de taille moyenne, facilement identifiable à ses feuilles distinctives à trois pointes.</VEE_Plant_TreeMaple_Auburn.description>
+
+<!-- EN: auburn oak tree -->
+<VEE_Plant_TreeOak_Auburn.label>chêne rouge</VEE_Plant_TreeOak_Auburn.label>
+<!-- EN: A hardwood tree. Oaks take a long time to grow, but their wood is so strong that 'oak' is used as a metaphor for strength across many cultures. -->
+<VEE_Plant_TreeOak_Auburn.description>Un arbre à bois dur. Les chênes mettent beaucoup de temps à pousser, mais leur bois est si solide que le mot "chêne" est utilisé comme métaphore de la force dans de nombreuses cultures.</VEE_Plant_TreeOak_Auburn.description>
+
+<!-- EN: auburn poplar tree -->
+<VEE_Plant_TreePoplar_Auburn.label>peuplier rouge</VEE_Plant_TreePoplar_Auburn.label>
+<!-- EN: A softwood tree that grows very fast. Unfortunately, its wood is weak and so it yields less useful material than hardwood trees. -->
+<VEE_Plant_TreePoplar_Auburn.description>Un arbre à bois tendre qui pousse très rapidement. Malheureusement, son bois est fragile et fournit donc moins de matière utile que les arbres à bois dur.</VEE_Plant_TreePoplar_Auburn.description>
+
+
+<!-- EN: mangrove -->
+<VEE_Mangrove.label>mangrove</VEE_Mangrove.label>
+<!-- EN: A salt-tolerant tree adapted to life in brackish wetlands. Its tangled roots anchor it in shifting mud and provide shelter for aquatic life. -->
+<VEE_Mangrove.description>Un arbre tolérant au sel, adapté à la vie dans les zones humides saumâtres. Ses racines enchevêtrées l'ancrent dans la boue mouvante et offrent un abri à la vie aquatique.</VEE_Mangrove.description>
+
+<!-- EN: mangrove chopped stump -->
+<VEE_Mangrove_ChoppedStump.label>souche coupée</VEE_Mangrove_ChoppedStump.label>
+<!-- EN: A stump left behind after a mangrove tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Mangrove_ChoppedStump.description>Souche laissée après l'abattage d'une mangrove. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Mangrove_ChoppedStump.description>
+
+<!-- EN: mangrove smashed stump -->
+<VEE_Mangrove_SmashedStump.label>souche brisée</VEE_Mangrove_SmashedStump.label>
+<!-- EN: The remnants of a mangrove tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+<VEE_Mangrove_SmashedStump.description>Les restes d'une mangrove détruit par des dommages. C'est moche. La souche peut être extraite mais donne très peu de bois utilisable. Laissée à l'extérieur, la souche se détériorera avec le temps.</VEE_Mangrove_SmashedStump.description>
+
+
+</LanguageData>

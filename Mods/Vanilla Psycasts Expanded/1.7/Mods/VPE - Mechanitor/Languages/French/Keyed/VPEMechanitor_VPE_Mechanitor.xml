@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- ====Selection Window==== -->
+<!-- Shared -->
+<!-- EN: M.H.F.C: Mechanoid Hive Factory Command -->
+<VPE_MHFC_TitleSTNL>Commande d'Usine de la Ruche Mécanoïde</VPE_MHFC_TitleSTNL>
+<!-- Summon mech biotech -->
+<!-- EN: Select a mech to produce: -->
+<VPE_SelectMechToProduceSTNL>Sélectionner le mécanoïde à produire :</VPE_SelectMechToProduceSTNL>
+<!-- Specific mechanoid -->
+<!-- EN: Mechanoids to summon: {0} -->
+<VPE_MechanoidsToDropSTNL>Nombre de mécanoïde à invoquer : {0}</VPE_MechanoidsToDropSTNL>
+<!-- ====Confirmation Window==== -->
+<!-- EN: Confirm Selection: -->
+<VPE_ConfirmSelection_STNL>Confirmer la sélection :</VPE_ConfirmSelection_STNL>
+<!-- EN: {0} -->
+<VPE_MechName_STNL>{0}</VPE_MechName_STNL>
+<!-- EN: Bandwidth Cost: {0} -->
+<VPE_BandwidthCost_STNL>Coût en bande passante : {0}</VPE_BandwidthCost_STNL>
+<!-- EN: Armor (Sharp): {0} -->
+<VPE_ArmorSharp_STNL>Armure (perforant) : {0}</VPE_ArmorSharp_STNL>
+<!-- EN: Armor (Blunt): {0} -->
+<VPE_ArmorBlunt_STNL>Armure (contondant) : {0}</VPE_ArmorBlunt_STNL>
+<!-- EN: Armor (Heat): {0} -->
+<VPE_ArmorHeat_STNL>Armure (thermique) : {0}</VPE_ArmorHeat_STNL>
+<!-- EN: Confirm -->
+<VPE_ConfirmButton_STNL>Confirmer</VPE_ConfirmButton_STNL>
+<!-- EN: Return -->
+<VPE_CancelButton_STNL>Retour</VPE_CancelButton_STNL>
+<!-- Detection -->
+<!-- EN: Detection chance: {0}% -->
+<VPE_Mechanitor_DetectionPCT_STNL>Probabilité de détection : {0}%</VPE_Mechanitor_DetectionPCT_STNL>
+<!-- EN: Detection disabled -->
+<VPE_Mechanitor_DetectionDisabled_STNL>Détection désactivée</VPE_Mechanitor_DetectionDisabled_STNL>
+<!-- EN: Detection: Mech cluster -->
+<VPE_Mechanitor_DetectedLetter_Label_STNL>Détection: Groupe de mécanoïdes</VPE_Mechanitor_DetectedLetter_Label_STNL>
+<!-- EN: The mechanoid hive detected your hacking attempt and has deployed a mech cluster in the area.\n\nThreat level was: {0}. -->
+<VPE_Mechanitor_DetectedLetter_Description_STNL>La ruche mécanoïde a détecté votre tentative de piratage et a déployé un groupe de mécanoïdes dans la zone.\n\nNiveau de menace : {0}</VPE_Mechanitor_DetectedLetter_Description_STNL>
+<!-- Settings -->
+<!-- EN: Mechanoid summon skills: -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_STNL>Compétences d'invocation des mécanoïdes</VPE_Mechanitor_Settings_MechanoidSummonSkills_STNL>
+<!-- EN: Should there be a chance to summon a hostile mech cluster? -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_RiskToggle_STNL>Activer les chances d'invoquer un groupe de mécanoïdes hostile</VPE_Mechanitor_Settings_MechanoidSummonSkills_RiskToggle_STNL>
+<!-- EN: Chance per light mechanoid: {0}% -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_SmallRisk_STNL>Chance par mécanoïde de classe légère : {0}%</VPE_Mechanitor_Settings_MechanoidSummonSkills_SmallRisk_STNL>
+<!-- EN: Chance per medium mechanoid: {0}% -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_MediumRisk_STNL>Chance par mécanoïde de classe moyenne : {0}%</VPE_Mechanitor_Settings_MechanoidSummonSkills_MediumRisk_STNL>
+<!-- EN: Chance per heavy mechanoid: {0}% -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_HeavyRisk_STNL>Chance par mécanoïde de classe lourde : {0}%</VPE_Mechanitor_Settings_MechanoidSummonSkills_HeavyRisk_STNL>
+<!-- EN: Chance per elite mechanoid: {0}% -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_MaxRisk_STNL>Chance par mécanoïde de classe ultra-lourde : {0}%</VPE_Mechanitor_Settings_MechanoidSummonSkills_MaxRisk_STNL>
+<!-- EN: Threat points for threat level {0}: {1} -->
+<VPE_Mechanitor_Settings_MechanoidSummonSkills_Threat_Points_STNL>Points de menace pour le niveau {0} : {1}</VPE_Mechanitor_Settings_MechanoidSummonSkills_Threat_Points_STNL>
+
+<!-- Structural reconstruction -->
+<!-- EN: Structural reconstruction: -->
+<VPE_Mechanitor_Settings_StructuralReconstruction_STNL>Reconstruction structurelle</VPE_Mechanitor_Settings_StructuralReconstruction_STNL>
+<!-- EN: Should this ability prevent mechanoids from becoming green? -->
+<VPE_Mechanitor_Settings_StructuralReconstruction_KeepMechsYoung_STNL>Cette capacité devrait-elle empêcher les mécanoïdes de verdir ?</VPE_Mechanitor_Settings_StructuralReconstruction_KeepMechsYoung_STNL>
+<!-- EN: Mechanoids become tainted once they become too old, this setting locks their age to 0 ticks to keep them clean. -->
+<VPE_Mechanitor_Settings_StructuralReconstruction_KeepMechsYoung_Description_STNL>Les mécanoïdes se détériorent lorsqu'ils deviennent trop vieux, ce paramètre fixe leur âge à 0 tic afin de les maintenir en bon état.</VPE_Mechanitor_Settings_StructuralReconstruction_KeepMechsYoung_Description_STNL>
+
+
+</LanguageData>

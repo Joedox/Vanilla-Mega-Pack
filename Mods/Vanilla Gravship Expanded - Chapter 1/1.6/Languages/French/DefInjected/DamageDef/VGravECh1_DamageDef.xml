@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: beam -->
+<VGE_AnticraftBeamBypassShields.label>faisceau</VGE_AnticraftBeamBypassShields.label>
+<!-- EN: {0} has been beamed to death. -->
+<VGE_AnticraftBeamBypassShields.deathMessage>{0} a été pulvéris{0_gender ? é : ée} par un faisceau.</VGE_AnticraftBeamBypassShields.deathMessage>
+
+<!-- EN: astrofire -->
+<VGE_AstrofireDamage.label>astrofeu</VGE_AstrofireDamage.label>
+<!-- EN: {0} has burned to death. -->
+<VGE_AstrofireDamage.deathMessage>{0} est mor{PAWN_gender ? t : te} brûl{PAWN_gender ? é : ée} vi{PAWN_gender ? f : ve}.</VGE_AstrofireDamage.deathMessage>
+
+<!-- EN: extinguish -->
+<VGE_ExtinguishAstrofire.label>extinction</VGE_ExtinguishAstrofire.label>
+<!-- EN: {0} has been killed. -->
+<VGE_ExtinguishAstrofire.deathMessage>{0} a été tu{PAWN_gender ? é : ée}.</VGE_ExtinguishAstrofire.deathMessage>
+
+<!-- EN: sealant popper -->
+<VGE_SealantPopper.label>colmateur de brèches</VGE_SealantPopper.label>
+<!-- EN: {0} has been killed. -->
+<VGE_SealantPopper.deathMessage>{0} a été tu{PAWN_gender ? é : ée}.</VGE_SealantPopper.deathMessage>
+
+
+</LanguageData>

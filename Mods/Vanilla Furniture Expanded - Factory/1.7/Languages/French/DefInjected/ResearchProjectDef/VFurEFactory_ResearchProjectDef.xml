@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: basic factories -->
+<VFE_BasicFactories.label>usines basiques</VFE_BasicFactories.label>
+<!-- EN: Construct basic factories, conveyor belts with splitters, mergers, filters and underground conveyors, as well as factory hoppers to automate certain tasks around the colony. -->
+<VFE_BasicFactories.description>Vous permet de construire des usines basiques, des convoyeurs équipés de répartiteurs, de filtres et de convoyeurs souterrains, ainsi que des trémies d'usine pour automatiser certaines tâches au sein de la colonie.</VFE_BasicFactories.description>
+<!-- EN:
+  <li>subject->industrial efficiency</li>
+  <li>subject_story->pioneered the first integrated production lines</li>
+  <li>subject_story->transformed a small workshop into a cornerstone of the industrial revolution</li>
+  <li>subject_story->saw beyond the chaos of factory floors to the beauty of synchronized machinery</li>
+  <li>subject_gerund->laying the groundwork for modern manufacturing</li>
+-->
+<VFE_BasicFactories.generalRules.rulesStrings>
+  <li>subject->l'efficacité industrielle</li>
+  <li>subject_story->a mis au point les premières chaînes de production intégrées</li>
+  <li>subject_story->a transformé un petit atelier en un pilier de la révolution industrielle</li>
+  <li>subject_story->a su voir, au-delà du chaos des ateliers, la beauté des machines synchronisées</li>
+  <li>subject_gerund->les bases de l'industrie manufacturière moderne</li>
+</VFE_BasicFactories.generalRules.rulesStrings>
+
+<!-- EN: complex factories -->
+<VFE_ComplexFactories.label>usines complexes</VFE_ComplexFactories.label>
+<!-- EN: Construct complex, specific factories capable of manufacturing components, creating plasteel alloy and much more. -->
+<VFE_ComplexFactories.description>Vous permet de construire des usines complexes et spécialisées capables de fabriquer des composants, de produire de l'alliage de plastacier et bien plus encore.</VFE_ComplexFactories.description>
+<!-- EN:
+  <li>subject->automated fabrication</li>
+  <li>subject_story->unveiled the potential of autonomous machines in electronics production</li>
+  <li>subject_story->bridged the gap between raw materials and advanced technology</li>
+  <li>subject_story->revolutionized the production of high-tech components and alloys, making them accessible to all</li>
+  <li>subject_gerund->streamlining the creation of electronics and alloys</li>
+-->
+<VFE_ComplexFactories.generalRules.rulesStrings>
+  <li>subject->la fabrication automatisée</li>
+  <li>subject_story->a révélé le potentiel des machines autonomes dans la production électronique</li>
+  <li>subject_story->a comblé le fossé entre les matières premières et les technologies de pointe</li>
+  <li>subject_story->a révolutionné la production de composants et d'alliages de haute technologie, les rendant accessibles à tous</li>
+  <li>subject_gerund->la rationalisation de la création de composants électroniques et d'alliages</li>
+</VFE_ComplexFactories.generalRules.rulesStrings>
+
+
+</LanguageData>

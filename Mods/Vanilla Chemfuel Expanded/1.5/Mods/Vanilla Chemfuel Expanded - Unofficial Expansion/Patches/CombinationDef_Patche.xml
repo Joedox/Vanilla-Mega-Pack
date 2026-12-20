@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ItemProcessor.CombinationDef[defName="VCEUE_DevilstrandWeavingRecipe"]/resultSpecialIcon</xpath>
+        <value>
+          <resultSpecialIcon>UI/Devilstrand</resultSpecialIcon>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ItemProcessor.CombinationDef[defName="VCEUE_SynthreadWeavingRecipe"]</xpath>
+        <value>
+          <resultUsesSpecialIcon>true</resultUsesSpecialIcon>
+          <resultSpecialIcon>UI/Synthread</resultSpecialIcon>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ItemProcessor.CombinationDef[defName="VCEUE_HyperweaveWeavingRecipe"]</xpath>
+        <value>
+          <resultUsesSpecialIcon>true</resultUsesSpecialIcon>
+          <resultSpecialIcon>UI/Hyperweave</resultSpecialIcon>
+        </value>
+    </Operation>
+
+</Patch>

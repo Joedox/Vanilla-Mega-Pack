@@ -1,0 +1,792 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: oxygen pack -->
+<VGE_Apparel_OxygenPack.label>pack d'oxygène</VGE_Apparel_OxygenPack.label>
+<!-- EN: A utility pack containing a large supply of compressed oxygen. When worn with vacuum-sealed apparel, it provides full immunity to vacuum by supplying breathable air. The pack only consumes oxygen while in vacuum and must be periodically reloaded. It also dramatically reduces exposure to pollution through the lungs. -->
+<VGE_Apparel_OxygenPack.description>Un pack utilitaire contenant une grande réserve d'oxygène comprimé. Lorsqu'il est porté avec une combinaison étanche au vide, il offre une immunité totale au vide en fournissant de l'air respirable. Le pack ne consomme de l'oxygène que lorsqu'il est dans le vide et doit être rechargé périodiquement. Il réduit également considérablement l'exposition à la pollution des poumons.</VGE_Apparel_OxygenPack.description>
+<!-- EN: oxygen u³ -->
+<VGE_Apparel_OxygenPack.comps.CompApparelOxygenProvider.chargeNoun>oxygène</VGE_Apparel_OxygenPack.comps.CompApparelOxygenProvider.chargeNoun>
+
+
+<!-- EN: prestige vacsuit -->
+<VGE_Apparel_Vacsuit_Prestige.label>prestigieuse combinaison pressurisée</VGE_Apparel_Vacsuit_Prestige.label>
+<!-- EN: A protective suit that keeps the user safe in the vacuum of space. The suit restricts the wearer's movement, considerably reducing their movement speed.\n\nExpensive and beautiful, prestige vacsuits like this is usually made for those of high status in the royal navy. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<VGE_Apparel_Vacsuit_Prestige.description>Une combinaison protectrice qui assure la sécurité de l'utilisateur dans le vide spatial. La combinaison restreint les mouvements de celui qui la porte, réduisant considérablement sa vitesse de déplacement.\n\nCoûteuse et magnifique, une combinaison spatiale de prestige comme celle-ci est généralement conçue pour des personnes de haut rang de la marine royale. Les fils en eltex intégrés améliorent également la sensibilité psychique du porteur.</VGE_Apparel_Vacsuit_Prestige.description>
+
+<!-- EN: prestige vacsuit helmet -->
+<VGE_Apparel_VacsuitHelmet_Prestige.label>prestigieux casque pressurisé</VGE_Apparel_VacsuitHelmet_Prestige.label>
+<!-- EN: A helmet that efficiently recycles the user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. The process isn't perfectly efficient, so the user must periodically return to a pressurized environment.\n\nExpensive and beautiful, prestige vacsuit helmet like this is usually made for those of high status in the royal navy. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<VGE_Apparel_VacsuitHelmet_Prestige.description>Un casque qui recycle efficacement l'oxygène de l'utilisateur, lui permettant de respirer dans le vide spatial pendant plusieurs heures d'affilée. Le processus n'est pas parfaitement efficace, l'utilisateur doit donc retourner périodiquement dans un environnement pressurisé.\n\nCoûteux et magnifique, un casque spatial de prestige comme celui-ci est généralement conçue pour des personnes de haut rang de la marine royale. Les fils en eltex intégrés améliorent également la sensibilité psychique du porteur.</VGE_Apparel_VacsuitHelmet_Prestige.description>
+
+
+<!-- EN: astrofuel drain -->
+<VGE_AstrofuelDrain.label>entrée d'astrofuel</VGE_AstrofuelDrain.label>
+<!-- EN: A hopper-like storage structure meant to input astrofuel into the network, filling up connected tanks. -->
+<VGE_AstrofuelDrain.description>Un bassin de stockage en forme de trémie destiné à injecter de l'astrofuel dans le réseau et à le stocker dans les réservoirs connectés.</VGE_AstrofuelDrain.description>
+
+<!-- EN: astrofuel generator -->
+<VGE_AstrofuelGenerator.label>générateur d'astrofuel</VGE_AstrofuelGenerator.label>
+<!-- EN: Produces power by consuming astrofuel. Much more efficient than chemfuel generators. -->
+<VGE_AstrofuelGenerator.description>Produit de l'énergie en consommant de l'astrofuel. Beaucoup plus efficace que les groupes électrogènes.</VGE_AstrofuelGenerator.description>
+
+<!-- EN: astrofuel pipe -->
+<VGE_AstrofuelPipe.label>conduit d'astrofuel</VGE_AstrofuelPipe.label>
+<!-- EN: A large pipe for transporting high-grade astrofuel around. Unlike other pipes, it’s big, bulky, acts as cover and can’t be stood on. Astrofuel pipes can’t be placed on workbench interaction spots and in doorways. -->
+<VGE_AstrofuelPipe.description>Un gros tuyau servant à transporter de l'astrofuel de haute qualité. Contrairement aux autres conduits, il est gros, encombrant, sert de couverture et on ne peut pas marcher dessus. Les conduits d'astrofuel ne peuvent ni être placés sur les points d'interaction des établis ni dans les ouvertures de portes.</VGE_AstrofuelPipe.description>
+
+<!-- EN: astrofuel synthesizer -->
+<VGE_AstrofuelSynthesizer.label>synthétiseur d'astrofuel</VGE_AstrofuelSynthesizer.label>
+<!-- EN: A specialized structure that refines chemfuel into high-grade astrofuel. It must be connected to the astrofuel pipe network and linked to at least one astrofuel tank to operate. Once connected, it automatically converts inserted chemfuel into astrofuel for use in engines and systems. -->
+<VGE_AstrofuelSynthesizer.description>Une structure spécialisée qui raffine le chemfuel en astrofuel de haute qualité. Elle doit être connectée au réseau de conduits d'astrofuel et reliée à au moins un réservoir d'astrofuel pour fonctionner. Une fois connectée, elle convertit automatiquement le chemfuel inséré en astrofuel destiné à être utilisé dans les moteurs et les systèmes.</VGE_AstrofuelSynthesizer.description>
+
+<!-- EN: astrofuel tap -->
+<VGE_AstrofuelTap.label>sortie d'astrofuel</VGE_AstrofuelTap.label>
+<!-- EN: A hopper-like storage device meant to hold dispensed astrofuel for use later. -->
+<VGE_AstrofuelTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition de l'astrofuel distribué par les réservoirs connectés en vue d'une utilisation ultérieure.</VGE_AstrofuelTap.description>
+
+<!-- EN: astrofuel valve -->
+<VGE_AstrofuelValve.label>vanne d'astrofuel</VGE_AstrofuelValve.label>
+<!-- EN: Switches astrofuel flow on and off. -->
+<VGE_AstrofuelValve.description>Coupe ou rétablit le flux d'astrofuel.</VGE_AstrofuelValve.description>
+
+<!-- EN: astropurifier -->
+<VGE_Astropurifier.label>astropurificateur</VGE_Astropurifier.label>
+<!-- EN: A gravtech unit that enhances the precision and stability of astrofuel refinement. When placed next to an astrofuel synthesizer, it enables perfect 1:1 conversion from chemfuel to astrofuel, though the process takes twice as long. -->
+<VGE_Astropurifier.description>Une unité gravtech qui améliore la précision et la stabilité du raffinage de l'astrofuel. Placée à côté d'un synthétiseur d'astrofuel, elle permet une conversion parfaite à 1:1 du chemfuel en astrofuel, bien que le processus prenne deux fois plus de temps.</VGE_Astropurifier.description>
+
+<!-- EN: giant astrofuel tank -->
+<VGE_GiantAstrofuelTank.label>grand réservoir d'astrofuel</VGE_GiantAstrofuelTank.label>
+<!-- EN: A monumental astrofuel storage tank that supplies fuel for thrusters on a gravship. -->
+<VGE_GiantAstrofuelTank.description>Un réservoir de stockage d'astrofuel massif qui fournit du carburant pour les propulseurs d'un vaisseau gravitationnel.</VGE_GiantAstrofuelTank.description>
+
+<!-- EN: giant thruster -->
+<VGE_GiantThruster.label>grand propulseur</VGE_GiantThruster.label>
+<!-- EN: A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to four giant thrusters. -->
+<VGE_GiantThruster.description>Un propulseur astrofuel massif et renforcé, construit à partir d'alliages avancés et d'un revêtement en vaccolithe ultra-dense. Il augmente considérablement la portée et la taille maximale du vaisseau gravitationnel. Les propulseurs nécessitent une zone dégagée, exempte de grands bâtiments et de sous-structure de vaisseau gravitationnel.\n\nNécessite des blocs de vaccolithe, qui peuvent être obtenus à partir d'astéroïdes orbitaux.\n\nUn vaisseau gravitationnel peut supporter jusqu'à quatre grands propulseurs.</VGE_GiantThruster.description>
+
+<!-- EN: hidden astrofuel pipe -->
+<VGE_HiddenAstrofuelPipe.label>conduit d'astrofuel enterré</VGE_HiddenAstrofuelPipe.label>
+<!-- EN: A hidden, reinforced tube for moving oxygen around. While it’s not visible, it is much more expensive to construct. -->
+<VGE_HiddenAstrofuelPipe.description>Un conduit renforcé caché permettant de transporter l'astrofuel. Bien qu'il soit invisible, sa construction est beaucoup plus coûteuse.</VGE_HiddenAstrofuelPipe.description>
+
+<!-- EN: industrial astrofuel generator -->
+<VGE_IndustrialAstrofuelGenerator.label>générateur industriel d'astrofuel</VGE_IndustrialAstrofuelGenerator.label>
+<!-- EN: Produces a large amount of power by consuming astrofuel. Much more efficient than chemfuel generators. -->
+<VGE_IndustrialAstrofuelGenerator.description>Produit une grande quantité d'énergie en consommant de l'astrofuel. Beaucoup plus efficace que les groupes électrogènes.</VGE_IndustrialAstrofuelGenerator.description>
+
+
+<!-- EN: agrocell -->
+<VGE_Agrocell.label>agricellule</VGE_Agrocell.label>
+<!-- EN: An enclosed, space-efficient growing unit designed for use on gravships. Built into the floor for unobstructed movement, it features integrated sunlamps and a nutrient system that must remain powered, as plants will die if power is cut. -->
+<VGE_Agrocell.description>Une unité de culture fermée et peu encombrante, conçue pour être utilisée à bord du vaisseau gravitationnel. Intégrée au sol pour permettre une circulation sans entrave, elle est équipée de lampes solaires intégrées et d'un système nutritif qui doit rester alimenté en énergie ou les plantes mourront.</VGE_Agrocell.description>
+
+
+<!-- EN: gauss shell ammo box -->
+<VGE_AmmoBox_GaussShell.label>caisse de munitions d'obus gauss</VGE_AmmoBox_GaussShell.label>
+<!-- EN: A small-sized box containing large uranium shells. Used by different gauss artillery turrets to reload. A box is fed directly into an adjacent gravship artillery when it needs to be reloaded. -->
+<VGE_AmmoBox_GaussShell.description>Une petite boîte contenant de gros obus en uranium. Utilisée par différentes tourelles d'artillerie gauss pour recharger. Une boîte est directement introduite dans une tourelle d'artillerie adjacente lorsqu'il faut la recharger.</VGE_AmmoBox_GaussShell.description>
+
+<!-- EN: anticraft caster -->
+<VGE_AnticraftCaster.label>projecteur tactique</VGE_AnticraftCaster.label>
+<!-- EN: A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. Requires a linked targeting terminal with an operator to function. Uses a lot of power to fire. -->
+<VGE_AnticraftCaster.description>Une arme à énergie moyenne montée sur un vaisseau gravitationnel qui tire des faisceaux courts et tranchants comme des rasoirs avec une précision chirurgicale. Conçue pour percer des trous dans les systèmes critiques, cette arme privilégie les frappes rapides et précises à la suppression soutenue. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Son fonctionnement consomme beaucoup d'énergie.</VGE_AnticraftCaster.description>
+
+<!-- EN: anticraft caster beam -->
+<VGE_Bullet_AnticraftCaster.label>faisceau projecteur tactique</VGE_Bullet_AnticraftCaster.label>
+
+<!-- EN: Gauss gun shot -->
+<VGE_Bullet_GaussGun.label>tir de canon gauss</VGE_Bullet_GaussGun.label>
+
+<!-- EN: gauss gun -->
+<VGE_GaussGun.label>canon gauss</VGE_GaussGun.label>
+<!-- EN: A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+<VGE_GaussGun.description>Petit canon électromagnétique à un seul canon qui tire des balles d'uranium super denses à très grande vélocité. Conçu pour les bombardements locaux et les combats à moyenne portée, il peut aussi viser d'autres vaisseaux gravitationnels en orbite. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Il est alimenté directement par le moteur à graviton.</VGE_GaussGun.description>
+<!-- EN: Uranium Slugs -->
+<VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>Obus d'uranium</VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Uranium Slugs -->
+<VGE_GaussGun.comps.CompRefuelable.fuelLabel>Obus d'uranium</VGE_GaussGun.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: anticraft caster -->
+<VGE_Gun_AnticraftCaster.label>projecteur tactique</VGE_Gun_AnticraftCaster.label>
+<!-- EN: A medium gravship-mounted energy weapon. -->
+<VGE_Gun_AnticraftCaster.description>Une arme à énergie moyenne montée sur un vaisseau gravitationnel.</VGE_Gun_AnticraftCaster.description>
+<!-- EN: anticraft caster -->
+<VGE_Gun_AnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>projecteur tactique</VGE_Gun_AnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: gauss gun -->
+<VGE_Gun_GaussGun.label>canon gauss</VGE_Gun_GaussGun.label>
+<!-- EN: A small, single-barrel electromagnetic cannon. -->
+<VGE_Gun_GaussGun.description>Un petit canon électromagnétique à un seul canon.</VGE_Gun_GaussGun.description>
+<!-- EN: gauss gun -->
+<VGE_Gun_GaussGun.verbs.Verb_ShootWithSmoke.label>canon gauss</VGE_Gun_GaussGun.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: javelin pod -->
+<VGE_Gun_JavelinPod.label>lance-javelots multiples</VGE_Gun_JavelinPod.label>
+<!-- EN: A compact multi-tube missile platform. -->
+<VGE_Gun_JavelinPod.description>Une plateforme compacte pour missiles multitubes.</VGE_Gun_JavelinPod.description>
+<!-- EN: javelin pod -->
+<VGE_Gun_JavelinPod.verbs.Verb_ShootWithWorldTargeting.label>lance-javelots multiples</VGE_Gun_JavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: point defense gun -->
+<VGE_Gun_PointDefense.label>canon de défense ponctuelle</VGE_Gun_PointDefense.label>
+<!-- EN: A rapid-fire gun for point-defense applications. -->
+<VGE_Gun_PointDefense.description>Un canon à tir rapide pour les applications de défense ponctuelle.</VGE_Gun_PointDefense.description>
+<!-- EN: point defense gun -->
+<VGE_Gun_PointDefense.verbs.Verb_Shoot.label>canon de défense ponctuelle</VGE_Gun_PointDefense.verbs.Verb_Shoot.label>
+
+<!-- EN: javelin pod -->
+<VGE_JavelinPod.label>lance-javelots multiples</VGE_JavelinPod.label>
+<!-- EN: A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+<VGE_JavelinPod.description>Une plateforme compacte à tubes multiples qui lance une salve de six javelots guidés d'astrofuel. Conçue pour des frappes rapides et puissantes contre les vaisseaux gravitationnels exposés et les forces de surface non blindées. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Elle tire son énergie directement du moteur à graviton.</VGE_JavelinPod.description>
+<!-- EN: Astrofuel -->
+<VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>Astrofuel</VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Astrofuel -->
+<VGE_JavelinPod.comps.CompRefuelable.fuelLabel>Astrofuel</VGE_JavelinPod.comps.CompRefuelable.fuelLabel>
+<!-- EN: Missing rockets -->
+<VGE_JavelinPod.comps.CompRefuelable.outOfFuelMessage>Roquettes manquantes</VGE_JavelinPod.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: Mote -->
+<VGE_Mote_BeamRepeaterLaser.label>Mote</VGE_Mote_BeamRepeaterLaser.label>
+
+<!-- EN: point defense turret -->
+<VGE_PointDefenseTurret.label>tourelle de défense ponctuelle</VGE_PointDefenseTurret.label>
+<!-- EN: A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity. -->
+<VGE_PointDefenseTurret.description>Une tourelle défensive spécialisée conçue exclusivement pour le vaisseau gravitationnel. Elle intercepte les projectiles explosifs et les capsules de largage entrantes dans son rayon de protection, mais ne peut pas engager de cibles au sol. Les chances d'interception varient en fonction de la vitesse de la cible.</VGE_PointDefenseTurret.description>
+<!-- EN: Ammunition -->
+<VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>Munitions</VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Ammunition -->
+<VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>Munitions</VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: Javelin rocket -->
+<VGE_Rocket_JavelinRocket.label>roquette javelin</VGE_Rocket_JavelinRocket.label>
+
+<!-- EN: targeting terminal -->
+<VGE_TargetingTerminal.label>terminal de ciblage</VGE_TargetingTerminal.label>
+<!-- EN: A control station dedicated to operating a single gravship artillery piece. Requires a crew member to manually aim and fire the weapon. It draws power directly from the grav engine. -->
+<VGE_TargetingTerminal.description>Poste de contrôle dédié à l'utilisation d'une seule pièce d'artillerie gravitationnelle. Nécessite un membre d'équipage pour viser et tirer manuellement avec l'arme. Il est alimenté directement par le moteur à graviton.</VGE_TargetingTerminal.description>
+
+
+<!-- EN: compact gene bank -->
+<VGE_CompactGeneBank.label>banque de gènes compacte</VGE_CompactGeneBank.label>
+<!-- EN: A miniaturized version of the gene bank, designed to fit within the confined spaces of a gravship. It stores genepacks and makes them usable for creating new xenogerms when placed near a gene assembler. It draws power directly from the grav engine and prevents genepacks from deteriorating while slowly repairing deterioration. -->
+<VGE_CompactGeneBank.description>Une version miniaturisée de la banque de gènes, conçue pour s'adapter aux espaces restreints d'un vaisseau gravitationnel. Elle stocke des packs de gènes et permet de les utiliser pour créer de nouveaux xénogermes lorsqu'elle est placée à proximité d'un assembleur de gènes. Elle est alimentée directement par le moteur à graviton et empêche les packs de gènes de se détériorer tout en réparant progressivement les dommages.</VGE_CompactGeneBank.description>
+
+<!-- EN: compact mech recharger -->
+<VGE_GravshipBasicRecharger.label>chargeur mech compact</VGE_GravshipBasicRecharger.label>
+<!-- EN: A miniaturized version of the mech recharger, designed to fit within the confined spaces of a gravship. Lightweight mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. It draws most of the power directly from the grav engine. -->
+<VGE_GravshipBasicRecharger.description>Une version miniaturisée du chargeur mech, conçue pour s'adapter aux espaces restreints d'un vaisseau gravitationnel. Les mécanoïdes légers peuvent se recharger ici. Lors de la recharge, ce chargeur produit des déchets toxiques et les stocke en interne. Les transporteurs doivent retirer les déchets de temps en temps. Il tire l'essentiel de son énergie directement du moteur à graviton.</VGE_GravshipBasicRecharger.description>
+
+<!-- EN: compact large mech recharger -->
+<VGE_GravshipStandardRecharger.label>grand chargeur mech compact</VGE_GravshipStandardRecharger.label>
+<!-- EN: A miniaturized version of the large mech recharger, designed to fit within the confined spaces of a gravship. Medium, heavy, and ultraheavy mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. It draws most of the power directly from the grav engine. -->
+<VGE_GravshipStandardRecharger.description>Une version miniaturisée du grand chargeur mech, conçue pour s'adapter aux espaces restreints d'un vaisseau gravitationnel. Les mécanoïdes moyens, lourds et ultra-lourds peuvent se recharger ici. Lors de la recharge, ce chargeur produit des déchets toxiques et les stocke en interne. Les transporteurs doivent retirer les déchets de temps en temps. Il tire la majeure partie de son énergie directement du moteur à graviton.</VGE_GravshipStandardRecharger.description>
+
+<!-- EN: operator subpersona core -->
+<VGE_OperatorSubpersonaCore.label>noyau d'IA opérateur</VGE_OperatorSubpersonaCore.label>
+<!-- EN: A high-grade subcore specialized in gravship combat. It can link with a single gravship artillery piece and control it the same way a crewmember manning a targeting terminal can. It’s combat capabilities are subpar, but it allows for autonomous artillery batteries without the need for human operators. -->
+<VGE_OperatorSubpersonaCore.description>Une IA de haut niveau spécialisée dans le combat gravitationnel. Elle peut se connecter à une seule pièce d'artillerie gravitationnelle et la contrôler de la même manière qu'un membre d'équipage manœuvrant un terminal de ciblage. Ses capacités de combat sont médiocres, mais elle permet de disposer de batteries d'artillerie autonomes sans avoir besoin d'opérateurs humains.</VGE_OperatorSubpersonaCore.description>
+
+
+<!-- EN: compact drug lab -->
+<VGE_CompactDrugLab.label>laboratoire chimique compact</VGE_CompactDrugLab.label>
+<!-- EN: A space-efficient, gravship-powered drug lab designed for use aboard gravships. Despite its smaller frame, it’s equipped with containers, heaters, and measurement devices for producing various drugs. It draws power directly from the grav engine. -->
+<VGE_CompactDrugLab.description>Laboratoire chimique peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Malgré sa taille réduite, il est équipé de conteneurs, de réchauffeurs et d'appareils de mesure permettant de produire diverses drogues. Il est alimenté directement par le moteur à graviton.</VGE_CompactDrugLab.description>
+
+<!-- EN: compact fabrication bench -->
+<VGE_CompactFabBench.label>atelier de fabrication compact</VGE_CompactFabBench.label>
+<!-- EN: A space-efficient, gravship-powered fabrication bench designed for use aboard gravships. Despite its smaller frame, it’s equipped with advanced tools for producing technological marvels from simpler materials. It draws power directly from the grav engine. -->
+<VGE_CompactFabBench.description>Un atelier de fabrication peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Malgré sa taille réduite, il est équipé d'outils avancés permettant de produire des merveilles technologiques à partir de matériaux simples. Il est alimenté directement par le moteur à graviton.</VGE_CompactFabBench.description>
+
+<!-- EN: compact machining table -->
+<VGE_CompactMachiningTable.label>établi d'assemblage compact</VGE_CompactMachiningTable.label>
+<!-- EN: A space-efficient, gravship-powered machining table designed for use aboard gravships. Despite its smaller frame, it’s ideal for assembling machinery like guns and ammunition, or breaking down dead mechanoids. It draws power directly from the grav engine. -->
+<VGE_CompactMachiningTable.description>Un établi d'assemblage peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Malgré sa taille réduite, il est idéal pour assembler des machines telles que des armes à feu et des munitions, ou pour démonter des mécanoïdes hors d'usage. Il est alimenté directement par le moteur à graviton.</VGE_CompactMachiningTable.description>
+
+<!-- EN: compact biofuel refinery -->
+<VGE_CompactRefinery.label>raffinerie compacte</VGE_CompactRefinery.label>
+<!-- EN: A space-efficient, gravship-powered biofuel refinery designed for use aboard gravships. Despite its smaller frame, it refines biological matter like wood or plant matter into chemfuel. It draws power directly from the grav engine. -->
+<VGE_CompactRefinery.description>Une raffinerie peu encombrante, conçue pour être utilisée à bord du vaisseau gravitationnel. Malgré sa taille réduite, elle transforme les matières biologiques telles que le bois ou les végétaux en chemfuel. Elle tire son énergie directement du moteur à graviton.</VGE_CompactRefinery.description>
+
+<!-- EN: compact smithy -->
+<VGE_CompactSmithy.label>établi de forgeron compact</VGE_CompactSmithy.label>
+<!-- EN: A space-efficient, gravship-powered smithy designed for use aboard gravships. Despite its smaller frame, it can be used to smith non-mechanical weapons and tools. It draws power directly from the grav engine. -->
+<VGE_CompactSmithy.description>Une forge compacte, conçue pour être utilisée à bord du vaisseau gravitationnel. Malgré sa taille réduite, elle permet de forger des armes et des outils non mécaniques. Elle est alimentée directement par le moteur à graviton.</VGE_CompactSmithy.description>
+
+<!-- EN: compact stove -->
+<VGE_CompactStove.label>cuisinière compacte</VGE_CompactStove.label>
+<!-- EN: A space-efficient, gravship-powered stove designed for use aboard gravships. Despite its smaller frame, it contains a high-efficiency cooktop and integrated prep surface, as well as a butchering slate. It draws power directly from the grav engine. -->
+<VGE_CompactStove.description>Une cuisinière compacte, conçue pour être utilisée à bord du vaisseau gravitationnel. Malgré sa taille réduite, elle comprend une plaque de cuisson à haut rendement et un plan de travail intégré, ainsi qu'une planche à découper. Elle est alimentée directement par le moteur à graviton.</VGE_CompactStove.description>
+
+<!-- EN: compact tailor bench -->
+<VGE_CompactTailor.label>établi de tissage compact</VGE_CompactTailor.label>
+<!-- EN: A space-efficient, gravship-powered tailor bench designed for use aboard gravships. Despite its smaller frame, this workbench comes with a sewing machine for rapid tailoring of clothes. It draws power directly from the grav engine. -->
+<VGE_CompactTailor.description>Un établi de couture peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Malgré sa taille réduite, cet établi est équipé d'une machine à coudre permettant de confectionner rapidement des vêtements. Il est alimenté directement par le moteur à graviton.</VGE_CompactTailor.description>
+
+<!-- EN: wall tool cabinet -->
+<VGE_WallToolCabinet.label>caisse à outils encastrée</VGE_WallToolCabinet.label>
+<!-- EN: A wall-mounted version of a tool cabinet. Increases work speed when placed near a workbench. One workbench can use up to two tool cabinets. -->
+<VGE_WallToolCabinet.description>Une caisse à outils en version murale. Elle permet de travailler plus rapidement lorsqu'elle est placée près d'un établi. Un établi peut être lié simultanément à seulement deux caisses à outils.</VGE_WallToolCabinet.description>
+
+
+<!-- EN: destroyed grav field extender -->
+<VQEA_DestroyedGravExtender.label>amplificateur de champ gravitationnel détruit</VQEA_DestroyedGravExtender.label>
+<!-- EN: This device once expanded a gravship’s build area, but it is now shattered. Some valuable parts can still be reclaimed. -->
+<VQEA_DestroyedGravExtender.description>Cet appareil servait autrefois à agrandir la zone de construction d'un vaisseau gravitationnel, mais il est aujourd'hui détruit. Certaines pièces de valeur peuvent encore être récupérées.</VQEA_DestroyedGravExtender.description>
+
+<!-- EN: destroyed large thruster -->
+<VQEA_DestroyedLargeThruster.label>propulseur détruit</VQEA_DestroyedLargeThruster.label>
+<!-- EN: This powerful thruster once pushed gravships across space, but now it lies broken. Even ruined, it holds some useful salvage. -->
+<VQEA_DestroyedLargeThruster.description>Ce puissant propulseur poussait autrefois un vaisseau gravitationnel à travers l'espace, mais il est désormais hors d'usage. Même en ruines, il contient encore quelques pièces utiles à récupérer.</VQEA_DestroyedLargeThruster.description>
+
+<!-- EN: destroyed small astrofuel tank -->
+<VQEA_DestroyedSmallAstrofuelTank.label>petit réservoir d'astrofuel détruit</VQEA_DestroyedSmallAstrofuelTank.label>
+<!-- EN: This tank once stored astrofuel for thrusters, but it has been destroyed. Its frame still holds recoverable materials. -->
+<VQEA_DestroyedSmallAstrofuelTank.description>Ce réservoir contenait autrefois du astrofuel pour les propulseurs, mais il a été détruit. Sa structure contient encore des matériaux récupérables.</VQEA_DestroyedSmallAstrofuelTank.description>
+
+<!-- EN: destroyed small heatsink -->
+<VQEA_DestroyedSmallHeatsink.label>petit dissipateur thermique détruit</VQEA_DestroyedSmallHeatsink.label>
+<!-- EN: This heatsink once cooled the gravship’s systems, but it has burned out. Some steel can still be recovered from the wreck. -->
+<VQEA_DestroyedSmallHeatsink.description>Ce dissipateur thermique refroidissait autrefois les systèmes du vaisseau gravitationnel, mais il a brûlé. Il est encore possible de récupérer un peu d'acier dans l'épave.</VQEA_DestroyedSmallHeatsink.description>
+
+<!-- EN: destroyed small oxygen tank -->
+<VQEA_DestroyedSmallOxygenTank.label>petit réservoir d'oxygène détruit</VQEA_DestroyedSmallOxygenTank.label>
+<!-- EN: This tank once supplied oxygen to the gravship, but it’s now broken and useless. Some steel can still be salvaged from it. -->
+<VQEA_DestroyedSmallOxygenTank.description>Ce réservoir fournissait autrefois de l'oxygène au vaisseau gravitationnel, mais il est désormais cassé et inutilisable. Il est toutefois possible d'en récupérer un peu d'acier.</VQEA_DestroyedSmallOxygenTank.description>
+
+<!-- EN: destroyed small thruster -->
+<VQEA_DestroyedSmallThruster.label>petit propulseur détruit</VQEA_DestroyedSmallThruster.label>
+<!-- EN: This thruster once powered the gravship, but it is now wrecked beyond use. Scraps of metal and components can still be taken. -->
+<VQEA_DestroyedSmallThruster.description>Ce propulseur propulsait autrefois le vaisseau gravitationnel, mais il est désormais hors d'usage. Il est encore possible d'en récupérer des morceaux de métal et des composants.</VQEA_DestroyedSmallThruster.description>
+
+
+<!-- EN: damaged escape pod -->
+<VGE_DamagedEscapePod.label>capsule de sauvetage endommagée</VGE_DamagedEscapePod.label>
+<!-- EN: A crashlanded, damaged escape pod. Can be hacked open to reveal what's inside. -->
+<VGE_DamagedEscapePod.description>Une capsule de sauvetage endommagée qui s'est écrasée. Elle peut être forcée pour révéler son contenu.</VGE_DamagedEscapePod.description>
+<!-- EN: Opening... -->
+<VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedInspectString>Ouverture...</VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedInspectString>
+<!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+<VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedMessage>{HACKER_labelShort} a terminé le piratage de la {SUBJECT_labelNoParenthesisDef}.</VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedMessage>
+<!-- EN: Hack to open. -->
+<VGE_DamagedEscapePod.comps.CompHackableEscapePod.notHackedInspectString>Pirater pour ouvrir.</VGE_DamagedEscapePod.comps.CompHackableEscapePod.notHackedInspectString>
+
+<!-- EN: escape pod (incoming) -->
+<VGE_EscapePodSkyfaller.label>capsule de sauvetage (en approche)</VGE_EscapePodSkyfaller.label>
+
+
+<!-- EN: gravhulk engine -->
+<VGE_GravhulkEngine.label>moteur à gravihulk</VGE_GravhulkEngine.label>
+<!-- EN: The gravhulk is a colossal class of gravship, engineered to transport entire megacolonies, orbital platforms, or mobile city-cores across the skies of a planet. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map.\n\nGravhulks are the pride of glitterworld infrastructure fleets, often used to deploy prefabricated settlements, floating arcologies, or deep-strata excavation hubs. Their sheer scale demands enormous production facilities and crew specialization, making them one of the rarest and most powerful gravships ever built. -->
+<VGE_GravhulkEngine.description>Le gravihulk est un vaisseau gravitationnel de classe colossale, conçu pour transporter des méga-colonies entières, des plateformes orbitales ou des centres urbains mobiles à travers le ciel d'une planète. Le moteur à graviton génère une levée en inversant et en intensifiant l'effet de la gravité dans un champ autour de lui. Ce moteur peut soulever vers le haut, mais ne produit pas de poussée vers l'avant. Il ne peut pas fonctionner loin d'un puits gravitationnel massif comme une planète, il est donc inutile pour les voyages interplanétaires.\n\nLorsqu'il est lancé, tout élément sur la sous-structure connecté au moteur à graviton sera transporté vers une nouvelle carte.\n\nLes gravihulks sont la fierté des flottes d'infrastructure de mondes avancés. Ils sont souvent utilisés pour déployer des colonies préfabriquées, des arcologies flottantes ou des centres d'excavation en profondeur. Leur taille gigantesque nécessite d'énormes installations de production et une spécialisation de l'équipage, ce qui en fait l'un des vaisseaux gravitationnels les plus rares et les plus puissants jamais construits.</VGE_GravhulkEngine.description>
+
+<!-- EN: gravjumper engine -->
+<VGE_GravjumperEngine.label>moteur à gravisaut</VGE_GravjumperEngine.label>
+<!-- EN: A compact gravtech engine designed for short-range jumps within a planet’s atmosphere. The gravjumper engine creates a brief, localized distortion in gravitational flow, allowing rapid vertical lift, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map.\n\nOften used by explorers, scouts, and smugglers, gravjumper engines are prized for their agility and minimal power requirements. They are simpler to produce than full gravship engines, but still rely on high-grade materials and advanced fabrication. -->
+<VGE_GravjumperEngine.description>Un moteur gravtech compact conçu pour les sauts à courte portée dans l'atmosphère d'une planète. Le moteur à gravisaut crée une brève de distorsion localisée dans le flux gravitationnel, permettant une ascension verticale rapide, mais ne produit pas de poussée vers l'avant. Il ne peut pas fonctionner loin d'un puits gravitationnel massif comme une planète, il est donc inutile pour les voyages interplanétaires.\n\nLorsqu'il est lancé, tout élément sur la sous-structure connecté au moteur à graviton sera transporté vers une nouvelle carte.\n\nSouvent utilisés par les explorateurs, les éclaireurs et les contrebandiers, les moteurs à gravisaut sont appréciés pour leur agilité et leur faible consommation d'énergie. Ils sont plus simples à produire que les moteurs de vaisseaux gravitationnels complets, mais nécessitent tout de même des matériaux de haute qualité et une fabrication avancée.</VGE_GravjumperEngine.description>
+
+<!-- EN: minified thing -->
+<VGE_MinifiedGravhulkEngine.label>objet minifié</VGE_MinifiedGravhulkEngine.label>
+
+<!-- EN: minified thing -->
+<VGE_MinifiedGravjumperEngine.label>objet minifié</VGE_MinifiedGravjumperEngine.label>
+
+
+<!-- EN: grav field amplifier -->
+<VGE_GravFieldAmplifier.label>expandeur de champ gravitationnel</VGE_GravFieldAmplifier.label>
+<!-- EN: An advanced ultratech device that dramatically increases the size of a gravship.  It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support. Must be built near a grav engine. A gravship can support up to four grav field amplifiers. -->
+<VGE_GravFieldAmplifier.description>Dispositif ultratech avancé qui augmente considérablement la taille d'un vaisseau gravitationnel. Il étend la zone dans laquelle une sous-structure peut être construite et augmente la quantité de sous-structure qu'un vaisseau gravitationnel peut supporter. Doit être construit à proximité d'un moteur à graviton.\n\nUn vaisseau gravitationnel peut supporter jusqu'à quatre expandeurs de champ gravitationnel.</VGE_GravFieldAmplifier.description>
+
+
+<!-- EN: comms terminal -->
+<VGE_CommsTerminal.label>terminal de communication</VGE_CommsTerminal.label>
+<!-- EN: A compact version of a comms console that allows radio contact with other factions and orbital traders. It draws power directly from the grav engine. -->
+<VGE_CommsTerminal.description>Une version compacte d'une console de communication qui permet d'établir un contact radio avec d'autres factions et des commerçants orbitaux. Elle est alimentée directement par le moteur à graviton.</VGE_CommsTerminal.description>
+<!-- EN: Summon diabolus threat -->
+<VGE_CommsTerminal.comps.CompUsable.useLabel>Invoquer une menace diabolus</VGE_CommsTerminal.comps.CompUsable.useLabel>
+
+<!-- EN: crew bunk bed -->
+<VGE_CrewBunkBed.label>lit superposé d'équipage</VGE_CrewBunkBed.label>
+<!-- EN: A compact double-tiered bed designed for gravship use. Maximizes limited space by allowing two crew members to rest in the footprint of one bed. -->
+<VGE_CrewBunkBed.description>Lit compact à deux niveaux conçu pour le vaisseau gravitationnel. Optimise l'espace limité en permettant à deux membres d'équipage de se reposer dans l'espace occupé par un seul lit.</VGE_CrewBunkBed.description>
+
+<!-- EN: crew lockers -->
+<VGE_CrewLockers.label>casiers d'équipage</VGE_CrewLockers.label>
+<!-- EN: A set of compact lockers designed for gravship crew quarters. Provides a small comfort bonus to all nearby bunk beds. Placing more than one locker near the same bed has no effect. -->
+<VGE_CrewLockers.description>Ensemble de casiers compacts conçus pour les quartiers de l'équipage du vaisseau gravitationnel. Offre un petit bonus de confort à tous les lits superposés à proximité. Placer plusieurs casiers près du même lit n'a aucun effet.</VGE_CrewLockers.description>
+
+<!-- EN: faux plant -->
+<VGE_FauxPlant.label>plante artificielle</VGE_FauxPlant.label>
+<!-- EN: An artificial plant in a sturdy metal pot. It requires no light, water, or air, making it perfect for adding beauty to even the most inhospitable gravship environments. -->
+<VGE_FauxPlant.description>Une plante artificielle dans un pot métallique robuste. Elle ne nécessite ni lumière, ni eau, ni air, ce qui la rend parfaite pour embellir même les environnements les plus inhospitaliers du vaisseau gravitationnel.</VGE_FauxPlant.description>
+
+<!-- EN: gravship shelf -->
+<VGE_GravshipShelf.label>étagère graviton</VGE_GravshipShelf.label>
+<!-- EN: A reinforced storage shelf designed for use aboard gravships. Items stored in this will not affect room beauty and they won't deteriorate, even if outside. -->
+<VGE_GravshipShelf.description>Une étagère de rangement renforcée conçue pour être utilisée à bord du vaisseau gravitationnel. Les objets sur les étagères ne se détérioreront pas et n'affecteront pas la beauté de la pièce, même à l'extérieur.</VGE_GravshipShelf.description>
+
+<!-- EN: medbay bed -->
+<VGE_MedbayBed.label>lit baie médicale</VGE_MedbayBed.label>
+<!-- EN: A specialized gravship bed equipped with an integrated vitals monitor. Designed for medbays, it improves medical outcomes over normal beds. It draws power directly from the grav engine. -->
+<VGE_MedbayBed.description>Lit spécialisé équipé d'un moniteur intégré pour surveiller les signes vitaux. Conçu pour les baies médicales, il améliore les résultats médicaux par rapport aux lits normaux. Il est alimenté directement par le moteur à graviton.</VGE_MedbayBed.description>
+
+<!-- EN: sealant goop -->
+<VGE_SealantGoop.label>mousse de colmatage</VGE_SealantGoop.label>
+<!-- EN: A hardened mass of rapidly-expanding polymer foam. Produced by a sealant popper, it forms an airtight plug that seals breaches in gravship rooms exposed to vacuum. While effective at restoring pressure, it is brittle and easy to destroy. -->
+<VGE_SealantGoop.description>Masse durcie de mousse polymère à expansion rapide. Produite par un dispositif de scellement, elle forme un obturateur hermétique qui colmate les brèches dans les pièces du vaisseau gravitationnel exposées au vide. Bien qu'efficace pour rétablir la pression, elle est fragile et facile à détruire.</VGE_SealantGoop.description>
+
+<!-- EN: sealant popper -->
+<VGE_SealantPopper.label>colmateur de brèches</VGE_SealantPopper.label>
+<!-- EN: When it detects vacuum levels above 25%, this safety device pops and releases a fast-expanding sealant goo. The substance quickly solidifies, sealing gaps and breaches to restore pressure in the room. Can also be triggered manually. -->
+<VGE_SealantPopper.description>Lorsqu'il détecte des niveaux de vide supérieurs à 25%, ce dispositif de sécurité se déclenche et libère un produit d'étanchéité à expansion rapide. La substance se solidifie rapidement, colmatant les interstices et les brèches afin de rétablir la pression dans la pièce. Peut également être déclenché manuellement.</VGE_SealantPopper.description>
+<!-- EN: Trigger {0_label} -->
+<VGE_SealantPopper.comps.CompUsable.useLabel>Déclencher le {0_label}</VGE_SealantPopper.comps.CompUsable.useLabel>
+
+<!-- EN: wall firefoam popper -->
+<VGE_WallFirefoamPopper.label>extincteur à mousse mural</VGE_WallFirefoamPopper.label>
+<!-- EN: A wall-mounted variant of the firefoam popper. When it detects fire, it bursts and sprays fire-retardant foam in a circular area around itself. Can also be triggered manually. -->
+<VGE_WallFirefoamPopper.description>Une variante murale de l'extincteur à mousse. Lorsqu'il détecte un incendie, il se déclenche et pulvérise une mousse ignifuge dans un rayon circulaire autour de lui. Peut également être déclenché manuellement.</VGE_WallFirefoamPopper.description>
+<!-- EN: Trigger {0_label} -->
+<VGE_WallFirefoamPopper.comps.CompUsable.useLabel>Déclencher l'{0_label}</VGE_WallFirefoamPopper.comps.CompUsable.useLabel>
+
+<!-- EN: wall orbital trade beacon -->
+<VGE_WallOrbitalTradeBeacon.label>balise orbitale murale</VGE_WallOrbitalTradeBeacon.label>
+<!-- EN: A wall-mounted version of an orbital trade beacon, required for orbital trading. You can only sell goods to orbital traders if they're near an orbital trade beacon. Can be placed indoors. -->
+<VGE_WallOrbitalTradeBeacon.description>Version murale d'une balise commerciale orbitale, nécessaire au commerce orbital. Vous pouvez uniquement vendre les biens qui sont à proximité d'une balise orbitale. Peut être placée à l'intérieur.</VGE_WallOrbitalTradeBeacon.description>
+
+
+<!-- EN: copilot console -->
+<VGE_CopilotConsole.label>console de copilote</VGE_CopilotConsole.label>
+<!-- EN: An auxiliary interface that allows a copilot to assist in launching and piloting a gravship. It draws power directly from the grav engine. -->
+<VGE_CopilotConsole.description>Une interface auxiliaire qui permet à un copilote d'aider au lancement et au pilotage d'un vaisseau gravitationnel. Elle est alimentée directement par le moteur à graviton.</VGE_CopilotConsole.description>
+
+<!-- EN: pilot bridge -->
+<VGE_PilotBridge.label>pont de pilotage</VGE_PilotBridge.label>
+<!-- EN: An interface that allows launching and piloting a gravhulk. It draws power directly from the gravhulk engine. -->
+<VGE_PilotBridge.description>Une interface qui permet de lancer et de piloter un gravihulk. Elle tire son énergie directement du moteur à gravihulk.</VGE_PilotBridge.description>
+
+<!-- EN: pilot cockpit -->
+<VGE_PilotCockpit.label>poste de pilotage</VGE_PilotCockpit.label>
+<!-- EN: An interface that allows launching and piloting a gravjumper. It draws power directly from the grav engine. -->
+<VGE_PilotCockpit.description>Une interface qui permet de lancer et de piloter un gravisaut. Elle tire son énergie directement du moteur à gravisaut.</VGE_PilotCockpit.description>
+
+
+<!-- EN: gravheat absorber -->
+<VGE_GravheatAbsorber.label>absorbeur à gravichaleur</VGE_GravheatAbsorber.label>
+<!-- EN: A specialized thermal sink that draws all residual heat from the grav engine, instantly clearing its cooldown. The absorbed heat leaves the gravheat absorber inoperable for an extended period while it safely dissipates the stored energy. -->
+<VGE_GravheatAbsorber.description>Un dissipateur thermique spécialisé qui absorbe toute la chaleur résiduelle du moteur à graviton, réduisant instantanément son temps de recharge. La chaleur absorbée rend l'absorbeur à gravichaleur inopérant pendant une période prolongée, le temps qu'il dissipe en toute sécurité l'énergie stockée.</VGE_GravheatAbsorber.description>
+
+<!-- EN: large heatsink -->
+<VGE_LargeHeatsink.label>grand dissipateur thermique</VGE_LargeHeatsink.label>
+<!-- EN: A large thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. A gravship can support up to six large heatsinks. -->
+<VGE_LargeHeatsink.description>Un grand régulateur thermique qui absorbe la chaleur générée par le déplacement du vaisseau gravitationnel et en convertit lentement une partie en énergie utilisable, tout en empêchant la surchauffe du système et en réduisant la durée de refroidissement du moteur à graviton.\n\nUn vaisseau gravitationnel peut supporter jusqu'à six grands dissipateurs thermiques.</VGE_LargeHeatsink.description>
+
+<!-- EN: small heatsink -->
+<VGE_SmallHeatsink.label>petit dissipateur thermique</VGE_SmallHeatsink.label>
+<!-- EN: A compact thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. A gravship can support up to ten small heatsinks. -->
+<VGE_SmallHeatsink.description>Un régulateur thermique compact qui absorbe la chaleur générée par le déplacement du vaisseau gravitationnel et en convertit lentement une partie en énergie utilisable, tout en empêchant la surchauffe du système et en réduisant la durée de refroidissement du moteur à graviton.\n\nUn vaisseau gravitationnel peut supporter jusqu'à dix petits dissipateurs thermiques.</VGE_SmallHeatsink.description>
+
+
+<!-- EN: compact biosculpter pod -->
+<VGE_CompactBiosculpterPod.label>capsule de biosculptage compacte</VGE_CompactBiosculpterPod.label>
+<!-- EN: A miniaturized version of the biosculpter pod, designed to fit within the confined spaces of a gravship. It performs a variety of biological alterations including age reversal and pleasure-giving. The pod biotunes to its user at the end of a cycle. While biotuned, it cannot be used by anyone else, but cycles will complete 25% more quickly. Biotuning resets if the pod is unused for 80 days. It draws power directly from the grav engine. -->
+<VGE_CompactBiosculpterPod.description>Une version miniaturisée de la capsule de biosculptage, conçue pour s'adapter aux espaces restreints d'un vaisseau gravitationnel. Elle peut effectuer différentes altérations biologiques incluant le rajeunissement et donner du plaisir.\n\nLa capsule peut se bioajuster à son utilisateur à la fin du premier cycle. Durant le bioajustement, il ne peut être utilisé par personne d'autre, mais les cycles vont se compléter 25% plus rapidement. Le bioajustement se réinitialise après 80 jours d'inutilisation. Elle est alimentée directement par le moteur à graviton.</VGE_CompactBiosculpterPod.description>
+<!-- EN: soin -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_MedicCycle.label>soin</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_MedicCycle.label>
+<!-- EN:  Guérir toutes les blessures récentes, les pertes de sang et une maladie infectieuse aléatoire. -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>Guérir toutes les blessures récentes, les pertes de sang et une maladie infectieuse aléatoire.</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>
+<!-- EN: biorégénération -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>biorégénération</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>
+<!-- EN: Guérir toutes les blessures récentes, guérir une blessure permanente aléatoire et restaurer les petites parties de corps manquantes comme les doigts et les orteils. -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>Guérir toutes les blessures récentes, guérir une blessure permanente aléatoire et restaurer les petites parties de corps manquantes comme les doigts et les orteils.</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>
+<!-- EN: rajeunissement -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.label>rajeunissement</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.label>
+<!-- EN: Inverser le vieillissement de {DURATION}. -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.description>Inverser le vieillissement de {DURATION}.</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.description>
+<!-- EN: plaisir -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.label>plaisir</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.label>
+<!-- EN: Remodeler temporairement le système nerveux pour offrir des niveaux élevés de bonheur pendant un certain temps. -->
+<VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.description>Remodeler temporairement le système nerveux pour offrir des niveaux élevés de bonheur pendant un certain temps.</VGE_CompactBiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.description>
+
+
+<!-- EN: engineering console -->
+<VGE_EngineeringConsole.label>console d'ingénierie</VGE_EngineeringConsole.label>
+<!-- EN: An interface used to monitor the maintenance status of all gravship components. It draws power directly from the grav engine.\n\n<color=#E5E54C>Gameplay impact:</color> Reduces maintenance sensitivity of all gravship structures on this gravship by 0.5. -->
+<VGE_EngineeringConsole.description>Interface utilisée pour surveiller l'état de maintenance de tous les composants du vaisseau gravitationnel. Elle est alimentée directement par le moteur gravitationnel.\n\n&lt;color=#E5E54C&gt;Impact en jeu :&lt;/color&gt; Réduit la sensibilité de maintenance de toutes les structures gravitationnelles de ce vaisseau de 0,5.</VGE_EngineeringConsole.description>
+
+
+<!-- EN: mass driver shot -->
+<VGE_Bullet_MassDriver.label>tir de triple canon à masse</VGE_Bullet_MassDriver.label>
+
+<!-- EN: heavy charge annihilator -->
+<VGE_Gun_HeavyChargeAnnihilator.label>annihilateur lourd de charge</VGE_Gun_HeavyChargeAnnihilator.label>
+<!-- EN: A heavy pulse-charged weapon for mechanoid defense. -->
+<VGE_Gun_HeavyChargeAnnihilator.description>Une arme lourde à impulsions pour la défense contre les mécanoïdes.</VGE_Gun_HeavyChargeAnnihilator.description>
+<!-- EN: heavy charge annihilator -->
+<VGE_Gun_HeavyChargeAnnihilator.verbs.Verb_Shoot.label>annihilateur lourd de charge</VGE_Gun_HeavyChargeAnnihilator.verbs.Verb_Shoot.label>
+
+<!-- EN: mass driver -->
+<VGE_Gun_MassDriver.label>triple canon à masse</VGE_Gun_MassDriver.label>
+<!-- EN: A triple-barrel electromagnetic artillery system. -->
+<VGE_Gun_MassDriver.description>Un système d'artillerie électromagnétique à triple canon.</VGE_Gun_MassDriver.description>
+<!-- EN: mass driver -->
+<VGE_Gun_MassDriver.verbs.Verb_ShootWithSmoke.label>triple canon à masse</VGE_Gun_MassDriver.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: heavy charge annihilator -->
+<VGE_HeavyChargeAnnihilator.label>annihilateur lourd de charge</VGE_HeavyChargeAnnihilator.label>
+<!-- EN: A heavy pulse-charged weapon, designed for sustained suppressive fire in defense of mechanoid orbital platforms. Its upgraded capacitors and cooling systems allow it to unleash longer, more devastating bursts than standard charge blasters, saturating entire areas with surprisingly accurate shots. -->
+<VGE_HeavyChargeAnnihilator.description>Une arme lourde à impulsions, conçue pour fournir un tir de suppression soutenu afin de défendre les plateformes orbitales mécanoïdes. Ses condensateurs et ses systèmes de refroidissement améliorés lui permettent de libérer des rafales plus longues et plus dévastatrices que les blasters de charge standard, saturant des zones entières avec des tirs d'une précision surprenante.</VGE_HeavyChargeAnnihilator.description>
+
+<!-- EN: large mechanoid thruster -->
+<VGE_LargeMechanoidThruster.label>grand propulseur mécanoïde</VGE_LargeMechanoidThruster.label>
+<!-- EN: A massive astrofuel thruster built by the mechanoid core to propel their orbital platforms. Its construction mirrors human design but is reinforced with mechanical precision and efficiency, lined with thick vacstone plating that shrugs off extreme heat and stress. These thrusters allow mechanoid platforms to maneuver and maintain position in orbit. While unusable for human gravships, destroying one will yield a small supply of precious vacstone blocks. -->
+<VGE_LargeMechanoidThruster.description>Un énorme propulseur d'astrofuel construit par le noyau mécanoïde pour propulser ses plateformes orbitales. Sa construction reflète la conception humaine, mais est renforcée par une précision et une efficacité mécaniques, et recouverte d'un épais revêtement en vaccolithe qui résiste à la chaleur et aux contraintes extrêmes. Ces propulseurs permettent aux plateformes mécanoïdes de manœuvrer et de maintenir leur position en orbite. Bien qu'ils soient inutilisables pour le vaisseau gravitationnel humains, leur destruction permet d'obtenir une petite quantité de précieux blocs de vaccolithe.</VGE_LargeMechanoidThruster.description>
+
+<!-- EN: mass driver -->
+<VGE_MassDriver.label>triple canon à masse</VGE_MassDriver.label>
+<!-- EN: A triple-barrel electromagnetic artillery system built into mechanoid defense platforms. It fires dense slugs at incredible velocities, tearing through both armored gravships in orbit and ground targets with equal ease. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms. -->
+<VGE_MassDriver.description>Système d'artillerie électromagnétique à triple canon intégré à une plateforme de défense mécanoïde. Il tire des projectiles denses à haute vélocité, détruisant aussi facilement les vaisseaux gravitationnels blindés en orbite que les cibles au sol. Cette arme est entièrement autonome et contrôlée par un cerveau artificiel qui ne nécessite aucun équipage. On la trouve couramment sur les plateformes de bombardement orbital.</VGE_MassDriver.description>
+
+<!-- EN: astrofuel node -->
+<VGE_MechanoidAstrofuelNode.label>nœud astrofuel</VGE_MechanoidAstrofuelNode.label>
+<!-- EN: A compact fuel reservoir integrated into mechanoid platforms. It stores refined astrofuel for their systems, but when damaged it is highly unstable and prone to violent explosions. -->
+<VGE_MechanoidAstrofuelNode.description>Réservoir de carburant compact intégré aux plateformes mécanoïdes. Il stocke de l'astrofuel raffiné pour leurs systèmes, mais s'il est endommagé, il devient très instable et susceptible de provoquer une violente explosion.</VGE_MechanoidAstrofuelNode.description>
+
+<!-- EN: mechanoid grav engine -->
+<VGE_MechanoidGravEngine.label>moteur à graviton mécanoïde</VGE_MechanoidGravEngine.label>
+<!-- EN: The cold, artificial heart of a mechanoid orbital platform. Unlike human-built grav engines, these are constructed by the mechanoid core itself, optimized for ruthless efficiency and unending operation. They generate immense lift and stabilization fields that allow entire platforms to remain suspended in orbit, forming the backbone of mechanoid dominance in space. While largely incompatible with human systems and not usable for gravship construction, they can be destroyed to yield a gravcore, a rare and valuable prize for any who dare to challenge them. -->
+<VGE_MechanoidGravEngine.description>Le cœur froid et artificiel d'une plateforme orbitale mécanoïde. Contrairement aux moteurs à graviton construits par les humains, ceux-ci sont fabriqués par le noyau mécanoïde lui-même, optimisés pour une efficacité impitoyable et un fonctionnement sans fin. Ils génèrent d'immenses champs de sustentation et de stabilisation qui permettent à des plateformes entières de rester en suspension en orbite, formant ainsi l'épine dorsale de la domination mécanoïde dans l'espace. Bien qu'ils soient largement incompatibles avec les systèmes humains et inutilisables pour la construction de vaisseau gravitationnel, ils peuvent être détruits pour obtenir un cœur à graviton, un butin rare et précieux pour quiconque ose les défier.</VGE_MechanoidGravEngine.description>
+
+<!-- EN: mechanoid pod launcher -->
+<VGE_MechanoidPodLauncher.label>lanceur de capsules mécanoïdes</VGE_MechanoidPodLauncher.label>
+<!-- EN: A mechanized launch bay that periodically fires drop pods packed with mechanoids. These pods strike distant targets or nearby ships, allowing the platform to project its forces far beyond its hull. -->
+<VGE_MechanoidPodLauncher.description>Une baie de lancement mécanisée qui tire périodiquement des capsules de largage remplies de mécanoïdes. Ces capsules frappent des cibles lointaines ou des vaisseaux proches, permettant à la plateforme de projeter ses forces bien au-delà de sa coque.</VGE_MechanoidPodLauncher.description>
+
+<!-- EN: resource processor -->
+<VGE_MechanoidResourceProcessor.label>processeur de ressources</VGE_MechanoidResourceProcessor.label>
+<!-- EN: A machine-built structure that sustains mechanoid platforms by breaking down cosmic debris and wreckage into usable resources. It operates at regular intervals, steadily producing metals and fuels needed to keep their orbiting strongholds supplied. -->
+<VGE_MechanoidResourceProcessor.description>Une structure construite par des machines qui soutient les plateformes mécanoïdes en transformant les débris cosmiques et les épaves en ressources exploitables. Elle fonctionne à intervalles réguliers, produisant de manière constante les métaux et les carburants nécessaires à l'approvisionnement de leurs bastions en orbite.</VGE_MechanoidResourceProcessor.description>
+
+<!-- EN: mechanoid temp shield -->
+<VGE_MechanoidTempShield.label>bouclier mécanoïde temporaire</VGE_MechanoidTempShield.label>
+<!-- EN: A compact defense unit that projects a localized shield around itself. The barrier activates only for a short time before collapsing, after which the device must cool down before it can deploy again. -->
+<VGE_MechanoidTempShield.description>Une unité de défense compacte qui projette un bouclier localisé autour d'elle. La barrière ne reste active que pendant un court instant avant de s'effondrer, après quoi l'appareil doit refroidir avant de pouvoir être déployé à nouveau.</VGE_MechanoidTempShield.description>
+
+
+<!-- EN: compressed gold ore -->
+<VGE_Compressed_Gold.label>minerai d'or comprimé</VGE_Compressed_Gold.label>
+<!-- EN: Gold-rich strata crushed and recrystallized into a tight, resilient vein. Found only in deep space. -->
+<VGE_Compressed_Gold.description>Strates riches en or broyées et recristallisées en un filon dense et résistant. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Gold.description>
+
+<!-- EN: compressed jade -->
+<VGE_Compressed_Jade.label>jade comprimé</VGE_Compressed_Jade.label>
+<!-- EN: Jade-bearing vacstone compacted into a rigid, fine-grained mass. Found only in deep space. -->
+<VGE_Compressed_Jade.description>Pierre de vaccolithe contenant du jade, compactée en une masse rigide à grains fins. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Jade.description>
+
+<!-- EN: compressed plasteel -->
+<VGE_Compressed_Plasteel.label>plastacier comprimé</VGE_Compressed_Plasteel.label>
+<!-- EN: Ultra-dense plasteel conglomerate formed in vacuum over generations; brutally tough to mine. Found only in deep space. -->
+<VGE_Compressed_Plasteel.description>Conglomérat de plastacier ultra-dense formé dans le vide au fil des générations ; extrêmement difficile à extraire. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Plasteel.description>
+
+<!-- EN: compressed silver ore -->
+<VGE_Compressed_Silver.label>minerai d'argent comprimé</VGE_Compressed_Silver.label>
+<!-- EN: Silver-bearing rock compacted under extreme pressure into a dense, uniform seam. Found only in deep space. -->
+<VGE_Compressed_Silver.description>Roche argentifère compactée sous une pression extrême en un filon dense et uniforme. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Silver.description>
+
+<!-- EN: compressed steel -->
+<VGE_Compressed_Steel.label>acier comprimé</VGE_Compressed_Steel.label>
+<!-- EN: Ancient structural mass fused into a single, ultra-dense vacstone-steel deposit. Found only in deep space. -->
+<VGE_Compressed_Steel.description>Ancienne masse structurelle fusionnée en un seul gisement ultra-dense de vaccolithe-acier. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Steel.description>
+
+<!-- EN: compressed uranium ore -->
+<VGE_Compressed_Uranium.label>minerai d'uranium comprimé</VGE_Compressed_Uranium.label>
+<!-- EN: Uranium-laden rock sintered into a nearly monolithic deposit, difficult to fracture. Found only in deep space. -->
+<VGE_Compressed_Uranium.description>Roche riche en uranium agglomérée en un gisement presque monolithique, difficile à fracturer. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Uranium.description>
+
+<!-- EN: compressed vacstone -->
+<VGE_Compressed_Vacstone.label>vaccolithe comprimé</VGE_Compressed_Vacstone.label>
+<!-- EN: An ultra-dense mass of asteroid rock and dust, compacted over millennia into a near-indestructible block. Found only in deep space. -->
+<VGE_Compressed_Vacstone.description>Une masse ultra-dense composée de roches et de poussières d'astéroïdes, compactée au fil des millénaires en un bloc quasi indestructible. Ne se trouve que dans l'espace lointain.</VGE_Compressed_Vacstone.description>
+
+
+<!-- EN: gravcore power coil -->
+<VGE_GravcorePowerCoil.label>bobines énergétiques à graviton</VGE_GravcorePowerCoil.label>
+<!-- EN: A massive gravtech reactor that channels and amplifies gravitational wave energy into immense electrical output. Its reinforced coils can handle extreme flux, making it one of the most potent power sources available for gravships. Adjacent gravcore power cells will multiply the power output by 15% for each gravcore power cell. -->
+<VGE_GravcorePowerCoil.description>Un réacteur gravtech massif qui canalise et amplifie l'énergie des ondes gravitationnelles pour produire une immense quantité d'électricité. Ses bobines renforcées peuvent supporter des flux extrêmes, ce qui en fait l'une des sources d'énergie les plus puissantes disponibles pour le vaisseau gravitationnel.\n\nLes cellules énergétiques à graviton proches augmenteront la production d'énergie de 15% pour chaque cellule.</VGE_GravcorePowerCoil.description>
+
+<!-- EN: gravship capacitor -->
+<VGE_GravshipCapacitor.label>condensateur à graviton</VGE_GravshipCapacitor.label>
+<!-- EN: Stores high amounts of electricity for later use. Constructed in the gravship substructure, gravship capacitors do not obstruct movement. -->
+<VGE_GravshipCapacitor.description>Stocke de grandes quantités d'électricité pour une utilisation ultérieure. Construits dans la sous-structure d'un vaisseau gravitationnel, les condensateurs à graviton n'entravent pas les mouvements.</VGE_GravshipCapacitor.description>
+
+<!-- EN: solar panelling -->
+<VGE_SolarPanelling.label>panneau solaire gravlite</VGE_SolarPanelling.label>
+<!-- EN: Produces electricity from sunlight. Does not work in the dark or under artificial light. Does not obstruct movement or provide cover, but can only be constructed on the gravship substructure. -->
+<VGE_SolarPanelling.description>Produit de l'électricité à partir de la lumière du soleil. Ne fonctionne pas dans l'obscurité ou sous une lumière artificielle. N'entrave pas les mouvements et n'offre aucune protection, et peut uniquement être construit sur une sous-structure d'un vaisseau gravitationnel.</VGE_SolarPanelling.description>
+
+
+<!-- EN: compact multi-analyzer -->
+<VGE_CompactMultiAnalyzer.label>multi-analyseur compact</VGE_CompactMultiAnalyzer.label>
+<!-- EN: A miniaturized version of the multi-analyzer, designed to work aboard a gravship. While taking up less space, it performs the same essential function: increasing research speed when placed near a high-tech research bench and unlocking advanced projects. Each bench can only benefit from one multi-analyzer. It draws power directly from the grav engine. -->
+<VGE_CompactMultiAnalyzer.description>Une version miniaturisée du multi-analyseur, conçue pour fonctionner à bord d'un vaisseau gravitationnel. Bien qu'il soit moins encombrant, il remplit la même fonction essentielle : il accélère la vitesse de recherche lorsqu'il est placé à proximité d'un poste hi-tech de recherche et permet de débloquer des projets avancés. Un poste de recherche ne peut être lié qu'à un seul multi-analyseur. Il est alimenté directement par le moteur à graviton.</VGE_CompactMultiAnalyzer.description>
+
+<!-- EN: compact research bench -->
+<VGE_CompactResearchBench.label>poste de recherche compact</VGE_CompactResearchBench.label>
+<!-- EN: A miniaturized version of the high-tech research bench, designed to fit within the confined spaces of a gravship. Despite its compact size, it features the same computers and electronic equipment, providing the same research capabilities and unlocking advanced projects as its larger counterpart. It draws power directly from the grav engine. -->
+<VGE_CompactResearchBench.description>Une version miniaturisée du poste hi-tech de recherche, conçue pour s'adapter aux espaces restreints d'un vaisseau gravitationnel. Malgré sa taille compacte, il est équipé des mêmes ordinateurs et du même matériel électronique, offrant ainsi les mêmes capacités de recherche et permettant de mener à bien des projets avancés, comme son homologue plus grand. Il est alimenté directement par le moteur à graviton.</VGE_CompactResearchBench.description>
+
+<!-- EN: flight computer -->
+<VGE_FlightComputer.label>ordinateur de bord</VGE_FlightComputer.label>
+<!-- EN: An advanced computational unit that optimizes data collection during gravship travel. Increases the amount of gravdata gained from each launch. -->
+<VGE_FlightComputer.description>Une unité de calcul avancée qui optimise la collecte de données pendant les voyages en vaisseau gravitationnel. Augmente la quantité de gravidonnées obtenues à chaque lancement.</VGE_FlightComputer.description>
+
+<!-- EN: gravship black box -->
+<VGE_GravshipBlackBox.label>boîte noire gravitationnelle</VGE_GravshipBlackBox.label>
+<!-- EN: An indestructible advanced recorder integrated into the gravship’s systems. It greatly increases gravdata yield, captures any overflow that would normally be wasted, and allows stored gravdata to be converted directly into research points. A gravship can support only one black box. -->
+<VGE_GravshipBlackBox.description>Enregistreur avancé indestructible intégré aux systèmes du vaisseau gravitationnel. Il augmente considérablement le rendement des gravidonnées, capture tout débordement qui serait normalement perdu et permet de convertir directement les gravidonnées stockées en points de recherche.\n\nUn vaisseau gravitationnel ne peut prendre en charge qu'une seule boîte noire.</VGE_GravshipBlackBox.description>
+
+<!-- EN: gravtech console -->
+<VGE_GravtechConsole.label>console gravtech</VGE_GravtechConsole.label>
+<!-- EN: An interface used to analyze gravdata gathered from gravship launches and travel. It draws power directly from the grav engine. -->
+<VGE_GravtechConsole.description>Interface utilisée pour analyser les gravidonnées recueillies lors des lancements et des déplacements du vaisseau gravitationnel. Elle est alimentée directement par le moteur à graviton.</VGE_GravtechConsole.description>
+
+
+<!-- EN: gravship scanner cluster -->
+<VGE_GravshipScannerCluster.label>scanner géologique gravitationnelle</VGE_GravshipScannerCluster.label>
+<!-- EN: An advanced multi-frequency sensor cluster used by researchers to detect resources underground, across the planet, or in orbit. The scanner can be tuned to target specific minerals underground, or over long range, or set to scan for orbital objects. Detection rates depend on the operator's research ability. Buried resources will require deep drills to extract, while distant mineral deposits and orbital objects must be visited to be collected. Building multiple units does not increase the frequency of orbital detections. It draws power directly from the grav engine. -->
+<VGE_GravshipScannerCluster.description>Un ensemble de capteurs multifréquences avancés utilisé par les chercheurs pour détecter des ressources enfouies dans le sol, à l'échelle planétaire ou en orbite. Le scanner peut être réglé pour cibler des minéraux spécifiques sous terre ou à longue distance, ou configuré pour rechercher des objets en orbite. Les taux de détection dépendent de la compétence intellectuel de l'opérateur. Les ressources enfouies nécessiteront des forages en profondeur pour être extraites, tandis que les gisements minéraux éloignés et les objets orbitaux devront être visités pour être récupérés.\n\nLa construction de plusieurs unités n'augmente pas la fréquence des détections orbitales. Il est alimenté directement par le moteur à graviton.</VGE_GravshipScannerCluster.description>
+<!-- EN: Orbital scanner only supports passive scanning -->
+<VGE_GravshipScannerCluster.comps.CompScannerCluster_OrbitalScannerModule.noActiveScanningMessage>Le scanner orbital ne prend en charge que le balayage passif.</VGE_GravshipScannerCluster.comps.CompScannerCluster_OrbitalScannerModule.noActiveScanningMessage>
+
+
+<!-- EN: gravship structural beam -->
+<VGE_GravshipStructuralBeam.label>poutre de vaisseau</VGE_GravshipStructuralBeam.label>
+<!-- EN: A structural beam around which a gravship can be constructed. It extends the area in which substructure can be built in a 5x5 square. If destroyed, it causes adjacent beams to collapse. -->
+<VGE_GravshipStructuralBeam.description>Une poutre structurelle autour de laquelle un vaisseau gravitationnel peut être construit. Elle étend la zone dans laquelle la sous-structure peut être construite sur un carré de 5x5. Si elle est détruite, elle provoque l'effondrement des poutres adjacentes.</VGE_GravshipStructuralBeam.description>
+
+
+<!-- EN: capacitor harmonizer -->
+<VGE_CapacitorHarmonizer.label>harmoniseur de condensateurs</VGE_CapacitorHarmonizer.label>
+<!-- EN: A specialized device that balances and synchronizes energy flow between nearby capacitors. It passively boosts their charge and discharge efficiency to peak performance. Requires power to operate. -->
+<VGE_CapacitorHarmonizer.description>Dispositif spécialisé qui équilibre et synchronise le flux d'énergie entre les condensateurs proches. Il augmente passivement leur efficacité de charge et de décharge pour atteindre des performances optimales. Nécessite une alimentation électrique pour fonctionner.</VGE_CapacitorHarmonizer.description>
+
+<!-- EN: gravlift -->
+<VGE_Gravlift.label>gravlift</VGE_Gravlift.label>
+<!-- EN: A complex vertical launch and stabilization platform integrated into the gravship’s core structure. The gravlift provides the immense thrust required for vertical takeoff from planetary surfaces and stabilizes orbital insertion, allowing the gravship to remain suspended in space. It also softens the crash landing greatly, reducing the damage taken and ensuring substructure does not suffer critical damage. -->
+<VGE_Gravlift.description>Une plateforme complexe de lancement vertical et de stabilisation intégrée à la structure centrale du vaisseau gravitationnel. Le gravlift fournit la poussée immense nécessaire au décollage vertical depuis la surface des planètes et stabilise le positionnement orbital, permettant au vaisseau gravitationnel de rester en suspension dans l'espace. Il amortit également considérablement les atterrissages brutaux, réduisant ainsi les dégâts subis et garantissant que la sous-structure ne subisse pas de dommages critiques.</VGE_Gravlift.description>
+
+<!-- EN: gunner subpersona core -->
+<VGE_GunnerSubpersonaCore.label>noyau d'IA artilleur</VGE_GunnerSubpersonaCore.label>
+<!-- EN: A low-grade subpersona specialized in gravship combat. It can link with a single gravship artillery piece and control it the same way a crewmember manning a targeting terminal can. It's combat capabilities are beyond that of even the best human gunner. A gravship can support up to two gunner subpersona cores. -->
+<VGE_GunnerSubpersonaCore.description>Une IA de bas niveau spécialisée en combat de vaisseau gravitationnel. Elle peut se connecter à une seule pièce d'artillerie d'un vaisseau gravitationnel et la contrôler de la même manière qu'un membre d'équipage maniant un terminal de ciblage. Ses capacités de combat dépassent même celles du meilleur artilleur humain.\n\nUn vaisseau gravitationnel peut prendre en charge jusqu'à deux noyaux d'IA artilleur.</VGE_GunnerSubpersonaCore.description>
+
+<!-- EN: maintenance hub -->
+<VGE_MaintenanceHub.label>centre de maintenance</VGE_MaintenanceHub.label>
+<!-- EN: A centralized system that optimizes and automates routine upkeep across the gravship. It passively reduces the maintenance decay rate of all connected machinery. Requires power to work. -->
+<VGE_MaintenanceHub.description>Système centralisé qui optimise et automatise la maintenance courante à bord du vaisseau gravitationnel. Il réduit de manière passive le taux de détérioration de toutes les machines connectées. Nécessite une alimentation électrique pour fonctionner.</VGE_MaintenanceHub.description>
+
+
+<!-- EN: vac barrier (2x1) -->
+<VGE_VacBarrierDouble.label>barrière anti-vide (2x1)</VGE_VacBarrierDouble.label>
+<!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.\n\nMust be powered to prevent depressurization. -->
+<VGE_VacBarrierDouble.description>Une barrière ultrasonique qui empêche la dépressurisation dans l'espace. Le champ compresse les molécules d'air près du seuil, empêchant les gaz de s'échapper tout en permettant aux gens de voyager librement à travers elle. Une barrière anti-vide ne fera rien pour empêcher les intrus.\n\nDoit être alimentée pour éviter la dépressurisation.</VGE_VacBarrierDouble.description>
+
+<!-- EN: vac barrier (5x1) -->
+<VGE_VacBarrierQuintuple.label>barrière anti-vide (5x1)</VGE_VacBarrierQuintuple.label>
+<!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.\n\nMust be powered to prevent depressurization. -->
+<VGE_VacBarrierQuintuple.description>Une barrière ultrasonique qui empêche la dépressurisation dans l'espace. Le champ compresse les molécules d'air près du seuil, empêchant les gaz de s'échapper tout en permettant aux gens de voyager librement à travers elle. Une barrière anti-vide ne fera rien pour empêcher les intrus.\n\nDoit être alimentée pour éviter la dépressurisation.</VGE_VacBarrierQuintuple.description>
+
+<!-- EN: vac barrier (3x1) -->
+<VGE_VacBarrierTriple.label>barrière anti-vide (3x1)</VGE_VacBarrierTriple.label>
+<!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.\n\nMust be powered to prevent depressurization. -->
+<VGE_VacBarrierTriple.description>Une barrière ultrasonique qui empêche la dépressurisation dans l'espace. Le champ compresse les molécules d'air près du seuil, empêchant les gaz de s'échapper tout en permettant aux gens de voyager librement à travers elle. Une barrière anti-vide ne fera rien pour empêcher les intrus.\n\nDoit être alimentée pour éviter la dépressurisation.</VGE_VacBarrierTriple.description>
+
+
+<!-- EN: vac checkpoint -->
+<VGE_VacCheckpoint.label>point de contrôle du vide</VGE_VacCheckpoint.label>
+<!-- EN: A safety checkpoint indicating the entrance to vacuum environment. Colonists will not cross it without required vacuum resistance. -->
+<VGE_VacCheckpoint.description>Un point de contrôle de sécurité indiquant l'entrée dans un environnement sous vide. Les colons ne peuvent le franchir sans la résistance au vide requise.</VGE_VacCheckpoint.description>
+
+
+<!-- EN: astrofuel puddle -->
+<VGE_Filth_Astrofuel.label>flaque d'astrofuel</VGE_Filth_Astrofuel.label>
+<!-- EN: A puddle of flammable astrofuel. -->
+<VGE_Filth_Astrofuel.description>Une flaque d'astrofuel, inflammable.</VGE_Filth_Astrofuel.description>
+
+<!-- EN: damaged substructure debris -->
+<VGE_Filth_DamagedSubstructure.label>débris de sous-structure endommagée</VGE_Filth_DamagedSubstructure.label>
+<!-- EN: Debris from damaged gravship substructure. -->
+<VGE_Filth_DamagedSubstructure.description>Débris provenant de la sous-structure endommagée d'un vaisseau gravitationnel.</VGE_Filth_DamagedSubstructure.description>
+
+
+<!-- EN: Mote -->
+<VGE_EngineeringCommand_LinkLine.label>Mote</VGE_EngineeringCommand_LinkLine.label>
+
+<!-- EN: Mote -->
+<VGE_EngineeringCommand_Mote.label>Mote</VGE_EngineeringCommand_Mote.label>
+
+
+<!-- EN: astrofuel -->
+<VGE_Astrofuel.label>astrofuel</VGE_Astrofuel.label>
+<!-- EN: A high-energy synthetic fuel. Used to power gravship thrusters and boosters, or to generate electricity in specialized systems. Extremely combustible, it burns violently even in low-oxygen environments. -->
+<VGE_Astrofuel.description>Un carburant synthétique à haute énergie. Utilisé pour alimenter les propulseurs et les boosters du vaisseau gravitationnel, ou pour produire de l'électricité dans des systèmes spécialisés. Extrêmement combustible, il brûle violemment même dans des environnements pauvres en oxygène.</VGE_Astrofuel.description>
+
+<!-- EN: oxygen canister -->
+<VGE_OxygenCanister.label>bouteille d'oxygène</VGE_OxygenCanister.label>
+<!-- EN: A life-sustaining gas. Used to pressurize rooms, supply breathable air, or fuel specialized equipment and survival gear. Volatile when damaged. -->
+<VGE_OxygenCanister.description>Gaz vital. Utilisé pour pressuriser des pièces, fournir de l'air respirable ou alimenter des équipements spécialisés et du matériel de survie. Se volatilise lorsqu'il est endommagé.</VGE_OxygenCanister.description>
+
+
+<!-- EN: oxyalgae -->
+<VGE_Oxyalgae.label>oxyalgues</VGE_Oxyalgae.label>
+<!-- EN: A dense mat of harvested aquatic algae, cultivated for use in life support systems. Oxyalgae provides steady oxygen generation but spoils quickly if not processed. -->
+<VGE_Oxyalgae.description>Un tapis dense d'algues aquatiques récoltées, cultivées pour être utilisées dans des systèmes de survie. Les oxyalgues fournissent une production d'oxygène constante, mais se détériorent rapidement si elles ne sont pas traitées.</VGE_Oxyalgae.description>
+
+
+<!-- EN: Mote -->
+<VGE_OxygenMote.label>Mote</VGE_OxygenMote.label>
+
+
+<!-- EN: Mote -->
+<VGE_GaussSmoke.label>Mote</VGE_GaussSmoke.label>
+
+
+<!-- EN: hidden oxygen pipe -->
+<VGE_HiddenOxygenPipe.label>conduit d'oxygène enterré</VGE_HiddenOxygenPipe.label>
+<!-- EN: A hidden, reinforced tube for moving oxygen around. While it’s not visible, it is much more expensive to construct. -->
+<VGE_HiddenOxygenPipe.description>Un tube renforcé dissimulé permettant de transporter l'oxygène. Bien qu'il soit invisible, sa construction est beaucoup plus coûteuse.</VGE_HiddenOxygenPipe.description>
+
+<!-- EN: industrial oxygen pump -->
+<VGE_IndustrialOxygenPump.label>pompe à oxygène industrielle</VGE_IndustrialOxygenPump.label>
+<!-- EN: A powerful unit that releases large amounts of oxygen into the surrounding room, allowing enclosed areas to repressurize in space. Essential for long stays in orbit. -->
+<VGE_IndustrialOxygenPump.description>Unité puissante qui libère de grandes quantités d'oxygène dans la pièce environnante, permettant aux zones fermées de se re-pressuriser dans l'espace. Essentiel pour les longs séjours en orbite.</VGE_IndustrialOxygenPump.description>
+
+<!-- EN: large oxygen tank -->
+<VGE_LargeOxygenTank.label>grand réservoir d'oxygène</VGE_LargeOxygenTank.label>
+<!-- EN: A large oxygen tank that supplies oxygen to pumps throughout the gravship. -->
+<VGE_LargeOxygenTank.description>Un grand réservoir d'oxygène qui alimente en oxygène les pompes de tout le vaisseau gravitationnel.</VGE_LargeOxygenTank.description>
+
+<!-- EN: algae oxygenator -->
+<VGE_LifeSupportSystem.label>oxygénateur à algues</VGE_LifeSupportSystem.label>
+<!-- EN: A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment. -->
+<VGE_LifeSupportSystem.description>Dispositif essentiel qui transforme les oxyalgues récoltées en oxygène respirable. Il convertit la biomasse en gaz et l'injecte dans le réseau d'oxygène afin d'alimenter les pièces et les équipements pressurisés.</VGE_LifeSupportSystem.description>
+<!-- EN: Oxyalgae -->
+<VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelGizmoLabel>Oxyalgues</VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelGizmoLabel>
+<!-- EN: Oxyalgae -->
+<VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelLabel>Oxyalgues</VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelLabel>
+
+<!-- EN: oxygen canister emptier -->
+<VGE_OxygenCanisterEmptier.label>entrée d'oxygène</VGE_OxygenCanisterEmptier.label>
+<!-- EN: A hopper-like storage structure meant to input oxygen from canisters into the network, filling up connected tanks. -->
+<VGE_OxygenCanisterEmptier.description>Un bassin de stockage en forme de trémie destiné à injecter de l'oxygène dans le réseau et à le stocker dans les réservoirs connectés.</VGE_OxygenCanisterEmptier.description>
+
+<!-- EN: oxygen canister filler -->
+<VGE_OxygenCanisterFiller.label>sortie d'oxygène</VGE_OxygenCanisterFiller.label>
+<!-- EN: A hopper-like storage device meant to hold dispensed oxygen in canisters for use later. -->
+<VGE_OxygenCanisterFiller.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition de l'oxygène distribué par les réservoirs connectés en vue d'une utilisation ultérieure.</VGE_OxygenCanisterFiller.description>
+
+<!-- EN: oxygen harvester -->
+<VGE_OxygenHarvester.label>collecteur d'oxygène</VGE_OxygenHarvester.label>
+<!-- EN: A device that draws in breathable oxygen from the surrounding atmosphere and stores it in the oxygen network. It functions only on planetary surfaces with an atmosphere and will not operate in vacuum or low-oxygen environments. -->
+<VGE_OxygenHarvester.description>Un dispositif qui aspire l'oxygène respirable de l'atmosphère environnante et le stocke dans le réseau d'oxygène. Il ne fonctionne que sur la surface des planètes dotées d'une atmosphère et ne fonctionne pas dans le vide ou dans des environnements pauvres en oxygène.</VGE_OxygenHarvester.description>
+
+<!-- EN: oxygen pipe -->
+<VGE_OxygenPipe.label>conduit d'oxygène</VGE_OxygenPipe.label>
+<!-- EN: A reinforced tube for moving oxygen around. Can be placed under walls and other buildings. -->
+<VGE_OxygenPipe.description>Un tube renforcé pour transporter l'oxygène. Peut être placé sous les murs et autres bâtiments.</VGE_OxygenPipe.description>
+
+<!-- EN: oxygen reclaimer -->
+<VGE_OxygenReclaimer.label>récupérateur d'oxygène</VGE_OxygenReclaimer.label>
+<!-- EN: A self-contained atmospheric unit that extracts trace oxygen from surrounding gases. It produces oxygen at a slow, steady rate, but requires no input materials. Needs to be connected to an oxygen tank via oxygen pipes to work. -->
+<VGE_OxygenReclaimer.description>Une unité atmosphérique autonome qui extrait les traces d'oxygène des gaz environnants. Elle produit de l'oxygène à un rythme lent mais régulier, sans nécessiter de matières premières. Elle doit être reliée à un réservoir d'oxygène via des conduits d'oxygène pour fonctionner.</VGE_OxygenReclaimer.description>
+
+<!-- EN: oxygen valve -->
+<VGE_OxygenValve.label>vanne d'oxygène</VGE_OxygenValve.label>
+<!-- EN: Switches oxygen flow on and off. -->
+<VGE_OxygenValve.description>Coupe ou rétablit le flux d'oxygène.</VGE_OxygenValve.description>
+
+<!-- EN: small oxygen tank -->
+<VGE_SmallOxygenTank.label>petit réservoir d'oxygène</VGE_SmallOxygenTank.label>
+<!-- EN: An oxygen tank that supplies oxygen to pumps throughout the gravship. -->
+<VGE_SmallOxygenTank.description>Un réservoir d'oxygène qui alimente en oxygène les pompes de tout le vaisseau gravitationnel.</VGE_SmallOxygenTank.description>
+
+
+<!-- EN: oxyalgae plant -->
+<VGE_OxyalgaePlant.label>oxyalgue</VGE_OxyalgaePlant.label>
+<!-- EN: A fast-growing aquatic plant cultivated in hydroponics and used to generate oxygen when converted in algae oxygenator. Rots quickly when harvested, making immediate processing essential. -->
+<VGE_OxyalgaePlant.description>Plante aquatique à croissance rapide cultivée en hydroponie et utilisée pour générer de l'oxygène lorsqu'elle est transformée dans un oxygénateur à algues. Elle pourrit rapidement après la récolte, ce qui rend indispensable un traitement immédiat.</VGE_OxyalgaePlant.description>
+
+
+<!-- EN: astronaut -->
+<VGE_Astronaut.label>astronaute</VGE_Astronaut.label>
+<!-- EN: A medium sized mechanoid designed to perform construction and firefighting tasks in orbit. It can perform blunt melee attacks if necessary. It is not affected by the slow space traversing speeds. -->
+<VGE_Astronaut.description>Un mécanoïde de taille moyenne conçu pour effectuer des tâches de construction et de lutte contre les incendies en orbite. Il peut effectuer des attaques au corps à corps si nécessaire. Il n'est pas affecté par la vitesse de déplacement réduite dans l'espace.</VGE_Astronaut.description>
+<!-- EN: torso -->
+<VGE_Astronaut.tools.torso.label>torse</VGE_Astronaut.tools.torso.label>
+
+
+<!-- EN: astropede -->
+<VGE_Astropede.label>astropède</VGE_Astropede.label>
+<!-- EN: Heavily armored mechanoids adapted for zero-G warfare. Astropedes drift silently through space using gravitic stabilizers, unleashing explosive kinetic barrages from their minified mass lances. Their hovering profile makes them ideal for shipboard assaults and station breaches, though their slow movement speed leaves them vulnerable to concentrated fire. -->
+<VGE_Astropede.description>Un mécanoïde lourdement blindé adapté au combat en apesanteur. Les astropèdes dérivent silencieusement dans l'espace à l'aide de stabilisateurs gravitationnels, déchaînant des salves cinétiques explosives à partir de leurs lances miniatures. Leur capacité à planer le rend idéal pour les assauts à bord de vaisseaux et les percées dans les stations, mais sa lenteur le rend vulnérable aux tirs concentrés.</VGE_Astropede.description>
+<!-- EN: head -->
+<VGE_Astropede.tools.head.label>tête</VGE_Astropede.tools.head.label>
+
+
+<!-- EN: hunter -->
+<VGE_Hunter.label>chasseur</VGE_Hunter.label>
+<!-- EN: A fast, human-sized combat mechanoid designed for zero-gravity warfare. It drifts effortlessly through space, closing in on the target before unleashing devastating salvos from the twin-linked javelin launcher. While the missiles strike with lethal precision, their short range forces hunters into dangerous proximity with the enemy. -->
+<VGE_Hunter.description>Un méca de combat rapide, de taille humaine, conçu pour la guerre en apesanteur. Il dérive sans effort dans l'espace, se rapprochant de sa cible avant de déchaîner des salves dévastatrices à partir de son lance-javelots jumelé. Si les missiles frappent avec une précision mortelle, leur courte portée oblige les chasseurs à s'approcher dangereusement de l'ennemi.</VGE_Hunter.description>
+<!-- EN: head -->
+<VGE_Hunter.tools.head.label>tête</VGE_Hunter.tools.head.label>
+
+
+<!-- EN: mass lance -->
+<VGE_MassLance.label>lance à masse</VGE_MassLance.label>
+<!-- EN: A mechanoid-mounted portable mass driver artillery. It fires dense slugs at incredible velocities, capable of destroying even heavily armored gravships. -->
+<VGE_MassLance.description>Une artillerie portable à propulsion massive montée sur un mécanoïde. Elle tire des projectiles denses à des vitesses incroyables, capables de détruire même des vaisseaux gravitationnels lourdement blindés.</VGE_MassLance.description>
+<!-- EN: barrel -->
+<VGE_MassLance.tools.barrel.label>canon</VGE_MassLance.tools.barrel.label>
+<!-- EN: mass lance -->
+<VGE_MassLance.verbs.Verb_Shoot.label>lance à masse</VGE_MassLance.verbs.Verb_Shoot.label>
+
+<!-- EN: rocketswarm pod -->
+<VGE_RocketswarmPod.label>lance-roquettes essaims</VGE_RocketswarmPod.label>
+<!-- EN: A mechanoid-mounted, minified, twin-linked rocketswarm launcher. It is very effective against large groups of weaker combatants, but less effective against small numbers of armored targets. -->
+<VGE_RocketswarmPod.description>Un lance-roquettes jumelé miniaturisé monté sur un mécanoïde. Il est très efficace contre les grands groupes de combattants peu résistants, mais moins efficace contre les cibles blindées en petit nombre.</VGE_RocketswarmPod.description>
+<!-- EN: barrel -->
+<VGE_RocketswarmPod.tools.barrel.label>canon</VGE_RocketswarmPod.tools.barrel.label>
+<!-- EN: rocketswarm pod -->
+<VGE_RocketswarmPod.verbs.Verb_Shoot.label>lance-roquettes essaims</VGE_RocketswarmPod.verbs.Verb_Shoot.label>
+
+
+<!-- EN: large asteroid -->
+<VGE_LargeAsteroid.label>grand astéroïde</VGE_LargeAsteroid.label>
+
+<!-- EN: large debris -->
+<VGE_LargeDebris.label>gros débris</VGE_LargeDebris.label>
+
+<!-- EN: medium asteroid -->
+<VGE_MediumAsteroid.label>astéroïde moyen</VGE_MediumAsteroid.label>
+
+<!-- EN: medium debris -->
+<VGE_MediumDebris.label>débris moyens</VGE_MediumDebris.label>
+
+<!-- EN: small asteroid -->
+<VGE_SmallAsteroid_Projectile.label>petit astéroïde</VGE_SmallAsteroid_Projectile.label>
+
+<!-- EN: small debris -->
+<VGE_SmallDebris.label>petits débris</VGE_SmallDebris.label>
+
+
+<!-- EN: astrofire -->
+<VGE_Astrofire.label>astrofeu</VGE_Astrofire.label>
+
+<!-- EN: astrofire spark -->
+<VGE_AstrofireSpark.label>étincelle astrofeu</VGE_AstrofireSpark.label>
+
+<!-- EN: landing structure -->
+<VGE_LandingStructure.label>structure d'atterrissage</VGE_LandingStructure.label>
+
+
+</LanguageData>

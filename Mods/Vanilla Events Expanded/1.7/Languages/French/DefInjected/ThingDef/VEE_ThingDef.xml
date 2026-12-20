@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: psychic lotus -->
+<VEE_LotusEffecter.label>lotus psychique</VEE_LotusEffecter.label>
+<!-- EN: Psychic lotus effecter. -->
+<VEE_LotusEffecter.description>Effet du lotus psychique.</VEE_LotusEffecter.description>
+
+
+<!-- EN: crashed shuttle (incoming) -->
+<ShuttleChunkIncoming.label>débris de navette (en approche)</ShuttleChunkIncoming.label>
+
+<!-- EN: slag (incoming) -->
+<SlagIncoming.label>débris (en approche)</SlagIncoming.label>
+
+<!-- EN: orbital ship chunk -->
+<VEE_ShipChunkHuman.label>débris de vaisseau orbital</VEE_ShipChunkHuman.label>
+<!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+<VEE_ShipChunkHuman.description>Un gros morceau d'un vaisseau orbital, arraché violemment lors d'une défaillance structurelle catastrophique en orbite haute. Après s'être écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le démontant.</VEE_ShipChunkHuman.description>
+<!-- EN: Deconstruct for valuable resources. -->
+<VEE_ShipChunkHuman.comps.CompInspectString.inspectString>Déconstruire pour des ressources précieuses.</VEE_ShipChunkHuman.comps.CompInspectString.inspectString>
+
+<!-- EN: orbital ship chunk -->
+<VEE_ShipChunkHuman_Cargo.label>débris de vaisseau orbital</VEE_ShipChunkHuman_Cargo.label>
+<!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+<VEE_ShipChunkHuman_Cargo.description>Un gros morceau d'un vaisseau orbital, arraché violemment lors d'une défaillance structurelle catastrophique en orbite haute. Après s'être écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le démontant.</VEE_ShipChunkHuman_Cargo.description>
+<!-- EN: Deconstruct for valuable resources. -->
+<VEE_ShipChunkHuman_Cargo.comps.CompInspectString.inspectString>Déconstruire pour des ressources précieuses.</VEE_ShipChunkHuman_Cargo.comps.CompInspectString.inspectString>
+
+<!-- EN: orbital ship chunk -->
+<VEE_ShipChunkHuman_DropPod_Spawner.label>débris de vaisseau orbital</VEE_ShipChunkHuman_DropPod_Spawner.label>
+<!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+<VEE_ShipChunkHuman_DropPod_Spawner.description>Un gros morceau d'un vaisseau orbital, arraché violemment lors d'une défaillance structurelle catastrophique en orbite haute. Après s'être écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le démontant.</VEE_ShipChunkHuman_DropPod_Spawner.description>
+<!-- EN: Deconstruct for valuable resources. -->
+<VEE_ShipChunkHuman_DropPod_Spawner.comps.CompInspectString.inspectString>Déconstruire pour des ressources précieuses.</VEE_ShipChunkHuman_DropPod_Spawner.comps.CompInspectString.inspectString>
+
+<!-- EN: orbital ship chunk -->
+<VEE_ShipChunkHuman_Volatile_Spawner.label>débris de vaisseau orbital</VEE_ShipChunkHuman_Volatile_Spawner.label>
+<!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+<VEE_ShipChunkHuman_Volatile_Spawner.description>Un gros morceau d'un vaisseau orbital, arraché violemment lors d'une défaillance structurelle catastrophique en orbite haute. Après s'être écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le démontant.</VEE_ShipChunkHuman_Volatile_Spawner.description>
+<!-- EN: Deconstruct for valuable resources. -->
+<VEE_ShipChunkHuman_Volatile_Spawner.comps.CompInspectString.inspectString>Déconstruire pour des ressources précieuses.</VEE_ShipChunkHuman_Volatile_Spawner.comps.CompInspectString.inspectString>
+
+<!-- EN: orbital ship chunk (incoming) -->
+<VEE_ShipChunkHumanIncoming.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming.label>
+
+<!-- EN: orbital ship chunk (incoming) -->
+<VEE_ShipChunkHumanIncoming_Cargo.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming_Cargo.label>
+
+<!-- EN: orbital ship chunk (incoming) -->
+<VEE_ShipChunkHumanIncoming_DropPod.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming_DropPod.label>
+
+<!-- EN: orbital ship chunk (incoming) -->
+<VEE_ShipChunkHumanIncoming_Volatile.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming_Volatile.label>
+
+<!-- EN: crashed shuttle -->
+<VEE_Shuttle.label>navette écrasée</VEE_Shuttle.label>
+<!-- EN: A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage. -->
+<VEE_Shuttle.description>Une navette de technologie spatiale écrasée, conçue pour assurer la liaison entre la surface et l'orbite. Elle peut être démontée pour en récupérer des pièces de valeur.</VEE_Shuttle.description>
+
+<!-- EN: crashed shuttle -->
+<VEE_Shuttle_Combat.label>navette écrasée</VEE_Shuttle_Combat.label>
+<!-- EN: A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage. -->
+<VEE_Shuttle_Combat.description>Une navette de technologie spatiale écrasée, conçue pour assurer la liaison entre la surface et l'orbite. Elle peut être démontée pour en récupérer des pièces de valeur.</VEE_Shuttle_Combat.description>
+
+<!-- EN: crashed shuttle -->
+<VEE_Shuttle_Heavy.label>navette écrasée</VEE_Shuttle_Heavy.label>
+<!-- EN: A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage. -->
+<VEE_Shuttle_Heavy.description>Une navette de technologie spatiale écrasée, conçue pour assurer la liaison entre la surface et l'orbite. Elle peut être démontée pour en récupérer des pièces de valeur.</VEE_Shuttle_Heavy.description>
+
+<!-- EN: crashed shuttle (incoming) -->
+<VEE_ShuttleChunkIncoming_Combat.label>navette écrasée (en approche)</VEE_ShuttleChunkIncoming_Combat.label>
+
+<!-- EN: crashed shuttle (incoming) -->
+<VEE_ShuttleChunkIncoming_Heavy.label>navette écrasée (en approche)</VEE_ShuttleChunkIncoming_Heavy.label>
+
+
+<!-- EN: deep snow -->
+<VEE_DeepSnow.label>neige épaisse</VEE_DeepSnow.label>
+<!-- EN: A heavy, compacted layer of snow that resists movement and muffles sound. Can be mined to remove it. -->
+<VEE_DeepSnow.description>Une couche de neige épaisse et tassée qui résiste aux déplacements et atténue les bruits. Elle peut être minée pour la retirer.</VEE_DeepSnow.description>
+
+
+<!-- EN: Mote -->
+<VEE_GroundCrackHuge.label>Mote</VEE_GroundCrackHuge.label>
+
+
+<!-- EN: bluebell -->
+<VEE_Plant_Bluebell.label>jacinthe</VEE_Plant_Bluebell.label>
+<!-- EN: A garden flower with a violet–blue teint, with strongly recurved petals. Bluebells are very beautiful, and last long. -->
+<VEE_Plant_Bluebell.description>Une fleur de jardin à la teinte bleu-violet, aux pétales fortement recourbés. Les jacinthes sont très belles et durent longtemps.</VEE_Plant_Bluebell.description>
+
+<!-- EN: gardenia -->
+<VEE_Plant_Gardenia.label>gardénia</VEE_Plant_Gardenia.label>
+<!-- EN: A flower with large petals. Gardenias are very beautiful. -->
+<VEE_Plant_Gardenia.description>Une fleur à grands pétales. Les gardénias sont très jolies.</VEE_Plant_Gardenia.description>
+
+<!-- EN: gentian -->
+<VEE_Plant_Gentian.label>gentiane</VEE_Plant_Gentian.label>
+<!-- EN: A large cultivated flower with inimitable blue petals. Gentians are very beautiful. -->
+<VEE_Plant_Gentian.description>Une grande fleur cultivée avec des pétales bleus inimitables. Les gentianes sont magnifiques.</VEE_Plant_Gentian.description>
+
+<!-- EN: petunia -->
+<VEE_Plant_Petunia.label>pétunia</VEE_Plant_Petunia.label>
+<!-- EN: A long lasting flower with purple petals. Petunias are very beautiful. -->
+<VEE_Plant_Petunia.description>Une fleur de longue durée aux pétales violets. Les pétunias sont très belles.</VEE_Plant_Petunia.description>
+
+
+<!-- EN: wilted cyllen cluster -->
+<VEE_Plant_CyllenCluster_Wilted.label>cyllen flétrie</VEE_Plant_CyllenCluster_Wilted.label>
+<!-- EN: A dense grouping of bulbous alien foliage that pulsed with a slow, heartbeat-like rhythm. Now dead and withering. -->
+<VEE_Plant_CyllenCluster_Wilted.description>Un amas dense de feuillage extraterrestre bulbeux qui palpitait à un rythme lent, semblable à celui d'un battement de cœur. Maintenant mort et en train de se flétrir.</VEE_Plant_CyllenCluster_Wilted.description>
+
+<!-- EN: wilted myrlox tree -->
+<VEE_Plant_MyrloxTree_Wilted.label>myrlox flétri</VEE_Plant_MyrloxTree_Wilted.label>
+<!-- EN: A robust, twisted growth that resembles petrified muscle more than wood. Now dead and withering. -->
+<VEE_Plant_MyrloxTree_Wilted.description>Une végétation robuste et tordue qui ressemble davantage à un muscle pétrifié qu’à du bois. Maintenant morte et en train de se flétrir.</VEE_Plant_MyrloxTree_Wilted.description>
+
+<!-- EN: wilted phorax tree -->
+<VEE_Plant_PhoraxTree_Wilted.label>phorax flétri</VEE_Plant_PhoraxTree_Wilted.label>
+<!-- EN: A towering, bizarre formation barely resembling a giant mushroom. Now dead and withering. -->
+<VEE_Plant_PhoraxTree_Wilted.description>Une formation imposante et étrange qui ressemble à peine à un champignon géant. Maintenant morte et en train de se flétrir.</VEE_Plant_PhoraxTree_Wilted.description>
+
+<!-- EN: wilted psychic lotus -->
+<VEE_Plant_PsychicLotus_Wilted.label>lotus psychique flétri</VEE_Plant_PsychicLotus_Wilted.label>
+<!-- EN: A wilted, ethereal bloom that acted as a dimensional anchor. Now dead and withering. -->
+<VEE_Plant_PsychicLotus_Wilted.description>Une fleur fanée et éthérée qui servait de point d'ancrage dimensionnel. Maintenant morte et en train de se flétrir.</VEE_Plant_PsychicLotus_Wilted.description>
+
+<!-- EN: wilted vysp strands -->
+<VEE_Plant_VyspStrands_Wilted.label>brins de vysp flétris</VEE_Plant_VyspStrands_Wilted.label>
+<!-- EN: Bizarre, thread-like growths that hummed faintly when approached. Now dead and withering. -->
+<VEE_Plant_VyspStrands_Wilted.description>Des excroissances étranges, semblables à des fils, qui émettaient un léger bourdonnement lorsqu'on s'en approchait. Maintenant mortes et en train de se flétrir.</VEE_Plant_VyspStrands_Wilted.description>
+
+<!-- EN: wilted xyril tree -->
+<VEE_Plant_XyrilTree_Wilted.label>xyril flétri</VEE_Plant_XyrilTree_Wilted.label>
+<!-- EN: A wilted, tree-like structure that refracted light in impossible colors. Now dead and withering. -->
+<VEE_Plant_XyrilTree_Wilted.description>Une structure flétrie, semblable à un arbre, qui réfractait la lumière en couleurs impossibles. Maintenant morte et en train de se flétrir.</VEE_Plant_XyrilTree_Wilted.description>
+
+
+<!-- EN: cyllen cluster -->
+<VEE_Plant_CyllenCluster.label>cyllen</VEE_Plant_CyllenCluster.label>
+<!-- EN: A dense grouping of bulbous alien foliage that pulses with a slow, heartbeat-like rhythm. Standing near it leaves observers with the uneasy, creeping sensation of being watched by a thousand eyes. -->
+<VEE_Plant_CyllenCluster.description>Un amas dense de feuillage extraterrestre bulbeux qui palpite à un rythme lent, semblable à celui d'un battement de cœur. Se tenir à proximité procure aux observateurs la sensation inquiétante et oppressante d'être observés par mille regards.</VEE_Plant_CyllenCluster.description>
+
+<!-- EN: myrlox tree -->
+<VEE_Plant_MyrloxTree.label>myrlox</VEE_Plant_MyrloxTree.label>
+<!-- EN: A robust, twisted growth that resembles petrified muscle more than wood. It radiates a barely felt, unnatural warmth and smells sharply of ozone and burning copper. -->
+<VEE_Plant_MyrloxTree.description>Une excroissance robuste et tortueuse qui ressemble davantage à un muscle pétrifié qu’à du bois. Elle dégage une chaleur artificielle à peine perceptible et dégage une forte odeur d’ozone et de cuivre brûlé.</VEE_Plant_MyrloxTree.description>
+
+<!-- EN: phorax tree -->
+<VEE_Plant_PhoraxTree.label>phorax</VEE_Plant_PhoraxTree.label>
+<!-- EN: A towering, bizarre formation barely resembling a giant mushroom. Touching its trunk leaves a lingering, static-like tingling sensation in the mind. -->
+<VEE_Plant_PhoraxTree.description>Une formation imposante et étrange qui ressemble à peine à un champignon géant. Le simple fait de toucher son tronc provoque dans l'esprit une sensation de picotement persistante, semblable à de l'électricité statique.</VEE_Plant_PhoraxTree.description>
+
+<!-- EN: pink grass -->
+<VEE_Plant_PinkGrass.label>herbe folle rose</VEE_Plant_PinkGrass.label>
+<!-- EN: A vibrant, otherworldly groundcover that feels unsettlingly smooth to the touch. It appears to feed on ambient psychic energy rather than soil or sunlight. -->
+<VEE_Plant_PinkGrass.description>Une plante couvre-sol aux couleurs vives, d'un aspect surnaturel, dont le toucher est d'une douceur troublante. Elle semble se nourrir de l'énergie psychique ambiante plutôt que de la terre ou de la lumière du soleil.</VEE_Plant_PinkGrass.description>
+
+<!-- EN: psychic lotus -->
+<VEE_Plant_PsychicLotus.label>lotus psychique</VEE_Plant_PsychicLotus.label>
+<!-- EN: A mesmerizing, ethereal bloom that acts as a dimensional anchor, emitting floating, firefly-like flecks of light. It actively terraforms the area by continuously spawning alien flora around it. Destroying it may trigger a final, rapid burst of otherworldly growth. -->
+<VEE_Plant_PsychicLotus.description>Une fleur envoûtante et éthérée qui sert de point d'ancrage dimensionnel, émettant des éclats de lumière flottants semblables à ceux des lucioles. Elle terraforme activement la zone en faisant sans cesse apparaître une flore extraterrestre autour d'elle. La détruire peut déclencher une dernière explosion rapide de croissance surnaturelle.</VEE_Plant_PsychicLotus.description>
+
+<!-- EN: psychic lotus seedling -->
+<VEE_Plant_PsychicLotusSeedling.label>pousse de lotus psychique</VEE_Plant_PsychicLotusSeedling.label>
+<!-- EN: An unnatural, faintly glowing sprout that seems to root itself in reality rather than soil. While harmless, it is the beginning of a highly dangerous bloom and should be uprooted before it matures. -->
+<VEE_Plant_PsychicLotusSeedling.description>Une pousse anormale, légèrement luminescente, qui semble s'enraciner dans la réalité plutôt que dans la terre. Bien qu'inoffensive, elle marque le début d'une floraison extrêmement dangereuse et doit être arrachée avant d'arriver à maturité.</VEE_Plant_PsychicLotusSeedling.description>
+
+<!-- EN: tall pink grass -->
+<VEE_Plant_TallPinkGrass.label>hautes herbes roses</VEE_Plant_TallPinkGrass.label>
+<!-- EN: Overgrown stalks of alien grass. Its long, vibrant blades sway rhythmically, completely ignoring the direction of the local wind. -->
+<VEE_Plant_TallPinkGrass.description>Des tiges envahissantes d'une herbe exotique. Ses longs brins aux couleurs vives se balancent au rythme de leurs propres mouvements, sans tenir compte de la direction du vent local.</VEE_Plant_TallPinkGrass.description>
+
+<!-- EN: vysp strands -->
+<VEE_Plant_VyspStrands.label>brins de vysp</VEE_Plant_VyspStrands.label>
+<!-- EN: Bizarre, thread-like growths that hum faintly when approached. The strands vibrate constantly, potentially echoing the psychic pressure of their home dimension. -->
+<VEE_Plant_VyspStrands.description>Des excroissances étranges, semblables à des fils, qui émettent un léger bourdonnement lorsqu'on s'en approche. Ces filaments vibrent sans cesse, reflétant peut-être la pression psychique de leur dimension d'origine.</VEE_Plant_VyspStrands.description>
+
+<!-- EN: xyril tree -->
+<VEE_Plant_XyrilTree.label>xyril</VEE_Plant_XyrilTree.label>
+<!-- EN: A hauntingly beautiful, tree-like structure that refracts light in impossible colors. It appears almost crystalline and fragile, despite piercing the earth to anchor itself. -->
+<VEE_Plant_XyrilTree.description>Une structure d'une beauté envoûtante, aux allures d'arbre, qui réfracte la lumière en couleurs incroyables. Elle semble presque cristalline et fragile, bien qu'elle s'enfonce dans la terre pour s'ancrer.</VEE_Plant_XyrilTree.description>
+
+
+</LanguageData>

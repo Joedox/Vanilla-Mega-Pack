@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: collie -->
+<VRE_Collie.label>colley</VRE_Collie.label>
+<!-- EN: A medium-sized, highly intelligent dog with boundless energy for herding roaming livestock back to their pastures. -->
+<VRE_Collie.description>Un chien de taille moyenne, très intelligent, débordant d'énergie, qui sert à ramener le bétail en fuite vers ses pâturages.</VRE_Collie.description>
+<!-- EN: left claw -->
+<VRE_Collie.tools.left_claw.label>griffe gauche</VRE_Collie.tools.left_claw.label>
+<!-- EN: claw -->
+<VRE_Collie.tools.left_claw.labelNoLocation>griffe</VRE_Collie.tools.left_claw.labelNoLocation>
+<!-- EN: right claw -->
+<VRE_Collie.tools.right_claw.label>griffe droite</VRE_Collie.tools.right_claw.label>
+<!-- EN: claw -->
+<VRE_Collie.tools.right_claw.labelNoLocation>griffe</VRE_Collie.tools.right_claw.labelNoLocation>
+<!-- EN: head -->
+<VRE_Collie.tools.head.label>tête</VRE_Collie.tools.head.label>
+
+
+<!-- EN: animal trough -->
+<VRE_AnimalTrough.label>mangeoire</VRE_AnimalTrough.label>
+<!-- EN: An animal trough for storing hay, kibble and other animal feed. Items stored in this will not affect room beauty and they won't deteriorate, even if outside. Colonists will bring set amount of nutrition into the animal trough. -->
+<VRE_AnimalTrough.description>Une mangeoire destinée à stocker du foin, des croquettes et d'autres aliments pour animaux. Les produits qui y sont entreposés n'altèrent pas l'esthétique de la pièce et ne se détériorent pas, même à l'extérieur. Les colons apporteront une quantité fixe de nourriture dans la mangeoire.</VRE_AnimalTrough.description>
+
+
+<!-- EN: gamete -->
+<VRE_AnimalGamete.label>gamète</VRE_AnimalGamete.label>
+<!-- EN: An extracted male animal gamete stored in a protective capsule. Once implanted into a non-pregnant female animal, it initiates a pregnancy and passes on the sire's feragerm. -->
+<VRE_AnimalGamete.description>Gamète mâle prélevé sur un animal et conservé dans une capsule protectrice. Une fois implanté dans une femelle non gestante, il déclenche une grossesse et transmet le féragerme du géniteur.</VRE_AnimalGamete.description>
+<!-- EN: implant gamete -->
+<VRE_AnimalGamete.comps.CompUsable.useLabel>Implanter gamète</VRE_AnimalGamete.comps.CompUsable.useLabel>
+
+
+<!-- EN: bacon -->
+<VRE_Bacon.label>lard</VRE_Bacon.label>
+<!-- EN: Raw cured pork belly. Can be cooked until crisp or eaten warm. -->
+<VRE_Bacon.description>Poitrine de porc crue et salée. Peut être cuite jusqu'à ce qu'elle soit croustillante ou dégustée tiède.</VRE_Bacon.description>
+
+
+<!-- EN: rough wool -->
+<VRE_RoughWool.label>laine brute</VRE_RoughWool.label>
+<!-- EN: A coarse, highly durable textile sheared from hardy livestock. It provides excellent insulation and resists physical wear. -->
+<VRE_RoughWool.description>Un tissu grossier et très résistant, issu de la tonte de bétail robuste. Il offre une excellente isolation thermique et résiste à l'usure physique.</VRE_RoughWool.description>
+
+<!-- EN: cow wool -->
+<VRE_WoolCow.label>laine de vache</VRE_WoolCow.label>
+<!-- EN: Cow's wool from a wooly cow. It provides good insulation. -->
+<VRE_WoolCow.description>De la laine de vache provenant d'une vache laineuse. Elle offre une bonne isolation.</VRE_WoolCow.description>
+
+
+<!-- EN: angus -->
+<VRE_CowAngus.label>angus</VRE_CowAngus.label>
+<!-- EN: A specialized beef cattle breed known for its hardiness and superior meat quality. Angus cattle are stockier than standard dairy cows and are prized by ranchers for their efficient conversion of forage into high-quality beef. While they do not provide milk, their docile nature and robust health make them a staple of any efficient ranch. -->
+<VRE_CowAngus.description>Une race bovine spécialisée dans la production de viande, réputée pour sa robustesse et la qualité supérieure de sa viande. Les bovins angus sont plus trapus que les vaches laitières classiques et sont très appréciés des éleveurs pour leur capacité à transformer efficacement le fourrage en viande de haute qualité. Bien qu'ils ne produisent pas de lait, leur nature docile et leur excellente santé en font un élément incontournable de tout élevage performant.</VRE_CowAngus.description>
+<!-- EN: head -->
+<VRE_CowAngus.tools.head.label>tête</VRE_CowAngus.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_CowAngus.tools.left_hoof.label>sabot gauche</VRE_CowAngus.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowAngus.tools.left_hoof.labelNoLocation>sabot</VRE_CowAngus.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_CowAngus.tools.right_hoof.label>sabot droit</VRE_CowAngus.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowAngus.tools.right_hoof.labelNoLocation>sabot</VRE_CowAngus.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: dairy cow -->
+<VRE_CowDairy.label>prim’holstein</VRE_CowDairy.label>
+<!-- EN: A highly specialized breed optimized for consistent and high-volume milk production, the dairy cow is the cornerstone of any efficient farm. Bred for a docile temperament and high metabolic efficiency, they require frequent milking but provide a steady supply of resources. -->
+<VRE_CowDairy.description>Race hautement spécialisée, optimisée pour une production laitière constante et abondante, la vache laitière est la pierre angulaire de toute exploitation agricole performante. Sélectionnées pour leur tempérament docile et leur grande efficacité métabolique, elles nécessitent des traites fréquentes mais assurent un approvisionnement régulier en ressources.</VRE_CowDairy.description>
+<!-- EN: head -->
+<VRE_CowDairy.tools.head.label>tête</VRE_CowDairy.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_CowDairy.tools.left_hoof.label>sabot gauche</VRE_CowDairy.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowDairy.tools.left_hoof.labelNoLocation>sabot</VRE_CowDairy.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_CowDairy.tools.right_hoof.label>sabot droit</VRE_CowDairy.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowDairy.tools.right_hoof.labelNoLocation>sabot</VRE_CowDairy.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: jersey cow -->
+<VRE_CowJersey.label>jersiaise</VRE_CowJersey.label>
+<!-- EN: A compact, elegant breed renowned for the superior quality of its milk. Jersey cows are smaller and more efficient than their larger cousins, making them excellent for sustainable, high-yield dairy production. -->
+<VRE_CowJersey.description>Une race petite et élégante, réputée pour la qualité exceptionnelle de son lait. Les jersiaises sont plus petites et plus performantes que leurs cousines de plus grande taille, ce qui en fait des animaux parfaits pour une production laitière durable et à haut rendement.</VRE_CowJersey.description>
+<!-- EN: head -->
+<VRE_CowJersey.tools.head.label>tête</VRE_CowJersey.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_CowJersey.tools.left_hoof.label>sabot gauche</VRE_CowJersey.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowJersey.tools.left_hoof.labelNoLocation>sabot</VRE_CowJersey.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_CowJersey.tools.right_hoof.label>sabot droit</VRE_CowJersey.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowJersey.tools.right_hoof.labelNoLocation>sabot</VRE_CowJersey.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: wooly cow -->
+<VRE_CowWooly.label>highland</VRE_CowWooly.label>
+<!-- EN: A fluffy, specialized cow breed known for its thick, warm coat. While its milk production is minimal, it is highly valued by ranchers for its consistent wool yield, making it an essential addition to any farm focusing on textiles. -->
+<VRE_CowWooly.description>Une race bovine à poil long, réputée pour sa toison épaisse et chaude. Bien que sa production laitière soit minime, elle est très appréciée des éleveurs pour son rendement constant en laine, ce qui en fait un atout indispensable pour toute exploitation agricole spécialisée dans le secteur textile.</VRE_CowWooly.description>
+<!-- EN: head -->
+<VRE_CowWooly.tools.head.label>tête</VRE_CowWooly.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_CowWooly.tools.left_hoof.label>sabot gauche</VRE_CowWooly.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowWooly.tools.left_hoof.labelNoLocation>sabot</VRE_CowWooly.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_CowWooly.tools.right_hoof.label>sabot droit</VRE_CowWooly.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowWooly.tools.right_hoof.labelNoLocation>sabot</VRE_CowWooly.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: zebu cow -->
+<VRE_CowZebu.label>zébu</VRE_CowZebu.label>
+<!-- EN: A resilient, humped cattle breed native to hot climates. Known for their distinct appearance and spirited nature, zebus are highly adaptable to arid environments but require a firm hand due to their wilder instincts. -->
+<VRE_CowZebu.description>Une race bovine robuste, à bosse, originaire des climats chauds. Réputés pour leur apparence caractéristique et leur tempérament fougueux, les zébus s'adaptent très bien aux environnements arides, mais nécessitent une main de fer en raison de leurs instincts sauvages.</VRE_CowZebu.description>
+<!-- EN: head -->
+<VRE_CowZebu.tools.head.label>tête</VRE_CowZebu.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_CowZebu.tools.left_hoof.label>sabot gauche</VRE_CowZebu.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowZebu.tools.left_hoof.labelNoLocation>sabot</VRE_CowZebu.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_CowZebu.tools.right_hoof.label>sabot droit</VRE_CowZebu.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_CowZebu.tools.right_hoof.labelNoLocation>sabot</VRE_CowZebu.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: arabian horse -->
+<VRE_HorseArabian.label>cheval arabe</VRE_HorseArabian.label>
+<!-- EN: A refined, hot-blooded horse breed originative of desert climates. Renowned for its distinctive head shape, high tail carriage, and exceptional endurance, the Arabian is exceptionally fast and well-suited for fast caravan sprints, though its highly active metabolism requires consistent feeding. -->
+<VRE_HorseArabian.description>Une race de chevaux raffinée et fougueuse, originaire des climats désertiques. Réputé pour la forme caractéristique de sa tête, sa queue portée haut et son endurance exceptionnelle, le cheval arabe est extrêmement rapide et particulièrement adapté aux sprints rapides en caravane, même si son métabolisme très actif nécessite une alimentation régulière.</VRE_HorseArabian.description>
+<!-- EN: head -->
+<VRE_HorseArabian.tools.head.label>tête</VRE_HorseArabian.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_HorseArabian.tools.left_hoof.label>sabot gauche</VRE_HorseArabian.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_HorseArabian.tools.left_hoof.labelNoLocation>sabot</VRE_HorseArabian.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_HorseArabian.tools.right_hoof.label>sabot droit</VRE_HorseArabian.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_HorseArabian.tools.right_hoof.labelNoLocation>sabot</VRE_HorseArabian.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: draft horse -->
+<VRE_HorseDraft.label>cheval de trait</VRE_HorseDraft.label>
+<!-- EN: A massive, muscular horse breed specifically bred for heavy labor, plowing, and hauling enormous loads. What the draft horse lacks in speed, it more than makes up for with its immense body size, impressive muscularity, and unmatched carrying capacity. -->
+<VRE_HorseDraft.description>Une race de chevaux imposante et musclée, spécialement élevée pour les travaux pénibles, le labour et le transport de charges énormes. Ce qui manque au cheval de trait en vitesse, il le compense largement par sa taille imposante, sa musculature impressionnante et sa capacité de charge inégalée.</VRE_HorseDraft.description>
+<!-- EN: head -->
+<VRE_HorseDraft.tools.head.label>tête</VRE_HorseDraft.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_HorseDraft.tools.left_hoof.label>sabot gauche</VRE_HorseDraft.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_HorseDraft.tools.left_hoof.labelNoLocation>sabot</VRE_HorseDraft.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_HorseDraft.tools.right_hoof.label>sabot droit</VRE_HorseDraft.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_HorseDraft.tools.right_hoof.labelNoLocation>sabot</VRE_HorseDraft.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: konik horse -->
+<VRE_HorseKonik.label>konik</VRE_HorseKonik.label>
+<!-- EN: A compact, tough horse directly descended from ancient wild horse breeds. Renowned for its extreme hardiness, thriftiness, and self-sufficiency, it thrives in harsh environments where other breeds would struggle. While smaller in stature and slower than domesticated riding horses, its primitive constitution grants it disease resistance and minimal food requirements. -->
+<VRE_HorseKonik.description>Cheval petit et robuste, descendant direct d'anciennes races de chevaux sauvages. Réputé pour son extrême robustesse, sa sobriété et son autonomie, il s'épanouit dans des environnements hostiles où d'autres races auraient du mal à survivre. Bien que de plus petite taille et plus lent que les chevaux de selle domestiqués, sa constitution primitive lui confère une résistance aux maladies et des besoins alimentaires minimes.</VRE_HorseKonik.description>
+<!-- EN: head -->
+<VRE_HorseKonik.tools.head.label>tête</VRE_HorseKonik.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_HorseKonik.tools.left_hoof.label>sabot gauche</VRE_HorseKonik.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_HorseKonik.tools.left_hoof.labelNoLocation>sabot</VRE_HorseKonik.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_HorseKonik.tools.right_hoof.label>sabot droit</VRE_HorseKonik.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_HorseKonik.tools.right_hoof.labelNoLocation>sabot</VRE_HorseKonik.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: mule -->
+<VRE_Mule.label>mulet</VRE_Mule.label>
+<!-- EN: A sturdy hybrid created by crossing a donkey with a horse. Known for its endurance, quiet demeanor, and stubborn resilience, the mule inherits the carrying capacity and strength of a horse paired with the low maintenance, hardiness, and docile temperament of a donkey.\n\nWhen in a caravan, people can ride mules to increase caravan speed. Due to being an interspecies hybrid, mules are naturally sterile. -->
+<VRE_Mule.description>Un hybride robuste issu du croisement entre un âne et un cheval. Réputé pour son endurance, son calme et sa ténacité, le mulet hérite de la capacité de charge et de la force d’un cheval, tout en alliant la facilité d’entretien, la robustesse et le tempérament docile d’un âne.\n\nAu sein d’une caravane, les voyageurs peuvent monter à dos de mulet pour accélérer la progression de celle-ci. En raison de leur origine hybride interespèces, les mulets sont naturellement stériles.</VRE_Mule.description>
+<!-- EN: head -->
+<VRE_Mule.tools.head.label>tête</VRE_Mule.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_Mule.tools.left_hoof.label>sabot gauche</VRE_Mule.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_Mule.tools.left_hoof.labelNoLocation>sabot</VRE_Mule.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_Mule.tools.right_hoof.label>sabot droit</VRE_Mule.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_Mule.tools.right_hoof.labelNoLocation>sabot</VRE_Mule.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: dairy sheep -->
+<VRE_DairySheep.label>lacaune</VRE_DairySheep.label>
+<!-- EN: A specialized breed of domestic sheep known for its high milk production. They are larger than baseline sheep and produce a respectable amount of wool, but their specialized breeding has left them somewhat delicate and sensitive to the harsh environments. -->
+<VRE_DairySheep.description>Une race spécialisée de brebis domestiques, réputée pour sa forte production laitière. Elles sont plus grandes que les brebis ordinaires et produisent une quantité respectable de laine, mais leur sélection spécialisée les a rendues quelque peu fragiles et sensibles aux environnements difficiles.</VRE_DairySheep.description>
+<!-- EN: head -->
+<VRE_DairySheep.tools.head.label>tête</VRE_DairySheep.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_DairySheep.tools.left_hoof.label>sabot gauche</VRE_DairySheep.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_DairySheep.tools.left_hoof.labelNoLocation>sabot</VRE_DairySheep.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_DairySheep.tools.right_hoof.label>sabot droit</VRE_DairySheep.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_DairySheep.tools.right_hoof.labelNoLocation>sabot</VRE_DairySheep.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: dorper sheep -->
+<VRE_DorperSheep.label>dorper</VRE_DorperSheep.label>
+<!-- EN: A hardy breed of domestic hair sheep bred specifically for meat production. Unlike traditional sheep, they possess a very short, coarse coat that never grows long enough to require shearing. They grow rapidly and possess a heavy, muscular build, making them an excellent source of meat. -->
+<VRE_DorperSheep.description>Une race robuste de moutons domestiques à poils, élevée spécifiquement pour la production de viande. Contrairement aux moutons traditionnels, ils possèdent un pelage très court et rêche qui ne pousse jamais assez pour nécessiter une tonte. Ils grandissent rapidement et ont une constitution robuste et musclée, ce qui en fait une excellente source de viande.</VRE_DorperSheep.description>
+<!-- EN: head -->
+<VRE_DorperSheep.tools.head.label>tête</VRE_DorperSheep.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_DorperSheep.tools.left_hoof.label>sabot gauche</VRE_DorperSheep.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_DorperSheep.tools.left_hoof.labelNoLocation>sabot</VRE_DorperSheep.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_DorperSheep.tools.right_hoof.label>sabot droit</VRE_DorperSheep.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_DorperSheep.tools.right_hoof.labelNoLocation>sabot</VRE_DorperSheep.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: merino sheep -->
+<VRE_MerinoSheep.label>mérinos</VRE_MerinoSheep.label>
+<!-- EN: A breed of domestic sheep highly prized for its incredibly soft and rapidly growing fleece. Centuries of selective breeding have focused almost entirely on wool production, resulting in an extremely docile animal that is relatively lean, slow, and somewhat fragile, but capable of providing copious amounts of wool. -->
+<VRE_MerinoSheep.description>Une race de moutons domestiques très prisée pour sa toison incroyablement douce et à croissance rapide. Des siècles de sélection ont été presque exclusivement axés sur la production de laine, ce qui a donné naissance à un animal extrêmement docile, relativement maigre, lent et quelque peu fragile, mais capable de fournir de grandes quantités de laine.</VRE_MerinoSheep.description>
+<!-- EN: head -->
+<VRE_MerinoSheep.tools.head.label>tête</VRE_MerinoSheep.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_MerinoSheep.tools.left_hoof.label>sabot gauche</VRE_MerinoSheep.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_MerinoSheep.tools.left_hoof.labelNoLocation>sabot</VRE_MerinoSheep.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_MerinoSheep.tools.right_hoof.label>sabot droit</VRE_MerinoSheep.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_MerinoSheep.tools.right_hoof.labelNoLocation>sabot</VRE_MerinoSheep.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: shaggy sheep -->
+<VRE_ShaggySheep.label>mouton hirsute</VRE_ShaggySheep.label>
+<!-- EN: A large, heavily built domestic sheep recognized by its long, dreadlock-like fleece. The coarse, shaggy coat yields a unique, highly durable rough wool that is prized for its exceptional resistance to wear and the harsh elements of the rim. -->
+<VRE_ShaggySheep.description>Une race ovine domestique de grande taille et de constitution robuste, reconnaissable à sa toison longue, semblable à des dreadlocks. Son pelage grossier et hirsute fournit une laine brute unique et très résistante, très prisée pour son exceptionnelle résistance à l'usure et aux conditions climatiques difficiles de la Bordure.</VRE_ShaggySheep.description>
+<!-- EN: head -->
+<VRE_ShaggySheep.tools.head.label>tête</VRE_ShaggySheep.tools.head.label>
+<!-- EN: left hoof -->
+<VRE_ShaggySheep.tools.left_hoof.label>sabot gauche</VRE_ShaggySheep.tools.left_hoof.label>
+<!-- EN: hoof -->
+<VRE_ShaggySheep.tools.left_hoof.labelNoLocation>sabot</VRE_ShaggySheep.tools.left_hoof.labelNoLocation>
+<!-- EN: right hoof -->
+<VRE_ShaggySheep.tools.right_hoof.label>sabot droit</VRE_ShaggySheep.tools.right_hoof.label>
+<!-- EN: hoof -->
+<VRE_ShaggySheep.tools.right_hoof.labelNoLocation>sabot</VRE_ShaggySheep.tools.right_hoof.labelNoLocation>
+
+
+<!-- EN: berkshire pig -->
+<VRE_BerkshirePig.label>porc berkshire</VRE_BerkshirePig.label>
+<!-- EN: A premium heritage breed famous for producing excellent pork. While they require immense amounts of food to build their prized fat reserves and produce smaller litters, they are exceptionally docile, surprisingly clean, and yield the absolute maximum amount of bacon possible. -->
+<VRE_BerkshirePig.description>Une race traditionnelle de grande qualité, réputée pour la qualité exceptionnelle de sa viande de porc. Bien qu’elles aient besoin d’énormes quantités de nourriture pour constituer leurs précieuses réserves de graisse et qu’elles aient des portées moins nombreuses, elles sont exceptionnellement dociles, étonnamment propres et permettent d’obtenir le maximum absolu de lard possible.</VRE_BerkshirePig.description>
+<!-- EN: head -->
+<VRE_BerkshirePig.tools.head.label>tête</VRE_BerkshirePig.tools.head.label>
+
+
+<!-- EN: duroc pig -->
+<VRE_DurocPig.label>duroc</VRE_DurocPig.label>
+<!-- EN: A large, reddish-brown breed heavily favored by ranchers for its rapid muscle growth and hardiness. While they require a significant amount of food to maintain their massive frames and generate a bit more mess in their pens, they yield exceptional amounts of meat and are highly resistant to disease. -->
+<VRE_DurocPig.description>Une race de grande taille, au pelage brun rougeâtre, très prisée des éleveurs pour sa croissance musculaire rapide et sa robustesse. Bien qu’elles aient besoin d’une quantité importante de nourriture pour entretenir leur corpulence imposante et qu’elles salissent un peu plus leurs enclos, elles offrent un rendement exceptionnel en viande et sont très résistantes aux maladies.</VRE_DurocPig.description>
+<!-- EN: head -->
+<VRE_DurocPig.tools.head.label>tête</VRE_DurocPig.tools.head.label>
+
+
+<!-- EN: iberian pig -->
+<VRE_IberianPig.label>porc ibérique</VRE_IberianPig.label>
+<!-- EN: A dark-skinned heritage breed known for its hardiness and ability to forage for its own food in wild environments. While they possess a slightly wilder temperament and produce smaller litters than commercial pigs, their highly efficient metabolism makes them a prized animal for hands-off ranching. -->
+<VRE_IberianPig.description>Une race traditionnelle à la robe foncée, réputée pour sa robustesse et sa capacité à se nourrir seule dans des environnements sauvages. Bien qu’ils aient un tempérament légèrement plus sauvage et qu’ils aient des portées moins nombreuses que les porcs d’élevage commercial, leur métabolisme très efficace en fait des animaux très prisés pour l’élevage sans intervention.</VRE_IberianPig.description>
+<!-- EN: head -->
+<VRE_IberianPig.tools.head.label>tête</VRE_IberianPig.tools.head.label>
+
+
+</LanguageData>

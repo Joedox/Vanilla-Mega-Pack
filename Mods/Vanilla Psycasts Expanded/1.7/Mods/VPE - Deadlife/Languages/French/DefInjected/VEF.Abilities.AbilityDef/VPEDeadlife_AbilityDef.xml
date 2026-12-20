@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Corpse skip -->
+<VPE_CorpseAOESTNL.label>fossoyeur</VPE_CorpseAOESTNL.label>
+<!-- EN: Skip 9 corpses from distant burial grounds to the selected area. -->
+<VPE_CorpseAOESTNL.description>Téléporte 9 cadavres des tombes locales vers votre emplacement.</VPE_CorpseAOESTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_CorpseAOESTNL.jobReportString>Utilise la capacité : {0}</VPE_CorpseAOESTNL.jobReportString>
+<!-- EN: fossoyeur -->
+<VPE_CorpseAOESTNL.verbProperties.label>fossoyeur</VPE_CorpseAOESTNL.verbProperties.label>
+
+<!-- EN: Deadlife harvest -->
+<VPE_CorpseEmergenceSTNL.label>récolte de résurrection</VPE_CorpseEmergenceSTNL.label>
+<!-- EN: Transform the targeted corpse into deadlife dust and absorb it to obtain increased pain tolerance and regenerative capabilities. -->
+<VPE_CorpseEmergenceSTNL.description>Transforme le cadavre ciblé en résurrection permettant d'obtenir une régénération de santé et une tolérance à la douleur légèrement améliorée.</VPE_CorpseEmergenceSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_CorpseEmergenceSTNL.jobReportString>Utilise la capacité : {0}</VPE_CorpseEmergenceSTNL.jobReportString>
+<!-- EN: récolte de résurrection -->
+<VPE_CorpseEmergenceSTNL.verbProperties.label>récolte de résurrection</VPE_CorpseEmergenceSTNL.verbProperties.label>
+
+<!-- EN: Crimson deadlife storm -->
+<VPE_CrimsonStormSTNL.label>tempête cramoisie de résurrection</VPE_CrimsonStormSTNL.label>
+<!-- EN: Hack a distant engine of unknown origins to corrupt and induce it to cause a deadlife storm in the area.\n\nThe shamblers raised by this condition will join the caster's faction. -->
+<VPE_CrimsonStormSTNL.description>Pirate un moteur lointain d'origine archotech pour le corrompre, ce qui a pour effet de remplir la zone de poussière de résurrection et de tempêtes pendant une demi-journée. Les zombies engendrés par ce phénomène se battront à vos côtés.</VPE_CrimsonStormSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_CrimsonStormSTNL.jobReportString>Utilise la capacité : {0}</VPE_CrimsonStormSTNL.jobReportString>
+<!-- EN: tempête cramoisie de résurrection -->
+<VPE_CrimsonStormSTNL.verbProperties.label>tempête cramoisie de résurrection</VPE_CrimsonStormSTNL.verbProperties.label>
+
+<!-- EN: Crimson deadlife burst -->
+<VPE_Deadlife_CrimsonDeadlifeBurst_STNL.label>explosion cramoisie de résurrection</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.label>
+<!-- EN: Form a cloud of altered deadlife dust that will infect creatures without sufficient toxic environment resistance with dustborne necrosis, causing them to turn into shamblers should they die while afflicted by this condition. -->
+<VPE_Deadlife_CrimsonDeadlifeBurst_STNL.description>Forme un nuage de poussière de résurrection altérée qui infectera les créatures ne disposant pas d’une résistance suffisante aux environnements toxiques, leur infligeant une nécrose de poussière ; si elles meurent alors qu’elles sont affectées par cet état, elles se transformeront en zombies.</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Deadlife_CrimsonDeadlifeBurst_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.jobReportString>
+<!-- EN: Crimson deadlife burst -->
+<VPE_Deadlife_CrimsonDeadlifeBurst_STNL.verbProperties.label>explosion cramoisie de résurrection</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.verbProperties.label>
+
+<!-- EN: Crimson affliction -->
+<VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.label>affliction cramoisie</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.label>
+<!-- EN: Deadlife servant upgrade: Servants will now inflict dustborne necrosis upon dealing melee damage, dustborne necrosis steadily increases over time unless tended. Should the infected perish, they will resurrect as a shambler and fight for this psycaster's faction.\n\nAdditionally, servants who die while this passive is active will release a cloud of crimson deadlife dust, which will cause dustborne necrosis buildup in nearby creatures. -->
+<VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.description>Amélioration des serviteurs de résurrection : les serviteurs infligent désormais une nécrose de poussière lorsqu’ils infligent des dégâts au corps à corps ; cette nécrose s’aggrave progressivement au fil du temps si elle n’est pas soignée. Si les victimes infectées périssent, elles ressusciteront sous la forme d’un zombie et combattront pour la faction de ce psylanceur.\n\nDe plus, les serviteurs qui meurent alors que cette compétence passive est active libéreront un nuage de poussière de résurrection cramoisie, qui provoquera l’accumulation de nécrose de poussière chez les créatures à proximité.</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.jobReportString>
+<!-- EN: Crimson affliction -->
+<VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.verbProperties.label>affliction cramoisie</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.verbProperties.label>
+
+<!-- EN: Deadlife servant -->
+<VPE_Deadlife_WorkerShamblerConversion_STNL.label>serviteur de résurrection</VPE_Deadlife_WorkerShamblerConversion_STNL.label>
+<!-- EN: Resurrect and convert a dead humanlike creature into a deadlife servant.\n\nThe work speed of deadlife servants depends on their master's psychic sensitivity.\n\nShould their master die, their servants will become inanimate once more. -->
+<VPE_Deadlife_WorkerShamblerConversion_STNL.description>Ressuscite et transforme une créature humanoïde morte en serviteur de résurrection.\n\nLa vitesse de travail des serviteurs de résurrection dépend de la sensibilité psychique de leur maître.\n\nSi leur maître venait à mourir, ces serviteurs redeviendraient inanimés.</VPE_Deadlife_WorkerShamblerConversion_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Deadlife_WorkerShamblerConversion_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_WorkerShamblerConversion_STNL.jobReportString>
+<!-- EN: Deadlife servant -->
+<VPE_Deadlife_WorkerShamblerConversion_STNL.verbProperties.label>serviteur de résurrection</VPE_Deadlife_WorkerShamblerConversion_STNL.verbProperties.label>
+
+<!-- EN: Deadlife cloud -->
+<VPE_DeadlifecloudSTNL.label>nuage de résurrection</VPE_DeadlifecloudSTNL.label>
+<!-- EN: Manifest a leaking deadlife shell to resurrect fallen creatures at range. -->
+<VPE_DeadlifecloudSTNL.description>Manifeste un obus de résurrection qui répand de la poussière de résurrection pour ressusciter des cadavres à distance.</VPE_DeadlifecloudSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_DeadlifecloudSTNL.jobReportString>Utilise la capacité : {0}</VPE_DeadlifecloudSTNL.jobReportString>
+<!-- EN: nuage de résurrection -->
+<VPE_DeadlifecloudSTNL.verbProperties.label>nuage de résurrection</VPE_DeadlifecloudSTNL.verbProperties.label>
+
+<!-- EN: Deadlife sacks -->
+<VPE_DeadlifesacksSTNL.label>poches de résurrection</VPE_DeadlifesacksSTNL.label>
+<!-- EN: Alter yourself or your target to obtain the ability to spew out deadlife dust. -->
+<VPE_DeadlifesacksSTNL.description>Modifie votre apparence ou celle de votre cible pour obtenir la capacité de libérer de la poussière de résurrection.</VPE_DeadlifesacksSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_DeadlifesacksSTNL.jobReportString>Utilise la capacité : {0}</VPE_DeadlifesacksSTNL.jobReportString>
+<!-- EN: poches de résurrection -->
+<VPE_DeadlifesacksSTNL.verbProperties.label>poches de résurrection</VPE_DeadlifesacksSTNL.verbProperties.label>
+
+<!-- EN: Permanent shambler resurrection -->
+<VPE_ExtendedRessurectionSTNL.label>résurrection prolongée</VPE_ExtendedRessurectionSTNL.label>
+<!-- EN: Raise nearby corpses as shamblers by infusing them with altered deadlife archites, these archites will halt the shambler's decay.\n\nShamblers raised by this ability will persist until killed again, using this ability on owned shamblers will fully heal them. -->
+<VPE_ExtendedRessurectionSTNL.description>Invoque un amas de poussière de résurrection amélioré à l'intérieur des cadavres pour les élever au rang de zombies bien plus longtemps que ne le ferait une exposition normale à la poussière de résurrection. (15 jours)</VPE_ExtendedRessurectionSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ExtendedRessurectionSTNL.jobReportString>Utilise la capacité : {0}</VPE_ExtendedRessurectionSTNL.jobReportString>
+<!-- EN: résurrection prolongée -->
+<VPE_ExtendedRessurectionSTNL.verbProperties.label>résurrection prolongée</VPE_ExtendedRessurectionSTNL.verbProperties.label>
+
+<!-- EN: Mass resurrection -->
+<VPE_ResurrectAOESTNL.label>résurrection de masse</VPE_ResurrectAOESTNL.label>
+<!-- EN: Infuse the corpses of fallen creatures near the target area with condensed deadlife archites to resurrect them.\n\nCondensing a large concentration of archites will cause the caster's psychic abilities to be nullified for 11 days. -->
+<VPE_ResurrectAOESTNL.description>Invoque une masse de poussière de résurrection améliorée au-dessus des cibles, les faisant ressusciter dans un état normal lorsqu'elle leur tombe dessus. Le processus nécessite des efforts psychiques extrêmes et empêchera le pyslanceur d'utiliser des capacités psychiques pendant 11 jours.</VPE_ResurrectAOESTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ResurrectAOESTNL.jobReportString>Utilise la capacité : {0}</VPE_ResurrectAOESTNL.jobReportString>
+<!-- EN: résurrection de masse -->
+<VPE_ResurrectAOESTNL.verbProperties.label>résurrection de masse</VPE_ResurrectAOESTNL.verbProperties.label>
+
+<!-- EN: Resurrection -->
+<VPE_ResurrectSTNL.label>résurrection pure</VPE_ResurrectSTNL.label>
+<!-- EN: Resurrect the fallen target creature by infusing them with condensed deadlife archites.\n\nThe process is heavily taxing for the caster, as a result, their psychic sensitivity will be nullified for a day after using this ability. -->
+<VPE_ResurrectSTNL.description>Invoque une masse de poussière de résurrection améliorée au-dessus de la cible, qui ressuscite dans un état normal lorsqu'elle lui tombe dessus. Le processus nécessite des efforts psychiques extrêmes et empêchera le pyslanceur d'utiliser des capacités psychiques pendant 1 jour et 6 heures.</VPE_ResurrectSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ResurrectSTNL.jobReportString>Utilise la capacité : {0}</VPE_ResurrectSTNL.jobReportString>
+<!-- EN: résurrection pure -->
+<VPE_ResurrectSTNL.verbProperties.label>résurrection pure</VPE_ResurrectSTNL.verbProperties.label>
+
+<!-- EN: Shambler extinction -->
+<VPE_ShamblerWipeSTNL.label>extinction de zombies</VPE_ShamblerWipeSTNL.label>
+<!-- EN: Dispel all deadlife archites present within allied shamblers in the region, effectively killing them once more. -->
+<VPE_ShamblerWipeSTNL.description>Tue tous vos zombies.</VPE_ShamblerWipeSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ShamblerWipeSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShamblerWipeSTNL.jobReportString>
+<!-- EN: extinction de zombies -->
+<VPE_ShamblerWipeSTNL.verbProperties.label>extinction de zombies</VPE_ShamblerWipeSTNL.verbProperties.label>
+
+<!-- EN: Mass shamblerification -->
+<VPE_zombifyAOESTNL.label>zombification de masse</VPE_zombifyAOESTNL.label>
+<!-- EN: Corrupt the body of creatures near the target area to cause them to fall victim of a twisted mutation.\n\nAfflicted creatures will join the caster's faction and turn into shamblers. -->
+<VPE_zombifyAOESTNL.description>Transforme les cibles en zombies qui se battront pour vous.</VPE_zombifyAOESTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_zombifyAOESTNL.jobReportString>Utilise la capacité : {0}</VPE_zombifyAOESTNL.jobReportString>
+<!-- EN: zombification de masse -->
+<VPE_zombifyAOESTNL.verbProperties.label>zombification de masse</VPE_zombifyAOESTNL.verbProperties.label>
+
+<!-- EN: Shamblerification -->
+<VPE_zombifySTNL.label>zombification</VPE_zombifySTNL.label>
+<!-- EN: Mutate the target creature into a shambler that will fight for the caster's faction. -->
+<VPE_zombifySTNL.description>Transforme la cible en un zombie qui se battra pour vous.</VPE_zombifySTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_zombifySTNL.jobReportString>Utilise la capacité : {0}</VPE_zombifySTNL.jobReportString>
+<!-- EN: zombification -->
+<VPE_zombifySTNL.verbProperties.label>zombification</VPE_zombifySTNL.verbProperties.label>
+
+
+<!-- EN: release deadlife dust -->
+<ReleaseDeadlifeDustSTNLPATH.label>poussière de résurrection</ReleaseDeadlifeDustSTNLPATH.label>
+<!-- EN: Release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level. -->
+<ReleaseDeadlifeDustSTNLPATH.description>Libère un nuage d'une substance semblable à de la poussière qui vient se déposer sur les cadavres à proximité et les transforme en zombies. Ces derniers attaquent uniquement vos ennemis. La poussière de résurrection est essentiellement composée de nano-archites qui pénètrent et réaniment les tissus morts au niveau cellulaire.</ReleaseDeadlifeDustSTNLPATH.description>
+<!-- EN: release deadlife dust -->
+<ReleaseDeadlifeDustSTNLPATH.verbProperties.label>poussière de résurrection</ReleaseDeadlifeDustSTNLPATH.verbProperties.label>
+
+
+</LanguageData>

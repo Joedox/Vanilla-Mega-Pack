@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: exoworm infestation -->
+<VGE_ExowormInfestation.label>infestation d'exo-vers</VGE_ExowormInfestation.label>
+<!-- EN: Parasitic exoworm larvae burrowing and growing within the flesh. As it matures, it will consume local tissue and cause extreme pain. Without aggressive treatment and a strong immune response, the worm will eventually erupt from the body part. -->
+<VGE_ExowormInfestation.description>Les larves d'exo-vers parasites s'enfouissent dans les tissus et s'y développent. À mesure qu'elles grandissent, elles se nourrissent des tissus environnants et provoquent une douleur intense. Sans traitement agressif ni réponse immunitaire forte, le ver finira par sortir de la partie du corps touchée.</VGE_ExowormInfestation.description>
+<!-- EN:  Exoworm gestation: {0} -->
+<VGE_ExowormInfestation.comps.HediffComp_Discoverable.discoverLetterLabel>Gestation d'exo-ver : {0}</VGE_ExowormInfestation.comps.HediffComp_Discoverable.discoverLetterLabel>
+<!-- EN: {0} has been infected with exoworm larva. They need immediate and constant medical care, or the worm will eventually crawl out of them. -->
+<VGE_ExowormInfestation.comps.HediffComp_Discoverable.discoverLetterText>{0} a été infecté{PAWN_gender ? : e } par une larve d'exo-ver. {PAWN_pronoun} a besoin de soins médicaux immédiats et continus, sinon le ver finira par sortir de son corps.</VGE_ExowormInfestation.comps.HediffComp_Discoverable.discoverLetterText>
+<!-- EN: minor -->
+<VGE_ExowormInfestation.stages.minor-0.label>insignifiante</VGE_ExowormInfestation.stages.minor-0.label>
+<!-- EN: minor -->
+<VGE_ExowormInfestation.stages.minor-1.label>mineure</VGE_ExowormInfestation.stages.minor-1.label>
+<!-- EN: wriggling -->
+<VGE_ExowormInfestation.stages.wriggling.label>grouillante</VGE_ExowormInfestation.stages.wriggling.label>
+<!-- EN: bulging -->
+<VGE_ExowormInfestation.stages.bulging.label>boursouflée</VGE_ExowormInfestation.stages.bulging.label>
+<!-- EN: erupting -->
+<VGE_ExowormInfestation.stages.erupting.label>jaillissante</VGE_ExowormInfestation.stages.erupting.label>
+
+<!-- EN: no pain sensitivity -->
+<VGE_NoPain.label>aucune sensibilité à la douleur</VGE_NoPain.label>
+<!-- EN: This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain. -->
+<VGE_NoPain.description>Cette créature est moins sensible à la douleur et met plus de temps à être mise hors de combat par la douleur.</VGE_NoPain.description>
+
+
+<!-- EN: extreme regeneration -->
+<VFEI2_ExtremeRegeneration.label>régénération extrême</VFEI2_ExtremeRegeneration.label>
+<!-- EN: This creature is capable of instantly regenerating all wounds. Exposure to fire will temporarily stop the regeneration ability. -->
+<VFEI2_ExtremeRegeneration.description>Cette créature est capable de régénérer instantanément toutes ses blessures. L'exposition au feu suspendra temporairement cette capacité de régénération.</VFEI2_ExtremeRegeneration.description>
+
+<!-- EN: extreme regeneration (inactive) -->
+<VFEI2_ExtremeRegeneration_Inactive.label>régénération extrême (inactive)</VFEI2_ExtremeRegeneration_Inactive.label>
+<!-- EN: This creature is capable of instantly regenerating all wounds. Exposure to fire will temporarily stop the regeneration ability. -->
+<VFEI2_ExtremeRegeneration_Inactive.description>Cette créature est capable de régénérer instantanément toutes ses blessures. L'exposition au feu suspendra temporairement cette capacité de régénération.</VFEI2_ExtremeRegeneration_Inactive.description>
+
+
+</LanguageData>

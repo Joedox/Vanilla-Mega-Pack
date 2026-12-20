@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: archean tree age stasis -->
+<MPX_Gene_AgeStasis.label>stase d'âge archéenne</MPX_Gene_AgeStasis.label>
+<!-- EN: Carriers of this gene can reproduce only on an unknown glitterworld. On a rimworld, they are fully mature from the very beginning and never continue growing.\n\n“On a rimworld, an archean tree begins at full mature size and full harvest yield, while its growth rate remains permanently at 0%.” -->
+<MPX_Gene_AgeStasis.description>Les porteurs de ce gène ne peuvent se reproduire que sur un monde avancé inconnu. Sur la bordure, ils sont déjà pleinement matures dès le début et ne continuent jamais à grandir.\n\n"Sur la bordure, un arbre archéen atteint dès le départ sa taille adulte et son rendement maximal, tandis que son taux de croissance reste en permanence à 0%."</MPX_Gene_AgeStasis.description>
+<!-- EN: Fertility ×0%. -->
+<MPX_Gene_AgeStasis.customEffectDescriptions.0>Fertilité x0%.</MPX_Gene_AgeStasis.customEffectDescriptions.0>
+<!-- EN: Biological age remains permanently at 20 years. Carriers do not age and are never generated younger or older than 20. -->
+<MPX_Gene_AgeStasis.customEffectDescriptions.1>L'âge biologique reste en permanence fixé à 20 ans. Les porteurs ne vieillissent pas et ne sont jamais créés avec un âge inférieur ou supérieur à 20 ans.</MPX_Gene_AgeStasis.customEffectDescriptions.1>
+<!-- EN: ageless -->
+<MPX_Gene_AgeStasis.labelShortAdj>intemporel</MPX_Gene_AgeStasis.labelShortAdj>
+
+<!-- EN: archean tree oxygen production -->
+<MPX_Gene_AncientTreeOxygen.label>production d'oxygène archéen</MPX_Gene_AncientTreeOxygen.label>
+<!-- EN: Carriers of this gene possess an oxygen-producing life-support system that activates only in orbit. Like an archean tree, it continuously reduces the vacuum level of a room, at the cost of greatly accelerated metabolism. -->
+<MPX_Gene_AncientTreeOxygen.description>Les porteurs de ce gène disposent d'un système de survie produisant de l'oxygène qui ne s'active qu'en orbite. À l'instar d'un arbre archéen, il réduit en permanence le niveau du vide d'une pièce, au prix d'un métabolisme considérablement accéléré.</MPX_Gene_AncientTreeOxygen.description>
+<!-- EN: Activates only in orbit and continuously lowers the vacuum level of the carrier's enclosed room. -->
+<MPX_Gene_AncientTreeOxygen.customEffectDescriptions.0>S'active uniquement en orbite et réduit en continu le niveau du vide dans la zone fermée du vaisseau.</MPX_Gene_AncientTreeOxygen.customEffectDescriptions.0>
+<!-- EN: While active, food need falls at ×125% of its normal rate. -->
+<MPX_Gene_AncientTreeOxygen.customEffectDescriptions.1>Si activé, le besoin en nourriture diminue à un rythme correspondant à 125% de son taux normal.</MPX_Gene_AncientTreeOxygen.customEffectDescriptions.1>
+<!-- EN: oxygenating -->
+<MPX_Gene_AncientTreeOxygen.labelShortAdj>oxygénant</MPX_Gene_AncientTreeOxygen.labelShortAdj>
+
+<!-- EN: Archean wreath -->
+<MPX_Gene_PrecambrianWreath.label>couronne archéenne</MPX_Gene_PrecambrianWreath.label>
+<!-- EN: Carriers of this gene are accustomed to the oxygen-free environment of the Archean eon, before photosynthesis emerged, allowing them to move safely through the cold vacuum. The wreath on a carrier's head resembles the leaves of an archean tree, helping her resist vacuum and giving her a special affinity with colonists. -->
+<MPX_Gene_PrecambrianWreath.description>Les porteurs de ce gène sont habitués à l'environnement dépourvu d'oxygène de l'éon archéen, avant l'apparition de la photosynthèse, ce qui leur permet de se déplacer en toute sécurité dans le vide glacial. La couronne qui orne leur tête ressemble aux feuilles d'un arbre archéen, ce qui les aide à résister au vide et leur confère une affinité particulière avec les colons.</MPX_Gene_PrecambrianWreath.description>
+<!-- EN: Colonists who interact with the carrier gain "ancient sense of safety": +3 mood for 1 day. -->
+<MPX_Gene_PrecambrianWreath.customEffectDescriptions.0>Les colons qui interagissent avec le porteur bénéficient d'un "sentiment ancestral de sécurité" donnant +3 en humeur pendant 1 jour.</MPX_Gene_PrecambrianWreath.customEffectDescriptions.0>
+<!-- EN: Colonists' chance of insulting or slighting the carrier is reduced to 10%. -->
+<MPX_Gene_PrecambrianWreath.customEffectDescriptions.1>La probabilité que les colons insultent ou manquent de respect au porteur est réduite à 10%.</MPX_Gene_PrecambrianWreath.customEffectDescriptions.1>
+<!-- EN: Archean -->
+<MPX_Gene_PrecambrianWreath.labelShortAdj>archéen</MPX_Gene_PrecambrianWreath.labelShortAdj>
+<!-- EN: Archean wreath -->
+<MPX_Gene_PrecambrianWreath.renderNodeProperties.0.debugLabel>couronne archéenne</MPX_Gene_PrecambrianWreath.renderNodeProperties.0.debugLabel>
+
+<!-- EN: archean tree affinity -->
+<MPX_Gene_SoilTreeAffinity.label>affinité archéenne</MPX_Gene_SoilTreeAffinity.label>
+<!-- EN: Carriers of this gene share a special connection with archean trees, allowing them to amplify the trees' unusual abilities. Carriers continuously produce special “archean loam” and expand the conversion radius of archean trees. They also inherit the trees' slow regenerative ability, allowing them to periodically use an ability to heal their wounds. -->
+<MPX_Gene_SoilTreeAffinity.description>Les porteurs de ce gène partagent un lien particulier avec les arbres archéens, ce qui leur permet d'amplifier les capacités exceptionnelles de ces derniers. Ils produisent en permanence un "limon archéen" spécial et élargissent le rayon d'action des arbres archéens. Ils héritent également de la capacité de régénération lente de ces arbres, ce qui leur permet d'utiliser périodiquement une capacité pour soigner leurs blessures.</MPX_Gene_SoilTreeAffinity.description>
+<!-- EN: Each active carrier on the map increases archean tree conversion radius by 1. -->
+<MPX_Gene_SoilTreeAffinity.customEffectDescriptions.0>Chaque porteur actif sur la carte augmente de 1 le rayon de conversion de l'arbre archéen.</MPX_Gene_SoilTreeAffinity.customEffectDescriptions.0>
+<!-- EN: Produces 10 archean loam every 15 days. -->
+<MPX_Gene_SoilTreeAffinity.customEffectDescriptions.1>Produit 10 limon archéen tous les 15 jours.</MPX_Gene_SoilTreeAffinity.customEffectDescriptions.1>
+<!-- EN: "Archean tree regeneration" is equivalent to using a dose of healer mech serum on oneself and can only target the user; 5-second warmup and 5-day cooldown. -->
+<MPX_Gene_SoilTreeAffinity.customEffectDescriptions.2>"Régénération archéenne" équivaut à s'administrer une dose de mech-sérum guérisseur et ne peut cibler que l'utilisateur (5 secondes d'activation et 5 jours de recharge).</MPX_Gene_SoilTreeAffinity.customEffectDescriptions.2>
+<!-- EN: attuned to archean trees -->
+<MPX_Gene_SoilTreeAffinity.labelShortAdj>en harmonie avec les arbres archéens</MPX_Gene_SoilTreeAffinity.labelShortAdj>
+
+<!-- EN: archean tree hair -->
+<MPX_Gene_SoilTreeHair.label>cheveux archéen</MPX_Gene_SoilTreeHair.label>
+<!-- EN: Carriers of this gene have a specific hair color. If multiple hair-color genes are present, one is chosen at random. -->
+<MPX_Gene_SoilTreeHair.description>Les porteurs de ce gène ont une couleur de cheveux archéen. Avec plusieurs gènes de couleur de cheveux, un gène est sélectionné au hasard.</MPX_Gene_SoilTreeHair.description>
+<!-- EN: Changes hair color to the color of an archean tree. -->
+<MPX_Gene_SoilTreeHair.customEffectDescriptions.0>Change la couleur des cheveux pour qu'elle corresponde à celle d'un arbre archéen.</MPX_Gene_SoilTreeHair.customEffectDescriptions.0>
+
+
+</LanguageData>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: blueberries -->
+<VCE_RawBlueberries.label>myrtille</VCE_RawBlueberries.label>
+<!-- EN: A sweet, edible fruit hailed as a "superfood", blueberries are commonly eaten fresh as a dessert fruit and can be baked in a variety of pastries. -->
+<VCE_RawBlueberries.description>Fruit sucré et comestible considéré comme un "super-aliment", la myrtille se consomme généralement fraîche en dessert et peut être incorporée dans diverses pâtisseries.</VCE_RawBlueberries.description>
+
+
+<!-- EN: blueberry plant -->
+<VCE_Blueberry.label>myrtillier</VCE_Blueberry.label>
+<!-- EN: A shrub prized for its sweet edible fruits. Hailed as a "superfood", blueberries are commonly eaten fresh as a dessert fruit and can be baked in a variety of pastries.\n\n<color=#E5E54C>Gameplay effect:</color> Blueberries are pollinated by bees: they will receive a growth boost if an apiary is found in a radius of 6 tiles. To avoid lag this is only calculated once, when the plant is sown, so apiaries placed after sowing it will have no effect. If there are no apiaries it will behave as a slower strawberry plant. -->
+<VCE_Blueberry.description>Un arbuste apprécié pour ses fruits comestibles et sucrés. Considérées comme un "super-aliment", les myrtilles se dégustent généralement fraîches en dessert et peuvent être incorporées dans diverses pâtisseries.\n\n&lt;color=#E5E54C&gt;Effet de jeu :&lt;/color&gt; Les myrtilles sont pollinisées par les abeilles : elles bénéficieront d'un bonus de croissance si une ruche est présente dans un rayon de 6 cases. Pour éviter les ralentissements, ce bonus est calculé une seule fois, au moment où la plante est semée ; ainsi, les ruches placées après le semis n'auront aucun effet. En l'absence de ruches, la plante se comportera comme un fraisier à croissance plus lente.</VCE_Blueberry.description>
+
+
+</LanguageData>

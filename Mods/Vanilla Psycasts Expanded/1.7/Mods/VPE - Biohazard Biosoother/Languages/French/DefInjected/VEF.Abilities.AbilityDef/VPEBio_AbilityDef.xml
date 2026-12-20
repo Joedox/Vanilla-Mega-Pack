@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Manifest Acidic Smog -->
+<VPE_AcidSmogSTNL.label>nuage acide</VPE_AcidSmogSTNL.label>
+<!-- EN: Manifest a cloud of acidic smog in the area for a day. -->
+<VPE_AcidSmogSTNL.description>Manifeste un nuage de pollution acide dans la région pendant une journée.</VPE_AcidSmogSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_AcidSmogSTNL.jobReportString>Utilise la capacité : {0}</VPE_AcidSmogSTNL.jobReportString>
+<!-- EN: Manifest Acidic Smog -->
+<VPE_AcidSmogSTNL.verbProperties.label>nuage acide</VPE_AcidSmogSTNL.verbProperties.label>
+
+<!-- EN: Clear gas -->
+<VPE_Biosoother_GasSuppression_STNL.label>aspirer le gaz</VPE_Biosoother_GasSuppression_STNL.label>
+<!-- EN: Skip the noxious gasses affecting the target area to distant locations. -->
+<VPE_Biosoother_GasSuppression_STNL.description>Évite que les gaz toxiques n'atteignent des zones éloignées de la zone cible.</VPE_Biosoother_GasSuppression_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Biosoother_GasSuppression_STNL.jobReportString>Utilise la capacité : {0}</VPE_Biosoother_GasSuppression_STNL.jobReportString>
+<!-- EN: Clear gas -->
+<VPE_Biosoother_GasSuppression_STNL.verbProperties.label>aspirer le gaz</VPE_Biosoother_GasSuppression_STNL.verbProperties.label>
+
+<!-- EN: Waste dispersion pulse -->
+<VPE_Biosoother_RadialWasteDispersal_STNL.label>impulsion de dispersion toxique</VPE_Biosoother_RadialWasteDispersal_STNL.label>
+<!-- EN: Psychically destabilize toxins in the target area to neutralize them. Pollutant agents will erupt in the form of a noxious gas. -->
+<VPE_Biosoother_RadialWasteDispersal_STNL.description>Déstabilise psychiquement l'accumulation toxique des personnes présentes dans la zone ciblée afin de la neutraliser. Les agents polluants s'échapperont sous forme de gaz toxique.</VPE_Biosoother_RadialWasteDispersal_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Biosoother_RadialWasteDispersal_STNL.jobReportString>Utilise la capacité : {0}</VPE_Biosoother_RadialWasteDispersal_STNL.jobReportString>
+<!-- EN: Waste dispersion pulse -->
+<VPE_Biosoother_RadialWasteDispersal_STNL.verbProperties.label>impulsion de dispersion toxique</VPE_Biosoother_RadialWasteDispersal_STNL.verbProperties.label>
+
+<!-- EN: Waste dispersion -->
+<VPE_Biosoother_WasteDispersal_STNL.label>dispersion toxique</VPE_Biosoother_WasteDispersal_STNL.label>
+<!-- EN: Psychically destabilize toxins in the target to neutralize them. Pollutant agents will erupt in the form of a noxious gas. -->
+<VPE_Biosoother_WasteDispersal_STNL.description>Déstabilise psychiquement l'accumulation toxique présentes dans la cible afin de la neutraliser. Les agents polluants s'échapperont sous forme de gaz toxique.</VPE_Biosoother_WasteDispersal_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Biosoother_WasteDispersal_STNL.jobReportString>Utilise la capacité : {0}</VPE_Biosoother_WasteDispersal_STNL.jobReportString>
+<!-- EN: Waste dispersion -->
+<VPE_Biosoother_WasteDispersal_STNL.verbProperties.label>dispersion toxique</VPE_Biosoother_WasteDispersal_STNL.verbProperties.label>
+
+<!-- EN: Clear skies -->
+<VPE_ClearweatherSTNL.label>ciel dégagé</VPE_ClearweatherSTNL.label>
+<!-- EN: Provoke a blast high in the clouds, dispersing weathers such as fog and rain for a day. -->
+<VPE_ClearweatherSTNL.description>Provoque une explosion dans le ciel, dispersant les conditions météorologiques telles que le brouillard et la pluie pendant une journée.</VPE_ClearweatherSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ClearweatherSTNL.jobReportString>Utilise la capacité : {0}</VPE_ClearweatherSTNL.jobReportString>
+<!-- EN: Clear skies -->
+<VPE_ClearweatherSTNL.verbProperties.label>ciel dégagé</VPE_ClearweatherSTNL.verbProperties.label>
+
+<!-- EN: Broken Reactor -->
+<VPE_DeadreactorSTNL.label>réacteur cassé</VPE_DeadreactorSTNL.label>
+<!-- EN: Skip a broken nuclear reactor from a distant ruin to your base, the reactor will quickly pollute and create a toxic fallout in the area. -->
+<VPE_DeadreactorSTNL.description>Téléporte un réacteur nucléaire cassé d'une ruine lointaine vers votre base, le réacteur polluera rapidement et créera des retombées toxiques dans la zone.</VPE_DeadreactorSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_DeadreactorSTNL.jobReportString>Utilise la capacité : {0}</VPE_DeadreactorSTNL.jobReportString>
+<!-- EN: Broken Reactor -->
+<VPE_DeadreactorSTNL.verbProperties.label>réacteur cassé</VPE_DeadreactorSTNL.verbProperties.label>
+
+<!-- EN: Manifest Toxic Fallout -->
+<VPE_FalloutSTNL.label>retombées toxiques</VPE_FalloutSTNL.label>
+<!-- EN: Manifest a cloud of toxic fumes in the area, causing plants to die and toxic buildup on anyone outside for a day. -->
+<VPE_FalloutSTNL.description>Manifeste un nuage de fumées toxiques dans la zone, provoquant la mort des plantes et l'accumulation de substances toxiques sur toute personne se trouvant à l'extérieur pendant une journée.</VPE_FalloutSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_FalloutSTNL.jobReportString>Utilise la capacité : {0}</VPE_FalloutSTNL.jobReportString>
+<!-- EN: Manifest Toxic Fallout -->
+<VPE_FalloutSTNL.verbProperties.label>retombées toxiques</VPE_FalloutSTNL.verbProperties.label>
+
+<!-- EN: Waste focus -->
+<VPE_PollutionFocusSTNL.label>concentration toxique</VPE_PollutionFocusSTNL.label>
+<!-- EN: Absorb the primary chemical present within wastepacks and convert it into psyfocus, the process will cause leftover chemicals to pollute the nearby area. -->
+<VPE_PollutionFocusSTNL.description>Absorbe la substance chimique principale contenue dans les déchets toxiques et la transformer en concentration psychique ; ce processus entraînera une pollution de la zone environnante par les résidus chimiques.</VPE_PollutionFocusSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_PollutionFocusSTNL.jobReportString>Utilise la capacité : {0}</VPE_PollutionFocusSTNL.jobReportString>
+<!-- EN: Waste focus -->
+<VPE_PollutionFocusSTNL.verbProperties.label>concentration toxique</VPE_PollutionFocusSTNL.verbProperties.label>
+
+<!-- EN: Skip Massive Pollution Pump -->
+<VPE_PollutionPumpSTNL.label>pompe à pollution massive</VPE_PollutionPumpSTNL.label>
+<!-- EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution. -->
+<VPE_PollutionPumpSTNL.description>Téléporte une pompe à pollution éloignée des ruines locales pour vous aider dans la lutte contre la pollution.</VPE_PollutionPumpSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_PollutionPumpSTNL.jobReportString>Utilise la capacité : {0}</VPE_PollutionPumpSTNL.jobReportString>
+<!-- EN: Skip Massive Pollution Pump -->
+<VPE_PollutionPumpSTNL.verbProperties.label>pompe à pollution massive</VPE_PollutionPumpSTNL.verbProperties.label>
+
+<!-- EN: Induce Toxic Buildup -->
+<VPE_ToxBuildupSTNL.label>induire une accumulation toxique</VPE_ToxBuildupSTNL.label>
+<!-- EN: Skip toxic waste directly inside of the target, causing them to get poisoned, bypasses resistances. Considered an horrible action by the target's faction. -->
+<VPE_ToxBuildupSTNL.description>Téléporte des déchets toxiques directement à l'intérieur de la cible, provoquant un empoisonnement, contournant les résistances. Considéré comme une action horrible par la faction de la cible.</VPE_ToxBuildupSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxBuildupSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxBuildupSTNL.jobReportString>
+<!-- EN: Induce Toxic Buildup -->
+<VPE_ToxBuildupSTNL.verbProperties.label>induire une accumulation toxique</VPE_ToxBuildupSTNL.verbProperties.label>
+
+<!-- EN: Tox catalyst -->
+<VPE_ToxCatalystSTNL.label>catalyseur toxique</VPE_ToxCatalystSTNL.label>
+<!-- EN: Force the toxins present within the target creature/corpse/wastepack to burst out in the form of a cloud of noxious gas, dealing acid damage to nearby creatures depending on the severity of the target's toxic buildup or the amount of wastepacks in the stack. -->
+<VPE_ToxCatalystSTNL.description>Force les toxines présentes dans la créature, le cadavre ou les déchets toxiques ciblés à se libérer sous la forme d'un nuage de gaz toxique, infligeant des dégâts d'acide aux créatures proches en fonction de l'intensité de l'accumulation toxique de la cible ou du nombre de déchets toxiques empilés.</VPE_ToxCatalystSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxCatalystSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxCatalystSTNL.jobReportString>
+<!-- EN: Tox catalyst -->
+<VPE_ToxCatalystSTNL.verbProperties.label>catalyseur toxique</VPE_ToxCatalystSTNL.verbProperties.label>
+
+<!-- EN: Tox-Gland Mutation -->
+<VPE_ToxglandsSTNL.label>mutation glande tox</VPE_ToxglandsSTNL.label>
+<!-- EN: Mutate the target to grant them the ability to spew out tox gas from themselves. Doesn't make them immune to toxic gas. -->
+<VPE_ToxglandsSTNL.description>Mute la cible pour lui donner la capacité de cracher du gaz toxique. Cela ne l'immunise pas contre le gaz toxique.</VPE_ToxglandsSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxglandsSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxglandsSTNL.jobReportString>
+<!-- EN: Tox-Gland Mutation -->
+<VPE_ToxglandsSTNL.verbProperties.label>mutation glande tox</VPE_ToxglandsSTNL.verbProperties.label>
+
+<!-- EN: Tox-Immunization Mutation -->
+<VPE_ToxImmuneSTNL.label>mutation immunité toxique</VPE_ToxImmuneSTNL.label>
+<!-- EN: Mutate the target to grant them immunity to toxic buildup at the cost of slight breathing reduction. -->
+<VPE_ToxImmuneSTNL.description>Mute la cible pour l'immuniser contre les accumulations toxiques au prix d'une légère réduction de la respiration.</VPE_ToxImmuneSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxImmuneSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxImmuneSTNL.jobReportString>
+<!-- EN: Tox-Immunization Mutation -->
+<VPE_ToxImmuneSTNL.verbProperties.label>mutation immunité toxique</VPE_ToxImmuneSTNL.verbProperties.label>
+
+<!-- EN: Unstable Tox-Mine -->
+<VPE_ToxmineSTNL.label>mine tox instable</VPE_ToxmineSTNL.label>
+<!-- EN: Skip a distant tox IED from a waster colony to your base, the skip process will make that IED unstable. -->
+<VPE_ToxmineSTNL.description>Téléporte un piège tox improvisé éloigné d'une colonie de pestilents vers votre base, le processus de téléportation rendra le piège instable.</VPE_ToxmineSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxmineSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxmineSTNL.jobReportString>
+<!-- EN: Unstable Tox-Mine -->
+<VPE_ToxmineSTNL.verbProperties.label>mine tox instable</VPE_ToxmineSTNL.verbProperties.label>
+
+<!-- EN: Tox-shell -->
+<VPE_ToxShellSTNL.label>obus toxique</VPE_ToxShellSTNL.label>
+<!-- EN: Skip a toxic shell directly onto the target area to quickly fill it with toxic gasses. -->
+<VPE_ToxShellSTNL.description>Lance un obus toxique directement sur la zone ciblée pour la remplir rapidement de gaz toxiques.</VPE_ToxShellSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxShellSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxShellSTNL.jobReportString>
+<!-- EN: Tox-shell -->
+<VPE_ToxShellSTNL.verbProperties.label>obus toxique</VPE_ToxShellSTNL.verbProperties.label>
+
+<!-- EN: Toxic Shock -->
+<VPE_ToxShockSTNL.label>choc toxique</VPE_ToxShockSTNL.label>
+<!-- EN: Skip toxic waste directly inside of the target, greatly reducing their consciousnes as well as breathing and moving capabilities. Ignores resistance. Considered an horrible action by the target's faction. -->
+<VPE_ToxShockSTNL.description>Téléporte des déchets toxiques directement à l'intérieur de la cible, réduisant considérablement sa conscience ainsi que ses capacités respiratoires et de mouvement. Ignore la résistance. Considéré comme une action horrible par la faction de la cible.</VPE_ToxShockSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxShockSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxShockSTNL.jobReportString>
+<!-- EN: Toxic Shock -->
+<VPE_ToxShockSTNL.verbProperties.label>choc toxique</VPE_ToxShockSTNL.verbProperties.label>
+
+<!-- EN: Polluswarm -->
+<VPE_ToxSwarmSTNL.label>essaim de pollution</VPE_ToxSwarmSTNL.label>
+<!-- EN: Trigger a chemical reaction at the target location, causing a swarm of insectoids to set up cocoons at this position, the insectoids will attack anyone that disturbs these cocoons.\n\nThe infestation will be twice as big if used on a polluted area. -->
+<VPE_ToxSwarmSTNL.description>Déclenche une réaction chimique à l'endroit visé, provoquant l'apparition d'un essaim d'insectoïdes qui y tisseront des cocons ; ces insectoïdes attaqueront quiconque viendra perturber ces cocons.\n\nL'infestation sera deux fois plus importante si le psysort est utilisé sur une terre polluée.</VPE_ToxSwarmSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ToxSwarmSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxSwarmSTNL.jobReportString>
+<!-- EN: Polluswarm -->
+<VPE_ToxSwarmSTNL.verbProperties.label>essaim de pollution</VPE_ToxSwarmSTNL.verbProperties.label>
+
+<!-- EN: Wastepack nuke -->
+<VPE_WastepackNukeSTNL.label>déchets nucléaires</VPE_WastepackNukeSTNL.label>
+<!-- EN: Unleash a large-scale explosion of various chemical agents, covering the land with great amounts of pollution and toxic gas.\n\nThe radius of the explosion scales with psychic sensitivity (800% sensitivity = maxed out, resulting in a 60 cells pollution radius, and a 80 cells gas radius.) -->
+<VPE_WastepackNukeSTNL.description>Provoque une explosion à grande échelle de divers agents chimiques, recouvrant le terrain d'énormes quantités de pollution et de gaz toxiques.\n\nLe rayon de l'explosion dépend de la sensibilité psychique (une sensibilité de 800% correspond au niveau maximal, ce qui donne un rayon de pollution de 60 cases et un rayon de gaz toxiques de 80 cases).</VPE_WastepackNukeSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_WastepackNukeSTNL.jobReportString>Utilise la capacité : {0}</VPE_WastepackNukeSTNL.jobReportString>
+<!-- EN: Wastepack nuke -->
+<VPE_WastepackNukeSTNL.verbProperties.label>déchets nucléaires</VPE_WastepackNukeSTNL.verbProperties.label>
+
+
+</LanguageData>

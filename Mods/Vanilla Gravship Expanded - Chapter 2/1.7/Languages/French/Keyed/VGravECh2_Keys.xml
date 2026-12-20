@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Generate empty orbit -->
+<VGE_GenerateEmptyOrbit>Générer une orbite vide</VGE_GenerateEmptyOrbit>
+<!-- EN: Open up an empty orbital map to build prefabs for export on. -->
+<VGE_GenerateEmptyOrbitDesc>Ouvre une carte orbitale vide pour y créer des préfabriqués destinés à l'exportation.</VGE_GenerateEmptyOrbitDesc>
+<!-- EN: Fire {0} -->
+<VGE_FireBombardmentTargeter>{0} tire</VGE_FireBombardmentTargeter>
+<!-- EN: Fire {0} at target location. The gravship bombardment targeter will enter a brief cooldown period before it can be used to fire again. -->
+<VGE_FireBombardmentTargeterDesc>{0} tire sur la cible. Le système de ciblage de bombardement du vaisseau gravitationnel entrera dans une brève période de recharge avant de pouvoir être utilisé à nouveau pour tirer.</VGE_FireBombardmentTargeterDesc>
+<!-- EN: Cooldown: {0} -->
+<VGE_TargeterOnCooldown>En recharge : {0}</VGE_TargeterOnCooldown>
+<!-- EN: Can't fire: No ammo. -->
+<VGE_TargeterNoAmmo>Impossible de tirer : Aucune munition.</VGE_TargeterNoAmmo>
+<!-- EN: Can't fire: Needs a linked targeting terminal. -->
+<VGE_NeedsLinkedTargetingTerminal>Impossible de tirer : Nécessite un terminal de ciblage connecté.</VGE_NeedsLinkedTargetingTerminal>
+<!-- EN: Can't fire: Out of range. -->
+<VGE_TargeterOutOfRange>Impossible de tirer : Hors de portée.</VGE_TargeterOutOfRange>
+<!-- EN: Targeting console can only link with gravship artillery. -->
+<VGE_TargetingConsoleOnlyGravshipArtillery>La console de ciblage ne peut être reliée qu'à l'artillerie du vaisseau gravitationnel.</VGE_TargetingConsoleOnlyGravshipArtillery>
+<!-- EN: Select a turret to link with. This targeting console will be used to operate that turret. -->
+<VGE_LinkWithTurretConsoleDesc>Sélectionner une tourelle à connecter. Cette console de ciblage sera utilisée pour actionner cette tourelle.</VGE_LinkWithTurretConsoleDesc>
+<!-- EN: Break the current link to a turret, allowing you to link with a different turret. -->
+<VGE_UnlinkWithTurretConsoleDesc>Interrompt la connexion actuelle avec la tourelle, ce qui vous permet de la connecter à une autre tourelle.</VGE_UnlinkWithTurretConsoleDesc>
+<!-- EN: Show the linked turret. -->
+<VGE_SelectLinkedTurretConsoleDesc>Sélectionne la tourelle connectée.</VGE_SelectLinkedTurretConsoleDesc>
+<!-- EN: Select a turret to link with. This orbital targeter will be used to operate that turret. -->
+<VGE_LinkWithTurretTargeterDesc>Sélectionner une tourelle à connecter. Ce cibleur de bombardement servira à actionner cette tourelle.</VGE_LinkWithTurretTargeterDesc>
+<!-- EN: Break the current link to a turret, allowing you to link with a different turret. -->
+<VGE_UnlinkWithTurretTargeterDesc>Interrompt la connexion actuelle avec la tourelle, ce qui vous permet de la connecter à une autre tourelle.</VGE_UnlinkWithTurretTargeterDesc>
+<!-- EN: Show the linked turret. -->
+<VGE_SelectLinkedTurretTargeterDesc>Sélectionne la tourelle connectée.</VGE_SelectLinkedTurretTargeterDesc>
+<!-- EN: Launch warpod -->
+<VGE_LaunchWarpod>Lancer la capsule de combat</VGE_LaunchWarpod>
+<!-- EN: Launch this sub-orbital warpod towards a precise target destination. -->
+<VGE_LaunchWarpodDesc>Lance cette capsule de combat suborbitale vers une cible précise.</VGE_LaunchWarpodDesc>
+<!-- EN: Can't launch warpods here: location needs to be revealed. -->
+<VGE_WarpodLocationNeedRevealed>Impossible de lancer des capsules de combat ici : l'emplacement doit être révélé.</VGE_WarpodLocationNeedRevealed>
+<!-- EN: Must be placed in space. -->
+<VGE_MustBePlacedInSpace>Doit être placé dans l'espace.</VGE_MustBePlacedInSpace>
+
+<!-- Gravship shield -->
+<!-- EN: Gravship shield generator has overheated due to lack of empty heatsinks. Consider building more heatsinks. -->
+<VGE_ShieldOverheated>Le générateur de bouclier du vaisseau a surchauffé en raison d'un manque de dissipateurs thermiques vides. Envisager de construire davantage de dissipateurs thermiques.</VGE_ShieldOverheated>
+<!-- EN: Overheated -->
+<VGE_ShieldOverheatedGizmo>Surchauffe</VGE_ShieldOverheatedGizmo>
+<!-- EN: Heat units stored internally: {0}/{1} -->
+<VGE_ShieldInternalHeat>Unités thermiques stockées en interne : {0}/{1}</VGE_ShieldInternalHeat>
+
+<!-- Escape pod -->
+<!-- EN: Enter escape pod -->
+<VGE_EscapePod_Enter>Entrer dans la capsule de sauvetage</VGE_EscapePod_Enter>
+<!-- EN: Carry to escape pod -->
+<VGE_EscapePod_InsertPawn>Porter quelqu'un dans la capsule de sauvetage</VGE_EscapePod_InsertPawn>
+<!-- EN: Place {PAWN} in escape pod -->
+<VGE_EscapePod_InsertCarriedPawn>Placer {PAWN} dans la capsule de sauvetage</VGE_EscapePod_InsertCarriedPawn>
+<!-- EN: Escape pod is already occupied -->
+<VGE_EscapePod_Occupied>La capsule de sauvetage est occupée.</VGE_EscapePod_Occupied>
+<!-- EN: If this is on, {BUILDING_definite} will automatically be replaced after it's used. -->
+<VGE_CommandAutoRebuild_EscapePod>Si activé, {BUILDING_label} sera remplacé automatiquement après son utilisation.</VGE_CommandAutoRebuild_EscapePod>
+<!-- EN: Cancel Evacuation -->
+<VGE_EscapePod_CancelEvacuation>Annuler l'évacuation</VGE_EscapePod_CancelEvacuation>
+<!-- EN: Evacuate Gravship -->
+<VGE_EscapePod_Evacuation>Évacuation !</VGE_EscapePod_Evacuation>
+<!-- EN: Initiates a gravship-wide evacuation protocol. All colonists will immediately seek out and board the closest available escape pod. The evacuation process plays a ship-wide siren until all pods have launched. If there is not enough escape pods, some colonists may fail to evacuate. -->
+<VGE_EscapePod_EvacuationDesc>Lance un protocole d'évacuation à l'échelle du vaisseau gravitationnel. Tous les colons doivent immédiatement se rendre à la capsule de sauvetage la plus proche et y monter à bord. Pendant toute la durée de l'évacuation, une sirène retentit dans tout le vaisseau jusqu'à ce que toutes les capsules aient été lancées. S'il n'y a pas suffisamment de capsules de sauvetage, certains colons risquent de ne pas pouvoir être évacués.</VGE_EscapePod_EvacuationDesc>
+<!-- EN: Are you sure you want to issue an evacuation?\n\nEvery colonist who's able to do so will immediately stop doing what they are doing and attempt to find an escape pod to use. If they're unable to immediately find an escape pod, they'll keep trying to find one unless they're drafted or an evacuation is stopped.\n\nIf you decide to cancel the evacuation your colonists will attempt to return to anything they may have been working on at the time (if that's possible). -->
+<VGE_EscapePod_EvacuationConfirmation>Êtes-vous sûr de vouloir ordonner une évacuation ?\n\nTous les colons qui en sont capables cesseront immédiatement ce qu’ils sont en train de faire et tenteront de trouver une capsule de sauvetage. S’ils ne parviennent pas à en trouver une immédiatement, ils continueront à en chercher une, à moins qu’ils ne soient mobilisés ou que l’évacuation ne soit interrompue.\n\nSi vous décidez d'annuler l'évacuation, vos colons tenteront de reprendre l'activité à laquelle ils s'employaient au moment de l'évacuation (si cela est possible).</VGE_EscapePod_EvacuationConfirmation>
+
+<!-- Vacuum emergency light -->
+<!-- EN: Select dangerous vacuum level -->
+<VGE_VacuumEmergencyLight_UnsafeVacuumLevel>Niveau du vide</VGE_VacuumEmergencyLight_UnsafeVacuumLevel>
+<!-- EN: Select a vacuum level that will be considered unsafe. Once the vacuum reaches this level the light will turn on and any undrafted colonists (without vacuum protective gear) will attempt to seek safety. -->
+<VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc>Sélectionne un niveau au vide considéré comme dangereux. Dès que le vide atteindra ce niveau, le voyant s'allumera et tous les colons non mobilisés (ne portant pas d'équipement de protection contre le vide) tenteront de se mettre à l'abri.</VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc>
+<!-- EN: Unsafe vacuum level: {0_percentage} -->
+<VGE_VacuumEmergencyLight_UnsafeVacuumSlider>Niveau au vide dangereux : {0_percentage}</VGE_VacuumEmergencyLight_UnsafeVacuumSlider>
+<!-- EN: Evacuate area when unsafe vacuum level reached -->
+<VGE_VacuumEmergencyLight_EvacuatePawns>Évacuer la zone dès qu’un niveau au vide dangereux est atteint.</VGE_VacuumEmergencyLight_EvacuatePawns>
+
+<!-- Fuel provider/electric thrusters -->
+<!-- EN: electric thrusters -->
+<VGE_FuelTab_ElectricThrusters>propulseur électrique</VGE_FuelTab_ElectricThrusters>
+<!-- EN: charged thrusters -->
+<VGE_FuelTab_ChargedThrusters>propulseur chargé</VGE_FuelTab_ChargedThrusters>
+<!-- EN: charge -->
+<VGE_UsedCharge>charge</VGE_UsedCharge>
+
+<!-- Emergency generator -->
+<!-- EN: remaining power output: {0} Wd ({1}) -->
+<VGE_EmergencyGenerator_RemainingPowerOutput>puissance restante : {0} Wj ({1})</VGE_EmergencyGenerator_RemainingPowerOutput>
+<!-- EN: inactive -->
+<VGE_EmergencyGenerator_Inactive>inactif</VGE_EmergencyGenerator_Inactive>
+<!-- EN: another generator is active -->
+<VGE_EmergencyGenerator_AnotherActive>un autre générateur est actif</VGE_EmergencyGenerator_AnotherActive>
+<!-- EN: must be fully maintained -->
+<VGE_EmergencyGenerator_MustBeFullyMaintained>doit être entièrement entretenu</VGE_EmergencyGenerator_MustBeFullyMaintained>
+<!-- EN: must be connected to a grav engine -->
+<VGE_EmergencyGenerator_MustBeConnectedToGravEngine>doit être raccordé à un moteur à graviton</VGE_EmergencyGenerator_MustBeConnectedToGravEngine>
+
+<!-- EN: Hack enemy warcomputer to retrieve gravdata -->
+<VGE_HackWarcomputer>Pirater l'ordinateur de combat ennemi pour récupérer les gravidonnées</VGE_HackWarcomputer>
+<!-- EN: Gravdata obtained will be lost unless you select a gravtech research project. -->
+<VGE_GravdataWillBeLostWarning>Les gravidonnées obtenues seront perdues si vous ne sélectionnez pas de projet de recherche gravtech.</VGE_GravdataWillBeLostWarning>
+<!-- EN: Hostile warcomputer hacked. {0} gravdata stored in the gravship black box. -->
+<VGE_WarcomputerHackedBlackBox>L'ordinateur de combat ennemi a été piraté. {0} gravidonnées stockées dans la boîte noire du vaisseau.</VGE_WarcomputerHackedBlackBox>
+<!-- EN: Hostile warcomputer hacked. {0} gravdata added to {1} research. -->
+<VGE_WarcomputerHackedResearch>L'ordinateur de combat ennemi a été piraté. {0} gravidonnées ajoutées à la recherche {1}.</VGE_WarcomputerHackedResearch>
+<!-- EN: Cannot land here: destination is being jammed by an enemy signal jammer. -->
+<VGE_DestinationJammed>Impossible d'atterrir ici : la destination est brouillée par un brouilleur de signaux ennemi.</VGE_DestinationJammed>
+<!-- EN: Unable to launch drop pods as the destination is protected by a signal jammer. -->
+<VGE_DestinationJammedDropPod>Impossible de lancer les capsules de largage, car la destination est protégée par un brouilleur de signaux.</VGE_DestinationJammedDropPod>
+<!-- EN: Unable to launch war pods as the destination is protected by a signal jammer. -->
+<VGE_DestinationJammedWarpod>Impossible de lancer des capsules de combat, car la destination est protégée par un brouilleur de signaux.</VGE_DestinationJammedWarpod>
+<!-- EN: Others are becoming aware of your gravship. Consider laying low for a while, or construct a signal jammer. -->
+<VGE_Visibility400k>D'autres commencent à repérer votre vaisseau gravitationnel. Pensez à faire profil bas pendant un certain temps, ou à fabriquer un brouilleur de signaux.</VGE_Visibility400k>
+<!-- EN: Gravship visibility -->
+<VGE_Visibility600k>Visibilité du vaisseau</VGE_Visibility600k>
+<!-- EN: Your gravship, {0}, has caught attention of others. If you continue to generate visibility, you will encounter a gravship-level threat.\n\nVisibility is generated as your gravship travels, but also when you use gravship weaponry or perform orbital scans from your gravship. It lowers passively over time.\n\nGravship-level threats can include orbital bombardment platforms, pirate installations or even enemy gravships. They will actively engage you with powerful artillery over huge distances. If your gravship is unprepared, it will be obliterated.\n\nAt this moment, your gravship is armed with:\n\n{1} -->
+<VGE_Visibility600kDesc>Votre vaisseau gravitationnel, {0}, a attiré l'attention sur lui. Si vous continuez à générer de la visibilité, vous serez confronté à une menace de niveau vaisseau gravitationnel.\n\nLa visibilité est générée lorsque votre vaisseau gravitationnel se déplace, mais également lorsque vous utilisez son armement ou que vous effectuez des balayages orbitaux à partir de celui-ci. Elle diminue passivement au fil du temps.\n\nLes menaces de niveau vaisseau gravitationnel peuvent inclure des plateformes de bombardement orbital, des installations pirates ou même des vaisseaux gravitationnels ennemis. Elles vous attaqueront activement à l'aide d'une artillerie puissante sur de très longues distances. Si votre vaisseau gravitationnel n'est pas préparé, il sera anéanti.\n\nÀ l'heure actuelle, votre vaisseau gravitationnel est équipé de :\n\n{1}</VGE_Visibility600kDesc>
+<!-- EN: No gravship armaments present. Consider building point defense turrets and shield generators, as well as gravship artillery. -->
+<VGE_NoArmamentsPresent>Aucun armement de vaisseau gravitationnel n'est présent. Envisagez de construire des tourelles de défense ponctuelle et des générateurs de boucliers, ainsi que de l'artillerie pour vaisseaux gravitationnels.</VGE_NoArmamentsPresent>
+<!-- EN: warpods -->
+<VGE_Warpods>capsules de combat</VGE_Warpods>
+<!-- EN: Signal jammer is on cooldown for: {0} -->
+<VGE_SignalJammerCooldown>Brouilleur de signaux en recharge : {0}</VGE_SignalJammerCooldown>
+<!-- EN: Signal jammer activated: Enemy gravship artillery stunned for 12 hours. -->
+<VGE_SignalJammerStunnedArtillery>Brouilleur de signaux activé : l'artillerie du vaisseau gravitationnel ennemi est neutralisée pendant 12 heures.</VGE_SignalJammerStunnedArtillery>
+<!-- EN: Location destabilizing -->
+<VGE_LocationDestabilizing>Déstabilisation de l'emplacement</VGE_LocationDestabilizing>
+<!-- EN: An orbital location you're currently on is destabilizing. Soon it will collapse completely, and anything on it, including your colonists, will be gone.\n\nTime remaining: {0}\n\nEnsure you evacuate before the location burns up in atmosphere. -->
+<VGE_LocationDestabilizingDesc>La position orbitale sur laquelle vous vous trouvez actuellement est instable. Elle va bientôt s'effondrer complètement, et tout ce qui s'y trouve, y compris vos colons, disparaîtra.\n\nTemps restant : {0}\n\nVeillez à évacuer les lieux avant que la position ne se consume dans l'atmosphère.</VGE_LocationDestabilizingDesc>
+<!-- EN: Destabilizes in: {0} -->
+<VGE_DestabilizesIn>Déstabilisé dans : {0}</VGE_DestabilizesIn>
+<!-- EN: Your signal jammer scrambled the signal lock, giving you an additional {0} hours before the warplatform finds you. -->
+<VGE_JammerScrambledSignal>Votre brouilleur de signaux a perturbé le verrouillage du signal, ce qui vous a permis de gagner {0} heure{0_multiple ? s : } supplémentaire{0_multiple ? s : } avant que la plateforme de combat ne vous localise.</VGE_JammerScrambledSignal>
+<!-- EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to initiate launching sequence. -->
+<VGE_AncientSignalJammerLaunchBlocked>Impossible de décoller : un ancien brouilleur de signaux empêche le décollage. Trouvez-le et détruisez-le pour lancer la séquence de lancement.</VGE_AncientSignalJammerLaunchBlocked>
+<!-- EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the shuttle. -->
+<VGE_AncientSignalJammerShuttleBlocked>Impossible de décoller : un ancien brouilleur de signaux empêche le décollage. Trouvez-le et détruisez-le pour pouvoir faire décoller la navette.</VGE_AncientSignalJammerShuttleBlocked>
+<!-- EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the warpod. -->
+<VGE_AncientSignalJammerWarpodBlocked>Impossible de décoller : un brouilleur de signaux archaïque empêche le décollage. Trouvez-le et détruisez-le pour pouvoir lancer la capsule de combat.</VGE_AncientSignalJammerWarpodBlocked>
+<!-- EN: Active signal jammer prevents communication. -->
+<VGE_AncientSignalJammerCommsBlocked>Un brouilleur de signaux empêche toute communication.</VGE_AncientSignalJammerCommsBlocked>
+<!-- EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the {0}. -->
+<VGE_AncientSignalJammerBlockedGeneric>Impossible de décoller : un brouilleur de signaux archaïque empêche le décollage. Trouvez-le et détruisez-le pour pouvoir faire décoller {0}.</VGE_AncientSignalJammerBlockedGeneric>
+<!-- EN: infested with a dangerous colony of exoinsectoids -->
+<VGE_ThreatDescription_Exoinsectoids>infestée par une dangereuse colonie d'exo-insectoïdes</VGE_ThreatDescription_Exoinsectoids>
+<!-- EN: occupied by a number of hostile mechanoids -->
+<VGE_ThreatDescription_Mechanoids>occupé par un certain nombre de mécanoïdes hostiles</VGE_ThreatDescription_Mechanoids>
+<!-- EN: controlled by automated, ancient defensive drones, which are still active and aggressive -->
+<VGE_ThreatDescription_Drones>contrôlés par d'anciens drones défensifs automatisés, qui sont toujours actifs et agressifs</VGE_ThreatDescription_Drones>
+<!-- EN: being salvaged by a group of hostile pirates -->
+<VGE_ThreatDescription_Pirates>en cours de récupération par un groupe de pirates hostiles</VGE_ThreatDescription_Pirates>
+<!-- EN: Gravcore detected: Gravship graveyard -->
+<VGE_GravshipGraveyardLetterLabel>Cœur à graviton détecté : Cimetière de vaisseaux</VGE_GravshipGraveyardLetterLabel>
+<!-- EN: You have detected the distinct energy signature of a gravcore emanating from a massive field of debris: a gravship graveyard. You know that when you arrive, your navigation systems will be locked. An ancient signal jammer is active within the debris field, preventing your gravship from initiating the launch. You must navigate through the field of unstable ancient gravmines, locate the source of the jamming, and neutralize it to escape.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+<VGE_GravshipGraveyardLetterText>Vous avez détecté la signature énergétique caractéristique d’un cœur à graviton émanant d’un immense champ de débris : un cimetière de vaisseaux gravitationnels. Vous savez qu’à votre arrivée, vos systèmes de navigation seront bloqués. Un ancien brouilleur de signaux est actif au sein du champ de débris, empêchant votre vaisseau gravitationnel de déclencher le lancement. Vous devez traverser ce champ d'anciennes mines à graviton et instables, localiser la source du brouillage et la neutraliser pour vous échapper.\n\nSoyez prudent, les positions orbitales sont extrêmement dangereuses. Équipez vos colons de combinaisons pressurisées. Préparez votre voyage de retour, car il est très difficile de vivre en orbite pendant de longues périodes.</VGE_GravshipGraveyardLetterText>
+<!-- EN: Gravcore detected: Infested installation -->
+<VGE_InfestedInstallationLetterLabel>Cœur à graviton détecté : Installation infestée</VGE_InfestedInstallationLetterLabel>
+<!-- EN: You have detected the energy signature of a gravcore. The signal is coming from an abandoned orbital station infested with exoinsectoids. Scans reveal numerous hives on board. You must navigate the infested ruins, defeat the exoinsectoid defenders, and destroy the infested gravlock tether which will continue spawning new exoinsectoids throughout the platform. Once destroyed, you will be able to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+<VGE_InfestedInstallationLetterText>Vous avez détecté la signature énergétique d’un cœur à graviton. Le signal provient d’une station orbitale abandonnée infestée d’exo-insectoïdes. Les analyses révèlent la présence de nombreuses ruches à bord. Vous devez vous frayer un chemin à travers les ruines infestées, vaincre les défenseurs exo-insectoïdes et détruire l'ancrage à graviton infesté qui continue de faire apparaître de nouveaux exo-insectoïdes sur toute la plateforme. Une fois celui-ci détruit, vous pourrez récupérer le cœur à graviton.\n\nSoyez prudent, les sites orbitaux sont extrêmement dangereux. Équipez vos colons de combinaisons pressurisées. Préparez votre voyage de retour, car il est très difficile de vivre en orbite pendant de longues périodes.</VGE_InfestedInstallationLetterText>
+<!-- EN: Pay tribute to {0}: {1} silver -->
+<VGE_PayTribute>Payer tribut à {0} : {1} d'argent</VGE_PayTribute>
+<!-- EN: Pay {0} silver -->
+<VGE_PaySilver>Payer {0} d'argent</VGE_PaySilver>
+<!-- EN: Postpone payment by {0} days -->
+<VGE_PostponeTribute>Reporter le paiement de {0} jour{0_multiple ? s : }</VGE_PostponeTribute>
+<!-- EN: Refuse to pay the fee -->
+<VGE_RefuseTribute>Refuser de payer les frais</VGE_RefuseTribute>
+<!-- EN: {0} thanks you for your generous contribution to their cause. You will not be attacked. -->
+<VGE_TributePaidReply>{0} vous remercie pour votre généreuse contribution à leur cause. Vous ne serez pas attaqué.</VGE_TributePaidReply>
+<!-- EN: {0} accepts your request for more time and will contact you again in {1} days. -->
+<VGE_PostponeReply>{0} accepte votre demande de délai supplémentaire et vous recontactera dans {1} jour{0_multiple ? s : }.</VGE_PostponeReply>
+<!-- EN: {0} is more than happy about the current state of affairs. {1} has locked in on your gravship and begins the attack. -->
+<VGE_RefuseReply>{0} se réjouit de la situation actuelle. {1} a verrouillé sa cible sur votre vaisseau gravitationnel et lance l'attaque.</VGE_RefuseReply>
+<!-- EN: Call {0} (tribute demand) -->
+<VGE_CallSalvagerStation>Appeler {0} (demande de tribut)</VGE_CallSalvagerStation>
+<!-- EN: {0}, the captain of {1} is ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee. -->
+<VGE_CallSalvagerStationDialog>{0}, le capitaine de {1}, est prêt à recevoir votre tribut de {2} d'argent. Il promet de vous laisser la vie sauve si vous réglez cette somme.</VGE_CallSalvagerStationDialog>
+<!-- EN: Salvager dropship -->
+<VGE_SalvagerDropshipRaid>Navette des récupérateurs</VGE_SalvagerDropshipRaid>
+<!-- EN: A salvager dropship has arrived! The salvagers have sent a boarding party to collect the tribute by force. -->
+<VGE_SalvagerDropshipRaidDesc>Une navette des récupérateurs vient d'arriver ! Les récupérateurs ont envoyé une équipe d'abordage pour récupérer le tribut par la force.</VGE_SalvagerDropshipRaidDesc>
+<!-- EN: {0}, the captain of {1} is ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.\n\nThey may also accept your plea to postpone the payment by {3} days, but they will lock your grav engine remotely, making it unable to leave. Only paying the tribute or defeating the salvager's station will unlock the grav engine. -->
+<VGE_TributeDemandPopup>{0}, le capitaine de {1}, est prêt à recevoir votre tribut de {2} d'argent. Il promet de vous laisser la vie sauve si vous réglez cette somme.\n\nIl pourrait également accepter votre demande de report du paiement de {3} jour{0_multiple ? s : }, mais il verrouillera alors votre moteur à graviton à distance, vous empêchant ainsi de partir. Seul le paiement du tribut ou la destruction de la station des récupérateurs permettra de déverrouiller le moteur à graviton.</VGE_TributeDemandPopup>
+<!-- EN: {0}, the captain of {1} is once again ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.\n\nRefusing to pay the tribute will initiate the attack. -->
+<VGE_PostponedTributeDemandPopup>{0}, le capitaine de {1}, est à nouveau prêt à recevoir votre tribut de {2} d'argent. Il promet de vous laisser la vie sauve si vous payez cette somme.\n\nSi vous refusez de payer le tribut, l'attaque commencera.</VGE_PostponedTributeDemandPopup>
+<!-- EN: Tribute demand -->
+<VGE_TributeDemand>Demande de tribut</VGE_TributeDemand>
+<!-- EN: A salvager station is demanding tribute of {0} silver or it will open fire.\n\nTime until tribute needs to be paid: {1}\n\nYou can ask them to postpone the payment, but the grav engine will be locked remotely until the tribute is paid or the station is defeated. You can also pay the fee immediately, if you have the funds. Running away will likely have the salvagers send a search party after you. -->
+<VGE_TributeDemandHover>Une station des récupérateurs exige un tribut de {0} d'argent, faute de quoi elle ouvrira le feu.\n\nTemps restant avant l'échéance du tribut : {1}\n\nVous pouvez leur demander de reporter le paiement, mais le moteur à graviton sera verrouillé à distance jusqu'à ce que le tribut soit versé ou que la station soit vaincue. Vous pouvez également payer immédiatement, si vous disposez des fonds nécessaires. Si vous prenez la fuite, les récupérateurs enverront probablement une équipe de recherche à vos trousses.</VGE_TributeDemandHover>
+<!-- EN: Your signal jammer scrambled salvager’s station targeting systems, giving you additional 6 hours to decide whether to pay the tribute or fight. -->
+<VGE_JammerScrambledSalvager>Votre brouilleur de signaux a perturbé les systèmes de ciblage de la station des récupérateurs, ce qui vous a donné 6 heures supplémentaires pour décider si vous alliez payer le tribut ou vous battre.</VGE_JammerScrambledSalvager>
+<!-- EN: Doesn't work: locked remotely -->
+<VGE_EngineLockedRemotelyInspect>Ne fonctionne pas : verrouillé à distance</VGE_EngineLockedRemotelyInspect>
+<!-- EN: Can't launch: locked remotely by a salvager station. -->
+<VGE_EngineLockedRemotely>Impossible de décoller : verrouillé à distance par une station des récupérateurs.</VGE_EngineLockedRemotely>
+<!-- EN: Your signal jammer scrambled their scanning process, giving you an additional 24 hours before {0} engages. -->
+<VGE_JammerScrambledGravjumper>Votre brouilleur de signaux a perturbé leur processus de balayage, ce qui vous a permis de gagner 24 heures supplémentaires avant que {0} ne se déclenche.</VGE_JammerScrambledGravjumper>
+<!-- EN: Gravjumper attacks -->
+<VGE_GravjumperAttacks>Attaque gravisaut</VGE_GravjumperAttacks>
+<!-- EN: Despite your attempts to shake off the pursuit, the enemy gravjumper {0} has successfully tracked your new landing coordinates. It has arrived in orbit and is immediately engaging your gravship. Prepare for immediate combat.\n\nYour vessel will be under continuous fire from the gravjumper’s weapons. To survive, you must destroy the enemy gravjumper engine, as well as eliminate all of the gravjumper’s artillery turrets.\n\nYou can fight back using your gravship's artillery, shield generators, and point defenses to withstand the bombardment. Alternatively, send a shuttle or drop pods to the enemy location to board the gravjumper and destroy it from the inside. If you cannot defend yourself, you must attempt to escape its range immediately. -->
+<VGE_GravjumperAttacksDesc>Malgré vos tentatives pour échapper à vos poursuivants, le gravisaut ennemi {0} a réussi à localiser vos nouvelles coordonnées d’atterrissage. Il est arrivé en orbite et engage immédiatement le combat contre votre vaisseau gravitationnel. Préparez-vous à un combat immédiat.\n\nVotre vaisseau sera soumis à un feu continu provenant des armes du gravisaut. Pour survivre, vous devez détruire le moteur à gravisaut ennemi, ainsi qu’éliminer toutes ses tourelles d’artillerie.\n\nVous pouvez riposter en utilisant l'artillerie de votre vaisseau gravitationnel, ses générateurs de boucliers et ses défenses ponctuelles pour résister au bombardement. Vous pouvez également envoyer une navette ou des capsules de largage vers la position ennemie afin d'aborder le gravisaut et de le détruire de l'intérieur. Si vous ne parvenez pas à vous défendre, vous devez tenter de vous échapper immédiatement hors de sa portée.</VGE_GravjumperAttacksDesc>
+<!-- EN: {0} has launched and will land in your local area imminently. -->
+<VGE_GravjumperLaunched>{0} a été lancé et sera bientôt disponible près de vous.</VGE_GravjumperLaunched>
+<!-- EN: Gravjumper defeated -->
+<VGE_GravjumperDefeated>Gravisaut vaincu</VGE_GravjumperDefeated>
+<!-- EN: Enemy gravjumper threat has been defeated, but the area still offers valuable loot. You can salvage the wreck of the gravjumper to gain some valuable resources. -->
+<VGE_GravjumperDefeatedDesc>La menace représentée par le gravisaut ennemi a été neutralisée, mais la zone recèle encore un butin précieux. Vous pouvez récupérer l'épave du gravisaut pour obtenir des ressources précieuses.</VGE_GravjumperDefeatedDesc>
+<!-- EN: Your signal jammer scrambled the signal lock, giving you an additional {0} days before the warplatform finds you. -->
+<VGE_JammerScrambledCluster>Votre brouilleur a perturbé le verrouillage du signal, ce qui vous a permis de gagner {0} jour{0_multiple ? s : } supplémentaires avant que la plateforme de combat ne vous localise.</VGE_JammerScrambledCluster>
+<!-- EN: Mechanoid orbital cluster has relayed your coordinates to another cluster in radius. It’s moving in to engage. -->
+<VGE_OrbitalClusterRelayed>Le cluster orbital mécanoïde a transmis vos coordonnées à un autre cluster situé dans son rayon. Celui-ci se dirige vers vous pour engager le combat.</VGE_OrbitalClusterRelayed>
+<!-- EN: Your signal jammer scrambled their scanning process, giving you an additional 24 hours before {0} engages. -->
+<VGE_JammerScrambledGravship>Votre brouilleur de signaux a perturbé leur processus de balayage, ce qui vous a permis de gagner 24 heures supplémentaires avant que {0} ne se déclenche.</VGE_JammerScrambledGravship>
+<!-- EN: Gravship attacks -->
+<VGE_GravshipAttacks>Attaque graviton</VGE_GravshipAttacks>
+<!-- EN: Despite your attempts to shake off the pursuit, the enemy gravship {0} has successfully tracked your new landing coordinates. It has arrived in orbit and is immediately engaging your gravship. Prepare for immediate combat.\n\nYour vessel will be under continuous fire from the gravship’s weapons. To survive, you must destroy the enemy gravship engine, as well as eliminate all of the gravship’s artillery turrets.\n\nYou can fight back using your gravship's artillery, shield generators, and point defenses to withstand the bombardment. Alternatively, send a shuttle or drop pods to the enemy location to board the gravjumper and destroy it from the inside. If you cannot defend yourself, you must attempt to escape its range immediately. -->
+<VGE_GravshipAttacksDesc>Malgré vos tentatives pour échapper à vos poursuivants, le graviton ennemi {0} a réussi à localiser vos nouvelles coordonnées d’atterrissage. Il est arrivé en orbite et engage immédiatement le combat contre votre vaisseau gravitationnel. Préparez-vous à un combat immédiat.\n\nVotre vaisseau sera soumis à un feu continu provenant des armes du graviton ennemi. Pour survivre, vous devez détruire le moteur à graviton de ce dernier, ainsi que toutes ses tourelles d’artillerie.\n\nVous pouvez riposter en utilisant l’artillerie de votre vaisseau gravitationnel, ses générateurs de boucliers et ses défenses ponctuelles pour résister au bombardement. Vous pouvez également envoyer une navette ou des capsules de largage vers la position ennemie afin d’aborder le graviton et de le détruire de l’intérieur. Si vous ne parvenez pas à vous défendre, vous devez tenter de vous échapper immédiatement hors de sa portée.</VGE_GravshipAttacksDesc>
+<!-- EN: your gravship -->
+<VGE_GravshipGeneric>votre vaisseau gravitationnel</VGE_GravshipGeneric>
+<!-- EN: Raid: Enemy gravship -->
+<VGE_RaidEnemyGravship>Raid: Vaisseau ennemi</VGE_RaidEnemyGravship>
+<!-- EN: An enemy gravship called {0} has finally caught up. It has dropped into your local orbit and initiated a boarding sequence. You need to destroy their gravship engine, as well as all of their gravship artillery and crew to defeat them.\n\nSince they are well equipped and prepared, it may be best to defend until your gravship engine is able to launch again, and escape.\n\nIf you manage to defeat them, their wreck will offer valuable loot, including a gravcore. -->
+<VGE_RaidEnemyGravshipDesc>Un vaisseau gravitationnel ennemi appelé {0} vous a finalement rattrapé. Il s'est placé sur votre orbite locale et a lancé une séquence d'abordage. Pour le vaincre, vous devez détruire son moteur, ainsi que l'ensemble de son artillerie et de son équipage.\n\nComme il est bien équipé et bien préparé, il vaut peut-être mieux vous défendre jusqu'à ce que le moteur de votre vaisseau gravitationnel soit à nouveau opérationnel, puis vous échapper.\n\nSi vous parvenez à les vaincre, leur épave vous offrira un butin précieux, notamment un cœur à graviton.</VGE_RaidEnemyGravshipDesc>
+<!-- EN: Gravship engine ready! -->
+<VGE_GravshipEngineReady>Moteur à graviton prêt !</VGE_GravshipEngineReady>
+<!-- EN: Your gravship engine is off-cooldown. You can now perform a gravship launch. -->
+<VGE_GravshipEngineReadyDesc>Le refroidissement du moteur à graviton est terminé. Vous pouvez désormais procéder au lancement de votre vaisseau gravitationnel.</VGE_GravshipEngineReadyDesc>
+<!-- EN: Gravcore detected: Salvager stronghold -->
+<VGE_SalvagerStrongholdLetter>Cœur à graviton détecté : Forteresse des récupérateurs</VGE_SalvagerStrongholdLetter>
+<!-- EN: You have detected the distinct energy signature of a gravcore emanating from a large asteroid. Scans reveal that a well-armed faction of salvagers has claimed the rock, building a heavily defended stronghold upon it. An active enemy signal jammer within the facility prevents your gravship from landing in close proximity, forcing you to touch down on the dangerous outskirts of the asteroid.\n\nYou must assault the base, navigate their defenses, and destroy the gravlock tether located in the center of the compound to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+<VGE_SalvagerStrongholdLetterDesc>Vous avez détecté la signature énergétique caractéristique d’un cœur à graviton émanant d’un gros astéroïde. Les analyses révèlent qu’une faction de récupérateurs bien armés s’est emparée de l’astéroïde et y a construit une forteresse fortement défendue. Un brouilleur de signaux ennemi actif au sein de l’installation empêche votre vaisseau gravitationnel d’atterrir à proximité, vous obligeant à vous poser à la périphérie dangereuse de l’astéroïde.\n\nVous devez prendre d'assaut la base, contourner ses défenses et détruire l'ancrage à graviton situé au centre du complexe pour récupérer le cœur à graviton.\n\nSoyez prudent, les positions orbitales sont extrêmement dangereuses. Équipez vos colons de combinaisons pressurisées. Planifiez votre voyage de retour, car il est très difficile de vivre en orbite pendant de longues périodes.</VGE_SalvagerStrongholdLetterDesc>
+<!--Misc-->
+<!-- EN: Nullipede thumper cannot be activated on the surface. -->
+<VGE_NullipedeThumperNeedsSpace>Le marteleur nullipède ne peut pas être activé en surface.</VGE_NullipedeThumperNeedsSpace>
+<!-- EN: Can’t place subcreep outside of the radius of exo hives or subcreepers. -->
+<VGE_NeedsHiveOrSubcreeper>Impossible de placer un sous-mucus en dehors du rayon d'action des exo-ruches ou des sous-muqueuses.</VGE_NeedsHiveOrSubcreeper>
+<!-- EN: Incoming gravship -->
+<VGE_IncomingEnemyGravship>Vaisseau en approche</VGE_IncomingEnemyGravship>
+<!-- EN: An enemy gravship is approaching fast.\n\nTime until arrival: {0}\n\nYou will not be able to escape before it arrives. Prepare for them to fire a volley at you and escape as soon as you can. -->
+<VGE_IncomingEnemyGravshipDesc>Un vaisseau gravitationnel ennemi s'approche à grande vitesse.\n\nTemps restant avant son arrivée : {0}\n\nVous ne pourrez pas vous échapper avant son arrivée. Préparez-vous à essuyer une salve de tirs et fuyez dès que possible.</VGE_IncomingEnemyGravshipDesc>
+
+
+</LanguageData>

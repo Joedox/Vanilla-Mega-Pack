@@ -136,11 +136,59 @@
 <JD_Voliere.label>&lt;color=#9175BD&gt;Volière&lt;/color&gt;</JD_Voliere.label>
 <JD_Voliere.description>Avoir les 14 volatiles (ara, caille, canard, corbeau, cygne, flamant rose, héron, manchot, merlebleu, moineau, oie, paon, poulet, vautour).</JD_Voliere.description>
 
-<JD_Ulysse.label>Ulysse 13</JD_Ulysse.label>
+<JD_Ulysse.label>&lt;color=#9175BD&gt;Ulysse 13&lt;/color&gt;</JD_Ulysse.label>
 <JD_Ulysse.description>Posséder les 13 éléments du vaisseau (amplificateur de champ gravitationnel, brouilleur de signal, cellules énergétiques à graviton, console de pilotage, générateur de bouclier pour vaisseau, noyau d'IA pilote, optimiseur de carburant, petit &amp; grand propulseur, petit &amp; grand réservoir de chemfuel, pompe à oxygène, scanner orbital).</JD_Ulysse.description>
 
 <JD_ExpositionVide.label>Vous ne manquez pas d’air !</JD_ExpositionVide.label>
 <JD_ExpositionVide.description>Tuer un colon à l'exposition au vide.</JD_ExpositionVide.description>
+
+<JD_Loots.label>À moi les loots !</JD_Loots.label>
+<JD_Loots.description>Avoir un colon avec 50 ouvertures de conteneur.</JD_Loots.description>
+
+<JD_Vacsuit.label>&lt;color=#9175BD&gt;Dans l'espace, oui\nmais avec classe !&lt;/color&gt;</JD_Vacsuit.label>
+<JD_Vacsuit.description>Fabriquer un casque pressurisé et une combinaison pressurisée de qualité merveille.</JD_Vacsuit.description>
+
+<JD_ChunkVacstone.label>&lt;color=#9175BD&gt;Armageddon&lt;/color&gt;</JD_ChunkVacstone.label>
+<JD_ChunkVacstone.description>Forer un astéroïde qui menace (ou non) la planète, pour obtenir des gravats en vaccolithe.</JD_ChunkVacstone.description>
+
+<JD_BlocksVacstone.label>&lt;color=#9175BD&gt;Bloc par bloc&lt;/color&gt;</JD_BlocksVacstone.label>
+<JD_BlocksVacstone.description>Tailler des gravats en vaccolithe pour obtenir des blocs utilisables.</JD_BlocksVacstone.description>
+
+<JD_GlowforestBiome.label>&lt;color=#9175BD&gt;Visiter une lumiforêt&lt;/color&gt;</JD_GlowforestBiome.label>
+<JD_GlowforestBiome.description>Visiter un biome lumiforêt.</JD_GlowforestBiome.description>
+
+<JD_GlowforestItems.label>&lt;color=#9175BD&gt;Piller la lumiforêt&lt;/color&gt;</JD_GlowforestItems.label>
+<JD_GlowforestItems.description>Piller les ressources du biome lumiforêt (récolter 200 psilocaps).</JD_GlowforestItems.description>
+
+<JD_GlowforestFauna.label>&lt;color=#9175BD&gt;Faune de la lumiforêt&lt;/color&gt;</JD_GlowforestFauna.label>
+<JD_GlowforestFauna.description>Avoir ces 6 animaux du biome lumiforêt (campagnol géant, capybara, casoar, cobra, crapaud colosse, ouaouaron).</JD_GlowforestFauna.description>
+
+<JD_LavaFieldBiome.label>&lt;color=#9175BD&gt;Visiter un champ de lave&lt;/color&gt;</JD_LavaFieldBiome.label>
+<JD_LavaFieldBiome.description>Visiter un biome champ de lave.</JD_LavaFieldBiome.description>
+
+<JD_LavaFieldItems.label>&lt;color=#9175BD&gt;Piller le champ de lave&lt;/color&gt;</JD_LavaFieldItems.label>
+<JD_LavaFieldItems.description>Piller les ressources du biome champ de lave (miner 100 obsidienne).</JD_LavaFieldItems.description>
+
+<JD_LavaFieldFauna.label>&lt;color=#9175BD&gt;Faune du champ de lave&lt;/color&gt;</JD_LavaFieldFauna.label>
+<JD_LavaFieldFauna.description>Avoir ces 6 animaux du biome champ de lave (cobaye, crabe rouge, escargot de lave, fennec, tortue de mer, vautour).</JD_LavaFieldFauna.description>
+
+<JD_GlacialPlainBiome.label>&lt;color=#9175BD&gt;Visiter une plaine glaciaire&lt;/color&gt;</JD_GlacialPlainBiome.label>
+<JD_GlacialPlainBiome.description>Visiter un biome plaine glaciaire.</JD_GlacialPlainBiome.description>
+
+<JD_GlacialPlainFauna.label>&lt;color=#9175BD&gt;Faune de la plaine glaciaire&lt;/color&gt;</JD_GlacialPlainFauna.label>
+<JD_GlacialPlainFauna.description>Avoir ces 6 animaux du biome plaine glaciaire (caribou, chat-cimeterre, glouton, lynx, manchot, mastodonte).</JD_GlacialPlainFauna.description>
+
+<JD_GrasslandsBiome.label>&lt;color=#9175BD&gt;Visiter une prairie&lt;/color&gt;</JD_GrasslandsBiome.label>
+<JD_GrasslandsBiome.description>Visiter un biome prairie.</JD_GrasslandsBiome.description>
+
+<JD_GrasslandsFauna.label>&lt;color=#9175BD&gt;Faune de la prairie&lt;/color&gt;</JD_GrasslandsFauna.label>
+<JD_GrasslandsFauna.description>Avoir ces 6 animaux du biome prairie (bison, chien de prairie, cougar, dinde, porc-épic, yak).</JD_GrasslandsFauna.description>
+
+<JD_ScarlandsBiome.label>&lt;color=#9175BD&gt;Visiter des terres scarifiées&lt;/color&gt;</JD_ScarlandsBiome.label>
+<JD_ScarlandsBiome.description>Visiter un biome terres scarifiées.</JD_ScarlandsBiome.description>
+
+<JD_ScarlandsFauna.label>&lt;color=#9175BD&gt;Faune des terres scarifiées&lt;/color&gt;</JD_ScarlandsFauna.label>
+<JD_ScarlandsFauna.description>Avoir ces 6 animaux du biome terres scarifiées (chien des marais, cochon, corbeau, panthère, raton laveur, varan).</JD_ScarlandsFauna.description>
 
 
 </LanguageData>

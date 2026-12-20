@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Pipe limits -->
+<VCEUE_PipeLimits_Tab>Limites</VCEUE_PipeLimits_Tab>
+<!-- EN: Production only starts a new cycle while every enabled limit is satisfied. A cycle that already started always finishes.\n\nDrag the markers on the bars, or type the amounts in. -->
+<VCEUE_PipeLimits_Desc>La production ne démarre un nouveau cycle que si toutes les limites activées sont respectées. Un cycle déjà lancé se termine toujours.\n\nFaites glisser les marqueurs sur les barres ou saisissez les quantités.</VCEUE_PipeLimits_Desc>
+<!-- EN: Production allowed -->
+<VCEUE_PipeLimits_Allowed>Production autorisée</VCEUE_PipeLimits_Allowed>
+<!-- EN: Paused: {0} is below {1} -->
+<VCEUE_PipeLimits_PausedBelow>En pause : {0} inférieur à {1} L</VCEUE_PipeLimits_PausedBelow>
+<!-- EN: Paused: {0} reached {1} -->
+<VCEUE_PipeLimits_PausedAbove>En pause : {0} supérieur à {1} L</VCEUE_PipeLimits_PausedAbove>
+<!-- EN: The "at or above" limit is lower than the "below" limit. Fix it, or production stays paused. -->
+<VCEUE_PipeLimits_Invalid>La limite "supérieure" est en dessous de la limite "inférieure". Corrigez cela, sinon la production restera en pause.</VCEUE_PipeLimits_Invalid>
+<!-- EN: Paused: {0} limits are contradictory -->
+<VCEUE_PipeLimits_PausedInvalid>En pause : limites contradictoires avec {0_definite}.</VCEUE_PipeLimits_PausedInvalid>
+<!-- EN: Stop when below -->
+<VCEUE_PipeLimits_StopBelow>Arrêter si inférieur à :</VCEUE_PipeLimits_StopBelow>
+<!-- EN: Stop when at or above -->
+<VCEUE_PipeLimits_StopAbove>Arrêter si supérieur à :</VCEUE_PipeLimits_StopAbove>
+<!-- EN: input -->
+<VCEUE_PipeLimits_Input>entrée</VCEUE_PipeLimits_Input>
+<!-- EN: output -->
+<VCEUE_PipeLimits_Output>sortie</VCEUE_PipeLimits_Output>
+<!-- EN: connected -->
+<VCEUE_PipeLimits_Other>connecté</VCEUE_PipeLimits_Other>
+
+
+</LanguageData>

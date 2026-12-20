@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- UI Window -->
+<!-- EN: Archite Injection -->
+<VQEA_ArchiteInjectionTitle>Injection d'archites</VQEA_ArchiteInjectionTitle>
+<!-- EN: {PAWN} will be injected with volatile archites, causing {PAWN_objective} to develop a random archite gene. The process is dangerous and can cause development of random unwanted genes, rejection or even a drastic mutation. Obtain more ancient archite lab equipment to improve the process. -->
+<VQEA_ArchiteInjection_MainDesc>{PAWN} recevra une injection d'archites volatils, ce qui lui permettra de développer un gène archite aléatoire. Ce processus est dangereux et peut entraîner le développement de gènes indésirables aléatoires, un rejet ou même une mutation drastique. Procurez-vous davantage d'anciens équipements de laboratoire archites afin d'améliorer le processus.</VQEA_ArchiteInjection_MainDesc>
+<!-- EN: Expected infusion duration -->
+<VQEA_ExpectedInfusionDuration>Durée prévue de l'infusion</VQEA_ExpectedInfusionDuration>
+<!-- EN: Infusion coma duration -->
+<VQEA_InfusionComaDuration>Durée du coma d'infusion</VQEA_InfusionComaDuration>
+<!-- EN: {0}'s genetic complexity -->
+<VQEA_PawnGeneticComplexity>Complexité génétique de {0}</VQEA_PawnGeneticComplexity>
+<!-- EN: Success chance increased due to patient gown. -->
+<VQEA_PatientGownBonus>Chances de réussite accrues grâce à la blouse de patient.</VQEA_PatientGownBonus>
+<!-- EN: Expected metabolism efficiency of the side effect gene -->
+<VQEA_ExpectedMetabolismSideEffect>Efficacité métabolique attendue du gène responsable des effets secondaires</VQEA_ExpectedMetabolismSideEffect>
+<!-- EN: Success chance -->
+<VQEA_SuccessChance>Chance de réussite</VQEA_SuccessChance>
+<!-- EN: Rejection chance -->
+<VQEA_RejectionChance>Risque de rejet</VQEA_RejectionChance>
+<!-- EN: Spliceling mutation chance -->
+<VQEA_SplicelingChance>Risque de mutation en humain assemblé</VQEA_SplicelingChance>
+<!-- EN: Splicehulk mutation chance -->
+<VQEA_SplicehulkChance>Risque de mutation en colosse assemblé</VQEA_SplicehulkChance>
+<!-- EN: Splicefiend mutation chance -->
+<VQEA_SplicefiendChance>Risque de mutation en monstre assemblé</VQEA_SplicefiendChance>
+<!-- EN: You can complete more ancient lab quests to find and loot more lab equipment. Each piece of the lab provides unique benefits that will improve the odds of a succesful injection. -->
+<VQEA_CompleteMoreAncientLabQuests>Vous pouvez accomplir plus de quêtes Ancien laboratoire afin de récupérer des équipements. Chaque élément offre des avantages uniques améliorant vos chances de l'injection.</VQEA_CompleteMoreAncientLabQuests>
+<!-- EN: Linked Lab Equipment -->
+<VQEA_LinkedLabEquipment>Équipement de laboratoire connecté</VQEA_LinkedLabEquipment>
+<!-- EN: The process requires 1 Archite capsule available. -->
+<VQEA_RequiresArchiteCapsule>Le processus nécessite 1 capsule d'archites disponible.</VQEA_RequiresArchiteCapsule>
+<!-- EN: Available archite capsules in storage: {0} -->
+<VQEA_AvailableArchiteCapsules>Capsules d'archites disponibles en stock : {0}</VQEA_AvailableArchiteCapsules>
+<!-- EN: Inject -->
+<VQEA_Inject>Injecter</VQEA_Inject>
+<!-- EN: {0} days -->
+<VQEA_Days>{0} jour{0_multiple ? s : }</VQEA_Days>
+<!-- EN: {0} metabolism -->
+<VQEA_Metabolism>{0} métabolisme</VQEA_Metabolism>
+
+<!-- Gizmos -->
+<!-- EN: Start injection process -->
+<VQEA_StartInjection>Démarrer le processus d'injection</VQEA_StartInjection>
+<!-- EN: Initialize the archogen injector, allowing a person to be inserted. -->
+<VQEA_StartInjectionDesc>Initialise l'injecteur d'archogène afin de permettre l'insertion d'une personne.</VQEA_StartInjectionDesc>
+<!-- EN: Insert person -->
+<VQEA_InsertPerson>Insérer une personne</VQEA_InsertPerson>
+<!-- EN: Insert a person into the archogen injector. Their genetic material will be injected with chaotic archites, which will cause random genetic mutations with a chance to form an archite gene, but also random other xenogenes.\n\nArchite injection is a painful process and will force the subject into a temporary coma while the organism adapts to the new genetic composition. -->
+<VQEA_InsertPersonDesc>Insére une personne dans l'injecteur d'archogène. Son matériel génétique sera injecté avec des archites chaotiques, ce qui provoquera des mutations génétiques aléatoires avec une chance de former un gène archite, mais aussi d'autres xénogènes aléatoires.\n\nL'injection d'archites est un processus douloureux qui plongera le sujet dans un coma temporaire pendant que l'organisme s'adapte à la nouvelle composition génétique.</VQEA_InsertPersonDesc>
+
+<!-- Letters -->
+<!-- EN: Archogen injection: success -->
+<VQEA_LetterLabel_Success>Injection d'archogène : Succès</VQEA_LetterLabel_Success>
+<!-- EN: The archite injection has been successful.\n\n{PAWN_nameDef} has been injected with volatile archites and has gained a new archite gene: {ARCHITEGENE_label}.\n\nAs a side effect, {PAWN_nameDef} has also developed an additional gene: {SIDEEFFECTGENE_label}.\n\n{PAWN_pronoun} will now enter an injection coma while {PAWN_possessive} body adapts to the new genetic composition. -->
+<VQEA_LetterDesc_Success>L'injection d'archites a été un succès.\n\n{PAWN_nameDef} a reçu une injection d'archites volatiles et a acquis "{ARCHITEGENE_label}" un nouveau gène archite.\n\nEn tant qu'effet secondaire, {PAWN_nameDef} a également développé "{SIDEEFFECTGENE_label}" un gène supplémentaire.\n\n{PAWN_pronoun} va maintenant entrer dans un coma induit par l'injection pendant que son corps s'adapte à sa nouvelle composition génétique.</VQEA_LetterDesc_Success>
+<!-- EN: The archite injection has been successful.\n\n{PAWN_nameDef} has been injected with volatile archites and has gained a new archite gene: {ARCHITEGENE_label}.\n\n{PAWN_pronoun} will now enter an injection coma while {PAWN_possessive} body adapts to the new genetic composition. -->
+<VQEA_LetterDesc_SuccessNoSideEffect>L'injection d'archites a été un succès.\n\n{PAWN_nameDef} a reçu une injection d'archites volatils et a acquis "{ARCHITEGENE_label}" un nouveau gène archite.\n\n{PAWN_pronoun} va maintenant entrer dans un coma induit par l'injection pendant que son corps s'adapte à sa nouvelle composition génétique.</VQEA_LetterDesc_SuccessNoSideEffect>
+<!-- EN: Archogen injection: rejection -->
+<VQEA_LetterLabel_Rejection>Injection d'archogène : Rejet</VQEA_LetterLabel_Rejection>
+<!-- EN: The archite injection has been rejected.\n\n{PAWN_nameDef} has been injected with volatile archites, but {PAWN_possessive} body rejected the alterations to the genetic composition.\n\n{PAWN_pronoun} will now enter an injection coma while {PAWN_possessive} body recovers. -->
+<VQEA_LetterDesc_Rejection>L'injection d'archites a été rejetée.\n\n{PAWN_nameDef} a reçu une injection d'archites volatils, mais son corps a rejeté les modifications apportées à sa composition génétique.\n\n{PAWN_pronoun} va maintenant entrer dans un coma induit par l'injection pendant que son corps se rétablit.</VQEA_LetterDesc_Rejection>
+<!-- EN: Archogen injection: mutation -->
+<VQEA_LetterLabel_Mutation>Injection d'archogène : Mutation</VQEA_LetterLabel_Mutation>
+<!-- EN: The archite injection has caused a mutation!\n\n{PAWN_nameDef} has been injected with volatile archites, but {PAWN_possessive} body reacted badly to the forced evolution, turning {PAWN_objective} into a mutant.\n\n{PAWN_pronoun} have emerged from the archogen injector and will destroy all the lab equipment {PAWN_pronoun} can find in the blind, animalistic rage.\n\nYou can try and stop {PAWN_objective}, or let {PAWN_objective} leave. -->
+<VQEA_LetterDesc_Mutation>L'injection d'archites a provoqué une mutation !\n\n{PAWN_nameDef} a reçu une injection d'archites volatils, mais son corps a mal réagi à cette évolution forcée, le transformant en mutant.\n\n{PAWN_pronoun} est sorti{PAWN_gender ? : e } de l'injecteur d'archogène et détruira tout le matériel de laboratoire qu'{PAWN_pronoun} pourra trouver dans un accès de rage aveugle et sauvage.\n\nVous pouvez essayer de l'arrêter ou {PAWN_gender ? le : la } laisser partir.</VQEA_LetterDesc_Mutation>
+
+<!-- EN: Experiment joins: {PAWN_nameDef} -->
+<VQEA_ExperimentJoinsLetterLabel>L'expérience vous rejoint : {PAWN_nameDef}</VQEA_ExperimentJoinsLetterLabel>
+<!-- EN: The {PAWN_title} known as {PAWN_nameDef} has emerged from a rusty cryptosleep casket, wearing nothing but a thin patient gown. They immediately join your colony.\n\n{PAWN_nameFull} is known as an ideal patient. Their body accepts every archite injection without risk of rejection, as though their cells were made to adapt to genetic change. This makes them uniquely suited for experiments with advanced archite technology - in fact, they have already undergone a few experiments before, as they carry several archite genes.\n\n{PAWN_labelShort} also suffers from a rare illness called Hemocollapse Syndrome. Their blood slowly fails over time, leaving them weaker as the days pass. Care and treatment can slow the disease, but it cannot be cured, and in the end, it will take their life. -->
+<VQEA_ExperimentJoinsLetterDescription>{PAWN_gender ? Un : Une } {PAWN_title}, connu{PAWN_gender ? : e } sous le nom de {PAWN_nameDef}, est sorti{PAWN_gender ? : e } d'un caisson d'hypersommeil rouillé, vêtu{PAWN_gender ? : e } uniquement d'une fine blouse de patient. {PAWN_labelShort} rejoint immédiatement votre colonie.\n\n{PAWN_nameFull} est connu{PAWN_gender ? : e } pour être un{PAWN_gender ? : e } patient{PAWN_gender ? : e } idéal{PAWN_gender ? : e }. Son corps accepte toutes les injections d'archites sans risque de rejet, comme si ses cellules étaient faites pour s'adapter aux changements génétiques. Cela {PAWN_gender ? le : la } rend particulièrement adapté{PAWN_gender ? : e } aux expériences utilisant la technologie archite avancée. En réalité, {PAWN_pronoun} a déjà subi plusieurs expériences auparavant, car {PAWN_pronoun} est porteu{PAWN_gender ? r : se } de plusieurs gènes archites.\n\n{PAWN_labelShort} souffre également d'une maladie rare appelée syndrome d'hémocollapsus. Son sang s'affaiblit progressivement avec le temps, rendant {PAWN_labelShort} de plus en plus faible au fil des jours. Des soins et un traitement peuvent ralentir la maladie, mais celle-ci est incurable et finira par lui coûter la vie.</VQEA_ExperimentJoinsLetterDescription>
+
+<!-- Inspect Pane Strings -->
+<!-- EN: Waiting for archite capsule. -->
+<VQEA_ArchogenInjectorWaitingForCapsule>En attente d'une capsule d'archites.</VQEA_ArchogenInjectorWaitingForCapsule>
+<!-- EN: Waiting for person. -->
+<VQEA_ArchogenInjectorWaitingForPawn>En attente d'une personne.</VQEA_ArchogenInjectorWaitingForPawn>
+<!-- EN: Pawn inside, waiting for injection confirmation -->
+<VQEA_ArchogenInjectorPawnInside>Colon à l'intérieur, en attente de confirmation de l'injection.</VQEA_ArchogenInjectorPawnInside>
+<!-- EN: Injecting. Time remaining: {0} -->
+<VQEA_ArchogenInjectorInjecting>Injection. Temps restant : {0}</VQEA_ArchogenInjectorInjecting>
+<!-- Acceptance Report Reasons -->
+<!-- EN: The archogen injector process has not been started. -->
+<VQEA_ArchogenInjectorNotInit>Le processus d'injection d'archogène n'a pas été lancé.</VQEA_ArchogenInjectorNotInit>
+<!-- EN: Archogen Injector is occupied. -->
+<VQEA_ArchogenInjectorOccupied>L'injecteur d'archogène est occupé.</VQEA_ArchogenInjectorOccupied>
+<!-- EN: Injection complete. -->
+<VQEA_ArchogenInjectorComplete>Injection terminée.</VQEA_ArchogenInjectorComplete>
+<!-- EN: No archite capsules available. -->
+<VQEA_NoArchiteCapsules>Aucune capsule d'archites disponible.</VQEA_NoArchiteCapsules>
+<!-- EN: In injection coma. -->
+<VQEA_HasInjectionComa>Dans un coma par injection.</VQEA_HasInjectionComa>
+<!-- EN: Choose genes -->
+<VQEA_ChooseGenesTitle>Choisir les gènes</VQEA_ChooseGenesTitle>
+<!-- EN: You must select a gene from each category. -->
+<VQEA_MustSelectGenes>Vous devez sélectionner un gène dans chaque catégorie.</VQEA_MustSelectGenes>
+<!-- EN: You must select an archite gene. -->
+<VQEA_MustSelectArchiteGene>Vous devez sélectionner un gène archite.</VQEA_MustSelectArchiteGene>
+<!-- EN: You must select a side-effect gene. -->
+<VQEA_MustSelectSideEffectGene>Vous devez sélectionner un gène à effet secondaire.</VQEA_MustSelectSideEffectGene>
+<!-- EN: Adds burning passion in {0_label}. -->
+<VQEA_AddsBurningPassionIn>Ajoute une passion brûlante pour {0_label}.</VQEA_AddsBurningPassionIn>
+<!-- EN: Archite genes -->
+<VQEA_ArchiteGenes>Gènes archites :</VQEA_ArchiteGenes>
+<!-- EN: No archite genes available. -->
+<VQEA_NoArchiteGenes>Aucun gène archite disponible.</VQEA_NoArchiteGenes>
+<!-- EN: Side-effect genes -->
+<VQEA_SideEffectGenes>Gènes à effets secondaires :</VQEA_SideEffectGenes>
+<!-- EN: No side-effect genes available. -->
+<VQEA_NoSideEffectGenes>Aucun gène à effet secondaire disponible.</VQEA_NoSideEffectGenes>
+<!-- Gene Choice Dialogs -->
+<!-- EN: Choose an archite gene -->
+<VQEA_ChooseArchiteGene>Choisir un gène archite</VQEA_ChooseArchiteGene>
+<!-- EN: Choose a side effect gene -->
+<VQEA_ChooseSideEffectGene>Choisir un gène à effet secondaire</VQEA_ChooseSideEffectGene>
+<!-- EN: No pawns available for injection. -->
+<VQEA_NoInjectablePawns>Aucun colon disponible pour l'injection.</VQEA_NoInjectablePawns>
+
+<!-- Genes -->
+<!-- EN: Exceeded expectations -->
+<VQEA_TextMote_ExceededExpectations>Au-delà des attentes</VQEA_TextMote_ExceededExpectations>
+<!-- EN: Medicine preserved -->
+<VQEA_TextMote_MedicinePreserved>Médicament préservé</VQEA_TextMote_MedicinePreserved>
+<!-- EN: {0} is no longer unwaveringly loyal due to {1}'s {2} gene. -->
+<VQEA_PawnRecruitable>{0} n'est plus d'une loyauté inébranlable en raison du gène {2} de {1}.</VQEA_PawnRecruitable>
+
+<!-- Buildings -->
+<!-- EN: Override -->
+<VQEA_Override>Pirater</VQEA_Override>
+<!-- EN: Select a colonist to override the ancient pipeline junction, siphoning a large amount of chemfuel from it. The pipeline junction will need time before it can be hacked again. -->
+<VQEA_OverrideDesc>Un colon viendra pirater l'ancienne jonction de pipelines et en siphonner une grande quantité de chemfuel. Il faudra attendre un certain temps avant de pouvoir pirater à nouveau la jonction de pipelines.</VQEA_OverrideDesc>
+<!-- EN: Select a colonist to override the security on this. -->
+<VQEA_OverrideDesc_Generic>Sélectionner un colon pour en contourner sa sécurité.</VQEA_OverrideDesc_Generic>
+<!-- EN: Order this container to be opened by overriding its security. -->
+<VQEA_OverrideDesc_Queue>Ordonne l'ouverture de ce conteneur en contournant ses mesures de sécurité.</VQEA_OverrideDesc_Queue>
+<!-- EN: Cancel override -->
+<VQEA_CancelOverride>Annuler</VQEA_CancelOverride>
+<!-- EN: Cancel overriding this building. -->
+<VQEA_CancelOverrideDesc>Annule le piratage de ce bâtiment.</VQEA_CancelOverrideDesc>
+<!-- EN: This ancient vault door is locked -->
+<VQEA_LockedAncientVaultDoor>Cette ancienne porte d'abri est verrouillée.</VQEA_LockedAncientVaultDoor>
+<!-- EN: Intercept broadcast -->
+<VQEA_InterceptBroadcast>Intercepter la diffusion</VQEA_InterceptBroadcast>
+<!-- EN: Intercept the broadcast to find out the location of another lab where the broadcast is directed. -->
+<VQEA_InterceptBroadcastDesc>Intercepte la diffusion pour découvrir l'emplacement d'un autre laboratoire vers lequel la diffusion est dirigée.</VQEA_InterceptBroadcastDesc>
+<!-- EN: Carry {0} to biobattery -->
+<VQEA_CarryToBioBattery>Insérer {0} dans l'ancienne biobatterie</VQEA_CarryToBioBattery>
+<!-- EN: Mass Left: {0} / {1} ({2}) -->
+<VQEA_MassLeft>Masse restante : {0} / {1} ({2})</VQEA_MassLeft>
+
+<!-- Pneumatic Tubes -->
+<!-- EN: Load cargo -->
+<VQEA_LoadCargo>Charger une cargaison</VQEA_LoadCargo>
+<!-- EN: Load cargo into a capsule that will be sent to some other vault far away. -->
+<VQEA_LoadCargoDesc>Charge une cargaison dans une capsule qui sera envoyée vers un autre abri situé loin d'ici.</VQEA_LoadCargoDesc>
+<!-- EN: Launch capsule -->
+<VQEA_LaunchCapsule>Lancer la capsule</VQEA_LaunchCapsule>
+<!-- EN: Launch the capsule with cargo down the pneumatic system. You may receive some goods from another vault in return. -->
+<VQEA_LaunchCapsuleDesc>Lance la capsule contenant la cargaison dans le système pneumatique. Vous recevrez peut-être en échange des marchandises provenant d'un autre abri.</VQEA_LaunchCapsuleDesc>
+<!-- EN: Pneumatic capsule is fully loaded and ready to be sent. -->
+<VQEA_PneumaticCapsuleReady>La capsule pneumatique est entièrement chargée et prête à être envoyée.</VQEA_PneumaticCapsuleReady>
+<!-- EN: Pneumatic capsule from another vault has arrived. -->
+<VQEA_PneumaticCapsuleArrived>Une capsule pneumatique provenant d'un autre abri est arrivé.</VQEA_PneumaticCapsuleArrived>
+<!-- EN: A pneumatic capsule is returning. -->
+<VQEA_PneumaticTubeReturning>Une capsule pneumatique est en train de revenir.</VQEA_PneumaticTubeReturning>
+<!-- EN: Your {1} can't finish loading the pneumatic capsule because some items became unavailable ({2_labelShort}). -->
+<VQEA_MessageCantLoadMoreIntoPneumaticTube>Votre {1} ne peut pas terminer le chargement de la capsule pneumatique car certains éléments sont devenus indisponibles ({2_labelShort}).</VQEA_MessageCantLoadMoreIntoPneumaticTube>
+<!-- Vault Commands -->
+<!-- EN: Enter vault -->
+<VQE_EnterVault>Entrer dans l'abri</VQE_EnterVault>
+<!-- EN: Exit vault -->
+<VQE_ExitVault>Sortie de l'abri</VQE_ExitVault>
+<!-- EN: View vault -->
+<VQE_ViewVault>Voir l'abri</VQE_ViewVault>
+<!-- EN: View the destination vault interior -->
+<VQE_ViewVaultDesc>Voir l'intérieur de l'abri de destination.</VQE_ViewVaultDesc>
+
+<!-- Ancient Wonderdoc -->
+<!-- EN: Contains: {0} -->
+<VQEA_WonderdocContains>Contient : {0}</VQEA_WonderdocContains>
+<!-- EN: Cycle: {0} -->
+<VQEA_WonderdocCycle>Cycle : {0}</VQEA_WonderdocCycle>
+<!-- EN: Time remaining: {0} -->
+<VQEA_WonderdocTimeRemaining>Temps restant : {0}</VQEA_WonderdocTimeRemaining>
+<!-- EN: {PAWN_nameDef} successfully completed their wonderdoc bioregeneration wondercycle. -->
+<VQEA_WonderdocBioregenerationSuccess>{PAWN_nameDef} a terminé avec succès son cycle miracle de biorégénération dans l'ancien docteur miracle.</VQEA_WonderdocBioregenerationSuccess>
+<!-- EN: {PAWN_nameDef} successfully completed their wonderdoc instarehab wondercycle. -->
+<VQEA_WonderdocInstarehabSuccess>{PAWN_nameDef} a terminé avec succès son cycle miracle de rééducation instantanée dans l'ancien docteur miracle.</VQEA_WonderdocInstarehabSuccess>
+<!-- EN: {PAWN_nameDef} successfully completed their wonderdoc time reversal wondercycle. -->
+<VQEA_WonderdocTimeReversalSuccess>{PAWN_nameDef} a terminé avec succès son cycle miracle d'inversion du temps dans l'ancien docteur miracle.</VQEA_WonderdocTimeReversalSuccess>
+<!-- EN: {PAWN_nameDef} successfully completed their wonderdoc skill reformatting wondercycle. -->
+<VQEA_WonderdocSkillReformattingSuccess>{PAWN_nameDef} a terminé avec succès son cycle miracle de reformatage des compétences dans l'ancien docteur miracle.</VQEA_WonderdocSkillReformattingSuccess>
+<!-- EN: Ancient wonderdoc suffered a malfunction during the wondercycle on {PAWN_nameDef}. -->
+<VQEA_WonderdocMalfunction>L'ancien docteur miracle a subi un dysfonctionnement pendant le cycle miracle sur {PAWN_nameDef}.</VQEA_WonderdocMalfunction>
+<!-- EN: Chance to malfunction: {0} -->
+<VQEA_ChanceToMalfunction>Risque de dysfonctionnement : {0}</VQEA_ChanceToMalfunction>
+<!-- EN: Wonderdoc is occupied. -->
+<VQEA_WonderdocOccupied>L'ancien docteur miracle est occupé.</VQEA_WonderdocOccupied>
+<!-- EN: No pawns available for wonderdoc. -->
+<VQEA_NoPawnsAvailableForWonderdoc>Aucun colon disponible pour l'ancien docteur miracle.</VQEA_NoPawnsAvailableForWonderdoc>
+
+
+</LanguageData>

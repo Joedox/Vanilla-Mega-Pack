@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: abundant egg yield -->
+<VRE_AbundantEggYield.label>ponte d'œufs abondant</VRE_AbundantEggYield.label>
+<!-- EN: Carrier of this gene produces an exceptional number of eggs, rapidly expanding its population when allowed to breed. -->
+<VRE_AbundantEggYield.description>Les animaux porteurs de ce gène produisent un nombre exceptionnel d'œufs, ce qui leur permet d'accroître rapidement leur population lorsqu'on les laisse se reproduire.</VRE_AbundantEggYield.description>
+
+<!-- EN: abundant milk -->
+<VRE_AbundantMilk.label>lactation abondante</VRE_AbundantMilk.label>
+<!-- EN: Carrier of this gene produces a high amount of milk, improving the yield per milking session. -->
+<VRE_AbundantMilk.description>Les animaux porteurs de ce gène produisent une grande quantité de lait, ce qui améliore le rendement par traite.</VRE_AbundantMilk.description>
+
+<!-- EN: advanced intelligence -->
+<VRE_AdvancedIntelligence.label>intelligence avancée</VRE_AdvancedIntelligence.label>
+<!-- EN: Carrier of this gene possesses an advanced intellect, enabling the learning of complex tasks and advanced trainability. -->
+<VRE_AdvancedIntelligence.description>Les animaux porteurs de ce gène possèdent une intelligence supérieure, ce qui leur permet d'apprendre des tâches complexes et de faire preuve d'une grande aptitude à l'entraînement.</VRE_AdvancedIntelligence.description>
+
+<!-- EN: average animal product yield -->
+<VRE_AnimalProductsYield_Average.label>rendement standard</VRE_AnimalProductsYield_Average.label>
+<!-- EN: Carrier of this gene produces a standard amount of animal products, providing no bonuses or penalties. -->
+<VRE_AnimalProductsYield_Average.description>Les animaux porteurs de ce gène produisent une quantité normale de produits d'origine animale, sans bonus ni malus.</VRE_AnimalProductsYield_Average.description>
+
+<!-- EN: high animal product yield -->
+<VRE_AnimalProductsYield_High.label>rendement élevé</VRE_AnimalProductsYield_High.label>
+<!-- EN: Carrier of this gene produces a high amount of animal products, improving the total yield from each collection. -->
+<VRE_AnimalProductsYield_High.description>Les animaux porteurs de ce gène produisent une quantité importante de produits d'origine animale, ce qui améliore le rendement total de chaque collecte.</VRE_AnimalProductsYield_High.description>
+
+<!-- EN: low animal product yield -->
+<VRE_AnimalProductsYield_Low.label>rendement faible</VRE_AnimalProductsYield_Low.label>
+<!-- EN: Carrier of this gene produces a reduced amount of animal products, lowering the total yield from each collection. -->
+<VRE_AnimalProductsYield_Low.description>Les animaux porteurs de ce gène produisent une quantité réduite de produits d'origine animale, ce qui diminue le rendement total de chaque collecte.</VRE_AnimalProductsYield_Low.description>
+
+<!-- EN: abundant animal products -->
+<VRE_AnimalProductsYield_VeryHigh.label>produits d'origine animale abondants</VRE_AnimalProductsYield_VeryHigh.label>
+<!-- EN: Carrier of this gene produces exceptionally abundant animal products, dramatically increasing the amount produced while allowing for more frequent collection. -->
+<VRE_AnimalProductsYield_VeryHigh.description>Les animaux porteurs de ce gène produisent des produits d'origine animale en quantités exceptionnellement abondantes, ce qui augmente considérablement le volume de production tout en permettant des prélèvements plus fréquents.</VRE_AnimalProductsYield_VeryHigh.description>
+
+<!-- EN: scarce animal products -->
+<VRE_AnimalProductsYield_VeryLow.label>produits d'origine animale rares</VRE_AnimalProductsYield_VeryLow.label>
+<!-- EN: Carrier of this gene produces very few animal products, with significantly diminished yields from each collection. -->
+<VRE_AnimalProductsYield_VeryLow.description>Les animaux porteurs de ce gène produisent très peu de produits d'origine animale, avec des rendements nettement réduits à chaque collecte.</VRE_AnimalProductsYield_VeryLow.description>
+
+<!-- EN: average bacon yield -->
+<VRE_AverageBaconYield.label>rendement de lard standard</VRE_AverageBaconYield.label>
+<!-- EN: Carrier of this gene has an average, healthy layer of fat that provides an expected bacon yield upon butchering. -->
+<VRE_AverageBaconYield.description>Les animaux porteurs de ce gène présentent une couche de graisse d'épaisseur normale et saine, qui garantit un rendement en lard conforme aux attentes lors du dépeçage.</VRE_AverageBaconYield.description>
+
+<!-- EN: average build -->
+<VRE_AverageBuild.label>corpulence standard</VRE_AverageBuild.label>
+<!-- EN: Carrier of this gene represents a standard build, providing no bonuses or penalties to meat yield. -->
+<VRE_AverageBuild.description>Les animaux porteurs de ce gène présentent une morphologie standard et ne bénéficient ni de bonus ni de malus au rendement en viande.</VRE_AverageBuild.description>
+
+<!-- EN: average cleanliness -->
+<VRE_AverageCleanliness.label>propreté standard</VRE_AverageCleanliness.label>
+<!-- EN: Carrier of this gene maintains a baseline level of hygiene, providing no bonuses or penalties. -->
+<VRE_AverageCleanliness.description>Les animaux porteurs de ce gène maintiennent un niveau d'hygiène de base, ce qui n'entraîne ni bonus ni malus.</VRE_AverageCleanliness.description>
+
+<!-- EN: average egg yield -->
+<VRE_AverageEggYield.label>ponte d'œufs standard</VRE_AverageEggYield.label>
+<!-- EN: Carrier of this gene lays an average amount of eggs. -->
+<VRE_AverageEggYield.description>Les animaux porteurs de ce gène pondent un nombre normal d'œufs.</VRE_AverageEggYield.description>
+
+<!-- EN: average intelligence -->
+<VRE_AverageIntelligence.label>intelligence standard</VRE_AverageIntelligence.label>
+<!-- EN: Carrier of this gene exhibits standard animal intelligence, offering no special trainability. -->
+<VRE_AverageIntelligence.description>Les animaux porteurs de ce gène présentent une intelligence animale normale et ne se distinguent pas par une aptitude particulière à l'apprentissage.</VRE_AverageIntelligence.description>
+
+<!-- EN: average litters -->
+<VRE_AverageLitters.label>portées standard</VRE_AverageLitters.label>
+<!-- EN: Carrier of this gene has an average litter size and produces the standard amount of babies. -->
+<VRE_AverageLitters.description>Les animaux porteurs de ce gène ont une portée de taille standard et donnent naissance à un nombre normal de petits.</VRE_AverageLitters.description>
+
+<!-- EN: average metabolism -->
+<VRE_AverageMetabolism.label>métabolisme standard</VRE_AverageMetabolism.label>
+<!-- EN: Carrier of this gene has a standard metabolic rate, providing no bonuses or penalties. -->
+<VRE_AverageMetabolism.description>Les animaux porteurs de ce gène ont un taux métabolique normal, ce qui n'entraîne ni bonus ni malus.</VRE_AverageMetabolism.description>
+
+<!-- EN: average milk yield -->
+<VRE_AverageMilk.label>lactation standard</VRE_AverageMilk.label>
+<!-- EN: Carrier of this gene produces a standard amount of milk, providing no bonuses or penalties. -->
+<VRE_AverageMilk.description>Les animaux porteurs de ce gène produisent une quantité de lait normale, sans bonus ni malus.</VRE_AverageMilk.description>
+
+<!-- EN: average pack capacity -->
+<VRE_AveragePackCapacity.label>capacité de masse standard</VRE_AveragePackCapacity.label>
+<!-- EN: Carrier of this gene represents a baseline capacity for transport and provides no bonuses or penalties. -->
+<VRE_AveragePackCapacity.description>Les animaux porteurs de ce gène disposent d'une capacité de transport de masse de base et ne bénéficient ni de bonus ni de malus.</VRE_AveragePackCapacity.description>
+
+<!-- EN: average size -->
+<VRE_AverageSize.label>taille standard</VRE_AverageSize.label>
+<!-- EN: Carrier of this gene represents a baseline physical size and provides no bonuses or penalties. -->
+<VRE_AverageSize.description>Les animaux porteurs de ce gène ont une taille physique de base et ne bénéficient ni de bonus ni de malus.</VRE_AverageSize.description>
+
+<!-- EN: average speed -->
+<VRE_AverageSpeed.label>vitesse standard</VRE_AverageSpeed.label>
+<!-- EN: Carrier of this gene exhibits a standard movement pace, providing no bonuses or penalties. -->
+<VRE_AverageSpeed.description>Les animaux porteurs de ce gène ont une vitesse de déplacement normale, sans bonus ni malus.</VRE_AverageSpeed.description>
+
+<!-- EN: average vitality -->
+<VRE_AverageVitality.label>vitalité standard</VRE_AverageVitality.label>
+<!-- EN: Carrier of this gene represents a baseline state of vitality and provides no bonuses or penalties. -->
+<VRE_AverageVitality.description>Les animaux porteurs de ce gène présentent un état de vitalité de base et ne bénéficient ni de bonus ni de malus.</VRE_AverageVitality.description>
+
+<!-- EN: average wildness -->
+<VRE_AverageWildness.label>sauvagerie standard</VRE_AverageWildness.label>
+<!-- EN: Carrier of this gene exhibits standard behavioral tendencies, providing no bonuses or penalties. -->
+<VRE_AverageWildness.description>Les animaux porteurs de ce gène présentent un comportement normal, sans bonus ni malus.</VRE_AverageWildness.description>
+
+<!-- EN: average wool yield -->
+<VRE_AverageWool.label>rendement de laine standard</VRE_AverageWool.label>
+<!-- EN: Carrier of this gene produces a standard amount of wool, providing no bonuses or penalties. -->
+<VRE_AverageWool.description>Les animaux porteurs de ce gène produisent une quantité normale de laine, sans bonus ni malus.</VRE_AverageWool.description>
+
+<!-- EN: bare wool -->
+<VRE_BareWool.label>laine brute</VRE_BareWool.label>
+<!-- EN: Carrier of this gene produces very little wool, with significantly diminished yields per shearing session. -->
+<VRE_BareWool.description>Les animaux porteurs de ce gène produisent très peu de laine, ce qui se traduit par une baisse significative des rendements par tonte.</VRE_BareWool.description>
+
+<!-- EN: barren egg yield -->
+<VRE_BarrenEggYield.label>ponte d'œufs faible</VRE_BarrenEggYield.label>
+<!-- EN: Carrier of this gene produces eggs only rarely, making it poorly suited for breeding. -->
+<VRE_BarrenEggYield.description>Les animaux porteurs de ce gène produisent rarement des œufs, ce qui les rend peu adaptés à la reproduction.</VRE_BarrenEggYield.description>
+
+<!-- EN: bountiful milk -->
+<VRE_BountifulMilk.label>lactation exceptionnelle</VRE_BountifulMilk.label>
+<!-- EN: Carrier of this gene produces vast quantities of milk, significantly increasing the resource yield per milking session while optimizing production intervals. -->
+<VRE_BountifulMilk.description>Les animaux porteurs de ce gène produisent d'énormes quantités de lait, ce qui augmente considérablement le rendement par traite tout en optimisant les intervalles de production.</VRE_BountifulMilk.description>
+
+<!-- EN: bulky -->
+<VRE_Bulky.label>volumineux</VRE_Bulky.label>
+<!-- EN: Carrier of this gene has increased muscle density, resulting in a higher meat yield. -->
+<VRE_Bulky.description>Les animaux porteurs de ce gène présentent une densité musculaire accrue, ce qui se traduit par un meilleur rendement en viande.</VRE_Bulky.description>
+
+<!-- EN: clean -->
+<VRE_Clean.label>propre</VRE_Clean.label>
+<!-- EN: Carrier of this gene is exceptionally hygienic, generating almost no filth and exhibiting a high resistance to common animal illnesses. -->
+<VRE_Clean.description>Les animaux porteurs de ce gène sont d'une propreté exceptionnelle, ne produisent pratiquement pas de saletés et présentent une grande résistance aux maladies animales courantes.</VRE_Clean.description>
+
+<!-- EN: compliant -->
+<VRE_Compliant.label>conforme</VRE_Compliant.label>
+<!-- EN: Carrier of this gene is easy to manage, lowering wildness levels and significantly reducing the likelihood of aggressive outbursts. -->
+<VRE_Compliant.description>Les animaux porteurs de ce gène sont faciles à gérer, ce qui permet de réduire leur niveau de sauvagerie et de diminuer considérablement le risque de crises d'agressivité.</VRE_Compliant.description>
+
+<!-- EN: copious litters -->
+<VRE_CopiousLitters.label>portées nombreuses</VRE_CopiousLitters.label>
+<!-- EN: Carrier of this gene produces a high number of offspring, improving the litter size per pregnancy. -->
+<VRE_CopiousLitters.description>Les animaux porteurs de ce gène ont une nombre élevé de petits, ce qui augmente la taille de la portée par gestation.</VRE_CopiousLitters.description>
+<!-- EN: Much more likely to give birth to 2 or 3 offspring. -->
+<VRE_CopiousLitters.extraDescriptions>Beaucoup plus susceptible de donner naissance à 2 ou 3 petits.</VRE_CopiousLitters.extraDescriptions>
+
+<!-- EN: docile -->
+<VRE_Docile.label>docile</VRE_Docile.label>
+<!-- EN: Carrier of this gene is remarkably calm and obedient, reducing wildness significantly and virtually eliminating the chance of manhunting behavior. -->
+<VRE_Docile.description>Les animaux porteurs de ce gène sont remarquablement calmes et obéissants, ce qui réduit considérablement leur sauvagerie et élimine pratiquement tout risque de comportement agressif envers l'homme.</VRE_Docile.description>
+
+<!-- EN: dry milk -->
+<VRE_DryMilk.label>lactation infime</VRE_DryMilk.label>
+<!-- EN: Carrier of this gene produces very little milk, with significantly diminished yields per milking session. -->
+<VRE_DryMilk.description>Les animaux porteurs de ce gène produisent très peu de lait, avec des rendements nettement réduits à chaque traite.</VRE_DryMilk.description>
+
+<!-- EN: fast -->
+<VRE_Fast.label>rapide</VRE_Fast.label>
+<!-- EN: Carrier of this gene moves with above-average speed, allowing them to traverse the local area more efficiently and keep pace with caravans. -->
+<VRE_Fast.description>Les animaux porteurs de ce gène se déplacent à une vitesse supérieure à la moyenne, ce qui leur permet de parcourir plus efficacement la région et de suivre le rythme des caravanes.</VRE_Fast.description>
+
+<!-- EN: fast metabolism -->
+<VRE_FastMetabolism.label>métabolisme rapide</VRE_FastMetabolism.label>
+<!-- EN: Carrier of this gene has an accelerated metabolism, requiring more frequent feeding to maintain energy levels. -->
+<VRE_FastMetabolism.description>Les animaux porteurs de ce gène ont un métabolisme accéléré, ce qui les oblige à s'alimenter plus fréquemment pour maintenir leur niveau d'énergie.</VRE_FastMetabolism.description>
+
+<!-- EN: filthy -->
+<VRE_Filthy.label>sale</VRE_Filthy.label>
+<!-- EN: Carrier of this gene is prone to creating messes, increasing the rate of filth generation and slightly increasing susceptibility to disease. -->
+<VRE_Filthy.description>Les animaux porteurs de ce gène ont tendance à mettre le désordre, ce qui augmente le taux de production de saletés et accroît légèrement la vulnérabilité aux maladies.</VRE_Filthy.description>
+
+<!-- EN: good vitality -->
+<VRE_GoodVitality.label>vitalité accrue</VRE_GoodVitality.label>
+<!-- EN: Carrier of this gene gains physical resilience, which accelerates wound recovery and immunity gain speed, while also improving the animal's overall durability. -->
+<VRE_GoodVitality.description>Les animaux porteurs de ce gène acquièrent une résistance physique accrue, ce qui accélère la cicatrisation des blessures et le renforcement du système immunitaire, tout en améliorant la résistance globale de l'animal.</VRE_GoodVitality.description>
+
+<!-- EN: high bacon yield -->
+<VRE_HighBaconYield.label>rendement de lard élevé</VRE_HighBaconYield.label>
+<!-- EN: Carrier of this gene develops thicker layers of fat, producing more bacon than average when butchered. -->
+<VRE_HighBaconYield.description>Les animaux porteurs de ce gène développent des couches de graisse plus épaisses, ce qui permet d'obtenir une quantité de lard supérieure à la moyenne lors du dépeçage.</VRE_HighBaconYield.description>
+
+<!-- EN: high pack capacity -->
+<VRE_HighPackCapacity.label>capacité de masse élevée</VRE_HighPackCapacity.label>
+<!-- EN: Carrier of this gene is optimized for transport, allowing them to carry significantly more weight than their peers. -->
+<VRE_HighPackCapacity.description>Les animaux porteurs de ce gène sont optimisés pour le transport, ce qui leur permet de transporter une charge nettement plus lourde que leurs congénères.</VRE_HighPackCapacity.description>
+
+<!-- EN: horrible vitality -->
+<VRE_HorribleVitality.label>vitalité effroyable</VRE_HorribleVitality.label>
+<!-- EN: Carrier of this gene possesses a fragile constitution, making them highly susceptible to injury and infection, with significantly diminished physical resilience. -->
+<VRE_HorribleVitality.description>Les animaux porteurs de ce gène ont une constitution fragile, ce qui les rend très vulnérables aux blessures et aux infections, et leur résilience physique est considérablement réduite.</VRE_HorribleVitality.description>
+
+<!-- EN: huge -->
+<VRE_Huge.label>épais</VRE_Huge.label>
+<!-- EN: Carrier of this gene possesses a massive frame, significantly increasing their physical presence and body mass. -->
+<VRE_Huge.description>Les animaux porteurs de ce gène ont une carrure imposante, ce qui renforce considérablement leur présence physique et augmente leur masse corporelle.</VRE_Huge.description>
+
+<!-- EN: hulking -->
+<VRE_Hulking.label>musclé</VRE_Hulking.label>
+<!-- EN: Carrier of this gene possesses a massive amount of muscle mass, significantly increasing the total meat yield upon butchering. -->
+<VRE_Hulking.description>Les animaux porteurs de ce gène possèdent une masse musculaire très importante, ce qui augmente considérablement le rendement total en viande lors du dépeçage.</VRE_Hulking.description>
+
+<!-- EN: infertile -->
+<VRE_Infertile.label>stérile</VRE_Infertile.label>
+<!-- EN: Carrier of this gene cannot produce offspring and will never fight for alpha status. -->
+<VRE_Infertile.description>Les animaux porteurs de ce gène ne peuvent pas avoir de petits et ne se battront jamais pour le statut d'alpha.</VRE_Infertile.description>
+<!-- EN: This animal can't produce offspring. -->
+<VRE_Infertile.extraDescriptions>Cet animal ne peut pas se reproduire.</VRE_Infertile.extraDescriptions>
+
+<!-- EN: intermediate intelligence -->
+<VRE_IntermediateIntelligence.label>intelligence intermédiaire</VRE_IntermediateIntelligence.label>
+<!-- EN: Carrier of this gene possesses a basic level of intellect, allowing for intermediate training and command recognition. -->
+<VRE_IntermediateIntelligence.description>Les animaux porteurs de ce gène possèdent un niveau d'intelligence de base, ce qui leur permet de suivre un entraînement de niveau intermédiaire et de comprendre les ordres.</VRE_IntermediateIntelligence.description>
+
+<!-- EN: large -->
+<VRE_Large.label>grand</VRE_Large.label>
+<!-- EN: Carrier of this gene possesses an above-average frame, increasing their physical stature and presence. -->
+<VRE_Large.description>Les animaux porteurs de ce gène ont une carrure supérieure à la moyenne, ce qui renforce leur stature physique et leur prestance.</VRE_Large.description>
+
+<!-- EN: lean -->
+<VRE_Lean.label>maigre</VRE_Lean.label>
+<!-- EN: Carrier of this gene has a slender build, resulting in a reduced meat yield. -->
+<VRE_Lean.description>Les animaux porteurs de ce gène ont une silhouette élancée, ce qui se traduit par un rendement en viande réduit.</VRE_Lean.description>
+
+<!-- EN: low bacon yield -->
+<VRE_LowBaconYield.label>rendement de lard faible</VRE_LowBaconYield.label>
+<!-- EN: Carrier of this gene has below-average fat reserves, producing slightly less bacon when butchered. -->
+<VRE_LowBaconYield.description>Les animaux porteurs de ce gène possèdent des réserves de graisse inférieures à la moyenne, ce qui se traduit par un rendement en lard légèrement inférieur lors du dépeçage.</VRE_LowBaconYield.description>
+
+<!-- EN: low pack capacity -->
+<VRE_LowPackCapacity.label>capacité de masse faible</VRE_LowPackCapacity.label>
+<!-- EN: Carrier of this gene has a reduced capacity for carrying heavy loads, limiting their utility in caravans. -->
+<VRE_LowPackCapacity.description>Les animaux porteurs de ce gène ont une capacité réduite à transporter des charges lourdes, ce qui limite leur utilité dans les caravanes.</VRE_LowPackCapacity.description>
+
+<!-- EN: luxuriant wool -->
+<VRE_LuxuriantWool.label>laine luxuriante</VRE_LuxuriantWool.label>
+<!-- EN: Carrier of this gene grows an incredibly thick and dense coat, dramatically increasing wool yield while allowing for more frequent shearing sessions. -->
+<VRE_LuxuriantWool.description>Les animaux porteurs de ce gène développent une toison incroyablement épaisse et dense, ce qui augmente considérablement le rendement en laine tout en permettant des tonte plus fréquentes.</VRE_LuxuriantWool.description>
+
+<!-- EN: maximum bacon yield -->
+<VRE_MaximumBaconYield.label>rendement de lard maximal</VRE_MaximumBaconYield.label>
+<!-- EN: Carrier of this gene develops massive layers of fat, producing a significantly increased amount of bacon when butchered. -->
+<VRE_MaximumBaconYield.description>Les animaux porteurs de ce gène développent d'importantes couches de graisse, ce qui permet d'obtenir une quantité nettement plus importante de lard lors du dépeçage.</VRE_MaximumBaconYield.description>
+
+<!-- EN: meager milk -->
+<VRE_MeagerMilk.label>lactation pauvre</VRE_MeagerMilk.label>
+<!-- EN: Carrier of this gene produces a reduced amount of milk per milking session. -->
+<VRE_MeagerMilk.description>Les animaux porteurs de ce gène produisent une quantité de lait inférieure à chaque traite.</VRE_MeagerMilk.description>
+
+<!-- EN: mindless intelligence -->
+<VRE_MindlessIntelligence.label>intelligence instinctive</VRE_MindlessIntelligence.label>
+<!-- EN: Carrier of this gene is almost entirely driven by instinct, showing little awareness of their environment and frequently wandering aimlessly. -->
+<VRE_MindlessIntelligence.description>Les animaux porteurs de ce gène sont presque entièrement guidés par leur instinct ; ils ne semblent guère conscients de leur environnement et errent souvent sans but précis.</VRE_MindlessIntelligence.description>
+
+<!-- EN: minimal bacon yield -->
+<VRE_MinimalBaconYield.label>rendement de lard minimal</VRE_MinimalBaconYield.label>
+<!-- EN: Carrier of this gene has extremely low fat reserves, producing almost no bacon when butchered. -->
+<VRE_MinimalBaconYield.description>Les animaux porteurs de ce gène possèdent des réserves de graisse extrêmement faibles, ce qui fait qu'ils ne produisent pratiquement pas de lard lors du dépeçage.</VRE_MinimalBaconYield.description>
+
+<!-- EN: oblivious intelligence -->
+<VRE_ObliviousIntelligence.label>intelligence inconsciente</VRE_ObliviousIntelligence.label>
+<!-- EN: Carrier of this gene is somewhat slower to process their surroundings, resulting in increased idle wandering. -->
+<VRE_ObliviousIntelligence.description>Les animaux porteurs de ce gène ont une perception de leur environnement légèrement plus lente, ce qui se traduit par une tendance accrue à errer sans but.</VRE_ObliviousIntelligence.description>
+
+<!-- EN: perfect vitality -->
+<VRE_PerfectVitality.label>vitalité parfaite</VRE_PerfectVitality.label>
+<!-- EN: Carrier of this gene gains unparalleled physical resilience, allowing for rapid recovery from wounds and infections. They possess a robust constitution that renders them impervious to environmental hazards and toxins, while significantly bolstering their overall durability. -->
+<VRE_PerfectVitality.description>Les animaux porteurs de ce gène acquièrent une résistance physique sans pareille, qui leur permet de se remettre rapidement de leurs blessures et des infections. Ils possèdent une constitution robuste qui les rend insensibles aux dangers environnementaux et aux toxines, tout en renforçant considérablement leur résistance globale.</VRE_PerfectVitality.description>
+
+<!-- EN: poor pack capacity -->
+<VRE_PoorPackCapacity.label>capacité de masse infime</VRE_PoorPackCapacity.label>
+<!-- EN: Carrier of this gene is physically unsuited for heavy loads, significantly hindering their ability to assist in caravan transport. -->
+<VRE_PoorPackCapacity.description>Les animaux porteurs de ce gène ne sont pas physiquement aptes à porter de lourdes charges, ce qui limite considérablement leur capacité à participer au transport en caravane.</VRE_PoorPackCapacity.description>
+
+<!-- EN: poor vitality -->
+<VRE_PoorVitality.label>vitalité faible</VRE_PoorVitality.label>
+<!-- EN: Carrier of this gene exhibits reduced physical constitution, resulting in slower wound recovery and a weakened immune system. -->
+<VRE_PoorVitality.description>Les animaux porteurs de ce gène présentent une constitution physique affaiblie, ce qui se traduit par une cicatrisation plus lente et un système immunitaire affaibli.</VRE_PoorVitality.description>
+
+<!-- EN: prolific egg yield -->
+<VRE_ProlificEggYield.label>ponte d'œufs prolifique</VRE_ProlificEggYield.label>
+<!-- EN: Carrier of this gene lays eggs more frequently than normal, producing clutches in shorter intervals. -->
+<VRE_ProlificEggYield.description>Les animaux porteurs de ce gène pondent plus fréquemment que la normale, produisant des couvées à des intervalles plus courts.</VRE_ProlificEggYield.description>
+
+<!-- EN: scant litters -->
+<VRE_ScantLitters.label>portées clairsemées</VRE_ScantLitters.label>
+<!-- EN: Carrier of this gene is unlikely to produce more than one offspring. -->
+<VRE_ScantLitters.description>Les animaux porteurs de ce gène ont peu de chances d'avoir plus d'un petit.</VRE_ScantLitters.description>
+<!-- EN: Unlikely to produce more than one offspring. -->
+<VRE_ScantLitters.extraDescriptions>Peu susceptible de donner naissance à plus d’un petit.</VRE_ScantLitters.extraDescriptions>
+
+<!-- EN: skeletal -->
+<VRE_Skeletal.label>squelettique</VRE_Skeletal.label>
+<!-- EN: Carrier of this gene has minimal muscle and body mass, resulting in very low meat yields upon butchering. -->
+<VRE_Skeletal.description>Les animaux porteurs de ce gène présentent une masse musculaire et une masse corporelle minimales, ce qui se traduit par un rendement en viande très faible lors du dépeçage.</VRE_Skeletal.description>
+
+<!-- EN: slow -->
+<VRE_Slow.label>lent</VRE_Slow.label>
+<!-- EN: Carrier of this gene exhibits a sluggish movement pace, resulting in slower travel across the local area and caravans. -->
+<VRE_Slow.description>Les animaux porteurs de ce gène se déplacent lentement, ce qui ralentit leurs déplacements dans la région et au sein des caravanes.</VRE_Slow.description>
+
+<!-- EN: slow metabolism -->
+<VRE_SlowMetabolism.label>métabolisme lent</VRE_SlowMetabolism.label>
+<!-- EN: Carrier of this gene has an efficient metabolism, reducing the amount of food required and allowing for slower, more deliberate eating. -->
+<VRE_SlowMetabolism.description>Les animaux porteurs de ce gène ont un métabolisme efficace, ce qui réduit la quantité de nourriture nécessaire et leur permet de manger plus lentement et de manière plus réfléchie.</VRE_SlowMetabolism.description>
+
+<!-- EN: small -->
+<VRE_Small.label>petit</VRE_Small.label>
+<!-- EN: Carrier of this gene is noticeably smaller than average, resulting in a reduced physical stature. -->
+<VRE_Small.description>Les animaux porteurs de ce gène sont nettement plus petits que la moyenne, ce qui se traduit par une stature réduite.</VRE_Small.description>
+
+<!-- EN: sparse egg yield -->
+<VRE_SparseEggYield.label>ponte d'œufs clairsemée</VRE_SparseEggYield.label>
+<!-- EN: Carrier of this gene lays eggs less frequently than normal. -->
+<VRE_SparseEggYield.description>Les animaux porteurs de ce gène pondent des œufs moins fréquemment que la normale.</VRE_SparseEggYield.description>
+
+<!-- EN: sparse wool -->
+<VRE_SparseWool.label>laine clairsemée</VRE_SparseWool.label>
+<!-- EN: Carrier of this gene produces a reduced amount of wool per shearing session. -->
+<VRE_SparseWool.description>Les animaux porteurs de ce gène produisent une quantité réduite de laine à chaque tonte.</VRE_SparseWool.description>
+
+<!-- EN: stunted litters -->
+<VRE_StuntedLitters.label>portées rabougries</VRE_StuntedLitters.label>
+<!-- EN: Carrier of this gene cannot produce more than one offspring at a time, and has a notable chance for stillbirths. -->
+<VRE_StuntedLitters.description>Les animaux porteurs de ce gène ne peuvent pas avoir plus d'un petit à la fois et présentent un risque notable de mort-nés.</VRE_StuntedLitters.description>
+<!-- EN: Impossible to give birth to more than one offspring.\n\nLikelihood of stillbirth. -->
+<VRE_StuntedLitters.extraDescriptions>Impossible de donner naissance à plus d'un petit.\n\nRisque de mort-né.</VRE_StuntedLitters.extraDescriptions>
+
+<!-- EN: super pack animal -->
+<VRE_SuperPackAnimal.label>super capacité de masse</VRE_SuperPackAnimal.label>
+<!-- EN: Carrier of this gene possesses an extraordinary capacity for heavy transport, allowing them to carry immense loads during long caravan journeys. -->
+<VRE_SuperPackAnimal.description>Les animaux porteurs de ce gène possèdent une capacité extraordinaire à transporter des charges lourdes, ce qui leur permet d'acheminer d'énormes chargements lors de longs voyages en caravane.</VRE_SuperPackAnimal.description>
+
+<!-- EN: teeming litters -->
+<VRE_TeemingLitters.label>portées abondantes</VRE_TeemingLitters.label>
+<!-- EN: Carrier of this gene produces vast numbers of offspring, significantly increasing the litter size per pregnancy. -->
+<VRE_TeemingLitters.description>Les animaux porteurs de ce gène donnent naissance à un grand nombre de petits, ce qui augmente considérablement la taille de la portée par gestation.</VRE_TeemingLitters.description>
+<!-- EN: Much more likely to give birth to 3 or 4 offspring. -->
+<VRE_TeemingLitters.extraDescriptions>Beaucoup plus susceptible de donner naissance à 3 ou 4 petits.</VRE_TeemingLitters.extraDescriptions>
+
+<!-- EN: thick wool -->
+<VRE_ThickWool.label>laine épaisse</VRE_ThickWool.label>
+<!-- EN: Carrier of this gene grows a dense coat, improving the total wool yield per shearing session. -->
+<VRE_ThickWool.description>Les animaux porteurs de ce gène développent un pelage dense, ce qui améliore le rendement total en laine par tonte.</VRE_ThickWool.description>
+
+<!-- EN: tidy -->
+<VRE_Tidy.label>soigné</VRE_Tidy.label>
+<!-- EN: Carrier of this gene is well-groomed and clean, resulting in reduced filth generation and improved resistance to illness. -->
+<VRE_Tidy.description>Les animaux porteurs de ce gène sont soignés et propres, ce qui se traduit par une réduction de la production de saletés et une meilleure résistance aux maladies.</VRE_Tidy.description>
+
+<!-- EN: tiny -->
+<VRE_Tiny.label>minuscule</VRE_Tiny.label>
+<!-- EN: Carrier of this gene possesses a diminutive frame, significantly decreasing their physical size and presence. -->
+<VRE_Tiny.description>Les animaux porteurs de ce gène ont une constitution menue, ce qui réduit considérablement leur taille et leur prestance.</VRE_Tiny.description>
+
+<!-- EN: unruly -->
+<VRE_Unruly.label>indiscipliné</VRE_Unruly.label>
+<!-- EN: Carrier of this gene is difficult to handle, showing increased wildness and a higher susceptibility to aggressive behavior. -->
+<VRE_Unruly.description>Les animaux porteurs de ce gène sont difficiles à gérer, car ils font preuve d'un caractère plus sauvage et sont plus enclins à adopter un comportement agressif.</VRE_Unruly.description>
+
+<!-- EN: very fast -->
+<VRE_VeryFast.label>très rapide</VRE_VeryFast.label>
+<!-- EN: Carrier of this gene moves with incredible speed, allowing them to traverse local area rapidly and keep fast pace with caravans. -->
+<VRE_VeryFast.description>Les animaux porteurs de ce gène se déplacent à une vitesse incroyable, ce qui leur permet de parcourir rapidement la région et de suivre le rythme effréné des caravanes.</VRE_VeryFast.description>
+
+<!-- EN: very fast metabolism -->
+<VRE_VeryFastMetabolism.label>métabolisme très rapide</VRE_VeryFastMetabolism.label>
+<!-- EN: Carrier of this gene has a ravenous metabolism, needing near-constant food intake to survive, though they process nutrition less efficiently. -->
+<VRE_VeryFastMetabolism.description>Les animaux porteurs de ce gène ont un métabolisme vorace et ont besoin de s'alimenter presque en permanence pour survivre, bien qu'ils assimilent les nutriments moins efficacement.</VRE_VeryFastMetabolism.description>
+
+<!-- EN: very filthy -->
+<VRE_VeryFilthy.label>très sale</VRE_VeryFilthy.label>
+<!-- EN: Carrier of this gene produces excessive amounts of filth, significantly increasing the mess in their environment and making them highly prone to illness. -->
+<VRE_VeryFilthy.description>Les animaux porteurs de ce gène produisent des quantités excessives de saletés, ce qui augmente considérablement le désordre dans leur environnement et les rend très vulnérables aux maladies.</VRE_VeryFilthy.description>
+
+<!-- EN: very slow -->
+<VRE_VerySlow.label>très lent</VRE_VerySlow.label>
+<!-- EN: Carrier of this gene moves with extreme lethargy, significantly hindering their ability to travel and keep up with caravans. -->
+<VRE_VerySlow.description>Les animaux porteurs de ce gène se déplacent avec une extrême lenteur, ce qui entrave considérablement leur capacité à voyager et à suivre le rythme des caravanes.</VRE_VerySlow.description>
+
+<!-- EN: very slow metabolism -->
+<VRE_VerySlowMetabolism.label>métabolisme très lent</VRE_VerySlowMetabolism.label>
+<!-- EN: Carrier of this gene has a highly efficient metabolism, drastically reducing the frequency of hunger while optimizing nutrient intake. -->
+<VRE_VerySlowMetabolism.description>Les animaux porteurs de ce gène possèdent un métabolisme très efficace, qui réduit considérablement la fréquence des sensations de faim tout en optimisant l'apport en nutriments.</VRE_VerySlowMetabolism.description>
+
+<!-- EN: wild -->
+<VRE_Wild.label>sauvage</VRE_Wild.label>
+<!-- EN: Carrier of this gene is feral and untamable, exhibiting high wildness and a strong tendency to turn manhunter when stressed. -->
+<VRE_Wild.description>Les animaux porteurs de ce gène sont sauvages et indomptables ; ils font preuve d'un caractère très sauvage et ont une forte tendance à se transformer en chasseurs d'hommes lorsqu'ils sont stressés.</VRE_Wild.description>
+
+
+</LanguageData>

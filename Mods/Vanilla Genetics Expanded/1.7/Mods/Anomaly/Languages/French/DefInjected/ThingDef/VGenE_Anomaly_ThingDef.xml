@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: hellsphere cannon shot -->
+<GR_Bullet_HellsphereCannonGun.label>coup de canon sphère infernale</GR_Bullet_HellsphereCannonGun.label>
+
+
+<!-- EN: insanity cloud -->
+<GR_Insanity_Cloud.label>nuage de folie</GR_Insanity_Cloud.label>
+
+
+<!-- EN: eldritch genome excavator -->
+<GR_EldritchExcavator.label>excavateur de génome eldritch</GR_EldritchExcavator.label>
+<!-- EN: A simplified genome extraction device designed to be usable by even the most simple-minded goon, as such it resembles a caulking gun that works in reverse. The best genetic material can be found in the brain and the automated, single-use design instantly compresses this material into a usable genome.\n\nThe desired subject needs to be docile and trusting of the user who intends on scooping out their brain in a process that is not-quite instantaneous. It is recommended to anesthetize the creature as any sudden movement on their part will interrupt the whole process. Alternatively, it will also work on a dead body...\n\n<color=#E5E54C>Gameplay effect:</color> This excavator can be used to acquire the following genomes: -->
+<GR_EldritchExcavator.description>Un dispositif d'extraction de génome simplifié conçu pour être utilisable par le plus simple des idiots. Il ressemble à un pistolet à mastic qui fonctionne à l'envers. Le meilleur matériel génétique se trouve dans le cerveau et le design automatisé à usage unique compresse instantanément ce matériel en un génome utilisable.\n\nLe sujet doit être docile et faire confiance à l'utilisateur qui a l'intention de prélever son cerveau au cours d'un processus qui n'est pas tout à fait instantané. Il est recommandé d'anesthésier la créature car tout mouvement brusque de sa part interrompra l'ensemble du processus. Sinon, cela fonctionne aussi sur un cadavre...\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Cet excavateur peut être utilisé pour acquérir les génomes suivants :</GR_EldritchExcavator.description>
+<!-- EN: Use genome excavator -->
+<GR_EldritchExcavator.comps.CompUsable.useLabel>Utiliser l'excavateur de génome</GR_EldritchExcavator.comps.CompUsable.useLabel>
+
+
+<!-- EN: eldritch genome -->
+<GR_EldritchGenetic.label>génome eldritch</GR_EldritchGenetic.label>
+<!-- EN: A payload of eldritch genetic material. Can be used at the genomorpher to create a growth cell of a hybrid animal. This tier 2 genome can only be used as primary genome.\n\n<color=#E5E54C>Extraction:</color> Can be extracted via an eldritch genome excavator from: -->
+<GR_EldritchGenetic.description>Une charge de matériel génétique eldritch. Peut être utilisée dans le synthétiseur de génome pour créer une cellule de croissance d'un animal hybride. Ce génome de niveau 2 ne peut être utilisé que comme génome dominant.\n\n&lt;color=#E5E54C&gt;Prélèvement :&lt;/color&gt; Peut être extrait via un excavateur de génome eldritch provenant :</GR_EldritchGenetic.description>
+
+
+<!-- EN: chicken of Mi-go egg (fert.) -->
+<GR_EldritchChickenEggFertilized.label>œuf de poule de Mi-go (fécondé)</GR_EldritchChickenEggFertilized.label>
+<!-- EN: Fertilized chicken of Mi-go egg. It can be eaten raw, but it's much, much better cooked. The purple shell is incredibly disconcerting. If all goes well, it should hatch into a chicken of Mi-go. -->
+<GR_EldritchChickenEggFertilized.description>Œuf fécondé de poule de Mi-go. Si tout se passe bien, il devrait donner naissance à un poussin de Mi-go. Sa coquille violette est incroyablement déconcertante. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</GR_EldritchChickenEggFertilized.description>
+
+<!-- EN: chicken of Mi-go egg (unfert.) -->
+<GR_EldritchChickenEggUnfertilized.label>œuf de poule de Mi-go (non fécondé)</GR_EldritchChickenEggUnfertilized.label>
+<!-- EN: Unfertilized chicken of Mi-go egg. It can be eaten raw, but it's much, much better cooked. The purple shell is incredibly disconcerting. -->
+<GR_EldritchChickenEggUnfertilized.description>Œuf de poule de Mi-go non fécondé. Sa coquille violette est incroyablement déconcertante. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</GR_EldritchChickenEggUnfertilized.description>
+
+<!-- EN: snake of Yig egg (fert.) -->
+<GR_EldritchReptileEggFertilized.label>œuf serpent de Yig (fécondé)</GR_EldritchReptileEggFertilized.label>
+<!-- EN: Fertilized snake of Yig egg. It can be eaten raw, but it's much, much better cooked. The purple shell is incredibly disconcerting. If all goes well, it should hatch into an snake of Yig egg. -->
+<GR_EldritchReptileEggFertilized.description>Œuf fécondé de serpent de Yig. Si tout se passe bien, il devrait donner naissance à un petit serpent de Yig. Sa coquille violette est incroyablement déconcertante. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</GR_EldritchReptileEggFertilized.description>
+
+<!-- EN: snake of Yig egg (unfert.) -->
+<GR_EldritchReptileEggUnfertilized.label>œuf serpent de Yig (non fécondé)</GR_EldritchReptileEggUnfertilized.label>
+<!-- EN: Unfertilized snake of Yig egg. It can be eaten raw, but it's much, much better cooked. The purple shell is incredibly disconcerting. -->
+<GR_EldritchReptileEggUnfertilized.description>Œuf de serpent de Yig non fécondé. Sa coquille violette est incroyablement déconcertante. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</GR_EldritchReptileEggUnfertilized.description>
+
+
+<!-- EN: eldritch milk -->
+<GR_EldritchMilk.label>lait eldritch</GR_EldritchMilk.label>
+<!-- EN: This milk is purple coloured, and its smell is indescribable. It whispers to you... -->
+<GR_EldritchMilk.description>Ce lait est de couleur violette, et son odeur est indescriptible. Il vous murmure à l'oreille…</GR_EldritchMilk.description>
+
+
+<!-- EN: eldritch wood -->
+<GR_DarkYoungWoodLog.label>bois eldritch</GR_DarkYoungWoodLog.label>
+<!-- EN: This wood-like material has been extracted from the tentacles of an eldritch creature. Let's make a cupboard out of them! -->
+<GR_DarkYoungWoodLog.description>Ce matériau semblable au bois a été extrait des tentacules d'une créature eldritch. Et si on en faisait une armoire !</GR_DarkYoungWoodLog.description>
+<!-- EN: eldritch wooden -->
+<GR_DarkYoungWoodLog.stuffProps.stuffAdjective>bois eldritch</GR_DarkYoungWoodLog.stuffProps.stuffAdjective>
+
+<!-- EN: eldritch insect jelly -->
+<GR_EldritchInsectJelly.label>gelée d'insecte eldritch</GR_EldritchInsectJelly.label>
+<!-- EN: Jelly stored and used as food by oversized insects. It is smooth, rich, and brings incredible joy to those who consume it. Also, it quickly erodes their sanity and turns them into insane psychopaths, but it's so tasty! Because of its unique biological properties, it can nourish almost any creature and never rots. -->
+<GR_EldritchInsectJelly.description>Gelée conservée et utilisée comme nourriture par des insectes géants. Elle est onctueuse, riche en saveur et procure un plaisir incroyable à ceux qui la dégustent. Par ailleurs, elle érode rapidement leur santé mentale et les transforme en psychopathes déments, mais elle est tellement délicieuse ! Grâce à ses propriétés biologiques uniques, elle peut nourrir presque toutes les créatures, et ne pourrit jamais.</GR_EldritchInsectJelly.description>
+
+
+<!-- EN: eldritch wool -->
+<GR_EldritchWool.label>laine eldritch</GR_EldritchWool.label>
+<!-- EN: This purple wool seems to be irrigated by pulsing, throbbing purple veins. However, they can only be detected by sight, not by touch. -->
+<GR_EldritchWool.description>Cette laine violette semble parcourue de veines violettes qui palpitent et battent au rythme de pulsations. Cependant, celles-ci ne sont perceptibles qu’à la vue, et non au toucher.</GR_EldritchWool.description>
+
+
+<!-- EN: formless boomalope shiftskin -->
+<GR_Shiftskin.label>peau de boomalope informe</GR_Shiftskin.label>
+<!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
+<GR_Shiftskin.description>Cuir tanné, séché et raclé. Un excellent matériau traditionnel pour la confection de vêtements et de sacs.</GR_Shiftskin.description>
+
+
+<!-- EN: formless spawn meat -->
+<GR_ROM_RawCHFood_FormlessMeat.label>viande de progéniture informe</GR_ROM_RawCHFood_FormlessMeat.label>
+<!-- EN: Raw meat from a formless spawn of Tsathoggua. Or... or at least a boomalope abomination that *looked* similar. Hard to know with these things. -->
+<GR_ROM_RawCHFood_FormlessMeat.description>Viande crue provenant d'une progéniture informe de Tsathoggua. Ou… ou du moins d'une abomination de type boomalope qui lui *ressemblait*. Difficile de savoir avec ce genre de créatures.</GR_ROM_RawCHFood_FormlessMeat.description>
+
+
+<!-- EN: cathulhu -->
+<GR_Cathulhu.label>chathulhu</GR_Cathulhu.label>
+<!-- EN: You seriously have to wonder who comes up with ideas to play with things beyond their understanding. Have you ever had an octopus attach itself to your face and try to climb down your throat? Well now you can find out, with an extra helping of teeth, claws and furballs.\n\nA feline hybrid with recessive Eldritch genes. Comparable to a regular big cat, such as a panther, however its bite not only causes blindness but also inflicts bouts of insanity from the lingering touch of the tentacles. Oddly enough it also enjoys fondling its master with those same tentacles, notably without its teeth out. Oh, did I not mention the fact it has teeth along those tentacles?\n\n<color=#E5E54C>Gameplay effect:</color> Like all cat hybrids, they have an improved melee dodge ability and a short nuzzle period. Its bites cause suffocation and it slowly regenerates health. -->
+<GR_Cathulhu.description>On se demande vraiment qui peut bien avoir l’idée de jouer avec des choses qui dépassent sa compréhension. Vous est-il déjà arrivé qu’une pieuvre s’accroche à votre visage et tente de descendre dans votre gorge ? Eh bien, vous pouvez désormais le découvrir, avec en prime une bonne dose de dents, de griffes et de boules de poils.\n\nUn hybride félin doté de gènes eldritch récessifs. Comparable à un grand félin ordinaire, tel qu’une panthère, sa morsure provoque non seulement la cécité, mais inflige également des crises de folie dues au contact persistant de ses tentacules. Curieusement, il aime aussi caresser son maître avec ces mêmes tentacules, notamment sans montrer ses dents. Oh, n’ai-je pas mentionné le fait qu’il possède des dents le long de ces tentacules ?\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Comme tous les hybrides félins, ils ont une capacité d'esquive améliorée en mêlée, et une courte période de reniflement. Ses morsures provoquent une suffocation et il régénère lentement ses points de vie.</GR_Cathulhu.description>
+<!-- EN: rending tentacles -->
+<GR_Cathulhu.tools.rending_tentacles.label>tentacules déchirants</GR_Cathulhu.tools.rending_tentacles.label>
+<!-- EN: left claw -->
+<GR_Cathulhu.tools.left_claw.label>griffe gauche</GR_Cathulhu.tools.left_claw.label>
+<!-- EN: right claw -->
+<GR_Cathulhu.tools.right_claw.label>griffe droite</GR_Cathulhu.tools.right_claw.label>
+
+<!-- EN: bear young -->
+<GR_EldritchBear.label>jeune ours</GR_EldritchBear.label>
+<!-- EN: This otherworldly bear has repulsive, purple coloured tentacles protruding from its maw. Its pelt has a strange wooden-like appearance. Its ravenous appetite can only be sated by consuming large amounts of meat, which the creature dissolves with the green acidic goo dropping from its many gaping maws.\n\n<color=#E5E54C>Gameplay effect:</color> All bear hybrids have stun attacks. Since the creature constantly regenerates, its tentacles can be trimmed every few days, and used as a substitute for wood. -->
+<GR_EldritchBear.description>Cet ours d'un autre monde possède des tentacules répugnants de couleur violette qui jaillissent de sa gueule. Sa fourrure présente un aspect étrange, semblable à du bois. Son appétit vorace ne peut être assouvi qu'en consommant de grandes quantités de viande, que la créature dissout à l'aide de la substance visqueuse et acide verte qui s'écoule de ses nombreuses gueules béantes.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Tous les hybrides ursidés dominants ont des attaques étourdissantes. Comme la créature se régénère en permanence, ses tentacules peuvent être coupés tous les quelques jours et utilisés comme substitut au bois.</GR_EldritchBear.description>
+<!-- EN: left claw -->
+<GR_EldritchBear.tools.left_claw.label>griffe gauche</GR_EldritchBear.tools.left_claw.label>
+<!-- EN: claw -->
+<GR_EldritchBear.tools.left_claw.labelNoLocation>griffe</GR_EldritchBear.tools.left_claw.labelNoLocation>
+<!-- EN: right claw -->
+<GR_EldritchBear.tools.right_claw.label>griffe droite</GR_EldritchBear.tools.right_claw.label>
+<!-- EN: claw -->
+<GR_EldritchBear.tools.right_claw.labelNoLocation>griffe</GR_EldritchBear.tools.right_claw.labelNoLocation>
+<!-- EN: head -->
+<GR_EldritchBear.tools.head.label>tête</GR_EldritchBear.tools.head.label>
+
+<!-- EN: formless boomalope of Tsathoggua -->
+<GR_EldritchBoomalope.label>boomalope informe de Tsathoggua</GR_EldritchBoomalope.label>
+<!-- EN: This polymorphic entity is made of light brown ichor and looks like amorphous goo. It seems to be extremely resilient and very difficult to dispatch. Its pelt seems to be powerfully acidic in substance and can dissolve human flesh with even a slight touch.\n\n<color=#E5E54C>Gameplay effect:</color> Explodes on death with a very powerful psionic blast. This explosion can also be triggered on command, though it will damage the creature too! Slowly regenerates its health. -->
+<GR_EldritchBoomalope.description>Cette entité polymorphe est composée d’ichor brun clair et ressemble à une substance visqueuse amorphe. Elle semble extrêmement résistante et très difficile à éliminer. Sa peau semble être d’une nature fortement acide et peut dissoudre la chair humaine au moindre contact.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Explose à sa mort en provoquant une déflagration psionique très puissante. Cette explosion peut également être déclenchée à volonté, mais elle infligera également des dégâts à la créature ! Régénère lentement ses points de vie.</GR_EldritchBoomalope.description>
+<!-- EN: amoebic tentacle -->
+<GR_EldritchBoomalope.tools.amoebic_tentacle.label>tentacule amiboïde</GR_EldritchBoomalope.tools.amoebic_tentacle.label>
+<!-- EN: head -->
+<GR_EldritchBoomalope.tools.head.label>tête</GR_EldritchBoomalope.tools.head.label>
+
+<!-- EN: chicken of Mi-go -->
+<GR_EldritchChicken.label>poulet de Mi-go</GR_EldritchChicken.label>
+<!-- EN: An unholy amalgamation of fungus, crustacean, insect and... chicken. Can this creature even be considered to be truly alive?\n\n<color=#E5E54C>Gameplay effect:</color> This psionic chicken lays A LOT of purple eggs. What's not to love? -->
+<GR_EldritchChicken.description>Un amalgame infernal mêlant champignon, crustacé, insecte et… poulet. Peut-on vraiment considérer cette créature comme vivante ?\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Ce poulet psionique pond BEAUCOUP d’œufs violets. Comment ne pas l’adorer ?</GR_EldritchChicken.description>
+<!-- EN: claws -->
+<GR_EldritchChicken.tools.claws.label>griffes</GR_EldritchChicken.tools.claws.label>
+<!-- EN: overwhelming mind -->
+<GR_EldritchChicken.tools.overwhelming_mind.label>esprit écrasant</GR_EldritchChicken.tools.overwhelming_mind.label>
+<!-- EN: head -->
+<GR_EldritchChicken.tools.head.label>tête</GR_EldritchChicken.tools.head.label>
+
+<!-- EN: armoured chthonian larva -->
+<GR_EldritchInsectoid.label>larve chthonienne cuirassée</GR_EldritchInsectoid.label>
+<!-- EN: This engorged, tick-like creature has a writhing mass of tentacles where its head would normally be, sensing their surroundings by a combination of touch and echolocation. They have lost their capacity to burrow underground, but they are capable of powerful psionic attacks.\n\n<color=#E5E54C>Gameplay effect:</color> All insectoid hybrids have good armor and no toxic sensitivity, but they are always sterile and can't reproduce, even if a fertility booster is used to create them. Produces eldritch insect jelly, a very nutritive and enjoyable food. -->
+<GR_EldritchInsectoid.description>Cette créature gonflée, ressemblant à une tique, possède une masse de tentacules qui se tordent à l'endroit où se trouverait normalement sa tête ; elle perçoit son environnement grâce à une combinaison de toucher et d'écholocation. Elle a perdu sa capacité à creuser sous terre, mais elle est capable de lancer de puissantes attaques psioniques.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Tous les hybrides insectoïdes ont une bonne armure et aucune sensibilité toxique, mais ils sont toujours stériles et ne peuvent pas se reproduire, même si un débloqueur de fécondité est utilisé pour les créer. Ils produisent de la gelée d’insecte eldritch, un aliment très nutritif et savoureux.</GR_EldritchInsectoid.description>
+<!-- EN: mandibles -->
+<GR_EldritchInsectoid.tools.mandibles.label>mandibules</GR_EldritchInsectoid.tools.mandibles.label>
+<!-- EN: overwhelming mind -->
+<GR_EldritchInsectoid.tools.overwhelming_mind.label>esprit écrasant</GR_EldritchInsectoid.tools.overwhelming_mind.label>
+
+<!-- EN: star vampire muffalo -->
+<GR_EldritchMuffalo.label>muffalo vampirique stellaire</GR_EldritchMuffalo.label>
+<!-- EN: This blind muffalo can detect its prey by scent, and is attracted to animal -and human- blood, although it can also consume vegetal matter.\n\n<color=#E5E54C>Gameplay effect:</color> Decent pack beast that doesn't need to be penned. Produces milk and wool. Purple milk and wool... -->
+<GR_EldritchMuffalo.description>Ce muffalo aveugle détecte ses proies grâce à son odorat et est attiré par le sang des animaux et des humains, bien qu’il puisse également se nourrir de matière végétale.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Une bête de somme correcte qui n’a pas besoin d’être mise en enclos. Produit du lait et de la laine. Du lait et de la laine violets…</GR_EldritchMuffalo.description>
+<!-- EN: vampiric teeth -->
+<GR_EldritchMuffalo.tools.vampiric_teeth.label>dents vampiriques</GR_EldritchMuffalo.tools.vampiric_teeth.label>
+
+<!-- EN: snake of Yig -->
+<GR_EldritchReptile.label>serpent de Yig</GR_EldritchReptile.label>
+<!-- EN: This multi-headed snake has been blessed by Yig, the Father of Serpents. Or maybe it is just a very unfortunate snake which has been the target of your colonists' mad science... It is most likely the latter, to be honest.\n\n<color=#E5E54C>Gameplay effect:</color> All reptile hybrids have good temperature tolerance ranges and venomous attacks. The snake of Yig has six mouths, and attacks incredibly fast. -->
+<GR_EldritchReptile.description>Ce serpent à plusieurs têtes a reçu la bénédiction de Yig, le Père des serpents. À moins qu'il ne s'agisse simplement d'un serpent particulièrement malchanceux, victime des expériences scientifiques démentielles de vos colons… Pour être honnête, c'est sans doute plutôt cette dernière hypothèse.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Tous les hybrides reptiliens ont une température de confort minimum et maximum considérablement augmentée. Ils ont également des attaques venimeuses. Le serpent de Yig possède six bouches et attaque à une vitesse incroyable.</GR_EldritchReptile.description>
+<!-- EN: toxic bite -->
+<GR_EldritchReptile.tools.toxic_bite.label>morsure toxique</GR_EldritchReptile.tools.toxic_bite.label>
+
+<!-- EN: cthrumbo -->
+<GR_EldritchThrumbo.label>cthrumbo</GR_EldritchThrumbo.label>
+<!-- EN: Iä! Iä! Cthrumbo fhtagn! Ph'nglui mglw'nfah Cthrumbo Rimworld wgah'nagl fhtagn! A gigantic, squid-like creature that feeds on fear and nightmares. Legends say that an Eldritch Cthrumbo is really the wisest creature in the universe - it simply would melt the minds of everyone near it should it choose to speak.\n\n<color=#E5E54C>Gameplay effect:</color> All colossal hybrids have very slow attacks, but hit very hard, and possess natural armor. Invoke hell blast: twice a day, the Cthrumbo can fire a devastating hellsphere blast. -->
+<GR_EldritchThrumbo.description>Iä ! Iä ! Cthrumbo fhtagn ! Ph'nglui mglw'nfah Cthrumbo Rimworld wgah'nagl fhtagn ! Une créature gigantesque ressemblant à un calmar qui se nourrit de peur et de cauchemars. Selon la légende, un Cthrumbo eldritch serait en réalité la créature la plus sage de l'univers : il suffirait qu'il décide de parler pour faire fondre l'esprit de tous ceux qui se trouvent à proximité.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Tous les hybrides colossaux ont des attaques très lentes, mais frappent très fort, et possèdent une armure naturelle. Invocation d'une explosion infernale, deux fois par jour, le Cthrumbo peut lancer une explosion dévastatrice de sphères infernales.</GR_EldritchThrumbo.description>
+<!-- EN: rending claws -->
+<GR_EldritchThrumbo.tools.rending_claws-0.label>griffes déchirantes</GR_EldritchThrumbo.tools.rending_claws-0.label>
+<!-- EN: rending claws -->
+<GR_EldritchThrumbo.tools.rending_claws-1.label>griffes déchirantes</GR_EldritchThrumbo.tools.rending_claws-1.label>
+
+<!-- EN: wolf-Sothoth -->
+<GR_EldritchWolf.label>loup-sothoth</GR_EldritchWolf.label>
+<!-- EN: The back of this feral looking wolf is an indistinct mass of tentacles and malign eyes, constantly shifting in place and being reabsorbed into its pelt again.\n\n<color=#E5E54C>Gameplay effect:</color> All canine hybrids get the Adrenaline rush ability, which allows them to move at 200% speed for a short time, but be tired and move slower for half a day afterwards. This creature doesn't have a huge health pool, but it is nearly impervious to damage and will slowly regenerate health. -->
+<GR_EldritchWolf.description>Le dos de ce loup à l'allure sauvage n'est qu'un enchevêtrement indistinct de tentacules et d'yeux malveillants, qui ne cessent de se déplacer et de se fondre à nouveau dans sa fourrure.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; Tous les hybrides canins obtiennent la capacité Montée d'adrénaline, qui leur permet de se déplacer à 200% de leur vitesse pendant un court instant, mais ensuite d'être fatigués et de se déplacer plus lentement pendant une demi-journée. Cette créature ne dispose pas d'une réserve de santé très importante, mais elle est pratiquement insensible aux dégâts et régénère lentement sa vie.</GR_EldritchWolf.description>
+<!-- EN: venomous fangs -->
+<GR_EldritchWolf.tools.venomous_fangs.label>crocs venimeux</GR_EldritchWolf.tools.venomous_fangs.label>
+
+
+</LanguageData>

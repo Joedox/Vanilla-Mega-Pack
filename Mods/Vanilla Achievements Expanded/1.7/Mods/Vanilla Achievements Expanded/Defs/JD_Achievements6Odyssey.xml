@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- 1ére étape vers l'orbite -->
+	<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>JD_Gravlite</defName>
+		<label>1st step towards orbit</label>
+		<description>Have 500 gravlite panel.</description>
+		<tab>VAE_DLCTab</tab>
+
+		<tracker Class="AchievementsExpanded.ItemTracker">
+			<def>GravlitePanel</def>
+			<count>500</count>
+		</tracker>
+
+		<texPath>Achievements/JD_Gravlite</texPath>
+		<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+		<points>10</points>
+	</AchievementsExpanded.AchievementDef>
+
+<!-- Mon 1er vaisseau -->
+	<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>JD_PVaisseau</defName>
+		<label>My first ship</label>
+		<description>Build a small gravity ship (Pilot console, Small chemfuel tank, Small thruster).</description>
+		<tab>VAE_DLCTab</tab>
+
+		<tracker Class="AchievementsExpanded.ItemTracker">
+			<thingList>
+				<li>
+					<key>PilotConsole</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>ChemfuelTank</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>SmallThruster</key>
+					<value>1</value>
+				</li>
+			</thingList>
+			<mustHaveAll>true</mustHaveAll>
+		</tracker>
+
+		<texPath>Achievements/JD_PVaisseau</texPath>
+		<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+		<points>15</points>
+	</AchievementsExpanded.AchievementDef>
+
+<!-- Vers l'infini et au-delà ! -->
+	<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>JD_GVaisseau</defName>
+		<label>To infinity and beyond!</label>
+		<description>Build a large gravity ship (Oxygen pump, Large chemfuel tank, Large thruster, Gravship shield generator, Fuel optimizer).</description>
+		<tab>VAE_DLCTab</tab>
+
+		<tracker Class="AchievementsExpanded.ItemTracker">
+			<thingList>
+				<li>
+					<key>OxygenPump</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>LargeChemfuelTank</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>LargeThruster</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>GravshipShieldGenerator</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>FuelOptimizer</key>
+					<value>1</value>
+				</li>
+			</thingList>
+			<mustHaveAll>true</mustHaveAll>
+		</tracker>
+
+		<texPath>Achievements/JD_GVaisseau</texPath>
+		<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+		<points>30</points>
+	</AchievementsExpanded.AchievementDef>
+
+<!-- Volière -->
+	<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>JD_Voliere</defName>
+		<label>Aviary</label>
+		<description>Have all 14 birds (macaw, quail, duck, crow, swan, flamingo, heron, penguin, bluebird, sparrow, goose, peacock, chicken, vulture).</description>
+		<tab>VAE_DLCTab</tab>
+
+		<tracker Class="AchievementsExpanded.KindDefTracker">
+			<kindDefs>
+				<li>
+					<key>Bluebird</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Crow</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Flamingo</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Heron</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Macaw</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Peacock</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Penguin</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Quail</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Sparrow</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Swan</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Vulture</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Chicken</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Duck</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Goose</key>
+					<value>1</value>
+				</li>
+			</kindDefs>
+		</tracker>
+
+		<texPath>Achievements/JD_Voliere</texPath>
+		<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+		<points>100</points>
+	</AchievementsExpanded.AchievementDef>
+
+<!-- Dans l'espace oui, mais avec classe ! -->
+	<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>JD_Vacsuit</defName>
+		<label>In space, yes—but with style!</label>
+		<description>Create a vacsuit helmet and a vacsuit of masterful quality.</description>
+		<tab>VAE_DLCTab</tab>
+
+		<tracker Class="AchievementsExpanded.ItemTracker">
+			<thingList>
+				<li>
+					<key>Apparel_VacsuitHelmet</key>
+					<quality>Masterwork</quality>
+					<value>1</value>
+				</li>
+				<li>
+					<key>Apparel_Vacsuit</key>
+					<quality>Masterwork</quality>
+					<value>1</value>
+				</li>
+			</thingList>
+			<mustHaveAll>true</mustHaveAll>
+		</tracker>
+
+		<texPath>Achievements/JD_Vacsuit</texPath>
+		<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+		<points>25</points>
+	</AchievementsExpanded.AchievementDef>
+
+<!-- Ulysse 31 -->
+	<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>JD_Ulysse</defName>
+		<label>Ulysse 13</label>
+		<description>Possess all 13 elements of gravship. (fuel optimizer, grav field extender, gravcore power cell, gravship shield generator, orbital scanner, oxygen pump, pilot console, pilot subpersona core, signal jammer, small &amp; large chemfuel tank, small &amp; large thruster).</description>
+		<tab>VAE_DLCTab</tab>
+
+		<tracker Class="AchievementsExpanded.ItemTracker">
+			<thingList>
+				<li>
+					<key>FuelOptimizer</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>OxygenPump</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>GravFieldExtender</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>PilotConsole</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>ChemfuelTank</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>LargeChemfuelTank</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>SmallThruster</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>LargeThruster</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>OrbitalScanner</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>SignalJammer</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>GravcorePowerCell</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>PilotSubpersonaCore</key>
+					<value>1</value>
+				</li>
+				<li>
+					<key>GravshipShieldGenerator</key>
+					<value>1</value>
+				</li>
+			</thingList>
+			<mustHaveAll>true</mustHaveAll>
+		</tracker>
+
+		<texPath>Achievements/JD_Ulysse</texPath>
+		<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+		<points>40</points>
+	</AchievementsExpanded.AchievementDef>
+
+	<!-- Armageddon -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_ChunkVacstone</defName>
+			<label>Armageddon</label>
+			<description>Drill an asteroid—threatening the planet or not—to obtain vacstone chunk.</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<def>ChunkVacstone</def>
+				<count>100</count>
+			</tracker>
+
+			<texPath>Achievements/JD_ChunkVacstone</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>10</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- Bloc par bloc -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_BlocksVacstone</defName>
+			<label>Block by block</label>
+			<description>Cut the vacstone chunk into usable blocks.</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<def>BlocksVacstone</def>
+				<count>1875</count>
+			</tracker>
+
+			<texPath>Achievements/JD_BlocksVacstone</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>20</points>
+		</AchievementsExpanded.AchievementDef>
+
+
+<!-- lumiforêt -->
+	<!-- visiter lumiforêt -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GlowforestBiome</defName>
+			<label>Visit a glowforest</label>
+			<description>Visit a glowforest biome.</description>
+			<tab>VAE_DLCTab</tab>
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<thingList>
+					<li>
+						<key>GeothermalVent</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Plant_Nightgrass</key>
+						<value>1</value>
+					</li>
+				</thingList>
+				<mustHaveAll>true</mustHaveAll>
+			</tracker>
+			<texPath>Achievements/JD_GlowforestBiome</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>5</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- piller lumiforêt -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GlowforestItems</defName>
+			<label>Loot the glowforest</label>
+			<description>Harvest resources from the glowforest biome (collect 200 psilocaps).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<def>Drug_Psilocap</def>
+				<count>200</count>
+			</tracker>
+
+			<texPath>Achievements/JD_GlowforestItems</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>10</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- faune lumiforêt -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GlowforestFauna</defName>
+			<label>Fauna of the glowforest</label>
+			<description>Have these 6 animals from the glowforest biome (megavole, capybara, cassowary, cobra, colossus toad, bullfrog).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.KindDefTracker">
+				<kindDefs>
+					<li>
+						<key>Bullfrog</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Capybara</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Cassowary</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Cobra</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Megavole</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>ColossusToad</key>
+						<value>1</value>
+					</li>
+				</kindDefs>
+			</tracker>
+
+			<texPath>Achievements/JD_GlowforestFauna</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>50</points>
+		</AchievementsExpanded.AchievementDef>
+
+
+<!-- champ de lave -->
+	<!-- visiter champ de lave -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_LavaFieldBiome</defName>
+			<label>Visit a lava field</label>
+			<description>Visit a lava field biome.</description>
+			<tab>VAE_DLCTab</tab>
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<thingList>
+					<li>
+						<key>Plant_PincushionCactus</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Plant_MagmaCactus</key>
+						<value>1</value>
+					</li>
+				</thingList>
+				<mustHaveAll>true</mustHaveAll>
+			</tracker>
+			<texPath>Achievements/JD_LavaFieldBiome</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>5</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- piller champ de lave -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_LavaFieldItems</defName>
+			<label>Loot the lava field</label>
+			<description>Harvest resources from the lava field biome (mine 100 obsidian).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<def>Obsidian</def>
+				<count>100</count>
+			</tracker>
+
+			<texPath>Achievements/JD_LavaFieldItems</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>10</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- faune champ de lave -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_LavaFieldFauna</defName>
+			<label>Fauna of the lava field</label>
+			<description>Have these 6 animals from the lava field biome (guinea pig, stone crab, lava snail, fennec fox, sea turtle, vulture).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.KindDefTracker">
+				<kindDefs>
+					<li>
+						<key>Vulture</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Fox_Fennec</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>GuineaPig</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>LavaSnail</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>StoneCrab</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>SeaTurtle</key>
+						<value>1</value>
+					</li>
+				</kindDefs>
+			</tracker>
+
+			<texPath>Achievements/JD_LavaFieldFauna</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>50</points>
+		</AchievementsExpanded.AchievementDef>
+
+
+<!-- plaine glaciaire -->
+	<!-- visiter plaine glaciaire -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GlacialPlainBiome</defName>
+			<label>Visit a glacial plain</label>
+			<description>Visit a glacial plain biome.</description>
+			<tab>VAE_DLCTab</tab>
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<thingList>
+					<li>
+						<key>Plant_TreePine</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>SolidIce</key>
+						<value>1</value>
+					</li>
+				</thingList>
+				<mustHaveAll>true</mustHaveAll>
+			</tracker>
+			<texPath>Achievements/JD_GlacialPlainBiome</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>5</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- faune plaine glaciaire -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GlacialPlainFauna</defName>
+			<label>Fauna of the glacial plain</label>
+			<description>Have these 6 animals from the glacial plains biome (caribou, scimitar cat, wolverine, lynx, penguin, mastodon).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.KindDefTracker">
+				<kindDefs>
+					<li>
+						<key>Caribou</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Cat_Scimitar</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Lynx</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Mastodon</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Wolverine</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Penguin</key>
+						<value>1</value>
+					</li>
+				</kindDefs>
+			</tracker>
+
+			<texPath>Achievements/JD_GlacialPlainFauna</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>50</points>
+		</AchievementsExpanded.AchievementDef>
+
+
+<!-- prairie -->
+	<!-- visiter prairie -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GrasslandsBiome</defName>
+			<label>Visit a grassland</label>
+			<description>Visit a grassland biome.</description>
+			<tab>VAE_DLCTab</tab>
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<thingList>
+					<li>
+						<key>Plant_YellowGrass</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Plant_YellowTallGrass</key>
+						<value>1</value>
+					</li>
+				</thingList>
+				<mustHaveAll>true</mustHaveAll>
+			</tracker>
+			<texPath>Achievements/JD_GrasslandsBiome</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>5</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- faune prairie -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_GrasslandsFauna</defName>
+			<label>Fauna of the grassland</label>
+			<description>Have these 6 animals from the prairie biome (bison, prairie dog, cougar, turkey, porcupine, yak).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.KindDefTracker">
+				<kindDefs>
+					<li>
+						<key>Yak</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Bison</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Turkey</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>PrairieDog</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Porcupine</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Cougar</key>
+						<value>1</value>
+					</li>
+				</kindDefs>
+			</tracker>
+
+			<texPath>Achievements/JD_GrasslandsFauna</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>50</points>
+		</AchievementsExpanded.AchievementDef>
+
+
+<!-- terres scarifiées -->
+	<!-- visiter terres scarifiées -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_ScarlandsBiome</defName>
+			<label>Visit scarlands</label>
+			<description>Visit a scarlands biome.</description>
+			<tab>VAE_DLCTab</tab>
+			<tracker Class="AchievementsExpanded.ItemTracker">
+				<thingList>
+					<li>
+						<key>Plant_Thornvine</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Plant_TreeSnagroot</key>
+						<value>1</value>
+					</li>
+				</thingList>
+				<mustHaveAll>true</mustHaveAll>
+			</tracker>
+			<texPath>Achievements/JD_ScarlandsBiome</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>5</points>
+		</AchievementsExpanded.AchievementDef>
+
+	<!-- faune terres scarifiées -->
+		<AchievementsExpanded.AchievementDef MayRequire="Ludeon.RimWorld.Odyssey">
+			<defName>JD_ScarlandsFauna</defName>
+			<label>Fauna of scarlands</label>
+			<description>Have these 6 animals from the scarlands biome (bog hound, pig, crow, panther, raccoon, monitor lizard).</description>
+			<tab>VAE_DLCTab</tab>
+
+			<tracker Class="AchievementsExpanded.KindDefTracker">
+				<kindDefs>
+					<li>
+						<key>Pig</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Panther</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>BogHound</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Raccoon</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>MonitorLizard</key>
+						<value>1</value>
+					</li>
+					<li>
+						<key>Crow</key>
+						<value>1</value>
+					</li>
+				</kindDefs>
+			</tracker>
+
+			<texPath>Achievements/JD_ScarlandsFauna</texPath>
+			<bgtexPath>Achievements/DLC_Odyssey</bgtexPath>
+			<points>50</points>
+		</AchievementsExpanded.AchievementDef>
+
+
+</Defs>

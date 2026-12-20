@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Vanilla Weapons Expanded [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>VanillaExpanded.VWE</packageId>
+			<displayName>Vanilla Weapons Expanded</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/1814383360</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.VanillaExpanded.VWE.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Vanilla Weapons Expanded &lt;/b&gt; &lt;/size&gt;
+
+
+Vanilla Weapons Expanded fait partie d'une série de mods s'intéressant à la vie quotidienne sur Rimworld. Associé aux tout nouveaux Vanilla Apparel Expanded et Vanilla Armours Expanded, vous pouvez apporter à votre jeu quelque chose qui vous occupera pendant des jours.
+
+Les armes sont réparties dans l'arbre technologique, ce qui permet une progression réaliste et longue, rendant les armes de haute technologie encore plus gratifiantes. Cependant, gardez à l'esprit que toutes les armes sont parfaitement équilibrées, conformément aux armes Vanilla, ce qui signifie qu'un fusil de combat ajouté par ce mod ne sera pas nécessairement meilleur qu'un fusil d'assaut standard dans certaines situations.
+	</description>
+
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>VanillaExpanded.VWE</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li>joedox.vanillamegapack.fr</li>
+	</incompatibleWith>
+
+</ModMetaData>

@@ -787,8 +787,14 @@
 <!-- EN: arquebus grapeshot -->
 <VFEM2_Bullet_Arquebus.label>bille d'arquebuse</VFEM2_Bullet_Arquebus.label>
 
+<!-- EN: flintlock shot -->
+<VFEM2_Bullet_Flintlock.label>balle de pistolet à silex</VFEM2_Bullet_Flintlock.label>
+
 <!-- EN: handcannon grapeshot -->
 <VFEM2_Bullet_HandCannon.label>bille de canon à main</VFEM2_Bullet_HandCannon.label>
+
+<!-- EN: musket shot -->
+<VFEM2_Bullet_Musket.label>balle de mousquet</VFEM2_Bullet_Musket.label>
 
 <!-- EN: arquebus -->
 <VFEM2_Gun_Arquebus.label>arquebuse</VFEM2_Gun_Arquebus.label>
@@ -801,6 +807,17 @@
 <!-- EN: arquebus -->
 <VFEM2_Gun_Arquebus.verbs.Verb_ShootWithSmoke.label>arquebuse</VFEM2_Gun_Arquebus.verbs.Verb_ShootWithSmoke.label>
 
+<!-- EN: flintlock -->
+<VFEM2_Gun_Flintlock.label>pistolet à silex</VFEM2_Gun_Flintlock.label>
+<!-- EN: A simple, heavy pistol utilizing a flintlock mechanism. It fires a powerful shot at close-to-medium range but is slow to reload. The lead ball loses velocity and damage with distance, and is extremely ineffective against armor. Due to the chempowder reaction when firing the flintlock, plumes of blindsmoke are ejected from the barrel. -->
+<VFEM2_Gun_Flintlock.description>Un pistolet simple et lourd, doté d'un mécanisme à silex. Il délivre un tir puissant à courte et moyenne portée, mais son rechargement est lent. La balle de plomb perd de la vitesse et de la puissance de frappe avec la distance, et s'avère extrêmement inefficace contre les armures. En raison de la réaction de la poudre noire lors de la mise à feu du pistolet à silex, un nuage de fumée est évacué du canon.</VFEM2_Gun_Flintlock.description>
+<!-- EN: grip -->
+<VFEM2_Gun_Flintlock.tools.grip.label>poignée</VFEM2_Gun_Flintlock.tools.grip.label>
+<!-- EN: barrel -->
+<VFEM2_Gun_Flintlock.tools.barrel.label>canon</VFEM2_Gun_Flintlock.tools.barrel.label>
+<!-- EN: flintlock -->
+<VFEM2_Gun_Flintlock.verbs.Verb_ShootWithSmoke.label>pistolet à silex</VFEM2_Gun_Flintlock.verbs.Verb_ShootWithSmoke.label>
+
 <!-- EN: hand cannon -->
 <VFEM2_Gun_HandCannon.label>canon à main</VFEM2_Gun_HandCannon.label>
 <!-- EN: An ancient crude but deadly firearm, the hand cannon fires a devastating grapeshot over a short distance. The lead balls lose velocity and damage with distance, and are extremely ineffective against armor. Due to the chempowder reaction when firing the arquebus, plumes of blindsmoke are ejected from the barrel. -->
@@ -811,6 +828,19 @@
 <VFEM2_Gun_HandCannon.tools.barrel.label>canon</VFEM2_Gun_HandCannon.tools.barrel.label>
 <!-- EN: hand cannon -->
 <VFEM2_Gun_HandCannon.verbs.Verb_ShootWithSmoke.label>canon à main</VFEM2_Gun_HandCannon.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: musket -->
+<VFEM2_Gun_Musket.label>mousquet</VFEM2_Gun_Musket.label>
+<!-- EN: A long-barreled, smoothbore firearm, the musket is a weapon of the line infantry. The lead ball loses velocity and damage with distance, and is extremely ineffective against armor. Due to the chempowder reaction when firing the musket, plumes of blindsmoke are ejected from the barrel. -->
+<VFEM2_Gun_Musket.description>Arme à feu à canon long et à âme lisse, le mousquet est l'arme de l'infanterie de ligne. La balle de plomb perd de la vitesse et de sa puissance de frappe avec la distance, et s'avère extrêmement inefficace contre les armures. En raison de la réaction de la poudre noire lors de la mise à feu du mousquet, un nuage de fumée est évacué du canon.</VFEM2_Gun_Musket.description>
+<!-- EN: stock -->
+<VFEM2_Gun_Musket.tools.stock.label>crosse</VFEM2_Gun_Musket.tools.stock.label>
+<!-- EN: barrel -->
+<VFEM2_Gun_Musket.tools.barrel.label>canon</VFEM2_Gun_Musket.tools.barrel.label>
+<!-- EN: bayonet -->
+<VFEM2_Gun_Musket.tools.bayonet.label>baïonnette</VFEM2_Gun_Musket.tools.bayonet.label>
+<!-- EN: musket -->
+<VFEM2_Gun_Musket.verbs.Verb_ShootWithSmoke.label>mousquet</VFEM2_Gun_Musket.verbs.Verb_ShootWithSmoke.label>
 
 <!-- EN: throwing axe -->
 <VFEM2_ThrowingAxe.label>hache de lancer</VFEM2_ThrowingAxe.label>

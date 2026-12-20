@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- Si Vanilla Apparel Expanded n'est pas présent. -->
+<!-- EN: military clothing -->
+<VAE_MilitaryClothing.label>vêtements militaire</VAE_MilitaryClothing.label>
+<!-- EN: Craft weatherproof outfits to protect your soldiers. -->
+<VAE_MilitaryClothing.description>Vous permet de fabriquer des vêtements imperméables pour protéger vos soldats.</VAE_MilitaryClothing.description>
+<!-- EN:
+  <li>subject->tactical gear</li>
+  <li>subject_story->designed camouflage that blends into multiple terrains</li>
+  <li>subject_story->created armor inserts that are both lightweight and bulletproof</li>
+  <li>subject_story->equipped units with climate-controlled battle dress</li>
+  <li>subject_gerund->assembling advanced military outfits</li>
+-->
+<VAE_MilitaryClothing.generalRules.rulesStrings>
+  <li>subject->vêtements militaire</li>
+  <li>subject_story->a conçu un camouflage pour se fondre dans de multiples terrains</li>
+  <li>subject_story->a créé des inserts d'armure à la fois légers et pare-balles</li>
+  <li>subject_story->a équipé les unités de tenues de combat climatisées</li>
+  <li>subject_gerund->l'assemblage d'équipements militaires avancés</li>
+</VAE_MilitaryClothing.generalRules.rulesStrings>
+
+
+</LanguageData>

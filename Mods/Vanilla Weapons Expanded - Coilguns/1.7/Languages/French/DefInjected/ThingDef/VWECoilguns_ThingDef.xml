@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: bullet hole -->
+<VWE_Filth_BulletHole.label>impact de balle</VWE_Filth_BulletHole.label>
+
+
+<!-- EN: gauss lance sabot -->
+<VWE_Bullet_GaussLance_Ionized.label>balle de lanceur gauss</VWE_Bullet_GaussLance_Ionized.label>
+
+<!-- EN: gauss lance sabot -->
+<VWE_Bullet_GaussLance_LowPower_Ionized.label>balle de lanceur gauss</VWE_Bullet_GaussLance_LowPower_Ionized.label>
+
+<!-- EN: gauss revolver sabot -->
+<VWE_Bullet_GaussMagnum_Ionized.label>balle de magnum gauss</VWE_Bullet_GaussMagnum_Ionized.label>
+
+<!-- EN: gauss revolver sabot -->
+<VWE_Bullet_GaussMagnum_LowPower_Ionized.label>balle de magnum gauss</VWE_Bullet_GaussMagnum_LowPower_Ionized.label>
+
+<!-- EN: gauss rifle sabot -->
+<VWE_Bullet_GaussRifle_Ionized.label>balle de fusil d'assaut gauss</VWE_Bullet_GaussRifle_Ionized.label>
+
+<!-- EN: gauss rifle sabot -->
+<VWE_Bullet_GaussRifle_LowPower_Ionized.label>balle de fusil d'assaut gauss</VWE_Bullet_GaussRifle_LowPower_Ionized.label>
+
+
+<!-- EN: gauss lance sabot -->
+<VWE_Bullet_GaussLance.label>balle de lanceur gauss</VWE_Bullet_GaussLance.label>
+
+<!-- EN: gauss lance sabot -->
+<VWE_Bullet_GaussLance_LowPower.label>balle de lanceur gauss</VWE_Bullet_GaussLance_LowPower.label>
+
+<!-- EN: gauss revolver sabot -->
+<VWE_Bullet_GaussMagnum.label>balle de magnum gauss</VWE_Bullet_GaussMagnum.label>
+
+<!-- EN: gauss revolver sabot -->
+<VWE_Bullet_GaussMagnum_LowPower.label>balle de magnum gauss</VWE_Bullet_GaussMagnum_LowPower.label>
+
+<!-- EN: gauss rifle sabot -->
+<VWE_Bullet_GaussRifle.label>balle de fusil d'assaut gauss</VWE_Bullet_GaussRifle.label>
+
+<!-- EN: gauss rifle sabot -->
+<VWE_Bullet_GaussRifle_LowPower.label>balle de fusil d'assaut gauss</VWE_Bullet_GaussRifle_LowPower.label>
+
+<!-- EN: gauss lance -->
+<VWE_Gun_GaussLance.label>lanceur gauss</VWE_Gun_GaussLance.label>
+<!-- EN: A powerful, long range mass driver lance utilizing magnetic acceleration to launch ferromagnetic sabots. The incredible velocity and specialized ammunition allow it to completely negate most forms of conventional armor. -->
+<VWE_Gun_GaussLance.description>Une lance à propulsion de masse puissante et à longue portée qui utilise l'accélération magnétique pour propulser des sabots ferromagnétiques. Sa vitesse incroyable et ses munitions spécialisées lui permettent de neutraliser complètement la plupart des types de blindages conventionnels.</VWE_Gun_GaussLance.description>
+<!-- EN: High-power mode improves penetration capability of the shots, allowing them to penetrate several targets, but increases the warm up time of the weapon. The damage diminishes with each target hit. -->
+<VWE_Gun_GaussLance.comps.CompMultiVerbWeapon.gizmoDescription>Le mode haute puissance améliore la capacité de pénétration des tirs, leur permettant de transpercer plusieurs cibles, mais allonge le temps de visée de l'arme. Les dégâts diminuent à chaque cible touchée.</VWE_Gun_GaussLance.comps.CompMultiVerbWeapon.gizmoDescription>
+<!-- EN: High-power mode -->
+<VWE_Gun_GaussLance.comps.CompMultiVerbWeapon.gizmoLabel>Mode haute puissance</VWE_Gun_GaussLance.comps.CompMultiVerbWeapon.gizmoLabel>
+<!-- EN: barrel -->
+<VWE_Gun_GaussLance.tools.barrel.label>canon</VWE_Gun_GaussLance.tools.barrel.label>
+<!-- EN: low power shot -->
+<VWE_Gun_GaussLance.verbs.low_power_shot.label>basse puissance</VWE_Gun_GaussLance.verbs.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_Gun_GaussLance.verbs.high_power_shot.label>haut puissance</VWE_Gun_GaussLance.verbs.high_power_shot.label>
+
+<!-- EN: gauss revolver -->
+<VWE_Gun_GaussMagnum.label>magnum gauss</VWE_Gun_GaussMagnum.label>
+<!-- EN: A powerful mass driver pistol utilizing magnetic acceleration to launch ferromagnetic sabots. The incredible velocity and specialized ammunition allow it to completely negate most forms of conventional armor. -->
+<VWE_Gun_GaussMagnum.description>Un pistolet à propulsion de masse puissant qui utilise l'accélération magnétique pour propulser des projectiles ferromagnétiques. Sa vitesse incroyable et ses munitions spécialisées lui permettent de neutraliser complètement la plupart des types de blindages conventionnels.</VWE_Gun_GaussMagnum.description>
+<!-- EN: High-power mode improves penetration capability of the shots, allowing them to penetrate several targets, but increases the warm up time of the weapon. The damage diminishes with each target hit. -->
+<VWE_Gun_GaussMagnum.comps.CompMultiVerbWeapon.gizmoDescription>Le mode haute puissance améliore la capacité de pénétration des tirs, leur permettant de transpercer plusieurs cibles, mais allonge le temps de visée de l'arme. Les dégâts diminuent à chaque cible touchée.</VWE_Gun_GaussMagnum.comps.CompMultiVerbWeapon.gizmoDescription>
+<!-- EN: High-power mode -->
+<VWE_Gun_GaussMagnum.comps.CompMultiVerbWeapon.gizmoLabel>Mode haute puissance</VWE_Gun_GaussMagnum.comps.CompMultiVerbWeapon.gizmoLabel>
+<!-- EN: grip -->
+<VWE_Gun_GaussMagnum.tools.grip.label>poignée</VWE_Gun_GaussMagnum.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_GaussMagnum.tools.barrel.label>canon</VWE_Gun_GaussMagnum.tools.barrel.label>
+<!-- EN: low power shot -->
+<VWE_Gun_GaussMagnum.verbs.low_power_shot.label>basse puissance</VWE_Gun_GaussMagnum.verbs.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_Gun_GaussMagnum.verbs.high_power_shot.label>haut puissance</VWE_Gun_GaussMagnum.verbs.high_power_shot.label>
+
+<!-- EN: gauss rifle -->
+<VWE_Gun_GaussRifle.label>fusil d'assaut gauss</VWE_Gun_GaussRifle.label>
+<!-- EN: A powerful mass driver rifle utilizing magnetic acceleration to launch ferromagnetic sabots. The incredible velocity and specialized ammunition allow it to completely negate most forms of conventional armor. -->
+<VWE_Gun_GaussRifle.description>Un fusil à propulsion magnétique puissant qui utilise l'accélération magnétique pour propulser des projectiles ferromagnétiques. Sa vitesse incroyable et ses munitions spécialisées lui permettent de neutraliser complètement la plupart des types de blindages conventionnels.</VWE_Gun_GaussRifle.description>
+<!-- EN: High-power mode improves penetration capability of the shots, allowing them to penetrate several targets, but increases the warm up time of the weapon. The damage diminishes with each target hit. -->
+<VWE_Gun_GaussRifle.comps.CompMultiVerbWeapon.gizmoDescription>Le mode haute puissance améliore la capacité de pénétration des tirs, leur permettant de transpercer plusieurs cibles, mais allonge le temps de visée de l'arme. Les dégâts diminuent à chaque cible touchée.</VWE_Gun_GaussRifle.comps.CompMultiVerbWeapon.gizmoDescription>
+<!-- EN: High-power mode -->
+<VWE_Gun_GaussRifle.comps.CompMultiVerbWeapon.gizmoLabel>Mode haute puissance</VWE_Gun_GaussRifle.comps.CompMultiVerbWeapon.gizmoLabel>
+<!-- EN: stock -->
+<VWE_Gun_GaussRifle.tools.stock.label>crosse</VWE_Gun_GaussRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_GaussRifle.tools.barrel.label>canon</VWE_Gun_GaussRifle.tools.barrel.label>
+<!-- EN: low power shot -->
+<VWE_Gun_GaussRifle.verbs.low_power_shot.label>basse puissance</VWE_Gun_GaussRifle.verbs.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_Gun_GaussRifle.verbs.high_power_shot.label>haut puissance</VWE_Gun_GaussRifle.verbs.high_power_shot.label>
+
+
+<!-- EN: unique gauss lance -->
+<VWE_Gun_GaussLance_Unique.label>lanceur gauss unique</VWE_Gun_GaussLance_Unique.label>
+<!-- EN: A gauss lance with customized parts. -->
+<VWE_Gun_GaussLance_Unique.description>Un lanceur gauss avec des pièces personnalisées.</VWE_Gun_GaussLance_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_GaussLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_GaussLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_GaussLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_GaussLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: High-power mode improves penetration capability of the shots, allowing them to penetrate several targets, but increases the warm up time of the weapon. The damage diminishes with each target hit. -->
+<VWE_Gun_GaussLance_Unique.comps.CompMultiVerbWeapon.gizmoDescription>Le mode haute puissance améliore la capacité de pénétration des tirs, leur permettant de transpercer plusieurs cibles, mais allonge le temps de visée de l'arme. Les dégâts diminuent à chaque cible touchée.</VWE_Gun_GaussLance_Unique.comps.CompMultiVerbWeapon.gizmoDescription>
+<!-- EN: High-power mode -->
+<VWE_Gun_GaussLance_Unique.comps.CompMultiVerbWeapon.gizmoLabel>Mode haute puissance</VWE_Gun_GaussLance_Unique.comps.CompMultiVerbWeapon.gizmoLabel>
+<!-- EN: gauss lance -->
+<VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.0>lanceur gauss</VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: headshotter -->
+<VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.1>tireur de tête</VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: snipegun -->
+<VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.2>fusil d'abattage</VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: stalker -->
+<VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.3>traqueur</VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: assassinator -->
+<VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.4>assassin</VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.4>
+<!-- EN: barrel -->
+<VWE_Gun_GaussLance_Unique.tools.barrel.label>canon</VWE_Gun_GaussLance_Unique.tools.barrel.label>
+<!-- EN: low power shot -->
+<VWE_Gun_GaussLance_Unique.verbs.low_power_shot.label>basse puissance</VWE_Gun_GaussLance_Unique.verbs.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_Gun_GaussLance_Unique.verbs.high_power_shot.label>haut puissance</VWE_Gun_GaussLance_Unique.verbs.high_power_shot.label>
+
+<!-- EN: unique gauss revolver -->
+<VWE_Gun_GaussMagnum_Unique.label>magnum gauss unique</VWE_Gun_GaussMagnum_Unique.label>
+<!-- EN: A gauss revolver with customized parts. -->
+<VWE_Gun_GaussMagnum_Unique.description>Un magnum gauss avec des pièces personnalisées.</VWE_Gun_GaussMagnum_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_GaussMagnum_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_GaussMagnum_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: High-power mode improves penetration capability of the shots, allowing them to penetrate several targets, but increases the warm up time of the weapon. The damage diminishes with each target hit. -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompMultiVerbWeapon.gizmoDescription>Le mode haute puissance améliore la capacité de pénétration des tirs, leur permettant de transpercer plusieurs cibles, mais allonge le temps de visée de l'arme. Les dégâts diminuent à chaque cible touchée.</VWE_Gun_GaussMagnum_Unique.comps.CompMultiVerbWeapon.gizmoDescription>
+<!-- EN: High-power mode -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompMultiVerbWeapon.gizmoLabel>Mode haute puissance</VWE_Gun_GaussMagnum_Unique.comps.CompMultiVerbWeapon.gizmoLabel>
+<!-- EN: gauss revolver -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.0>magnum gauss</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: revolver -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.1>revolver</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: six-shooter -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.2>six-coups</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: iron -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.3>fer</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: hammer -->
+<VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.4>marteau</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.4>
+<!-- EN: grip -->
+<VWE_Gun_GaussMagnum_Unique.tools.grip.label>poignée</VWE_Gun_GaussMagnum_Unique.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_GaussMagnum_Unique.tools.barrel.label>canon</VWE_Gun_GaussMagnum_Unique.tools.barrel.label>
+<!-- EN: low power shot -->
+<VWE_Gun_GaussMagnum_Unique.verbs.low_power_shot.label>basse puissance</VWE_Gun_GaussMagnum_Unique.verbs.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_Gun_GaussMagnum_Unique.verbs.high_power_shot.label>haut puissance</VWE_Gun_GaussMagnum_Unique.verbs.high_power_shot.label>
+
+<!-- EN: unique gauss rifle -->
+<VWE_Gun_GaussRifle_Unique.label>fusil d'assaut gauss unique</VWE_Gun_GaussRifle_Unique.label>
+<!-- EN: A gauss rifle with customized parts. -->
+<VWE_Gun_GaussRifle_Unique.description>Un fusil d'assaut gauss avec des pièces personnalisées.</VWE_Gun_GaussRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_GaussRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_GaussRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_GaussRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_GaussRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: High-power mode improves penetration capability of the shots, allowing them to penetrate several targets, but increases the warm up time of the weapon. The damage diminishes with each target hit. -->
+<VWE_Gun_GaussRifle_Unique.comps.CompMultiVerbWeapon.gizmoDescription>Le mode haute puissance améliore la capacité de pénétration des tirs, leur permettant de transpercer plusieurs cibles, mais allonge le temps de visée de l'arme. Les dégâts diminuent à chaque cible touchée.</VWE_Gun_GaussRifle_Unique.comps.CompMultiVerbWeapon.gizmoDescription>
+<!-- EN: High-power mode -->
+<VWE_Gun_GaussRifle_Unique.comps.CompMultiVerbWeapon.gizmoLabel>Mode haute puissance</VWE_Gun_GaussRifle_Unique.comps.CompMultiVerbWeapon.gizmoLabel>
+<!-- EN: gauss rifle -->
+<VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil d'assaut gauss</VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: war rifle -->
+<VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: wargun -->
+<VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: fusil -->
+<VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_GaussRifle_Unique.tools.stock.label>crosse</VWE_Gun_GaussRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_GaussRifle_Unique.tools.barrel.label>canon</VWE_Gun_GaussRifle_Unique.tools.barrel.label>
+<!-- EN: low power shot -->
+<VWE_Gun_GaussRifle_Unique.verbs.low_power_shot.label>basse puissance</VWE_Gun_GaussRifle_Unique.verbs.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_Gun_GaussRifle_Unique.verbs.high_power_shot.label>haut puissance</VWE_Gun_GaussRifle_Unique.verbs.high_power_shot.label>
+
+
+</LanguageData>

@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Gravcore detected: Gravship graveyard -->
+<VGE_GravshipGraveyard.questAvailableLetterLabel>Cœur à graviton détecté : Cimetière de vaisseaux</VGE_GravshipGraveyard.questAvailableLetterLabel>
+<!-- EN:
+  <li>questDescription->You have detected the distinct energy signature of a gravcore emanating from a massive field of debris: a gravship graveyard. You know that when you arrive, your navigation systems will be locked. An ancient signal jammer is active within the debris field, preventing your gravship from initiating the launch. You must navigate through the field of unstable ancient gravmines, locate the source of the jamming, and neutralize it to escape.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.</li>
+-->
+<VGE_GravshipGraveyard.questDescriptionRules.rulesStrings>
+  <li>questDescription->Vous avez détecté la signature énergétique caractéristique d’un cœur à graviton émanant d’un immense champ de débris : un cimetière de vaisseaux gravitationnels. Vous savez qu’à votre arrivée, vos systèmes de navigation seront bloqués. Un ancien brouilleur de signaux est actif au sein du champ de débris, empêchant votre vaisseau gravitationnel de déclencher le lancement. Vous devez traverser ce champ d'anciennes mines à graviton et instables, localiser la source du brouillage et la neutraliser pour vous échapper.\n\nSoyez prudent, les positions orbitales sont extrêmement dangereuses. Équipez vos colons de combinaisons pressurisées. Préparez votre voyage de retour, car il est très difficile de vivre en orbite pendant de longues périodes.</li>
+</VGE_GravshipGraveyard.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->gravship graveyard</li>
+-->
+<VGE_GravshipGraveyard.questNameRules.rulesStrings>
+  <li>questName->cimetière de vaisseaux</li>
+</VGE_GravshipGraveyard.questNameRules.rulesStrings>
+
+<!-- EN: Gravcore detected: Infested installation -->
+<VGE_InfestedInstallation.questAvailableLetterLabel>Cœur à graviton détecté : Installation infestée</VGE_InfestedInstallation.questAvailableLetterLabel>
+<!-- EN:
+  <li>questDescription->You have detected the energy signature of a gravcore. The signal is coming from an abandoned orbital station infested with exoinsectoids. Scans reveal numerous hives on board. You must navigate the infested ruins, defeat the exoinsectoid defenders, and destroy the infested gravlock tether which will continue spawning new exoinsectoids throughout the platform. Once destroyed, you will be able to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.</li>
+-->
+<VGE_InfestedInstallation.questDescriptionRules.rulesStrings>
+  <li>questDescription->Vous avez détecté la signature énergétique d’un cœur à graviton. Le signal provient d’une station orbitale abandonnée infestée d’exo-insectoïdes. Les analyses révèlent la présence de nombreuses ruches à bord. Vous devez vous frayer un chemin à travers les ruines infestées, vaincre les défenseurs exo-insectoïdes et détruire l'ancrage à graviton infesté qui continue de faire apparaître de nouveaux exo-insectoïdes sur toute la plateforme. Une fois celui-ci détruit, vous pourrez récupérer le cœur à graviton.\n\nSoyez prudent, les sites orbitaux sont extrêmement dangereux. Équipez vos colons de combinaisons pressurisées. Préparez votre voyage de retour, car il est très difficile de vivre en orbite pendant de longues périodes.</li>
+</VGE_InfestedInstallation.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Infested installation</li>
+-->
+<VGE_InfestedInstallation.questNameRules.rulesStrings>
+  <li>questName->installation infestée</li>
+</VGE_InfestedInstallation.questNameRules.rulesStrings>
+
+<!-- EN:
+  <li>questDescription->[discoveryMethod] the location of a derelict gravship. This ancient hulk, ruined by countless years in orbit, is a trove of salvage, including rare gravlite and advanced components.\n\nThe wreck is currently [threatDescription], making any attempt at recovery a dangerous venture. You can reach the location with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.</li>
+-->
+<VGE_OpportunitySite_DerelictGravship.questDescriptionRules.rulesStrings>
+  <li>questDescription->[discoveryMethod] l'emplacement d'un vaisseau gravitationnel abandonné. Cette ancienne carcasse, ravagée par d'innombrables années passées en orbite, recèle une mine de ressources à récupérer, notamment du gravlite rare et des composants avancés.\n\nL'épave est actuellement [threatDescription], ce qui fait de toute tentative de récupération une entreprise périlleuse. Vous pouvez vous rendre sur place à bord de capsules de transport, de navettes ou d'un vaisseau gravitationnel. Équipez vos colons de tenues orbitales adéquates avant le départ.</li>
+</VGE_OpportunitySite_DerelictGravship.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Derelict gravship</li>
+-->
+<VGE_OpportunitySite_DerelictGravship.questNameRules.rulesStrings>
+  <li>questName->vaisseau gravitationnel abandonné</li>
+</VGE_OpportunitySite_DerelictGravship.questNameRules.rulesStrings>
+<!-- EN: You have discovered -->
+<VGE_OpportunitySite_DerelictGravship.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Vous avez découvert</VGE_OpportunitySite_DerelictGravship.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
+<!-- EN:
+  <li>questDescription->[discoveryMethod] the location of a dormant, automated warplatform. This hostile satellite is filled with anti-air defenses and gauss bombards that will open fire the moment you land.\n\nThe platform is heavily defended by security turrets, roaming sentry drones, and hidden mechanical traps. At the center of the installation sits a warcomputer coordinating the network. If your colonists can survive the landing and push through to hack or destroy the warcomputer, the gauss bombards will be permanently disabled, leaving the platform's high-tech salvage for the taking.\n\nYou can reach the warplatform with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.</li>
+-->
+<VGE_OpportunitySite_DormantWarplatform.questDescriptionRules.rulesStrings>
+  <li>questDescription->[discoveryMethod] l'emplacement d'une plateforme de combat automatisée et inactive. Ce satellite hostile regorge de défenses antiaériennes et de canons gauss qui ouvriront le feu dès votre atterrissage.\n\nLa plateforme est lourdement défendue par des tourelles de sécurité, des drones sentinelles itinérants et des pièges mécaniques dissimulés. Au centre de l'installation se trouve un ordinateur de combat qui coordonne le réseau. Si vos colons parviennent à survivre à l'atterrissage et à se frayer un chemin pour pirater ou détruire l'ordinateur de combat, les canons gauss seront définitivement désactivés, vous permettant ainsi de récupérer le matériel high-tech de la plateforme.\n\nVous pouvez atteindre la plateforme de combat à l'aide de capsules de transport, de navettes ou d'un vaisseau gravitationnel. Équipez vos colons de tenues orbitales adéquates avant le départ.</li>
+</VGE_OpportunitySite_DormantWarplatform.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Warplatform</li>
+-->
+<VGE_OpportunitySite_DormantWarplatform.questNameRules.rulesStrings>
+  <li>questName->plateforme de combat</li>
+</VGE_OpportunitySite_DormantWarplatform.questNameRules.rulesStrings>
+<!-- EN: You have discovered -->
+<VGE_OpportunitySite_DormantWarplatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Vous avez découvert</VGE_OpportunitySite_DormantWarplatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
+<!-- EN:
+  <li>questDescription-> [discoveryMethod] the location of an asteroid infested with insectoids. The creatures have carved tunnels into the rock, filling them with debris and salvage from passing wrecks.\n\nThe asteroid could hold great value, but the infestation will not be easy to dislodge. You detect clear signs of insectoid activity.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.</li>
+-->
+<VGE_OpportunitySite_InfestedAsteroid.questDescriptionRules.rulesStrings>
+  <li>questDescription->[discoveryMethod] l'emplacement d'un astéroïde infesté d'insectoïdes. Ces créatures ont creusé des tunnels dans la roche, qu'elles ont remplis de débris et d'épaves récupérées au passage.\n\nCet astéroïde pourrait receler une grande valeur, mais il ne sera pas facile de venir à bout de cette infestation. Vous détectez des signes évidents d'activité insectoïde.\n\nVous pouvez rejoindre l'astéroïde à bord de capsules de transport, de navettes ou d'un vaisseau gravitationnel. Équipez vos colons de tenues orbitales adéquates avant le départ.</li>
+</VGE_OpportunitySite_InfestedAsteroid.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Infested Asteroid</li>
+-->
+<VGE_OpportunitySite_InfestedAsteroid.questNameRules.rulesStrings>
+  <li>questName->astéroïde infesté</li>
+</VGE_OpportunitySite_InfestedAsteroid.questNameRules.rulesStrings>
+<!-- EN: You have discovered -->
+<VGE_OpportunitySite_InfestedAsteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Vous avez découvert</VGE_OpportunitySite_InfestedAsteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
+<!-- EN:
+  <li>questDescription->A large meteorite has struck ground nearby. It has left behind a lump of vacstone. Vacstone is required for construction of the more advanced gravship technology. You can send a mining party to retrieve it, but chances are if you wait long enough, someone else will lay claim to it.</li>
+-->
+<VGE_OpportunitySite_VacstoneMeteor.questDescriptionRules.rulesStrings>
+  <li>questDescription->Une grosse météorite s'est écrasée non loin d'ici. Elle a laissé derrière elle un morceau de vaccolithe. La vaccolithe est indispensable à la construction de vaisseaux gravitationnels de dernière génération. Vous pouvez envoyer une équipe de mineurs pour aller la récupérer, mais il y a de fortes chances que, si vous attendez trop longtemps, quelqu'un d'autre s'en empare avant vous.</li>
+</VGE_OpportunitySite_VacstoneMeteor.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Vacstone Meteor</li>
+-->
+<VGE_OpportunitySite_VacstoneMeteor.questNameRules.rulesStrings>
+  <li>questName->météorite de vaccolithe</li>
+</VGE_OpportunitySite_VacstoneMeteor.questNameRules.rulesStrings>
+<!-- EN: Quest expired: [resolvedQuestName] -->
+<VGE_OpportunitySite_VacstoneMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</VGE_OpportunitySite_VacstoneMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+<!-- EN: Others have mined the Vacstone meteor. The quest [resolvedQuestName] has expired. -->
+<VGE_OpportunitySite_VacstoneMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Quelqu'un d'autre a exploité la météorite de vaccolithe. La quête [resolvedQuestName] a expiré.</VGE_OpportunitySite_VacstoneMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+<!-- EN: Gravcore detected: Salvager stronghold -->
+<VGE_SalvagerStronghold.questAvailableLetterLabel>Cœur à graviton détecté : Forteresse des récupérateurs</VGE_SalvagerStronghold.questAvailableLetterLabel>
+<!-- EN:
+  <li>questDescription->You have detected the distinct energy signature of a gravcore emanating from a large asteroid. Scans reveal that a well-armed faction of salvagers has claimed the rock, building a heavily defended stronghold upon it. An active enemy signal jammer within the facility prevents your gravship from landing in close proximity, forcing you to touch down on the dangerous outskirts of the asteroid.\n\nYou must assault the base, navigate their defenses, and destroy the gravlock tether located in the center of the compound to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.</li>
+-->
+<VGE_SalvagerStronghold.questDescriptionRules.rulesStrings>
+  <li>questDescription->Vous avez détecté la signature énergétique caractéristique d’un cœur à graviton émanant d’un gros astéroïde. Les analyses révèlent qu’une faction de récupérateurs bien armés s’est emparée de l’astéroïde et y a construit une forteresse fortement défendue. Un brouilleur de signaux ennemi actif au sein de l’installation empêche votre vaisseau gravitationnel d’atterrir à proximité, vous obligeant à vous poser à la périphérie dangereuse de l’astéroïde.\n\nVous devez prendre d'assaut la base, contourner ses défenses et détruire l'ancrage à graviton situé au centre du complexe pour récupérer le cœur à graviton.\n\nSoyez prudent, les positions orbitales sont extrêmement dangereuses. Équipez vos colons de combinaisons pressurisées. Planifiez votre voyage de retour, car il est très difficile de vivre en orbite pendant de longues périodes.</li>
+</VGE_SalvagerStronghold.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Salvager stronghold</li>
+-->
+<VGE_SalvagerStronghold.questNameRules.rulesStrings>
+  <li>questName->forteresse des récupérateurs</li>
+</VGE_SalvagerStronghold.questNameRules.rulesStrings>
+
+
+</LanguageData>

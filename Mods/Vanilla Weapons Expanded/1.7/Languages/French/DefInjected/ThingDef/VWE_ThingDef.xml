@@ -1,0 +1,1016 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: stun grenades -->
+<VWE_FlashGrenade.label>grenade assourdissante</VWE_FlashGrenade.label>
+<!-- EN: A non-lethal tactical grenade designed to temporarily incapacitate enemies. Upon detonation, it emits a powerful flash of light and a loud sound, disorienting and stunning enemies in a radius, buying time for tactical advances or retreats. -->
+<VWE_FlashGrenade.description>Une grenade tactique non létale conçue pour neutraliser temporairement les ennemis. Lors de son explosion, elle émet un puissant flash lumineux et un bruit assourdissant qui désorientent et étourdissent les ennemis dans un certain rayon, permettant ainsi de gagner du temps pour mener des avancées ou des retraites tactiques.</VWE_FlashGrenade.description>
+<!-- EN: throw flash grenade -->
+<VWE_FlashGrenade.verbs.throw_flash_grenade.label>lancer une grenade assourdissante</VWE_FlashGrenade.verbs.throw_flash_grenade.label>
+
+<!-- EN: flash grenade -->
+<VWE_Projectile_FlashGrenade.label>grenade assourdissante</VWE_Projectile_FlashGrenade.label>
+
+<!-- EN: smoke grenade -->
+<VWE_Projectile_SmokeGrenade.label>grenade fumigène</VWE_Projectile_SmokeGrenade.label>
+
+<!-- EN: smoke grenades -->
+<VWE_SmokeGrenade.label>grenade fumigène</VWE_SmokeGrenade.label>
+<!-- EN: Grenades loaded with liquified blind smoke. Upon landing, they instantly release their smoke payload. The non-toxic smoke covers an area, greatly reducing ranged accuracy and completely blocking automated turret targeting. It provides tactical cover for about a minute before dissipating. -->
+<VWE_SmokeGrenade.description>Grenades remplies de fumée aveuglante liquéfiée. À l'impact, elles libèrent instantanément leur charge fumigène. La fumée non toxique recouvre une zone, réduisant considérablement la précision à distance et bloquant complètement le verrouillage des tourelles automatiques. Elle offre une couverture tactique pendant environ une minute avant de se dissiper.</VWE_SmokeGrenade.description>
+<!-- EN: throw smoke grenade -->
+<VWE_SmokeGrenade.verbs.throw_smoke_grenade.label>lancer une grenade fumigène</VWE_SmokeGrenade.verbs.throw_smoke_grenade.label>
+
+
+<!-- EN: baton -->
+<VWE_MeleeWeapon_Baton.label>matraque</VWE_MeleeWeapon_Baton.label>
+<!-- EN: A sturdy, weighted club used for incapacitation and crowd control. Its dense construction delivers powerful blunt force trauma, favored by police and security forces for non-lethal (and sometimes lethal) engagements. -->
+<VWE_MeleeWeapon_Baton.description>Une matraque robuste et lourde utilisée pour neutraliser et contrôler les foules. Sa conception dense permet d'infliger de puissants traumatismes contondants. Elle est privilégiée par les forces de police et de sécurité pour les interventions non létales (et parfois létales).</VWE_MeleeWeapon_Baton.description>
+<!-- EN: handle -->
+<VWE_MeleeWeapon_Baton.tools.handle.label>manche</VWE_MeleeWeapon_Baton.tools.handle.label>
+<!-- EN: head -->
+<VWE_MeleeWeapon_Baton.tools.head.label>tête</VWE_MeleeWeapon_Baton.tools.head.label>
+
+<!-- EN: combat knife -->
+<VWE_MeleeWeapon_CombatKnife.label>couteau de combat</VWE_MeleeWeapon_CombatKnife.label>
+<!-- EN: OA refined and deadly tool, the military combat knife has taken many forms, but the concept has always remained the same: A handle for a sure grip and a sharp edge for cutting and thrusting, optimized for battlefield use. -->
+<VWE_MeleeWeapon_CombatKnife.description>Un outil raffiné et mortel, le couteau de combat militaire a pris de nombreuses formes, mais le concept est toujours resté le même : un manche pour une prise sûre et un tranchant pour couper et transpercer, optimisé pour une utilisation sur le champ de bataille.</VWE_MeleeWeapon_CombatKnife.description>
+<!-- EN: handle -->
+<VWE_MeleeWeapon_CombatKnife.tools.handle.label>manche</VWE_MeleeWeapon_CombatKnife.tools.handle.label>
+<!-- EN: blade -->
+<VWE_MeleeWeapon_CombatKnife.tools.blade.label>lame</VWE_MeleeWeapon_CombatKnife.tools.blade.label>
+<!-- EN: point -->
+<VWE_MeleeWeapon_CombatKnife.tools.point.label>pointe</VWE_MeleeWeapon_CombatKnife.tools.point.label>
+
+<!-- EN: shovel -->
+<VWE_MeleeWeapon_Shovel.label>pelle</VWE_MeleeWeapon_Shovel.label>
+<!-- EN: One of the most versatile tools for a soldier, the entrenching tool is a simple but effective weapon. With a sturdy handle and a sharpened, heavy blade, it serves equally well for digging a trench or bludgeoning an enemy. -->
+<VWE_MeleeWeapon_Shovel.description>L'un des outils les plus polyvalents pour un soldat, la pelle de tranchée est une arme simple mais efficace. Dotée d'un manche robuste et d'une lame affûtée et lourde, elle sert aussi bien à creuser une tranchée qu'à frappé un ennemi.</VWE_MeleeWeapon_Shovel.description>
+<!-- EN: handle -->
+<VWE_MeleeWeapon_Shovel.tools.handle.label>manche</VWE_MeleeWeapon_Shovel.tools.handle.label>
+<!-- EN: edge -->
+<VWE_MeleeWeapon_Shovel.tools.edge.label>tranchant</VWE_MeleeWeapon_Shovel.tools.edge.label>
+
+
+<!-- EN: battle axe -->
+<VWE_MeleeWeapon_BattleAxe.label>hache d'armes</VWE_MeleeWeapon_BattleAxe.label>
+<!-- EN: A hefty, two-handed axe designed for cleaving through foes. Its wide, sharp blade delivers devastating cutting damage, while its mass allows for powerful but slow strikes. -->
+<VWE_MeleeWeapon_BattleAxe.description>Une hache lourde à deux mains conçue pour fendre les ennemis. Sa lame large et tranchante inflige des dégâts dévastateurs, tandis que son poids permet des coups puissants mais lents.</VWE_MeleeWeapon_BattleAxe.description>
+<!-- EN: handle -->
+<VWE_MeleeWeapon_BattleAxe.tools.handle.label>manche</VWE_MeleeWeapon_BattleAxe.tools.handle.label>
+<!-- EN: edge -->
+<VWE_MeleeWeapon_BattleAxe.tools.edge.label>tranchant</VWE_MeleeWeapon_BattleAxe.tools.edge.label>
+
+<!-- EN: poleaxe -->
+<VWE_MeleeWeapon_Halberd.label>hache d'hast</VWE_MeleeWeapon_Halberd.label>
+<!-- EN: A versatile polearm featuring a sharp axe head and a back spike, designed for rapid, decisive blows against armored foes. The reach of the poleaxe allows to strike enemies much further away. -->
+<VWE_MeleeWeapon_Halberd.description>Une arme d'hast polyvalente dotée d'une tête de hache tranchante et d'une pointe arrière, conçue pour porter des coups rapides et décisifs contre des ennemis en armure. La portée de la hache d'hast permet de frapper des ennemis beaucoup plus éloignés.</VWE_MeleeWeapon_Halberd.description>
+<!-- EN: shaft -->
+<VWE_MeleeWeapon_Halberd.tools.shaft.label>hampe</VWE_MeleeWeapon_Halberd.tools.shaft.label>
+<!-- EN: spike -->
+<VWE_MeleeWeapon_Halberd.tools.spike.label>pointe</VWE_MeleeWeapon_Halberd.tools.spike.label>
+<!-- EN: edge -->
+<VWE_MeleeWeapon_Halberd.tools.edge.label>tranchant</VWE_MeleeWeapon_Halberd.tools.edge.label>
+
+<!-- EN: hammer -->
+<VWE_MeleeWeapon_Hammer.label>marteau</VWE_MeleeWeapon_Hammer.label>
+<!-- EN: A simple, single-handed weapon with a heavy head, designed to deliver powerful blunt force to crush enemies. Using a hammer increases the construction speed slightly. -->
+<VWE_MeleeWeapon_Hammer.description>Une arme simple à une main dotée d'une tête lourde, conçue pour infliger de puissants coups contondants afin d'écraser les ennemis. L'utilisation d'un marteau augmente légèrement la vitesse de construction.</VWE_MeleeWeapon_Hammer.description>
+<!-- EN: handle -->
+<VWE_MeleeWeapon_Hammer.tools.handle.label>manche</VWE_MeleeWeapon_Hammer.tools.handle.label>
+<!-- EN: head -->
+<VWE_MeleeWeapon_Hammer.tools.head.label>tête</VWE_MeleeWeapon_Hammer.tools.head.label>
+
+
+<!-- EN: hatchet -->
+<VWE_MeleeWeapon_Axe.label>hachette</VWE_MeleeWeapon_Axe.label>
+<!-- EN: A small, single-handed axe designed for quick, repeated strikes. Its light weight and short handle allow for fast swinging speed. Using a hatchet increases the plant harvest yield slightly. -->
+<VWE_MeleeWeapon_Axe.description>Une petite hache à une main conçue pour des coups rapides et répétés. Son poids léger et son manche court permettent une vitesse de balancement rapide. L'utilisation d'une hachette augmente légèrement le rendement de la récolte des plantes.</VWE_MeleeWeapon_Axe.description>
+<!-- EN: handle -->
+<VWE_MeleeWeapon_Axe.tools.handle.label>manche</VWE_MeleeWeapon_Axe.tools.handle.label>
+<!-- EN: edge -->
+<VWE_MeleeWeapon_Axe.tools.edge.label>tranchant</VWE_MeleeWeapon_Axe.tools.edge.label>
+
+
+<!-- EN: blast tip arrow -->
+<VWE_BlastTips_Arrow.label>TOflèche à pointe explosiveDO</VWE_BlastTips_Arrow.label>
+
+<!-- EN: blast tip bolt -->
+<VWE_BlastTips_Bolt.label>carreau à pointe explosive</VWE_BlastTips_Bolt.label>
+
+<!-- EN: blast tip compound arrow -->
+<VWE_BlastTips_Compound.label>flèche composite à pointe explosive</VWE_BlastTips_Compound.label>
+
+<!-- EN: blast tip arrow -->
+<VWE_BlastTips_LargeArrow.label>flèche à pointe explosive</VWE_BlastTips_LargeArrow.label>
+
+
+<!-- EN: homing charge lance shot -->
+<VWE_Bullet_ChargeLance_Homing.label>balle chercheuse de lance-charges</VWE_Bullet_ChargeLance_Homing.label>
+
+<!-- EN: homing charge blaster shot -->
+<VWE_Bullet_ChargeLMG_Homing.label>balle chercheuse de mitrailleuse à impulsion</VWE_Bullet_ChargeLMG_Homing.label>
+
+<!-- EN: homing heavy charge blaster shot -->
+<VWE_Bullet_ChargeMinigun_Homing.label>balle chercheuse de minigun à impulsion</VWE_Bullet_ChargeMinigun_Homing.label>
+
+<!-- EN: homing charge pistol shot -->
+<VWE_Bullet_ChargePistol_Homing.label>balle chercheuse de pistolet à impulsion</VWE_Bullet_ChargePistol_Homing.label>
+
+<!-- EN: homing charge shot -->
+<VWE_Bullet_ChargeRifle_Homing.label>balle chercheuse de fusil à impulsion</VWE_Bullet_ChargeRifle_Homing.label>
+
+<!-- EN: homing charge shotgun blast -->
+<VWE_Bullet_ChargeShotgun_Homing.label>balle chercheuse de fusil à pompe à impulsion</VWE_Bullet_ChargeShotgun_Homing.label>
+
+<!-- EN: homing charge SMG shot -->
+<VWE_Bullet_ChargeSMG_Homing.label>balle chercheuse de mitraillette à impulsion</VWE_Bullet_ChargeSMG_Homing.label>
+
+
+<!-- EN: snake-shot load -->
+<VWE_Revolver_SnakeShotLoads.label>balles à grenaille</VWE_Revolver_SnakeShotLoads.label>
+
+<!-- EN: snake-shot load -->
+<VWE_Revolver_SnakeShotLoads_Heavy.label>balles à grenaille</VWE_Revolver_SnakeShotLoads_Heavy.label>
+
+
+<!-- EN: charge lance shot -->
+<VWE_Bullet_ChargeLance.label>balle de lance-charges</VWE_Bullet_ChargeLance.label>
+
+
+<!-- EN: rocket -->
+<VWE_Bullet_Rocket.label>roquette</VWE_Bullet_Rocket.label>
+
+<!-- EN: rocket launcher -->
+<VWE_Gun_RocketLauncher.label>lance-roquettes</VWE_Gun_RocketLauncher.label>
+<!-- EN: A single-use rocket launcher firing a massive, high-explosive warhead. Slow to aim with a significant minimum range due to its power, it excels against structures, mechanoids, and armored foes. Its unwieldiness, single-use nature, and sheer destruction make it a rare and scary sight in combat. -->
+<VWE_Gun_RocketLauncher.description>Un lance-roquettes à usage unique tirant une ogive massive hautement explosive. Lent à viser et doté d'une portée minimale importante en raison de sa puissance, il excelle contre les structures, les mécanoïdes et les ennemis blindés. Son manque de maniabilité, son caractère à usage unique et sa puissance destructrice font de lui une arme rare et redoutable au combat.</VWE_Gun_RocketLauncher.description>
+<!-- EN: barrel -->
+<VWE_Gun_RocketLauncher.tools.barrel.label>canon</VWE_Gun_RocketLauncher.tools.barrel.label>
+<!-- EN: rocket launcher -->
+<VWE_Gun_RocketLauncher.verbs.Verb_ShootOneUse.label>lance-roquettes</VWE_Gun_RocketLauncher.verbs.Verb_ShootOneUse.label>
+
+
+<!-- EN: anti-materiel impact shell -->
+<Bullet_AntiMaterialRifle.label>obus à impact anti-matériel</Bullet_AntiMaterialRifle.label>
+
+<!-- EN: marksman rifle bullet -->
+<Bullet_MarksmanRifle.label>balle de fusil de tireur d'élite</Bullet_MarksmanRifle.label>
+
+<!-- EN: compound bow arrow -->
+<VWE_Arrow_Compound.label>flèche d'arc à poulies</VWE_Arrow_Compound.label>
+
+<!-- EN: compound bow -->
+<VWE_Bow_Compound.label>arc à poulies</VWE_Bow_Compound.label>
+<!-- EN: A compact, sophisticated compound hunting bow. Its cam system stores high energy, providing superior accuracy and launching armor-piercing, high-velocity arrows. The reduced sound signature makes it ideal for stealthy hunting. -->
+<VWE_Bow_Compound.description>Un arc de chasse composite compact et sophistiqué. Son système de came emmagasine une grande quantité d'énergie, offrant une précision supérieure et propulsant des flèches perforantes à grande vitesse. Son bruit réduit le rend idéal pour la chasse furtive.</VWE_Bow_Compound.description>
+<!-- EN: limb -->
+<VWE_Bow_Compound.tools.limb.label>branche</VWE_Bow_Compound.tools.limb.label>
+<!-- EN: compound bow -->
+<VWE_Bow_Compound.verbs.Verb_Shoot.label>arc à poulies</VWE_Bow_Compound.verbs.Verb_Shoot.label>
+
+<!-- EN: battle rifle bullet -->
+<VWE_Bullet_BattleRifle.label>balle de fusil de combat</VWE_Bullet_BattleRifle.label>
+
+<!-- EN: carbine bullet -->
+<VWE_Bullet_Carbine.label>balle de carabine</VWE_Bullet_Carbine.label>
+
+<!-- EN: combat handgun bullet -->
+<VWE_Bullet_CombatHandgun.label>balle d'arme de poing de combat</VWE_Bullet_CombatHandgun.label>
+
+<!-- EN: flamethrower shot -->
+<VWE_Bullet_Flamethrower.label>tir de lance-flammes</VWE_Bullet_Flamethrower.label>
+
+<!-- EN: frag grenade -->
+<VWE_Bullet_GrenadeLauncher.label>grenade à fragmentation</VWE_Bullet_GrenadeLauncher.label>
+
+<!-- EN: heavy revolver bullet -->
+<VWE_Bullet_HandCannon.label>balle de revolver lourd</VWE_Bullet_HandCannon.label>
+
+<!-- EN: HMG bullet -->
+<VWE_Bullet_HMG.label>balle de mitrailleuse lourde</VWE_Bullet_HMG.label>
+
+<!-- EN: lever-action rifle bullet -->
+<VWE_Bullet_LeverActionRifle.label>balle de fusil à levier</VWE_Bullet_LeverActionRifle.label>
+
+<!-- EN: light SMG bullet -->
+<VWE_Bullet_LightSMG.label>balle de mitraillette légère</VWE_Bullet_LightSMG.label>
+
+<!-- EN: shotgun blast -->
+<VWE_Bullet_SawedOffShotgun.label>balle de fusil à canon scié</VWE_Bullet_SawedOffShotgun.label>
+
+<!-- EN: semi-automatic rifle bullet -->
+<VWE_Bullet_SemiAutomaticRifle.label>balle de fusil semi-automatique</VWE_Bullet_SemiAutomaticRifle.label>
+
+<!-- EN: service rifle bullet -->
+<VWE_Bullet_ServiceRifle.label>balle de fusil de service</VWE_Bullet_ServiceRifle.label>
+
+<!-- EN: SMG bullet -->
+<VWE_Bullet_SMG.label>balle de mitraillette</VWE_Bullet_SMG.label>
+
+<!-- EN: trench gun blast -->
+<VWE_Bullet_TrenchGun.label>balle de fusil de tranchée</VWE_Bullet_TrenchGun.label>
+
+<!-- EN: combat handgun -->
+<VWE_CombatHandgun.label>arme de poing de combat</VWE_CombatHandgun.label>
+<!-- EN: A modern, blowback-operated self-loading pistol designed for close-quarters engagement. It can be fired rapidly for superior short-range lethality and is slightly more accurate than standard autopistols. -->
+<VWE_CombatHandgun.description>Un pistolet moderne à chargement automatique et à recul, conçu pour les combats rapprochés. Il peut être utilisé en rafales pour une efficacité supérieure à courte portée et est légèrement plus précis que les pistolets automatiques standard.</VWE_CombatHandgun.description>
+<!-- EN: grip -->
+<VWE_CombatHandgun.tools.grip.label>poignée</VWE_CombatHandgun.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_CombatHandgun.tools.barrel.label>canon</VWE_CombatHandgun.tools.barrel.label>
+<!-- EN: combat handgun -->
+<VWE_CombatHandgun.verbs.Verb_Shoot.label>arme de poing de combat</VWE_CombatHandgun.verbs.Verb_Shoot.label>
+
+<!-- EN: anti-materiel rifle -->
+<VWE_Gun_AntiMaterialRifle.label>fusil anti-matériel</VWE_Gun_AntiMaterialRifle.label>
+<!-- EN: Devastating, heavy-caliber bolt-action rifle designed to engage fortified positions and armored targets. It fires an exceptionally large round for superior damage and penetration at extreme ranges. Due to its weight and recoil, it's physically demanding and requires a long aiming period before it can be accurately fired. -->
+<VWE_Gun_AntiMaterialRifle.description>Fusil à verrou de gros calibre dévastateur, conçu pour engager des positions fortifiées et des cibles blindées. Il tire des balles exceptionnellement grosses pour infliger des dégâts et une pénétration supérieurs à des distances extrêmes. En raison de son poids et de son recul, il est physiquement difficile à manier et nécessite une longue période de visée avant de pouvoir tirer avec précision.</VWE_Gun_AntiMaterialRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_AntiMaterialRifle.tools.stock.label>crosse</VWE_Gun_AntiMaterialRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_AntiMaterialRifle.tools.barrel.label>canon</VWE_Gun_AntiMaterialRifle.tools.barrel.label>
+<!-- EN: anti-materiel rifle -->
+<VWE_Gun_AntiMaterialRifle.verbs.Verb_Shoot.label>fusil anti-matériel</VWE_Gun_AntiMaterialRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: battle rifle -->
+<VWE_Gun_BattleRifle.label>fusil de combat</VWE_Gun_BattleRifle.label>
+<!-- EN: A gas-operated rifle designed to deliver a powerful, accurate shot in medium-to-long-range engagements. It uses a heavier caliber round than a standard assault rifle, sacrificing burst size for superior damage and armor penetration. -->
+<VWE_Gun_BattleRifle.description>Un fusil à gaz conçu pour offrir une puissance et une précision de tir optimales à moyenne et longue portée. Il utilise des munitions de calibre supérieur à celles d'un fusil d'assaut standard, sacrifiant la cadence de tir au profit d'une puissance de feu et d'une capacité de pénétration d'armure supérieure.</VWE_Gun_BattleRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_BattleRifle.tools.stock.label>crosse</VWE_Gun_BattleRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_BattleRifle.tools.barrel.label>canon</VWE_Gun_BattleRifle.tools.barrel.label>
+<!-- EN: battle rifle -->
+<VWE_Gun_BattleRifle.verbs.Verb_Shoot.label>fusil de combat</VWE_Gun_BattleRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: carbine -->
+<VWE_Gun_Carbine.label>carabine</VWE_Gun_Carbine.label>
+<!-- EN: A general-purpose gas-operated assault rifle, slightly shortened and lighter for enhanced maneuverability. It fires an intermediate-caliber round in a long burst, offering good close-to-medium range accuracy but sacrificing long-range precision for superior handling. -->
+<VWE_Gun_Carbine.description>Un fusil d'assaut polyvalent à gaz, légèrement raccourci et plus léger pour une meilleure maniabilité. Il tire des balles de calibre intermédiaire en rafales longues, offrant une bonne précision à courte et moyenne distance, mais sacrifiant la précision à longue portée au profit d'une maniabilité supérieure.</VWE_Gun_Carbine.description>
+<!-- EN: stock -->
+<VWE_Gun_Carbine.tools.stock.label>crosse</VWE_Gun_Carbine.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_Carbine.tools.barrel.label>canon</VWE_Gun_Carbine.tools.barrel.label>
+<!-- EN: carbine -->
+<VWE_Gun_Carbine.verbs.Verb_Shoot.label>carabine</VWE_Gun_Carbine.verbs.Verb_Shoot.label>
+
+<!-- EN: flamethrower -->
+<VWE_Gun_Flamethrower.label>lance-flammes</VWE_Gun_Flamethrower.label>
+<!-- EN: A specialized, man-portable incendiary weapon. It projects a stream of searing hot fuel that ignites on contact, rapidly spreading flame across a short-to-medium range. Highly effective against unarmored targets and excellent for clearing enclosed spaces or burning away flammable cover. -->
+<VWE_Gun_Flamethrower.description>Une arme incendiaire spécialisée et portable. Elle projette un jet de combustible brûlant qui s'enflamme au contact, propageant rapidement les flammes sur une courte à moyenne distance. Très efficace contre les cibles non blindées, elle est idéale pour dégager des espaces clos ou brûler des couvertures inflammables.</VWE_Gun_Flamethrower.description>
+<!-- EN: stock -->
+<VWE_Gun_Flamethrower.tools.stock.label>crosse</VWE_Gun_Flamethrower.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_Flamethrower.tools.barrel.label>canon</VWE_Gun_Flamethrower.tools.barrel.label>
+<!-- EN: flamethrower -->
+<VWE_Gun_Flamethrower.verbs.Verb_Shoot.label>lance-flammes</VWE_Gun_Flamethrower.verbs.Verb_Shoot.label>
+
+<!-- EN: grenade launcher -->
+<VWE_Gun_GrenadeLauncher.label>lance-grenades</VWE_Gun_GrenadeLauncher.label>
+<!-- EN: A lightweight, breech-loaded launcher that fires fragmentation grenades. It projects a frag grenade a moderate distance, inflicting damage in a small blast radius. -->
+<VWE_Gun_GrenadeLauncher.description>Un lanceur léger à chargement par la culasse qui tire des grenades à fragmentation. Il projette une grenade à fragmentation à une distance modérée, infligeant des dégâts dans un petit rayon d'explosion.</VWE_Gun_GrenadeLauncher.description>
+<!-- EN: stock -->
+<VWE_Gun_GrenadeLauncher.tools.stock.label>crosse</VWE_Gun_GrenadeLauncher.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_GrenadeLauncher.tools.barrel.label>canon</VWE_Gun_GrenadeLauncher.tools.barrel.label>
+<!-- EN: grenade launcher -->
+<VWE_Gun_GrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades</VWE_Gun_GrenadeLauncher.verbs.Verb_Shoot.label>
+
+<!-- EN: heavy revolver -->
+<VWE_Gun_HandCannon.label>revolver lourd</VWE_Gun_HandCannon.label>
+<!-- EN: A massive, high-caliber revolver, designed to deliver a devastating single punch. Its heavy frame and long barrel manage the immense recoil, making it slow to draw but highly effective at putting down targets with its powerful, armor-piercing rounds. -->
+<VWE_Gun_HandCannon.description>Un revolver massif et de gros calibre, conçu pour infliger un coup unique dévastateur. Son cadre lourd et son long canon permettent de gérer son recul important, ce qui le rend lent à dégainer mais très efficace pour neutraliser les cibles grâce à ses puissantes balles perforantes.</VWE_Gun_HandCannon.description>
+<!-- EN: grip -->
+<VWE_Gun_HandCannon.tools.grip.label>poignée</VWE_Gun_HandCannon.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_HandCannon.tools.barrel.label>canon</VWE_Gun_HandCannon.tools.barrel.label>
+<!-- EN: heavy revolver -->
+<VWE_Gun_HandCannon.verbs.Verb_Shoot.label>revolver lourd</VWE_Gun_HandCannon.verbs.Verb_Shoot.label>
+
+<!-- EN: HMG -->
+<VWE_Gun_HMG.label>mitrailleuse lourde</VWE_Gun_HMG.label>
+<!-- EN: A gas-operated heavy machine gun. Its massive frame and long barrel make it extremely heavy and slow to maneuver, but it delivers devastatingly long bursts of heavy-caliber fire, designed to suppress and tear through armored targets and groups of enemies. -->
+<VWE_Gun_HMG.description>Une mitrailleuse lourde à gaz. Son châssis massif et son long canon la rendent extrêmement lourde et lente à manier, mais elle délivre des rafales dévastatrices de tirs de gros calibre, conçues pour neutraliser et détruire les cibles blindées et les groupes d'ennemis.</VWE_Gun_HMG.description>
+<!-- EN: stock -->
+<VWE_Gun_HMG.tools.stock.label>crosse</VWE_Gun_HMG.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_HMG.tools.barrel.label>canon</VWE_Gun_HMG.tools.barrel.label>
+<!-- EN: HMG -->
+<VWE_Gun_HMG.verbs.Verb_Shoot.label>mitrailleuse lourde</VWE_Gun_HMG.verbs.Verb_Shoot.label>
+
+<!-- EN: lever-action rifle -->
+<VWE_Gun_LeverActionRifle.label>fusil à levier</VWE_Gun_LeverActionRifle.label>
+<!-- EN: A traditional hunting rifle utilizing a lever-action mechanism. It offers a balance of moderate firepower, decent accuracy, and a fast follow-up shot compared to bolt-action designs, making it a reliable weapon for medium-range engagements. -->
+<VWE_Gun_LeverActionRifle.description>Un fusil de chasse traditionnel utilisant un mécanisme à levier. Il offre un équilibre entre une puissance de feu modérée, une précision correcte et une cadence de tir rapide par rapport aux modèles à verrou, ce qui en fait une arme fiable pour les engagements à moyenne distance.</VWE_Gun_LeverActionRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_LeverActionRifle.tools.stock.label>crosse</VWE_Gun_LeverActionRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_LeverActionRifle.tools.barrel.label>canon</VWE_Gun_LeverActionRifle.tools.barrel.label>
+<!-- EN: lever-action rifle -->
+<VWE_Gun_LeverActionRifle.verbs.Verb_Shoot.label>fusil à levier</VWE_Gun_LeverActionRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: light SMG -->
+<VWE_Gun_LightSMG.label>mitraillette légère</VWE_Gun_LightSMG.label>
+<!-- EN: A small, lightweight submachine gun designed for maneuverability in close-quarters combat. It fires a rapid burst of small-caliber rounds, making it highly effective at short range but quickly losing accuracy over distance. -->
+<VWE_Gun_LightSMG.description>Une mitraillette compacte et légère conçue pour offrir une grande maniabilité dans les combats rapprochés. Elle tire des rafales rapides de balles de petit calibre, ce qui la rend très efficace à courte portée, mais perd rapidement en précision à distance.</VWE_Gun_LightSMG.description>
+<!-- EN: grip -->
+<VWE_Gun_LightSMG.tools.grip.label>poignée</VWE_Gun_LightSMG.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_LightSMG.tools.barrel.label>canon</VWE_Gun_LightSMG.tools.barrel.label>
+<!-- EN: light SMG -->
+<VWE_Gun_LightSMG.verbs.Verb_Shoot.label>mitraillette légère</VWE_Gun_LightSMG.verbs.Verb_Shoot.label>
+
+<!-- EN: marksman rifle -->
+<VWE_Gun_MarksmanRifle.label>fusil de tireur d'élite</VWE_Gun_MarksmanRifle.label>
+<!-- EN: A specialized, semi-automatic rifle. It fires a powerful round with higher velocity than a standard assault rifle, offering an excellent balance of long-range precision and a faster rate of follow-up shots. -->
+<VWE_Gun_MarksmanRifle.description>Un fusil semi-automatique spécialisé. Il tire des balles puissantes à une vitesse supérieure à celle d'un fusil d'assaut standard, offrant un excellent équilibre entre précision à longue distance et cadence de tir plus rapide.</VWE_Gun_MarksmanRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_MarksmanRifle.tools.stock.label>crosse</VWE_Gun_MarksmanRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_MarksmanRifle.tools.barrel.label>canon</VWE_Gun_MarksmanRifle.tools.barrel.label>
+<!-- EN: marksman rifle -->
+<VWE_Gun_MarksmanRifle.verbs.Verb_Shoot.label>fusil de tireur d'élite</VWE_Gun_MarksmanRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: semi-automatic rifle -->
+<VWE_Gun_SemiAutomaticRifle.label>fusil semi-automatique</VWE_Gun_SemiAutomaticRifle.label>
+<!-- EN: A durable, self-loading rifle designed for rapid, controlled fire at medium-to-long ranges. Its mechanism allows for a high rate of fire compared to bolt-action models, making it ideal for maintaining continuous pressure on an enemy. -->
+<VWE_Gun_SemiAutomaticRifle.description>Un fusil durable à chargement automatique conçu pour un tir rapide et contrôlé à moyenne et longue distance. Son mécanisme permet une cadence de tir élevée par rapport aux modèles à verrou, ce qui le rend idéal pour maintenir une pression continue sur l'ennemi.</VWE_Gun_SemiAutomaticRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_SemiAutomaticRifle.tools.stock.label>crosse</VWE_Gun_SemiAutomaticRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_SemiAutomaticRifle.tools.barrel.label>canon</VWE_Gun_SemiAutomaticRifle.tools.barrel.label>
+<!-- EN: semi-automatic rifle -->
+<VWE_Gun_SemiAutomaticRifle.verbs.Verb_Shoot.label>fusil semi-automatique</VWE_Gun_SemiAutomaticRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: service rifle -->
+<VWE_Gun_ServiceRifle.label>fusil de service</VWE_Gun_ServiceRifle.label>
+<!-- EN: A versatile and rugged assault rifle widely used around the galaxy by militia forces and mercenaries.\n\nNot as powerful as an assault rifle, but deliver 4 shot bursts. -->
+<VWE_Gun_ServiceRifle.description>Un fusil d'assaut polyvalent et robuste largement utilisé dans toute la galaxie par les milices et les mercenaires.\n\nMoins puissant qu'un fusil d'assaut, mais capable de tirer des rafales de 4 coups.</VWE_Gun_ServiceRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_ServiceRifle.tools.stock.label>crosse</VWE_Gun_ServiceRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ServiceRifle.tools.barrel.label>canon</VWE_Gun_ServiceRifle.tools.barrel.label>
+<!-- EN: service rifle -->
+<VWE_Gun_ServiceRifle.verbs.Verb_Shoot.label>fusil de service</VWE_Gun_ServiceRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: SMG -->
+<VWE_Gun_SMG.label>mitraillette</VWE_Gun_SMG.label>
+<!-- EN: Modern, magazine-fed SMG built for overwhelming close-quarters fire. It uses small-caliber rounds in a long burst, sacrificing long-range accuracy for sheer, close-up firepower. -->
+<VWE_Gun_SMG.description>Mitraillette moderne à chargeur, conçue pour un tir à bout portant dévastateur. Elle utilise des munitions de petit calibre en rafales longues, sacrifiant la précision à longue portée au profit d'une puissance de feu pure à courte portée.</VWE_Gun_SMG.description>
+<!-- EN: grip -->
+<VWE_Gun_SMG.tools.grip.label>poignée</VWE_Gun_SMG.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_SMG.tools.barrel.label>canon</VWE_Gun_SMG.tools.barrel.label>
+<!-- EN: SMG -->
+<VWE_Gun_SMG.verbs.Verb_Shoot.label>mitraillette</VWE_Gun_SMG.verbs.Verb_Shoot.label>
+
+<!-- EN: sawn-off shotgun -->
+<VWE_SawedOffShotgun.label>fusil à canon scié</VWE_SawedOffShotgun.label>
+<!-- EN: A compact, double-barreled shotgun with a shortened stock and barrel. Designed for close-quarters engagements, it delivers a devastating, wide-spread blast at extremely short range, making it a terrifying ambush weapon. -->
+<VWE_SawedOffShotgun.description>Un fusil à double canon compact, avec une crosse et un canon raccourcis. Conçu pour les combats rapprochés, il délivre une déflagration dévastatrice et diffuse à très courte portée, ce qui en fait une arme redoutable pour les embuscades.</VWE_SawedOffShotgun.description>
+<!-- EN: stock -->
+<VWE_SawedOffShotgun.tools.stock.label>crosse</VWE_SawedOffShotgun.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_SawedOffShotgun.tools.barrel.label>canon</VWE_SawedOffShotgun.tools.barrel.label>
+<!-- EN: sawn-off shotgun -->
+<VWE_SawedOffShotgun.verbs.Verb_Shoot.label>fusil à canon scié</VWE_SawedOffShotgun.verbs.Verb_Shoot.label>
+
+<!-- EN: trench gun -->
+<VWE_TrenchGun.label>fusil de tranchée</VWE_TrenchGun.label>
+<!-- EN: A modernized pump-action shotgun for close-quarters trench warfare. Solid construction and a short barrel enable rapid firing and maneuvering, delivering a devastating blast of buckshot at short range. -->
+<VWE_TrenchGun.description>Un fusil à pompe modernisé pour le combat rapproché dans les tranchées. Sa conception robuste et son canon court permettent une cadence de tir rapide et une grande maniabilité, délivrant une rafale dévastatrice de chevrotine à courte portée.</VWE_TrenchGun.description>
+<!-- EN: stock -->
+<VWE_TrenchGun.tools.stock.label>crosse</VWE_TrenchGun.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_TrenchGun.tools.barrel.label>canon</VWE_TrenchGun.tools.barrel.label>
+<!-- EN: trench gun -->
+<VWE_TrenchGun.verbs.Verb_Shoot.label>fusil de tranchée</VWE_TrenchGun.verbs.Verb_Shoot.label>
+
+
+<!-- EN: crossbow bolt -->
+<VWE_Arrow_Bolt.label>carreau d'arbalète</VWE_Arrow_Bolt.label>
+
+<!-- EN: longbow arrow -->
+<VWE_Arrow_Long.label>flèche de grand arc</VWE_Arrow_Long.label>
+
+<!-- EN: crossbow -->
+<VWE_Bow_Crossbow.label>arbalète</VWE_Bow_Crossbow.label>
+<!-- EN: A simple crossbow. It fires a standard bolt with decent accuracy and firing rate, making it a reliable mid-tier anti-armor ranged weapon. -->
+<VWE_Bow_Crossbow.description>Une arbalète simple. Elle tire des carreaux standard avec une précision et une cadence de tir correctes, ce qui en fait une arme à distance anti-armure fiable de niveau intermédiaire.</VWE_Bow_Crossbow.description>
+<!-- EN: limb -->
+<VWE_Bow_Crossbow.tools.limb.label>branche</VWE_Bow_Crossbow.tools.limb.label>
+<!-- EN: poke -->
+<VWE_Bow_Crossbow.tools.poke.label>étrier</VWE_Bow_Crossbow.tools.poke.label>
+<!-- EN: crossbow -->
+<VWE_Bow_Crossbow.verbs.Verb_Shoot.label>arbalète</VWE_Bow_Crossbow.verbs.Verb_Shoot.label>
+
+<!-- EN: longbow -->
+<VWE_Bow_Long.label>grand arc</VWE_Bow_Long.label>
+<!-- EN: A tall, powerful bow requiring great strength to draw. It launches high velocity arrows at extreme range. -->
+<VWE_Bow_Long.description>Un arc grand et puissant qui nécessite une grande force pour être bandé. Il propulse des flèches à grande vitesse sur une portée extrême.</VWE_Bow_Long.description>
+<!-- EN: limb -->
+<VWE_Bow_Long.tools.limb.label>branche</VWE_Bow_Long.tools.limb.label>
+<!-- EN: longbow -->
+<VWE_Bow_Long.verbs.Verb_Shoot.label>grand arc</VWE_Bow_Long.verbs.Verb_Shoot.label>
+
+<!-- EN: small knife -->
+<VWE_FlyingBlade.label>petit couteau</VWE_FlyingBlade.label>
+
+<!-- EN: throwing knives -->
+<VWE_Throwing_Knives.label>couteaux de lancer</VWE_Throwing_Knives.label>
+<!-- EN: A small bundle of light, balanced knives designed to be thrown rapidly. Ineffective against armor, but capable of high close-range damage. -->
+<VWE_Throwing_Knives.description>Un petit ensemble de couteaux légers et équilibrés, conçus pour être lancés rapidement. Inefficaces contre les armures, mais capables d'infliger des dégâts importants à courte portée.</VWE_Throwing_Knives.description>
+<!-- EN: handle -->
+<VWE_Throwing_Knives.tools.handle.label>manche</VWE_Throwing_Knives.tools.handle.label>
+<!-- EN: blade -->
+<VWE_Throwing_Knives.tools.blade.label>lame</VWE_Throwing_Knives.tools.blade.label>
+<!-- EN: throwing knives -->
+<VWE_Throwing_Knives.verbs.Verb_Shoot.label>couteaux de lancer</VWE_Throwing_Knives.verbs.Verb_Shoot.label>
+
+
+<!-- EN: small rock -->
+<VWE_Rock.label>petite pierre</VWE_Rock.label>
+
+<!-- EN: throwing rocks -->
+<VWE_Throwing_Rocks.label>pierres de lancer</VWE_Throwing_Rocks.label>
+<!-- EN: A handful of rocks. Can inflict minor injuries in close range. Doesn't drop on death. Simple but effective. -->
+<VWE_Throwing_Rocks.description>Une poignée de pierres. Peut infliger des blessures légères à courte distance. Ne tombe pas à la mort. Simple mais efficace.</VWE_Throwing_Rocks.description>
+<!-- EN: rock -->
+<VWE_Throwing_Rocks.tools.rock.label>pierre</VWE_Throwing_Rocks.tools.rock.label>
+<!-- EN: throwing rocks -->
+<VWE_Throwing_Rocks.verbs.Verb_Shoot.label>pierres de lancer</VWE_Throwing_Rocks.verbs.Verb_Shoot.label>
+
+
+<!-- EN: charge sniper slug -->
+<Bullet_ChargeSniperRifle.label>balle de fusil de précision à impulsion</Bullet_ChargeSniperRifle.label>
+
+<!-- EN: charge blaster shot -->
+<VWE_Bullet_ChargeLMG.label>balle de mitrailleuse à impulsion</VWE_Bullet_ChargeLMG.label>
+
+<!-- EN: heavy charge blaster shot -->
+<VWE_Bullet_ChargeMinigun.label>balle de minigun à impulsion</VWE_Bullet_ChargeMinigun.label>
+
+<!-- EN: charge pistol shot -->
+<VWE_Bullet_ChargePistol.label>balle de pistolet à impulsion</VWE_Bullet_ChargePistol.label>
+
+<!-- EN: charge shotgun blast -->
+<VWE_Bullet_ChargeShotgun.label>balle de fusil à pompe à impulsion</VWE_Bullet_ChargeShotgun.label>
+
+<!-- EN: charge SMG shot -->
+<VWE_Bullet_ChargeSMG.label>balle de mitraillette à impulsion</VWE_Bullet_ChargeSMG.label>
+
+<!-- EN: charge blaster -->
+<VWE_Gun_ChargeLMG.label>mitrailleuse à impulsion</VWE_Gun_ChargeLMG.label>
+<!-- EN: A massive, portable charge weapon designed for sustained, suppressive fire. It uses advanced pulse-charge technology to channel and release devastating shots charged with unstable energy through its heavy-duty barrel. This design sacrifices spread for sheer focused power, making it capable of tearing apart multiple enemies or structures in a single, prolonged burst. -->
+<VWE_Gun_ChargeLMG.description>Une arme lourde et portable conçue pour un tir soutenu et dissuasif. Elle utilise une technologie avancée à impulsions pour canaliser et libérer des tirs dévastateurs chargés d'énergie instable à travers son canon robuste. Cette conception sacrifie la dispersion au profit d'une puissance concentrée, ce qui lui permet de détruire plusieurs ennemis ou structures en une seule rafale prolongée.</VWE_Gun_ChargeLMG.description>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeLMG.tools.barrel.label>canon</VWE_Gun_ChargeLMG.tools.barrel.label>
+<!-- EN: charge blaster -->
+<VWE_Gun_ChargeLMG.verbs.Verb_Shoot.label>mitrailleuse à impulsion</VWE_Gun_ChargeLMG.verbs.Verb_Shoot.label>
+
+<!-- EN: heavy charge blaster -->
+<VWE_Gun_ChargeMinigun.label>minigun à impulsion</VWE_Gun_ChargeMinigun.label>
+<!-- EN: A colossal charge weapon adapted for portable use. It channels immense pulse-charge energy into heavy-caliber slugs, firing them in devastating, sustained bursts. While its mass makes it difficult to handle, it is unrivaled in its capacity to tear through hardened targets and armored columns. -->
+<VWE_Gun_ChargeMinigun.description>Une arme à impulsion colossale adaptée à une utilisation portable. Elle canalise une immense énergie à impulsion dans des projectiles de gros calibre, les tirant en rafales dévastatrices et soutenues. Bien que sa masse la rende difficile à manier, elle est inégalée dans sa capacité à détruire des cibles endurcies et des colonnes blindées.</VWE_Gun_ChargeMinigun.description>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeMinigun.tools.barrel.label>canon</VWE_Gun_ChargeMinigun.tools.barrel.label>
+<!-- EN: heavy charge blaster -->
+<VWE_Gun_ChargeMinigun.verbs.Verb_Shoot.label>minigun à impulsion</VWE_Gun_ChargeMinigun.verbs.Verb_Shoot.label>
+
+<!-- EN: charge pistol -->
+<VWE_Gun_ChargePistol.label>pistolet à impulsion</VWE_Gun_ChargePistol.label>
+<!-- EN: This high-tech, self-loading pistol uses pulse-charge technology to channel unstable energy into each shot. The charged energy is released on impact, delivering superior damage and armor penetration. Its compact size and reliability make it an ideal backup weapon in high-tech combat. -->
+<VWE_Gun_ChargePistol.description>Ce pistolet high-tech à chargement automatique utilise la technologie à impulsions pour canaliser une énergie instable dans chaque tir. L'énergie accumulée est libérée à l'impact, infligeant des dégâts importants et pénétrant les armures. Sa taille compacte et sa fiabilité en font une arme secondaire idéale dans les combats high-tech.</VWE_Gun_ChargePistol.description>
+<!-- EN: stock -->
+<VWE_Gun_ChargePistol.tools.stock.label>crosse</VWE_Gun_ChargePistol.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargePistol.tools.barrel.label>canon</VWE_Gun_ChargePistol.tools.barrel.label>
+<!-- EN: charge pistol -->
+<VWE_Gun_ChargePistol.verbs.Verb_Shoot.label>pistolet à impulsion</VWE_Gun_ChargePistol.verbs.Verb_Shoot.label>
+
+<!-- EN: charge missile launcher -->
+<VWE_Gun_ChargeRocketLauncher.label>lance-missiles à impulsion</VWE_Gun_ChargeRocketLauncher.label>
+<!-- EN: A portable, shoulder-fired launcher that uses laser targeting to fire an explosive, charged missile high into the air. The projectile follows a ballistic arc, allowing it to bypass cover and strike targets without needing a direct line of sight. Must be used in an unroofed area. -->
+<VWE_Gun_ChargeRocketLauncher.description>Un lanceur portable, tiré à l'épaule, qui utilise un système de visée laser pour tirer un missile explosif chargé haut dans les airs. Le projectile suit une trajectoire balistique, ce qui lui permet de contourner les couvertures et de frapper des cibles sans avoir besoin d'une ligne de mire directe. Doit être utilisé dans une zone à ciel ouvert.</VWE_Gun_ChargeRocketLauncher.description>
+<!-- EN: stock -->
+<VWE_Gun_ChargeRocketLauncher.tools.stock.label>crosse</VWE_Gun_ChargeRocketLauncher.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeRocketLauncher.tools.barrel.label>canon</VWE_Gun_ChargeRocketLauncher.tools.barrel.label>
+<!-- EN: charge missile launcher -->
+<VWE_Gun_ChargeRocketLauncher.verbs.Verb_Shoot_FlyOverhead.label>lance-missiles à impulsion</VWE_Gun_ChargeRocketLauncher.verbs.Verb_Shoot_FlyOverhead.label>
+
+<!-- EN: charge shotgun -->
+<VWE_Gun_ChargeShotgun.label>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun.label>
+<!-- EN: A sophisticated, high-tech scattergun utilizing pulse-charge technology. The energy is channeled into a single, high-impact slug, delivering devastating damage and superior armor penetration at close range. Its integrated pump-action mechanism cycles rounds rapidly, making it the ultimate tool for close-quarters breach and clear operations. -->
+<VWE_Gun_ChargeShotgun.description>Un fusil à pompe sophistiqué et high-tech utilisant la technologie à impulsions. L'énergie est canalisée dans une seule balle à fort impact, infligeant des dégâts dévastateurs et offrant une pénétration supérieure des blindages à courte portée. Son mécanisme à pompe intégré permet de recharger rapidement, ce qui en fait l'outil ultime pour les opérations de brèche et de nettoyage à courte distance.</VWE_Gun_ChargeShotgun.description>
+<!-- EN: stock -->
+<VWE_Gun_ChargeShotgun.tools.stock.label>crosse</VWE_Gun_ChargeShotgun.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeShotgun.tools.barrel.label>canon</VWE_Gun_ChargeShotgun.tools.barrel.label>
+<!-- EN: charge shotgun -->
+<VWE_Gun_ChargeShotgun.verbs.Verb_Shoot.label>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun.verbs.Verb_Shoot.label>
+
+<!-- EN: charge SMG -->
+<VWE_Gun_ChargeSMG.label>mitraillette à impulsion</VWE_Gun_ChargeSMG.label>
+<!-- EN: A compact submachine gun built using advanced pulse-charge technology. It fires a rapid burst of kinetic rounds charged with unstable energy, trading long-range precision for devastating, high-penetration firepower at close quarters. Its speed and size make it an exceptional weapon for clearing enclosed spaces. -->
+<VWE_Gun_ChargeSMG.description>Une mitraillette compacte conçue à partir d'une technologie avancée à impulsion. Elle tire des rafales rapides de balles cinétiques chargées d'énergie instable, sacrifiant la précision à longue portée au profit d'une puissance de feu dévastatrice et hautement pénétrante à courte distance. Sa vitesse et sa taille en font une arme exceptionnelle pour nettoyer les espaces clos.</VWE_Gun_ChargeSMG.description>
+<!-- EN: stock -->
+<VWE_Gun_ChargeSMG.tools.stock.label>crosse</VWE_Gun_ChargeSMG.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeSMG.tools.barrel.label>canon</VWE_Gun_ChargeSMG.tools.barrel.label>
+<!-- EN: charge SMG -->
+<VWE_Gun_ChargeSMG.verbs.Verb_Shoot.label>mitraillette à impulsion</VWE_Gun_ChargeSMG.verbs.Verb_Shoot.label>
+
+<!-- EN: charge sniper rifle -->
+<VWE_Gun_ChargeSniperRifle.label>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle.label>
+<!-- EN: A specialized, high-velocity charge rifle designed for extreme-range engagement with anti-armor capabilities. It channels immense pulse-charge energy into a single, kinetic slug, delivering extremely high damage and armor penetration with pinpoint accuracy at maximum distance. Its bulk requires a stable firing position. -->
+<VWE_Gun_ChargeSniperRifle.description>Un fusil à impulsion spécialisé et à grande vitesse, conçu pour les engagements à très longue portée avec des capacités anti-blindage. Il canalise une immense énergie d'impulsion dans une seule balle cinétique, infligeant des dégâts extrêmement élevés et une pénétration du blindage avec une précision extrême à distance maximale. Son encombrement nécessite une position de tir stable.</VWE_Gun_ChargeSniperRifle.description>
+<!-- EN: stock -->
+<VWE_Gun_ChargeSniperRifle.tools.stock.label>crosse</VWE_Gun_ChargeSniperRifle.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeSniperRifle.tools.barrel.label>canon</VWE_Gun_ChargeSniperRifle.tools.barrel.label>
+<!-- EN: charge sniper rifle -->
+<VWE_Gun_ChargeSniperRifle.verbs.Verb_Shoot.label>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle.verbs.Verb_Shoot.label>
+
+<!-- EN: antigrain rocket -->
+<VWE_Rocket_AntiGrain.label>missile à impulsion</VWE_Rocket_AntiGrain.label>
+
+
+<!-- EN: unique compond bow -->
+<VWE_Bow_Compound_Unique.label>arc à poulies unique</VWE_Bow_Compound_Unique.label>
+<!-- EN: A compond bow with customized parts. -->
+<VWE_Bow_Compound_Unique.description>Un arc à poulies avec des pièces personnalisées.</VWE_Bow_Compound_Unique.description>
+<!-- EN: charge -->
+<VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: compound bow -->
+<VWE_Bow_Compound_Unique.comps.CompUniqueWeapon.namerLabels.0>arc à poulies</VWE_Bow_Compound_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: limb -->
+<VWE_Bow_Compound_Unique.tools.limb.label>branche</VWE_Bow_Compound_Unique.tools.limb.label>
+<!-- EN: unique compond bow -->
+<VWE_Bow_Compound_Unique.verbs.Verb_Shoot.label>arc à poulies unique</VWE_Bow_Compound_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique crossbow -->
+<VWE_Bow_Crossbow_Unique.label>arbalète unique</VWE_Bow_Crossbow_Unique.label>
+<!-- EN: A crossbow with customized parts. -->
+<VWE_Bow_Crossbow_Unique.description>Une arbalète avec des pièces personnalisées.</VWE_Bow_Crossbow_Unique.description>
+<!-- EN: charge -->
+<VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: crossbow -->
+<VWE_Bow_Crossbow_Unique.comps.CompUniqueWeapon.namerLabels.0>arbalète</VWE_Bow_Crossbow_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: limb -->
+<VWE_Bow_Crossbow_Unique.tools.limb.label>branche</VWE_Bow_Crossbow_Unique.tools.limb.label>
+<!-- EN: poke -->
+<VWE_Bow_Crossbow_Unique.tools.poke.label>étrier</VWE_Bow_Crossbow_Unique.tools.poke.label>
+<!-- EN: unique crossbow -->
+<VWE_Bow_Crossbow_Unique.verbs.Verb_Shoot.label>arbalète unique</VWE_Bow_Crossbow_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique longbow -->
+<VWE_Bow_Long_Unique.label>grand arc unique</VWE_Bow_Long_Unique.label>
+<!-- EN: A longbow with customized parts. -->
+<VWE_Bow_Long_Unique.description>Un grand arc avec des pièces personnalisées.</VWE_Bow_Long_Unique.description>
+<!-- EN: charge -->
+<VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: longbow -->
+<VWE_Bow_Long_Unique.comps.CompUniqueWeapon.namerLabels.0>grand arc</VWE_Bow_Long_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: limb -->
+<VWE_Bow_Long_Unique.tools.limb.label>branche</VWE_Bow_Long_Unique.tools.limb.label>
+<!-- EN: unique longbow -->
+<VWE_Bow_Long_Unique.verbs.Verb_Shoot.label>grand arc unique</VWE_Bow_Long_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique anti-materiel rifle -->
+<VWE_Gun_AntiMaterialRifle_Unique.label>fusil anti-matériel unique</VWE_Gun_AntiMaterialRifle_Unique.label>
+<!-- EN: An anti-materiel rifle with customized parts. -->
+<VWE_Gun_AntiMaterialRifle_Unique.description>Un fusil anti-matériel avec des pièces personnalisées.</VWE_Gun_AntiMaterialRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: precision rifle -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de sniper</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: anti-materiel rifle -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil anti-matériel</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: sniper -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>sniper</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: headshotter -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur de tête</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: snipegun -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>fusil d'abattage</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+<!-- EN: stalker -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>traqueur</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+<!-- EN: assassinator -->
+<VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>assassin</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+<!-- EN: stock -->
+<VWE_Gun_AntiMaterialRifle_Unique.tools.stock.label>crosse</VWE_Gun_AntiMaterialRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_AntiMaterialRifle_Unique.tools.barrel.label>canon</VWE_Gun_AntiMaterialRifle_Unique.tools.barrel.label>
+<!-- EN: unique anti-materiel rifle -->
+<VWE_Gun_AntiMaterialRifle_Unique.verbs.Verb_Shoot.label>fusil anti-matériel unique</VWE_Gun_AntiMaterialRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique battle rifle -->
+<VWE_Gun_BattleRifle_Unique.label>fusil de combat unique</VWE_Gun_BattleRifle_Unique.label>
+<!-- EN: A battle rifle with customized parts. -->
+<VWE_Gun_BattleRifle_Unique.description>Un fusil de combat avec des pièces personnalisées.</VWE_Gun_BattleRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: battle rifle -->
+<VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de combat</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: war rifle -->
+<VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: wargun -->
+<VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: fusil -->
+<VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_BattleRifle_Unique.tools.stock.label>crosse</VWE_Gun_BattleRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_BattleRifle_Unique.tools.barrel.label>canon</VWE_Gun_BattleRifle_Unique.tools.barrel.label>
+<!-- EN: unique battle rifle -->
+<VWE_Gun_BattleRifle_Unique.verbs.Verb_Shoot.label>fusil de combat unique</VWE_Gun_BattleRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique carbine -->
+<VWE_Gun_Carbine_Unique.label>carabine unique</VWE_Gun_Carbine_Unique.label>
+<!-- EN: A carbine with customized parts. -->
+<VWE_Gun_Carbine_Unique.description>Une carabine avec des pièces personnalisées.</VWE_Gun_Carbine_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: carbine -->
+<VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.0>carabine</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: war rifle -->
+<VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: wargun -->
+<VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: fusil -->
+<VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_Carbine_Unique.tools.stock.label>crosse</VWE_Gun_Carbine_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_Carbine_Unique.tools.barrel.label>canon</VWE_Gun_Carbine_Unique.tools.barrel.label>
+<!-- EN: unique carbine -->
+<VWE_Gun_Carbine_Unique.verbs.Verb_Shoot.label>carabine unique</VWE_Gun_Carbine_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique charge blaster -->
+<VWE_Gun_ChargeLMG_Unique.label>mitrailleuse à impulsion unique</VWE_Gun_ChargeLMG_Unique.label>
+<!-- EN: A charge blaster with customized parts. -->
+<VWE_Gun_ChargeLMG_Unique.description>Une mitrailleuse à impulsion avec des pièces personnalisées.</VWE_Gun_ChargeLMG_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: charge blaster -->
+<VWE_Gun_ChargeLMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitrailleuse à impulsion</VWE_Gun_ChargeLMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeLMG_Unique.tools.barrel.label>canon</VWE_Gun_ChargeLMG_Unique.tools.barrel.label>
+<!-- EN: unique charge blaster -->
+<VWE_Gun_ChargeLMG_Unique.verbs.Verb_Shoot.label>mitrailleuse à impulsion unique</VWE_Gun_ChargeLMG_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique heavy charge blaster -->
+<VWE_Gun_ChargeMinigun_Unique.label>minigun à impulsion unique</VWE_Gun_ChargeMinigun_Unique.label>
+<!-- EN: A heavy charge blaster with customized parts. -->
+<VWE_Gun_ChargeMinigun_Unique.description>Un minigun à impulsion avec des pièces personnalisées.</VWE_Gun_ChargeMinigun_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: heavy charge blaster -->
+<VWE_Gun_ChargeMinigun_Unique.comps.CompUniqueWeapon.namerLabels.0>minigun à impulsion</VWE_Gun_ChargeMinigun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeMinigun_Unique.tools.barrel.label>canon</VWE_Gun_ChargeMinigun_Unique.tools.barrel.label>
+<!-- EN: unique heavy charge blaster -->
+<VWE_Gun_ChargeMinigun_Unique.verbs.Verb_Shoot.label>minigun à impulsion unique</VWE_Gun_ChargeMinigun_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique charge pistol -->
+<VWE_Gun_ChargePistol_Unique.label>pistolet à impulsion unique</VWE_Gun_ChargePistol_Unique.label>
+<!-- EN: A charge pistol with customized parts. -->
+<VWE_Gun_ChargePistol_Unique.description>Un pistolet à impulsion avec des pièces personnalisées.</VWE_Gun_ChargePistol_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: charge pistol -->
+<VWE_Gun_ChargePistol_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet à impulsion</VWE_Gun_ChargePistol_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: stock -->
+<VWE_Gun_ChargePistol_Unique.tools.stock.label>crosse</VWE_Gun_ChargePistol_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargePistol_Unique.tools.barrel.label>canon</VWE_Gun_ChargePistol_Unique.tools.barrel.label>
+<!-- EN: unique charge pistol -->
+<VWE_Gun_ChargePistol_Unique.verbs.Verb_Shoot.label>pistolet à impulsion unique</VWE_Gun_ChargePistol_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique charge shotgun -->
+<VWE_Gun_ChargeShotgun_Unique.label>fusil à pompe à impulsion unique</VWE_Gun_ChargeShotgun_Unique.label>
+<!-- EN: A charge shotgun with customized parts. -->
+<VWE_Gun_ChargeShotgun_Unique.description>Un fusil à pompe à impulsion avec des pièces personnalisées.</VWE_Gun_ChargeShotgun_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: charge shotgun -->
+<VWE_Gun_ChargeShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: stock -->
+<VWE_Gun_ChargeShotgun_Unique.tools.stock.label>crosse</VWE_Gun_ChargeShotgun_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeShotgun_Unique.tools.barrel.label>canon</VWE_Gun_ChargeShotgun_Unique.tools.barrel.label>
+<!-- EN: unique charge shotgun -->
+<VWE_Gun_ChargeShotgun_Unique.verbs.Verb_Shoot.label>fusil à pompe à impulsion unique</VWE_Gun_ChargeShotgun_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique charge SMG -->
+<VWE_Gun_ChargeSMG_Unique.label>mitraillette à impulsion unique</VWE_Gun_ChargeSMG_Unique.label>
+<!-- EN: A charge SMG with customized parts. -->
+<VWE_Gun_ChargeSMG_Unique.description>Une mitraillette à impulsion avec des pièces personnalisées.</VWE_Gun_ChargeSMG_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: charge SMG -->
+<VWE_Gun_ChargeSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitraillette à impulsion</VWE_Gun_ChargeSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: stock -->
+<VWE_Gun_ChargeSMG_Unique.tools.stock.label>crosse</VWE_Gun_ChargeSMG_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeSMG_Unique.tools.barrel.label>canon</VWE_Gun_ChargeSMG_Unique.tools.barrel.label>
+<!-- EN: unique charge SMG -->
+<VWE_Gun_ChargeSMG_Unique.verbs.Verb_Shoot.label>mitraillette à impulsion unique</VWE_Gun_ChargeSMG_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique charge sniper rifle -->
+<VWE_Gun_ChargeSniperRifle_Unique.label>fusil de précision à impulsion unique</VWE_Gun_ChargeSniperRifle_Unique.label>
+<!-- EN: A charge sniper rifle with customized parts. -->
+<VWE_Gun_ChargeSniperRifle_Unique.description>Un fusil de précision à impulsion avec des pièces personnalisées.</VWE_Gun_ChargeSniperRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: charge sniper rifle -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: sniper -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>sniper</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: headshotter -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>tireur de tête</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: snipegun -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil d'abattage</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stalker -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>traqueur</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+<!-- EN: assassinator -->
+<VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>assassin</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+<!-- EN: stock -->
+<VWE_Gun_ChargeSniperRifle_Unique.tools.stock.label>crosse</VWE_Gun_ChargeSniperRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ChargeSniperRifle_Unique.tools.barrel.label>canon</VWE_Gun_ChargeSniperRifle_Unique.tools.barrel.label>
+<!-- EN: unique charge sniper rifle -->
+<VWE_Gun_ChargeSniperRifle_Unique.verbs.Verb_Shoot.label>fusil de précision à impulsion unique</VWE_Gun_ChargeSniperRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique combat handgun -->
+<VWE_Gun_CombatHandgun_Unique.label>arme de poing de combat unique</VWE_Gun_CombatHandgun_Unique.label>
+<!-- EN: A combat handgun with customized parts. -->
+<VWE_Gun_CombatHandgun_Unique.description>Une arme de poing de combat avec des pièces personnalisées.</VWE_Gun_CombatHandgun_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: combat handgun -->
+<VWE_Gun_CombatHandgun_Unique.comps.CompUniqueWeapon.namerLabels.0>arme de poing de combat</VWE_Gun_CombatHandgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: grip -->
+<VWE_Gun_CombatHandgun_Unique.tools.grip.label>poignée</VWE_Gun_CombatHandgun_Unique.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_CombatHandgun_Unique.tools.barrel.label>canon</VWE_Gun_CombatHandgun_Unique.tools.barrel.label>
+<!-- EN: unique combat handgun -->
+<VWE_Gun_CombatHandgun_Unique.verbs.Verb_Shoot.label>arme de poing de combat unique</VWE_Gun_CombatHandgun_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique heavy revolver -->
+<VWE_Gun_HandCannon_Unique.label>revolver lourd unique</VWE_Gun_HandCannon_Unique.label>
+<!-- EN: A heavy revolver with customized parts. -->
+<VWE_Gun_HandCannon_Unique.description>Un revolver lourd avec des pièces personnalisées.</VWE_Gun_HandCannon_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: revolver -->
+<VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.0>revolver</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: six-shooter -->
+<VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.1>six-coups</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: iron -->
+<VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.2>fer</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: hammer -->
+<VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.3>marteau</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: grip -->
+<VWE_Gun_HandCannon_Unique.tools.grip.label>poignée</VWE_Gun_HandCannon_Unique.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_HandCannon_Unique.tools.barrel.label>canon</VWE_Gun_HandCannon_Unique.tools.barrel.label>
+<!-- EN: unique heavy revolver -->
+<VWE_Gun_HandCannon_Unique.verbs.Verb_Shoot.label>revolver lourd unique</VWE_Gun_HandCannon_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique HMG -->
+<VWE_Gun_HMG_Unique.label>mitrailleuse lourde unique</VWE_Gun_HMG_Unique.label>
+<!-- EN: A HMG with customized parts. -->
+<VWE_Gun_HMG_Unique.description>Une mitrailleuse lourde avec des pièces personnalisées.</VWE_Gun_HMG_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: HMG -->
+<VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitrailleuse</VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: chugger -->
+<VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.1>pugilat</VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: stock -->
+<VWE_Gun_HMG_Unique.tools.stock.label>crosse</VWE_Gun_HMG_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_HMG_Unique.tools.barrel.label>canon</VWE_Gun_HMG_Unique.tools.barrel.label>
+<!-- EN: unique HMG -->
+<VWE_Gun_HMG_Unique.verbs.Verb_Shoot.label>mitrailleuse lourde unique</VWE_Gun_HMG_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique lever-action rifle -->
+<VWE_Gun_LeverActionRifle_Unique.label>fusil à levier unique</VWE_Gun_LeverActionRifle_Unique.label>
+<!-- EN: A lever-action rifle with customized parts. -->
+<VWE_Gun_LeverActionRifle_Unique.description>Un fusil à levier avec des pièces personnalisées.</VWE_Gun_LeverActionRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: lever-action rifle -->
+<VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à levier</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: rifle -->
+<VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: longshot -->
+<VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>tir de longue portée</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: longshooter -->
+<VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur longue distance</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_LeverActionRifle_Unique.tools.stock.label>crosse</VWE_Gun_LeverActionRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_LeverActionRifle_Unique.tools.barrel.label>canon</VWE_Gun_LeverActionRifle_Unique.tools.barrel.label>
+<!-- EN: unique lever-action rifle -->
+<VWE_Gun_LeverActionRifle_Unique.verbs.Verb_Shoot.label>fusil à levier unique</VWE_Gun_LeverActionRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique light SMG -->
+<VWE_Gun_LightSMG_Unique.label>mitraillette légère unique</VWE_Gun_LightSMG_Unique.label>
+<!-- EN: A light SMG with customized parts. -->
+<VWE_Gun_LightSMG_Unique.description>Une mitraillette légère avec des pièces personnalisées.</VWE_Gun_LightSMG_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: light SMG -->
+<VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitraillette légère</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: SMG -->
+<VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.1>mitraillette</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: chugger -->
+<VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.2>pugilat</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: grip -->
+<VWE_Gun_LightSMG_Unique.tools.grip.label>poignée</VWE_Gun_LightSMG_Unique.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_LightSMG_Unique.tools.barrel.label>canon</VWE_Gun_LightSMG_Unique.tools.barrel.label>
+<!-- EN: unique light SMG -->
+<VWE_Gun_LightSMG_Unique.verbs.Verb_Shoot.label>mitraillette légère unique</VWE_Gun_LightSMG_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique marksman rifle -->
+<VWE_Gun_MarksmanRifle_Unique.label>fusil de tireur d'élite unique</VWE_Gun_MarksmanRifle_Unique.label>
+<!-- EN: A marksman rifle with customized parts. -->
+<VWE_Gun_MarksmanRifle_Unique.description>Un fusil de tireur d'élite avec des pièces personnalisées.</VWE_Gun_MarksmanRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: precision rifle -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de sniper</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: marksman rifle -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de tireur d'élite</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: sniper -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>sniper</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: headshotter -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur de tête</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: snipegun -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>fusil d'abattage</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+<!-- EN: stalker -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>traqueur</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+<!-- EN: assassinator -->
+<VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>assassin</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+<!-- EN: stock -->
+<VWE_Gun_MarksmanRifle_Unique.tools.stock.label>crosse</VWE_Gun_MarksmanRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_MarksmanRifle_Unique.tools.barrel.label>canon</VWE_Gun_MarksmanRifle_Unique.tools.barrel.label>
+<!-- EN: unique marksman rifle -->
+<VWE_Gun_MarksmanRifle_Unique.verbs.Verb_Shoot.label>fusil de tireur d'élite unique</VWE_Gun_MarksmanRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique sawed-off shotgun -->
+<VWE_Gun_SawedOffShotgun_Unique.label>fusil à canon scié unique</VWE_Gun_SawedOffShotgun_Unique.label>
+<!-- EN: A sawed-off shotgun with customized parts. -->
+<VWE_Gun_SawedOffShotgun_Unique.description>Un fusil à canon scié avec des pièces personnalisées.</VWE_Gun_SawedOffShotgun_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: sawed-off shotgun -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à canon scié</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: shotgun -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil à pompe</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: blaststick -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>bâton pulvérisateur</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: sweeper -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>balayeur</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: gutspewer -->
+<VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>racleur de tripes</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>
+<!-- EN: stock -->
+<VWE_Gun_SawedOffShotgun_Unique.tools.stock.label>crosse</VWE_Gun_SawedOffShotgun_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_SawedOffShotgun_Unique.tools.barrel.label>canon</VWE_Gun_SawedOffShotgun_Unique.tools.barrel.label>
+<!-- EN: unique sawed-off shotgun -->
+<VWE_Gun_SawedOffShotgun_Unique.verbs.Verb_Shoot.label>fusil à canon scié unique</VWE_Gun_SawedOffShotgun_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique semi-automatic rifle -->
+<VWE_Gun_SemiAutomaticRifle_Unique.label>fusil semi-automatique unique</VWE_Gun_SemiAutomaticRifle_Unique.label>
+<!-- EN: A semi-automatic rifle with customized parts. -->
+<VWE_Gun_SemiAutomaticRifle_Unique.description>Un fusil semi-automatique avec des pièces personnalisées.</VWE_Gun_SemiAutomaticRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: semi-automatic rifle -->
+<VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil semi-automatique</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: rifle -->
+<VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: longshot -->
+<VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>tir de longue portée</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: longshooter -->
+<VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur longue distance</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_SemiAutomaticRifle_Unique.tools.stock.label>crosse</VWE_Gun_SemiAutomaticRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_SemiAutomaticRifle_Unique.tools.barrel.label>canon</VWE_Gun_SemiAutomaticRifle_Unique.tools.barrel.label>
+<!-- EN: unique semi-automatic rifle -->
+<VWE_Gun_SemiAutomaticRifle_Unique.verbs.Verb_Shoot.label>fusil semi-automatique unique</VWE_Gun_SemiAutomaticRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique service rifle -->
+<VWE_Gun_ServiceRifle_Unique.label>fusil de service unique</VWE_Gun_ServiceRifle_Unique.label>
+<!-- EN: A service rifle with customized parts. -->
+<VWE_Gun_ServiceRifle_Unique.description>Un fusil de service avec des pièces personnalisées.</VWE_Gun_ServiceRifle_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: service rifle -->
+<VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de service</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: war rifle -->
+<VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: wargun -->
+<VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: fusil -->
+<VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_ServiceRifle_Unique.tools.stock.label>crosse</VWE_Gun_ServiceRifle_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_ServiceRifle_Unique.tools.barrel.label>canon</VWE_Gun_ServiceRifle_Unique.tools.barrel.label>
+<!-- EN: unique service rifle -->
+<VWE_Gun_ServiceRifle_Unique.verbs.Verb_Shoot.label>fusil de service unique</VWE_Gun_ServiceRifle_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique SMG -->
+<VWE_Gun_SMG_Unique.label>mitraillette unique</VWE_Gun_SMG_Unique.label>
+<!-- EN: A SMG with customized parts. -->
+<VWE_Gun_SMG_Unique.description>Une mitraillette avec des pièces personnalisées.</VWE_Gun_SMG_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: SMG -->
+<VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitraillette</VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: chugger -->
+<VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.1>pugilat</VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: grip -->
+<VWE_Gun_SMG_Unique.tools.grip.label>poignée</VWE_Gun_SMG_Unique.tools.grip.label>
+<!-- EN: barrel -->
+<VWE_Gun_SMG_Unique.tools.barrel.label>canon</VWE_Gun_SMG_Unique.tools.barrel.label>
+<!-- EN: unique SMG -->
+<VWE_Gun_SMG_Unique.verbs.Verb_Shoot.label>mitraillette unique</VWE_Gun_SMG_Unique.verbs.Verb_Shoot.label>
+
+<!-- EN: unique trench gun -->
+<VWE_Gun_TrenchGun_Unique.label>fusil de tranchée unique</VWE_Gun_TrenchGun_Unique.label>
+<!-- EN: A trench gun with customized parts. -->
+<VWE_Gun_TrenchGun_Unique.description>Un fusil de tranchée avec des pièces personnalisées.</VWE_Gun_TrenchGun_Unique.description>
+<!-- EN: charge -->
+<VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: trench gun -->
+<VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de tranchée</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+<!-- EN: blaststick -->
+<VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.1>bâton pulvérisateur</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+<!-- EN: sweeper -->
+<VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.2>balayeur</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+<!-- EN: gutspewer -->
+<VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.3>racleur de tripes</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+<!-- EN: stock -->
+<VWE_Gun_TrenchGun_Unique.tools.stock.label>crosse</VWE_Gun_TrenchGun_Unique.tools.stock.label>
+<!-- EN: barrel -->
+<VWE_Gun_TrenchGun_Unique.tools.barrel.label>canon</VWE_Gun_TrenchGun_Unique.tools.barrel.label>
+<!-- EN: unique trench gun -->
+<VWE_Gun_TrenchGun_Unique.verbs.Verb_Shoot.label>fusil de tranchée unique</VWE_Gun_TrenchGun_Unique.verbs.Verb_Shoot.label>
+
+
+</LanguageData>

@@ -1,0 +1,469 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: point defense gun -->
+<VFES_Gun_PointDefense.label>canon de défense ponctuelle</VFES_Gun_PointDefense.label>
+<!-- EN: A rapid-fire gun for point-defense applications. -->
+<VFES_Gun_PointDefense.description>Une arme à tir rapide pour les applications de défense ponctuelle.</VFES_Gun_PointDefense.description>
+<!-- EN: point defense gun -->
+<VFES_Gun_PointDefense.verbs.Verb_Shoot.label>canon de défense ponctuelle</VFES_Gun_PointDefense.verbs.Verb_Shoot.label>
+
+<!-- EN: anti-air turret -->
+<VFES_Turret_AntiAir.label>tourelle antiaérienne</VFES_Turret_AntiAir.label>
+<!-- EN: A specialized defensive turret that intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target's velocity. Requires steel to refurbish its barrels after heavy use. -->
+<VFES_Turret_AntiAir.description>Une tourelle défensive spécialisée qui intercepte les projectiles explosifs et les capsules de largage entrantes dans son rayon de protection, mais qui ne peut pas engager les cibles au sol. Les chances d'interception varient en fonction de la vitesse de la cible. Nécessite de l'acier pour remettre à neuf ses canons après une utilisation intensive.</VFES_Turret_AntiAir.description>
+<!-- EN: Ammunition -->
+<VFES_Turret_AntiAir.comps.CompRefuelable.fuelGizmoLabel>Munitions</VFES_Turret_AntiAir.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Ammunition -->
+<VFES_Turret_AntiAir.comps.CompRefuelable.fuelLabel>Munitions</VFES_Turret_AntiAir.comps.CompRefuelable.fuelLabel>
+
+
+<!-- EN: automated mortar -->
+<Gun_AutomatedMortar.label>mortier automatique</Gun_AutomatedMortar.label>
+<!-- EN: automated mortar -->
+<Gun_AutomatedMortar.verbs.Verb_Shoot.label>mortier automatique</Gun_AutomatedMortar.verbs.Verb_Shoot.label>
+
+<!-- EN: artillery gun -->
+<VFES_Artillery_ArtilleryGun.label>canon d'artillerie</VFES_Artillery_ArtilleryGun.label>
+<!-- EN: Artillery launcher. Lobs bombs over walls. Accurate and long-ranged. -->
+<VFES_Artillery_ArtilleryGun.description>Canon d'artillerie. Lance des bombes par-dessus les murs. Précis et à longue portée.</VFES_Artillery_ArtilleryGun.description>
+<!-- EN: artillery gun -->
+<VFES_Artillery_ArtilleryGun.verbs.Verb_ShootWithWorldTargeting.label>canon d'artillerie</VFES_Artillery_ArtilleryGun.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: artillery -->
+<VFES_Turret_Artillery.label>artillerie</VFES_Turret_Artillery.label>
+<!-- EN: A powerful, manned artillery cannon designed for long-range bombardment. Though it fires slower than a mortar, its improved targeting systems allow for far greater accuracy, making it ideal for precise strikes against enemy structures or high-value targets. Can be crewed by two people to double its firing speed. Capable of providing fire support across the world map, but only on revealed locations. -->
+<VFES_Turret_Artillery.description>Un canon d'artillerie puissant et actionné par un artilleur, conçu pour les bombardements à longue portée. Bien qu'il tire plus lentement qu'un mortier, ses systèmes de ciblage améliorés lui confèrent une précision bien supérieure, ce qui le rend idéal pour les frappes précises contre les structures ennemies ou les cibles de grande valeur. Deux artilleurs peuvent le manipuler pour doubler sa cadence de tir. Il est capable d'apporter un soutien de tir sur toute la carte monde, mais uniquement sur les emplacements révélés.</VFES_Turret_Artillery.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_Artillery.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_Artillery.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new reinforced barrel -->
+<VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: automated mortar -->
+<VFES_Turret_AutomatedMortar.label>mortier automatique</VFES_Turret_AutomatedMortar.label>
+<!-- EN: An automated mortar that launches high-explosive shells. While it can inflict devastating damage, the mortar's inherent inaccuracy makes it more useful for attacking large fortifications than groups of enemies in the field. Due to a delicate firing mechanism, it's only calibrated to fire high-explosive shells. -->
+<VFES_Turret_AutomatedMortar.description>Un mortier automatisé qui tire des obus hautement explosifs. Bien qu'il puisse infliger des dégâts dévastateurs, son manque de précision inhérent le rend plus utile pour attaquer de grandes fortifications que des groupes d'ennemis sur le terrain. En raison de son mécanisme de tir délicat, il est uniquement calibré pour tirer des obus hautement explosifs.</VFES_Turret_AutomatedMortar.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>Durabilité du canon</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelLabel>
+<!-- EN: Needs new reinforced barrel -->
+<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>Nécessite un nouveau canon renforcé</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>
+<!-- EN: No shells -->
+<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfSecondaryFuelMessage>Aucun obus</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfSecondaryFuelMessage>
+<!-- EN: Shells loaded -->
+<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelGizmoLabel>Obus chargés</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelGizmoLabel>
+<!-- EN: Ammunition -->
+<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelLabel>Munitions</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelLabel>
+
+
+<!-- EN: heavy incinerator complex -->
+<VFES_Complex_HeavyIncineratorComplex.label>complexe incinerateur lourd</VFES_Complex_HeavyIncineratorComplex.label>
+<!-- EN: A heavy incinerator mounted on a barricade to grant cover. Needs to be manned in order to fire. It is equipped with a powerful mega-burner that requires bioferrite to reload. -->
+<VFES_Complex_HeavyIncineratorComplex.description>Un incinérateur lourd monté sur une barricade pour offrir une couverture. Doit être actionné manuellement pour tirer. Il est équipé d'un méga-brûleur puissant qui nécessite de la bioferrite pour être rechargé.</VFES_Complex_HeavyIncineratorComplex.description>
+<!-- EN: Remaining bioferrite -->
+<VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelGizmoLabel>Bioferrite</VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Remaining bioferrite -->
+<VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelLabel>Bioferrite restante</VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs bioferrite -->
+<VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.outOfFuelMessage>Nécessite de la bioferrite</VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: heavy incinerator -->
+<VFES_ComplexHeavyIncinerator_Top.label>incinerateur lourd</VFES_ComplexHeavyIncinerator_Top.label>
+<!-- EN: A heavy incinerator designed to be attached to a turret. -->
+<VFES_ComplexHeavyIncinerator_Top.description>Un incinérateur lourd conçu pour être fixé sur une tourelle.</VFES_ComplexHeavyIncinerator_Top.description>
+<!-- EN: heavy incinerator -->
+<VFES_ComplexHeavyIncinerator_Top.verbs.Verb_BurnerFireSpew.label>incinerateur lourd</VFES_ComplexHeavyIncinerator_Top.verbs.Verb_BurnerFireSpew.label>
+
+
+<!-- EN: concealed turret bullet -->
+<VFES_Bullet_ConcealedTurret.label>balle de tourelle dissimulée</VFES_Bullet_ConcealedTurret.label>
+
+<!-- EN: concealed barrier -->
+<VFES_ConcealedBarrier.label>barrière dissimulée</VFES_ConcealedBarrier.label>
+<!-- EN: A retractable, waist-high barrier for use as cover from incoming shots. It provides strong cover while deployed and is almost invisible when submerged. Barricades will block certain kinds of animals the same way that fences do. Requires power. -->
+<VFES_ConcealedBarrier.description>Une barrière rétractable à hauteur de taille servant de couverture contre les tirs. Elle offre une protection solide lorsqu'elle est déployée et est presque invisible lorsqu'elle est enfouie. Les barricades bloquent certains types d'animaux, tout comme les clôtures. Nécessite une alimentation électrique.</VFES_ConcealedBarrier.description>
+
+<!-- EN: concealed turret gun -->
+<VFES_Gun_ConcealedTurret.label>canon de tourelle dissimulée</VFES_Gun_ConcealedTurret.label>
+<!-- EN: A simple automatic gun made to be mounted on a turret. -->
+<VFES_Gun_ConcealedTurret.description>Une arme automatique simple conçue pour être montée sur une tourelle.</VFES_Gun_ConcealedTurret.description>
+<!-- EN: concealed turret gun -->
+<VFES_Gun_ConcealedTurret.verbs.Verb_Shoot.label>canon de tourelle dissimulée</VFES_Gun_ConcealedTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: concealed turret -->
+<VFES_Turret_Concealed.label>tourelle dissimulée</VFES_Turret_Concealed.label>
+<!-- EN: A compact automatic turret equipped with retractable armor plating and a submersion mechanism. It is capable of submerging into the ground, becoming impossible to target. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_Concealed.description>Une tourelle automatique compacte équipée d'un blindage rétractable et d'un mécanisme d'enfouissement. Elle est capable de s'enfoncer dans le sol, devenant ainsi impossible à viser. Nécessite de l'acier pour remettre son canon en état après une utilisation intensive. Peut exploser lorsqu'elle est endommagée. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_Concealed.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_Concealed.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_Concealed.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_Concealed.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_Concealed.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_Concealed.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_Concealed.comps.CompRefuelable.outOfFuelMessage>
+
+
+<!-- EN: graser cannon complex -->
+<VFES_Complex_GraserCannon.label>complexe canon graser</VFES_Complex_GraserCannon.label>
+<!-- EN: A devastating gamma ray laser mounted on a barricade to grant cover. It fires a sweeping beam capable of piercing armor and igniting targets. Needs to be manned in order to fire. Requires plasteel to refurbish its emitter array after heavy use. -->
+<VFES_Complex_GraserCannon.description>Un laser à rayons gamma dévastateur monté sur une barricade pour offrir une couverture. Il tire un faisceau balayant capable de transpercer les armures et d'enflammer les cibles. Doit être actionné manuellement pour tirer. Nécessite du plastacier pour remettre à neuf son émetteur après une utilisation intensive.</VFES_Complex_GraserCannon.description>
+<!-- EN: Barrel durability -->
+<VFES_Complex_GraserCannon.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_GraserCannon.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Complex_GraserCannon.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Complex_GraserCannon.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Complex_GraserCannon.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_GraserCannon.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: graser cannon -->
+<VFES_ComplexGraserCannon_Top.label>canon graser</VFES_ComplexGraserCannon_Top.label>
+<!-- EN: A graser cannon designed to be attached to a turret. -->
+<VFES_ComplexGraserCannon_Top.description>Un canon graser conçu pour être fixé sur une tourelle.</VFES_ComplexGraserCannon_Top.description>
+<!-- EN: graser cannon -->
+<VFES_ComplexGraserCannon_Top.verbs.Verb_ShootBeam.label>canon graser</VFES_ComplexGraserCannon_Top.verbs.Verb_ShootBeam.label>
+
+<!-- EN: Mote -->
+<VFES_Mote_WideGraserBeamBase.label>Mote</VFES_Mote_WideGraserBeamBase.label>
+
+
+<!-- EN: large repulsor -->
+<VFES_LargeRepulsor.label>grand répulseur</VFES_LargeRepulsor.label>
+<!-- EN: A large, ultratech device that projects an extremely vast energy field around itself to protect everything inside, but consumes a huge amount of power when active. Works through walls.\n\nRepulsors only activate when there's an active threat present such as a raid or an artillery bombardment. Otherwise, they stay in an inactive state and consume much less power.\n\nCan set surrounding area on fire if enough damage is absorbed in a short period of time. -->
+<VFES_LargeRepulsor.description>Un dispositif ultratech de grande taille qui projette un champ d'énergie extrêmement vaste autour de lui afin de protéger tout ce qui se trouve à l'intérieur, mais qui consomme une quantité énorme d'énergie lorsqu'il est actif. Fonctionne à travers les murs.\n\nLes répulseurs ne s'activent qu'en présence d'une menace active, telle qu'un raid ou un bombardement d'artillerie. Sinon, ils restent inactifs et consomment beaucoup moins d'énergie.\n\nPeut incendier les environs si suffisamment de dégâts sont absorbés en peu de temps.</VFES_LargeRepulsor.description>
+
+<!-- EN: small repulsor -->
+<VFES_SmallRepulsor.label>petit répulseur</VFES_SmallRepulsor.label>
+<!-- EN: An ultratech device that projects a potent energy field around itself to protect everything inside, but consumes a huge amount of power when active. Works through walls.\n\nRepulsors only activate when there's an active threat present such as a raid or an artillery bombardment. Otherwise, they stay in an inactive state and consume much less power.\n\nCan set surrounding area on fire if enough damage is absorbed in a short period of time. -->
+<VFES_SmallRepulsor.description>Un dispositif ultratech qui projette un champ d'énergie extrêmement vaste autour de lui afin de protéger tout ce qui se trouve à l'intérieur, mais qui consomme une quantité énorme d'énergie lorsqu'il est actif. Fonctionne à travers les murs.\n\nLes répulseurs ne s'activent qu'en présence d'une menace active, telle qu'un raid ou un bombardement d'artillerie. Sinon, ils restent inactifs et consomment beaucoup moins d'énergie.\n\nPeut incendier les environs si suffisamment de dégâts sont absorbés en peu de temps.</VFES_SmallRepulsor.description>
+
+
+<!-- EN: landmine -->
+<VEFS_TrapLandmine.label>mine</VEFS_TrapLandmine.label>
+<!-- EN: A sophisticated explosive charge connected to a pressure plate trigger which detonates immediately on touch. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+<VEFS_TrapLandmine.description>Une charge explosive sophistiquée reliée à un déclencheur à plaque de pression qui explose immédiatement au toucher. Comme elle est camouflée dans le terrain environnant, elle ne peut pas être placée à côté d'autres pièges. Les animaux peuvent la détecter lorsqu'ils sont calmes.</VEFS_TrapLandmine.description>
+
+<!-- EN: shockmine -->
+<VEFS_TrapShockmine.label>mine IEM</VEFS_TrapShockmine.label>
+<!-- EN: A concealed high-tech trap that releases a localized EMP pulse when triggered. It resets automatically after a short cooldown. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+<VEFS_TrapShockmine.description>Un piège high-tech dissimulé qui libère une impulsion électromagnétique localisée lorsqu'il est déclenché. Il se réinitialise automatiquement après un court temps de recharge. Comme il est camouflé dans le terrain environnant, il ne peut pas être placé à côté d'autres pièges. Les animaux peuvent le détecter lorsqu'ils sont calmes.</VEFS_TrapShockmine.description>
+
+<!-- EN: bear trap -->
+<VFES_BearTrap.label>piège à ours</VFES_BearTrap.label>
+<!-- EN: Two heavy metal jaws held open under tension, connected to a pressure-sensitive trigger. When stepped on, the jaws snap shut with high force, inflicting severe damage. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. When triggered, it can be re-armed. -->
+<VFES_BearTrap.description>Un ensemble de pointes sous tension, reliées à un déclencheur activé par le toucher. Lorsque la victime actionne le mécanisme, les pointes jaillissent et frappent généralement les jambes ou les pieds. Les pointes ne blessent pas les victimes trop petites, tandis que les victimes trop grandes écrasent simplement le piège. Comme il est camouflé dans le terrain environnant, il ne peut pas être placé à côté d'autres pièges.</VFES_BearTrap.description>
+
+<!-- EN: cavalry spikes -->
+<VFES_CavalrySpikes.label>cheval de frise</VFES_CavalrySpikes.label>
+<!-- EN: A row of sharpened spikes laid low across the ground. Designed to maim or cripple those who attempt to charge through, especially fast-moving animals or mounted units. Can be placed next to other cavalry spikes. Upon being triggered, cavalry spikes will need to be rebuilt. -->
+<VFES_CavalrySpikes.description>Une rangée de pointes acérées disposées à plat sur le sol. Conçues pour mutiler ou estropier ceux qui tentent de passer à travers, en particulier les animaux rapides ou les unités montées. Peuvent être placées côte à côte. Une fois déclenché, le cheval de frise doit être reconstruit.</VFES_CavalrySpikes.description>
+
+
+<!-- EN: ammo box -->
+<VFES_AmmoCrate.label>caisse de munitions</VFES_AmmoCrate.label>
+<!-- EN: A small ammunition box that improves the reload speed of everyone nearby. Will explode if damaged. -->
+<VFES_AmmoCrate.description>Une petite boîte de munitions qui améliore la vitesse de rechargement de tous ceux qui se trouvent à proximité. Explose si elle est endommagée.</VFES_AmmoCrate.description>
+
+<!-- EN: razor wire -->
+<VFES_BarbedWire.label>fil barbelé</VFES_BarbedWire.label>
+<!-- EN: A razor wire fence consisting of sharp edges and points arranged at intervals. Not only does it slow down movement of enemies, it also inflicts cuts and puncture wounds. Razor wire will block certain kinds of animals the same way that fences do. -->
+<VFES_BarbedWire.description>Une clôture en fil barbelé composée de bords tranchants et de pointes disposés à intervalles réguliers. Non seulement elle ralentit les mouvements des ennemis, mais elle inflige également des coupures et des blessures perforantes. Le fil barbelé bloque certains types d'animaux de la même manière que les clôtures.</VFES_BarbedWire.description>
+
+<!-- EN: dugout -->
+<VFES_Dugout.label>fossé</VFES_Dugout.label>
+<!-- EN: A long, narrow ditch dug into the ground. Crossing it requires climbing up and down, therefore it significantly slows down movement speed. People inside the dugout suffer weapon range penalty, but gain significant cover and protection from explosive damage. -->
+<VFES_Dugout.description>Un fossé long et étroit creusé dans le sol. Pour le traverser, il faut descendre puis remonter, ce qui ralentit considérablement la vitesse de déplacement. Les personnes à l'intérieur du fossé subissent une pénalité de portée d'arme, mais bénéficient d'une couverture et d'une protection importantes contre les dégâts explosifs.</VFES_Dugout.description>
+
+<!-- EN: platform -->
+<VFES_Platform.label>plateforme</VFES_Platform.label>
+<!-- EN: A long, narrow platform. Crossing it requires climbing up and down, therefore it significantly slows down movement speed. People on the platform receive a bonus to weapon range, but suffer from lower cover. -->
+<VFES_Platform.description>Une plateforme longue et étroite. Pour la traverser, il faut monter et descendre, ce qui ralentit considérablement la vitesse de déplacement. Les personnes se trouvant sur la plateforme bénéficient d'un bonus de portée d'arme, mais souffrent d'une couverture réduite.</VFES_Platform.description>
+
+<!-- EN: trench -->
+<VFES_Trench.label>tranchée</VFES_Trench.label>
+<!-- EN: A long, damage-resistant reinforced trench. Crossing it requires climbing up and down, therefore it significantly slows down movement speed. People inside the trench suffer a weapon range penalty, but gain significant cover and protection from explosive damage. -->
+<VFES_Trench.description>Une longue tranchée renforcée et résistante aux dommages. Pour la traverser, il faut grimper et descendre, ce qui ralentit considérablement la vitesse de déplacement. Les personnes à l'intérieur de la tranchée subissent une pénalité de portée d'arme, mais bénéficient d'une couverture et d'une protection importantes contre les dégâts explosifs.</VFES_Trench.description>
+
+
+<!-- EN: tesla blaster bolt -->
+<Bullet_TeslaBlaster.label>trait de blaster Tesla</Bullet_TeslaBlaster.label>
+
+<!-- EN: tesla blaster -->
+<Gun_TeslaBlaster.label>blaster Tesla</Gun_TeslaBlaster.label>
+<!-- EN: A specialized electrical weapon designed to be mounted on a turret. -->
+<Gun_TeslaBlaster.description>Une arme électrique spécialisée conçue pour être montée sur une tourelle.</Gun_TeslaBlaster.description>
+<!-- EN: tesla blaster -->
+<Gun_TeslaBlaster.verbs.Verb_Shoot.label>blaster Tesla</Gun_TeslaBlaster.verbs.Verb_Shoot.label>
+
+<!-- EN: catapult -->
+<VFES_Artillery_Catapult.label>catapulte</VFES_Artillery_Catapult.label>
+<!-- EN: A ballistic device used to launch a projectile a great distance without the aid of gunpowder or other propellants. -->
+<VFES_Artillery_Catapult.description>Un dispositif balistique utilisé pour lancer un projectile à grande distance sans l'aide de poudre à canon ou d'autres propulseurs.</VFES_Artillery_Catapult.description>
+<!-- EN: catapult -->
+<VFES_Artillery_Catapult.verbs.Verb_Shoot.label>catapulte</VFES_Artillery_Catapult.verbs.Verb_Shoot.label>
+
+<!-- EN: ballista bolt -->
+<VFES_Bullet_Ballista.label>carreau de baliste</VFES_Bullet_Ballista.label>
+
+<!-- EN: massive boulder -->
+<VFES_Bullet_Catapult.label>énorme rocher</VFES_Bullet_Catapult.label>
+
+<!-- EN: charge shot -->
+<VFES_Bullet_ChargeComplex.label>balle à impulsion</VFES_Bullet_ChargeComplex.label>
+
+<!-- EN: charge railgun shot -->
+<VFES_Bullet_ChargeRailgunShot.label>tir de railgun</VFES_Bullet_ChargeRailgunShot.label>
+
+<!-- EN: charge shot -->
+<VFES_Bullet_ChargeTurretShot.label>balle à impulsion</VFES_Bullet_ChargeTurretShot.label>
+
+<!-- EN: flamer shot -->
+<VFES_Bullet_FlameTurret.label>gerbe de flammes</VFES_Bullet_FlameTurret.label>
+
+<!-- EN: HMG bullet -->
+<VFES_Bullet_HMG.label>balle de mitrailleuse lourde</VFES_Bullet_HMG.label>
+
+<!-- EN: charge complex -->
+<VFES_Complex_Charge.label>complexe de charge</VFES_Complex_Charge.label>
+<!-- EN: A heavy, pulse-charged rapid-fire blaster mounted on a barricade to grant cover. Needs to be manned in order to fire. Requires plasteel to refurbish its barrel after heavy use. -->
+<VFES_Complex_Charge.description>Un blaster lourd à tir rapide et à impulsions, monté sur une barricade pour offrir une couverture. Doit être actionné manuellement pour tirer. Nécessite du plastacier pour remettre son canon en état après une utilisation intensive.</VFES_Complex_Charge.description>
+<!-- EN: Barrel durability -->
+<VFES_Complex_Charge.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_Charge.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Complex_Charge.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Complex_Charge.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: HMG complex -->
+<VFES_Complex_Hmg.label>complexe mitrailleuse lourde</VFES_Complex_Hmg.label>
+<!-- EN: A heavy machine gun mounted on sandbags to grant cover. Needs to be manned in order to fire. Requires steel to refurbish its barrel after heavy use. -->
+<VFES_Complex_Hmg.description>Une mitrailleuse lourde montée sur des sacs de sable pour offrir une couverture. Doit être actionnée manuellement pour tirer. Nécessite de l'acier pour remettre son canon en état après une utilisation intensive.</VFES_Complex_Hmg.description>
+<!-- EN: Barrel durability -->
+<VFES_Complex_Hmg.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_Hmg.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Complex_Hmg.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Complex_Hmg.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: minigun complex -->
+<VFES_Complex_Minigun.label>complexe minigun</VFES_Complex_Minigun.label>
+<!-- EN: A multi-barrel machine gun mounted on sandbags to grant cover and provide stability. Where most self-loading guns are powered by the energy from the gunpowder, the minigun uses an electric motor to rapidly cycle cartridges through the weapon. Needs to be manned in order to fire. Requires steel to refurbish its barrels after heavy use. -->
+<VFES_Complex_Minigun.description>Une mitrailleuse à plusieurs canons montée sur des sacs de sable pour assurer une couverture et une stabilité accrues. Alors que la plupart des armes à chargement automatique sont alimentées par l'énergie de la poudre à canon, le minigun utilise un moteur électrique pour faire passer rapidement les cartouches dans l'arme. Doit être actionné manuellement pour tirer. Nécessite de l'acier pour remettre à neuf ses canons après une utilisation intensive.</VFES_Complex_Minigun.description>
+<!-- EN: Barrel durability -->
+<VFES_Complex_Minigun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_Minigun.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Complex_Minigun.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Complex_Minigun.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: minigun -->
+<VFES_ComplexCharge_Top.label>minigun</VFES_ComplexCharge_Top.label>
+<!-- EN: A self-loading minigun designed to be attached to a turret. -->
+<VFES_ComplexCharge_Top.description>Un minigun à chargement automatique conçu pour être fixé sur une tourelle.</VFES_ComplexCharge_Top.description>
+<!-- EN: minigun -->
+<VFES_ComplexCharge_Top.verbs.Verb_Shoot.label>minigun</VFES_ComplexCharge_Top.verbs.Verb_Shoot.label>
+
+<!-- EN: HMG -->
+<VFES_ComplexHmg_Top.label>mitrailleuse lourde</VFES_ComplexHmg_Top.label>
+<!-- EN: A self-loading HMG designed to be attached to a turret. -->
+<VFES_ComplexHmg_Top.description>Une mitrailleuse lourde à chargement automatique conçue pour être fixée sur une tourelle.</VFES_ComplexHmg_Top.description>
+<!-- EN: HMG -->
+<VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>mitrailleuse lourde</VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>
+
+<!-- EN: minigun -->
+<VFES_ComplexMinigun_Top.label>minigun</VFES_ComplexMinigun_Top.label>
+<!-- EN: A self-loading minigun designed to be attached to a turret. -->
+<VFES_ComplexMinigun_Top.description>Un minigun à chargement automatique conçu pour être fixé sur une tourelle.</VFES_ComplexMinigun_Top.description>
+<!-- EN: minigun -->
+<VFES_ComplexMinigun_Top.verbs.Verb_Shoot.label>minigun</VFES_ComplexMinigun_Top.verbs.Verb_Shoot.label>
+
+<!-- EN: military turret gun -->
+<VFES_Gun_ArmoredTurret.label>canon de tourelle militaire</VFES_Gun_ArmoredTurret.label>
+<!-- EN: A refined automatic gun made to be mounted on a turret. -->
+<VFES_Gun_ArmoredTurret.description>Une arme automatique sophistiquée conçue pour être montée sur une tourelle.</VFES_Gun_ArmoredTurret.description>
+<!-- EN: military turret gun -->
+<VFES_Gun_ArmoredTurret.verbs.Verb_Shoot.label>canon de tourelle militaire</VFES_Gun_ArmoredTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: ballista -->
+<VFES_Gun_BallistaTurret.label>baliste</VFES_Gun_BallistaTurret.label>
+<!-- EN: An ancient military siege engine in a form of a crossbow mounted on a wooden construct. -->
+<VFES_Gun_BallistaTurret.description>Un ancien engin de siège militaire sous la forme d'une arbalète montée sur une construction en bois.</VFES_Gun_BallistaTurret.description>
+<!-- EN: ballista -->
+<VFES_Gun_BallistaTurret.verbs.Verb_Shoot.label>baliste</VFES_Gun_BallistaTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: charged turret gun -->
+<VFES_Gun_ChargeTurret.label>canon de tourelle à impulsion</VFES_Gun_ChargeTurret.label>
+<!-- EN: A charge rifle made to be mounted on a turret. -->
+<VFES_Gun_ChargeTurret.description>Un canon à impulsion fait pour être monté sur une tourelle.</VFES_Gun_ChargeTurret.description>
+<!-- EN: charged turret gun -->
+<VFES_Gun_ChargeTurret.verbs.Verb_Shoot.label>tir tourelle à impulsion</VFES_Gun_ChargeTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: flame turret gun -->
+<VFES_Gun_FlameTurret.label>canon de tourelle lance-flammes</VFES_Gun_FlameTurret.label>
+<!-- EN: A flamethrower made to be mounted on a turret. -->
+<VFES_Gun_FlameTurret.description>Un lance-flammes fait pour être monté sur une tourelle.</VFES_Gun_FlameTurret.description>
+<!-- EN: flame turret gun -->
+<VFES_Gun_FlameTurret.verbs.Verb_Shoot.label>canon de tourelle lance-flammes</VFES_Gun_FlameTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: military turret gun -->
+<VFES_Gun_MilitaryTurret.label>canon de tourelle militaire</VFES_Gun_MilitaryTurret.label>
+<!-- EN: A refined automatic gun made to be mounted on a turret. -->
+<VFES_Gun_MilitaryTurret.description>Une arme automatique sophistiquée conçue pour être montée sur une tourelle.</VFES_Gun_MilitaryTurret.description>
+<!-- EN: military turret gun -->
+<VFES_Gun_MilitaryTurret.verbs.Verb_Shoot.label>canon de tourelle militaire</VFES_Gun_MilitaryTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: charged turret gun -->
+<VFES_Gun_RailgunTurret.label>canon railgun</VFES_Gun_RailgunTurret.label>
+<!-- EN: An advanced railgun designed to launch electromagnetically accelerated projectiles. -->
+<VFES_Gun_RailgunTurret.description>Un canon railgun avancé conçu pour lancer des projectiles accélérés électromagnétiquement.</VFES_Gun_RailgunTurret.description>
+<!-- EN: charged turret gun -->
+<VFES_Gun_RailgunTurret.verbs.Verb_Shoot.label>canon railgun</VFES_Gun_RailgunTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: searchlight -->
+<VFES_Gun_Searchlight.label>projecteur</VFES_Gun_Searchlight.label>
+<!-- EN: A searchlight for a turret. -->
+<VFES_Gun_Searchlight.description>Un projecteur pour une tourelle.</VFES_Gun_Searchlight.description>
+<!-- EN: searchlight -->
+<VFES_Gun_Searchlight.verbs.Verb_Dazzle.label>projecteur</VFES_Gun_Searchlight.verbs.Verb_Dazzle.label>
+
+<!-- EN: shotgun turret gun -->
+<VFES_Gun_ShotgunTurret.label>canon de tourelle shotgun</VFES_Gun_ShotgunTurret.label>
+<!-- EN: An automatic shotgun made to be mounted on a turret. -->
+<VFES_Gun_ShotgunTurret.description>Un fusil automatique conçu pour être monté sur une tourelle.</VFES_Gun_ShotgunTurret.description>
+<!-- EN: shotgun turret gun -->
+<VFES_Gun_ShotgunTurret.verbs.Verb_Shoot.label>canon de tourelle shotgun</VFES_Gun_ShotgunTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: armored turret -->
+<VFES_Turret_ArmoredTurret.label>tourelle blindée</VFES_Turret_ArmoredTurret.label>
+<!-- EN: An armored, portable automatic turret. Requires steel to refurbish its barrel after heavy use. Extra armor plating allows the turret to provide some cover, makes it more resistant to enemy fire and prevents explosion in case of severe damage. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_ArmoredTurret.description>Une tourelle automatique blindée et portable. Nécessite de l'acier pour remettre son canon en état après une utilisation intensive. Son blindage supplémentaire lui permet d'offrir une certaine protection, la rend plus résistante aux tirs ennemis et empêche toute explosion en cas de dommages importants. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_ArmoredTurret.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: double autocannon turret -->
+<VFES_Turret_AutocannonDouble.label>tourelle double autocanon</VFES_Turret_AutocannonDouble.label>
+<!-- EN: A twin-barreled variant of the autocannon turret. While less accurate and slightly shorter-ranged than its single-barreled cousin, it compensates with a high volume of fire. It cannot fire at close-up targets, and may explode when damaged. -->
+<VFES_Turret_AutocannonDouble.description>Une variante à double canon de la tourelle autocanon. Bien que moins précise et légèrement moins puissante que sa cousine à canon unique, elle compense par une cadence de tir élevée. Elle ne peut pas tirer sur des cibles rapprochées et peut exploser lorsqu'elle est endommagée.</VFES_Turret_AutocannonDouble.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: ballista -->
+<VFES_Turret_Ballista.label>baliste</VFES_Turret_Ballista.label>
+<!-- EN: An ancient military siege engine in the form of a crossbow mounted on a wooden construct. Bolts fired from this machine explode into splinters on impact. Needs to be manned in order to fire. -->
+<VFES_Turret_Ballista.description>Une ancienne machine de siège militaire en forme d'arbalète montée sur une structure en bois. Les carreaux tirés par cette machine explosent en éclats lors de l'impact. Elle doit être actionnée manuellement pour tirer.</VFES_Turret_Ballista.description>
+<!-- EN: Ballista bolts -->
+<VFES_Turret_Ballista.comps.CompRefuelable.fuelGizmoLabel>Carreau de baliste</VFES_Turret_Ballista.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Ballista bolts -->
+<VFES_Turret_Ballista.comps.CompRefuelable.fuelLabel>Carreau de baliste restant</VFES_Turret_Ballista.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs ballista bolts -->
+<VFES_Turret_Ballista.comps.CompRefuelable.outOfFuelMessage>Nécessite des carreaux de baliste</VFES_Turret_Ballista.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: catapult -->
+<VFES_Turret_Catapult.label>catapulte</VFES_Turret_Catapult.label>
+<!-- EN: A ballistic device used to launch a projectile a great distance without the aid of gunpowder or other propellants. In use since ancient times, the catapult has proven to be one of the most persistently effective mechanisms in warfare. -->
+<VFES_Turret_Catapult.description>Un dispositif balistique utilisé pour lancer un projectile à grande distance sans l'aide de poudre à canon ou d'autres propulseurs. Utilisée depuis l'Antiquité, la catapulte s'est avérée être l'un des mécanismes les plus efficaces dans la guerre.</VFES_Turret_Catapult.description>
+
+<!-- EN: charge railgun -->
+<VFES_Turret_ChargeRailgun.label>railgun</VFES_Turret_ChargeRailgun.label>
+<!-- EN: A cutting-edge, pulse-charged, rail-assisted weapon system that fires a short burst of high-velocity projectiles, energized with unstable plasma as they leave the rail. The resulting shots pierce armor and bodies alike, but the turret requires new plasteel barrel after use. It cannot fire at close range, and may explode when damaged. -->
+<VFES_Turret_ChargeRailgun.description>Un système d'arme de pointe, à impulsions et assisté par rail, qui tire une courte rafale de projectiles à grande vitesse, alimentés en plasma instable lorsqu'ils quittent le rail. Les tirs qui en résultent transpercent aussi bien les armures que les corps, mais la tourelle nécessite un nouveau canon en plastacier après utilisation. Elle ne peut pas tirer sur des cibles rapprochées et peut exploser lorsqu'elle est endommagée.</VFES_Turret_ChargeRailgun.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: charge turret -->
+<VFES_Turret_ChargeTurret.label>tourelle à impulsion</VFES_Turret_ChargeTurret.label>
+<!-- EN: A portable automatic charged-shot turret. Pulse-charge technology charges each shot with unstable energy as it leaves the barrel. Requires plasteel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_ChargeTurret.description>Une tourelle automatique portable à tir chargé. La technologie à charge pulsée charge chaque tir d'une énergie instable lorsqu'il quitte le canon. Nécessite du plastacier pour remettre son canon en état après une utilisation intensive. Peut exploser lorsqu'elle est endommagée. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_ChargeTurret.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: flamer turret -->
+<VFES_Turret_Flame.label>tourelle lance-flammes</VFES_Turret_Flame.label>
+<!-- EN: A portable flamethrower turret, capable of spewing a cone of flame that engulfs enemies and terrain. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_Flame.description>Une tourelle lance-flammes portable, capable de projeter un cône de flammes qui engloutit les ennemis et le terrain. Peut exploser lorsqu'elle est endommagée. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_Flame.description>
+<!-- EN: Remaining fuel -->
+<VFES_Turret_Flame.comps.CompRefuelable.fuelGizmoLabel>Carburant</VFES_Turret_Flame.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Remaining fuel -->
+<VFES_Turret_Flame.comps.CompRefuelable.fuelLabel>Niveau de carburant restant</VFES_Turret_Flame.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs chemfuel -->
+<VFES_Turret_Flame.comps.CompRefuelable.outOfFuelMessage>Nécessite du chemfuel</VFES_Turret_Flame.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: military turret -->
+<VFES_Turret_MilitaryTurret.label>tourelle militaire</VFES_Turret_MilitaryTurret.label>
+<!-- EN: A refined turret with military-grade stabilization, targeting routines, and hardened casing. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_MilitaryTurret.description>Une tourelle sophistiquée dotée d'une stabilisation de qualité militaire, de routines de ciblage et d'une armature renforcée. Nécessite de l'acier pour remettre son canon en état après une utilisation intensive. Peut exploser lorsqu'elle est endommagée. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_MilitaryTurret.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: minigun turret -->
+<VFES_Turret_Minigun.label>tourelle minigun</VFES_Turret_Minigun.label>
+<!-- EN: A heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged. Requires steel to refurbish its barrels after heavy use. -->
+<VFES_Turret_Minigun.description>Une tourelle automatique lourde. Son mécanisme à plusieurs canons permet de tirer en rafales à grande vitesse, détruisant les cibles légèrement blindées à moyenne portée. Elle peut exploser lorsqu'elle est endommagée. Nécessite de l'acier pour remettre ses canons en état après une utilisation intensive.</VFES_Turret_Minigun.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_Minigun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_Minigun.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_Minigun.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_Minigun.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: searchlight -->
+<VFES_Turret_Searchlight.label>projecteur</VFES_Turret_Searchlight.label>
+<!-- EN: An apparatus combining an extremely luminous lamp and a mirrored parabolic reflector, useful for lighting up and dazzling targets. -->
+<VFES_Turret_Searchlight.description>Appareil combinant une lampe extrêmement lumineuse et un réflecteur parabolique à miroir, utile pour éclairer et éblouir les cibles.</VFES_Turret_Searchlight.description>
+
+<!-- EN: shotgun turret -->
+<VFES_Turret_ShotgunTurret.label>tourelle shotgun</VFES_Turret_ShotgunTurret.label>
+<!-- EN: A compact automatic turret fitted with a semi-automatic shotgun. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_ShotgunTurret.description>Une tourelle automatique compacte équipée d'un fusil semi-automatique. Nécessite de l'acier pour remettre son canon en état après une utilisation intensive. Peut exploser lorsqu'elle est endommagée. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_ShotgunTurret.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: tesla blaster -->
+<VFES_Turret_TeslaBlaster.label>blaster Tesla</VFES_Turret_TeslaBlaster.label>
+<!-- EN: A cutting-edge utility turret designed to counter the mechanoid advances. Four capacitors are charged to release a bolt of electricity. Upon impact, the power surge stuns affected mechanoid, before seeking to jump to another. Will only target mechanoids. -->
+<VFES_Turret_TeslaBlaster.description>Une tourelle utilitaire de pointe conçue pour contrer les avancées des mécanoïdes. Quatre condensateurs sont chargés pour libérer un éclair électrique. À l'impact, la surtension étourdit le mécanoïde touché, avant de chercher à passer à un autre. Ne cible que les mécanoïdes.</VFES_Turret_TeslaBlaster.description>
+
+<!-- EN: double autocannon -->
+<VFES_TurretDoubleAutocannon_Top.label>tourelle double autocanon</VFES_TurretDoubleAutocannon_Top.label>
+<!-- EN: A self-loading large-bore double cannon designed to be attached to a turret. -->
+<VFES_TurretDoubleAutocannon_Top.description>Un canon double de gros calibre à chargement automatique conçu pour être attaché à une tourelle.</VFES_TurretDoubleAutocannon_Top.description>
+<!-- EN: double autocannon -->
+<VFES_TurretDoubleAutocannon_Top.verbs.Verb_Shoot.label>tourelle double autocanon</VFES_TurretDoubleAutocannon_Top.verbs.Verb_Shoot.label>
+
+<!-- EN: minigun -->
+<VFES_TurretMinigun_Top.label>minigun</VFES_TurretMinigun_Top.label>
+<!-- EN: A self-loading minigun designed to be attached to a turret. -->
+<VFES_TurretMinigun_Top.description>Un minigun à chargement automatique conçu pour être fixé sur une tourelle.</VFES_TurretMinigun_Top.description>
+<!-- EN: minigun -->
+<VFES_TurretMinigun_Top.verbs.Verb_Shoot.label>minigun</VFES_TurretMinigun_Top.verbs.Verb_Shoot.label>
+
+
+<!-- EN: Mote -->
+<VFES_Mote_SpotLight.label>Mote</VFES_Mote_SpotLight.label>
+
+
+</LanguageData>

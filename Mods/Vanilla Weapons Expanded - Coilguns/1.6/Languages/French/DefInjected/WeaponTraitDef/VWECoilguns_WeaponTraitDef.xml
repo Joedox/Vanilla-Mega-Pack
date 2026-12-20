@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: bypass relay -->
+<VWE_BypassRelay.label>relais de dérivation</VWE_BypassRelay.label>
+<!-- EN: This weapon features an optimized charging sequence that halves the aiming time normally required to fire in high-power mode. -->
+<VWE_BypassRelay.description>Cette arme dispose d'une séquence de chargement optimisée qui réduit de moitié le temps de visée normalement nécessaire pour tirer en mode haute puissance.</VWE_BypassRelay.description>
+<!-- EN: high power shot -->
+<VWE_BypassRelay.modExtensions.0.conditionalStatAffecters.0.applicableVerbLabels.0>haute puissance</VWE_BypassRelay.modExtensions.0.conditionalStatAffecters.0.applicableVerbLabels.0>
+<!-- EN: high power mode -->
+<VWE_BypassRelay.modExtensions.0.conditionalStatAffecters.0.explanationLabel>mode haute puissance</VWE_BypassRelay.modExtensions.0.conditionalStatAffecters.0.explanationLabel>
+<!-- EN: quick-charge -->
+<VWE_BypassRelay.traitAdjectives.0>charge rapide</VWE_BypassRelay.traitAdjectives.0>
+<!-- EN: swift -->
+<VWE_BypassRelay.traitAdjectives.1>rapide</VWE_BypassRelay.traitAdjectives.1>
+<!-- EN: bypass -->
+<VWE_BypassRelay.traitAdjectives.2>contournement</VWE_BypassRelay.traitAdjectives.2>
+<!-- EN: optimized -->
+<VWE_BypassRelay.traitAdjectives.3>optimisé</VWE_BypassRelay.traitAdjectives.3>
+<!-- EN: snap-shot -->
+<VWE_BypassRelay.traitAdjectives.4>instantané</VWE_BypassRelay.traitAdjectives.4>
+
+<!-- EN: hypercapacitors -->
+<VWE_Hypercapacitors.label>hypercondensateurs</VWE_Hypercapacitors.label>
+<!-- EN: This weapon is fitted with advanced energy banks that double the possible burst count for all shots, though the resulting rapid-fire sequence no longer guarantees armor penetration. -->
+<VWE_Hypercapacitors.description>Cette arme est équipée d'accumulateurs d'énergie avancés qui doublent le nombre de rafales possibles pour chaque tir, mais la cadence de tir ainsi obtenue ne garantit plus la pénétration d'armure.</VWE_Hypercapacitors.description>
+<!-- EN: hyper-burst -->
+<VWE_Hypercapacitors.traitAdjectives.0>hyper-rafale</VWE_Hypercapacitors.traitAdjectives.0>
+<!-- EN: rapid-discharge -->
+<VWE_Hypercapacitors.traitAdjectives.1>décharge rapide</VWE_Hypercapacitors.traitAdjectives.1>
+<!-- EN: showering -->
+<VWE_Hypercapacitors.traitAdjectives.2>asperger</VWE_Hypercapacitors.traitAdjectives.2>
+<!-- EN: capacitor -->
+<VWE_Hypercapacitors.traitAdjectives.3>condensateur</VWE_Hypercapacitors.traitAdjectives.3>
+<!-- EN: twin-linked -->
+<VWE_Hypercapacitors.traitAdjectives.4>lien jumelé</VWE_Hypercapacitors.traitAdjectives.4>
+
+<!-- EN: inertial core -->
+<VWE_InertialCore.label>noyau inertiel</VWE_InertialCore.label>
+<!-- EN: This weapon maintains absolute kinetic energy during overcharge, ensuring each consecutively pierced target takes the exact same amount of damage without falloff. -->
+<VWE_InertialCore.description>Cette arme conserve une énergie cinétique constante pendant la surcharge, garantissant ainsi que chaque cible touchée consécutivement subit exactement le même nombre de points de dégâts, sans aucune diminution.</VWE_InertialCore.description>
+<!-- EN: piercing -->
+<VWE_InertialCore.traitAdjectives.0>perçage</VWE_InertialCore.traitAdjectives.0>
+<!-- EN: unstoppable -->
+<VWE_InertialCore.traitAdjectives.1>inarrêtable</VWE_InertialCore.traitAdjectives.1>
+<!-- EN: inertial -->
+<VWE_InertialCore.traitAdjectives.2>inertiel</VWE_InertialCore.traitAdjectives.2>
+<!-- EN: penetrating -->
+<VWE_InertialCore.traitAdjectives.3>pénétrant</VWE_InertialCore.traitAdjectives.3>
+<!-- EN: constant -->
+<VWE_InertialCore.traitAdjectives.4>constant</VWE_InertialCore.traitAdjectives.4>
+
+<!-- EN: inverted rail tuning -->
+<VWE_InvertedRailTuning.label>réglage du rail inversé</VWE_InvertedRailTuning.label>
+<!-- EN: This weapon is radically tuned to deliver devastating low-power shots at close range while reserving its high-power mode for sweeping but less lethal long-range engagements. -->
+<VWE_InvertedRailTuning.description>Cette arme est spécialement conçue pour délivrer des tirs dévastateurs à basse puissance à courte portée, tout en réservant son mode haute puissance aux engagements à longue portée, plus étendus mais moins meurtriers.</VWE_InvertedRailTuning.description>
+<!-- EN: low power shot -->
+<VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.0.applicableVerbLabels.0>basse puissance</VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.0.applicableVerbLabels.0>
+<!-- EN: low power mode -->
+<VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.0.explanationLabel>mode basse puissance</VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.0.explanationLabel>
+<!-- EN: high power shot -->
+<VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.1.applicableVerbLabels.0>haute puissance</VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.1.applicableVerbLabels.0>
+<!-- EN: high power mode -->
+<VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.1.explanationLabel>mode haute puissance</VWE_InvertedRailTuning.modExtensions.0.conditionalStatAffecters.1.explanationLabel>
+<!-- EN: inverted -->
+<VWE_InvertedRailTuning.traitAdjectives.0>inversé</VWE_InvertedRailTuning.traitAdjectives.0>
+<!-- EN: bipolar -->
+<VWE_InvertedRailTuning.traitAdjectives.1>bipolaire</VWE_InvertedRailTuning.traitAdjectives.1>
+<!-- EN: tuned -->
+<VWE_InvertedRailTuning.traitAdjectives.2>réglé</VWE_InvertedRailTuning.traitAdjectives.2>
+<!-- EN: split-range -->
+<VWE_InvertedRailTuning.traitAdjectives.3>plage divisée</VWE_InvertedRailTuning.traitAdjectives.3>
+<!-- EN: erratic -->
+<VWE_InvertedRailTuning.traitAdjectives.4>erratique</VWE_InvertedRailTuning.traitAdjectives.4>
+
+<!-- EN: ionized sabot -->
+<VWE_IonizedSabot.label>projectile ionisé</VWE_IonizedSabot.label>
+<!-- EN: This weapon magnetizes its projectiles with volatile energy, increasing damage across all firing modes. -->
+<VWE_IonizedSabot.description>Cette arme magnétise ses projectiles grâce à une énergie volatile, ce qui augmente les dégâts infligés dans tous les modes de tir.</VWE_IonizedSabot.description>
+<!-- EN: low power shot -->
+<VWE_IonizedSabot.modExtensions.0.verbsOverride.low_power_shot.label>basse puissance</VWE_IonizedSabot.modExtensions.0.verbsOverride.low_power_shot.label>
+<!-- EN: high power shot -->
+<VWE_IonizedSabot.modExtensions.0.verbsOverride.high_power_shot.label>haute puissance</VWE_IonizedSabot.modExtensions.0.verbsOverride.high_power_shot.label>
+<!-- EN: ionized -->
+<VWE_IonizedSabot.traitAdjectives.0>ionisé</VWE_IonizedSabot.traitAdjectives.0>
+<!-- EN: azure -->
+<VWE_IonizedSabot.traitAdjectives.1>azur</VWE_IonizedSabot.traitAdjectives.1>
+<!-- EN: plasma -->
+<VWE_IonizedSabot.traitAdjectives.2>plasma</VWE_IonizedSabot.traitAdjectives.2>
+<!-- EN: glowing -->
+<VWE_IonizedSabot.traitAdjectives.3>rayonnant</VWE_IonizedSabot.traitAdjectives.3>
+<!-- EN: charged -->
+<VWE_IonizedSabot.traitAdjectives.4>chargé</VWE_IonizedSabot.traitAdjectives.4>
+
+<!-- EN: overdrawn coils -->
+<VWE_OverdrawnCoils.label>bobines surchargées</VWE_OverdrawnCoils.label>
+<!-- EN: This weapon draws excessive power from its reserves during high-power mode, taking slightly longer to charge but delivering vastly increased damage. -->
+<VWE_OverdrawnCoils.description>En mode haute puissance, cette arme puise une quantité excessive d'énergie dans ses réserves, ce qui allonge légèrement le temps de recharge mais lui permet d'infliger des dégâts considérablement accrus.</VWE_OverdrawnCoils.description>
+<!-- EN: high power shot -->
+<VWE_OverdrawnCoils.modExtensions.0.conditionalStatAffecters.0.applicableVerbLabels.0>haute puissance</VWE_OverdrawnCoils.modExtensions.0.conditionalStatAffecters.0.applicableVerbLabels.0>
+<!-- EN: high power mode -->
+<VWE_OverdrawnCoils.modExtensions.0.conditionalStatAffecters.0.explanationLabel>mode haute puissance</VWE_OverdrawnCoils.modExtensions.0.conditionalStatAffecters.0.explanationLabel>
+<!-- EN: overdrawn -->
+<VWE_OverdrawnCoils.traitAdjectives.0>surchargé</VWE_OverdrawnCoils.traitAdjectives.0>
+<!-- EN: heavy-charge -->
+<VWE_OverdrawnCoils.traitAdjectives.1>charge lourde</VWE_OverdrawnCoils.traitAdjectives.1>
+<!-- EN: devastating -->
+<VWE_OverdrawnCoils.traitAdjectives.2>dévastateur</VWE_OverdrawnCoils.traitAdjectives.2>
+<!-- EN: slow-burn -->
+<VWE_OverdrawnCoils.traitAdjectives.3>combustion lente</VWE_OverdrawnCoils.traitAdjectives.3>
+<!-- EN: amplified -->
+<VWE_OverdrawnCoils.traitAdjectives.4>amplifié</VWE_OverdrawnCoils.traitAdjectives.4>
+
+
+</LanguageData>

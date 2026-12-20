@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: comms terminal -->
+<VFEPD_CommsTerminal.label>terminal de communication</VFEPD_CommsTerminal.label>
+<!-- EN: A compact version of a comms console that allows radio contact with other factions and orbital traders. Inactive. -->
+<VFEPD_CommsTerminal.description>Une version compacte d'une console de communication qui permet d'établir un contact radio avec d'autres factions et des commerçants orbitaux. Inactive.</VFEPD_CommsTerminal.description>
+
+<!-- EN: copilot console -->
+<VFEPD_CopilotConsole.label>console de copilote</VFEPD_CopilotConsole.label>
+<!-- EN: An auxiliary interface that allows a copilot to assist in launching and piloting a gravship. Inactive. -->
+<VFEPD_CopilotConsole.description>Une interface auxiliaire qui permet à un copilote d'aider au lancement et au pilotage d'un vaisseau gravitationnel. Inactive.</VFEPD_CopilotConsole.description>
+
+<!-- EN: destroyed grav field extender -->
+<VFEPD_DestroyedGravExtender.label>amplificateur de champ gravitationnel détruit</VFEPD_DestroyedGravExtender.label>
+<!-- EN: This device once expanded a gravship’s build area, but it is now shattered. -->
+<VFEPD_DestroyedGravExtender.description>Cet appareil servait autrefois à agrandir la zone de construction d'un vaisseau gravitationnel, mais il est aujourd'hui détruit.</VFEPD_DestroyedGravExtender.description>
+
+<!-- EN: destroyed large thruster -->
+<VFEPD_DestroyedLargeThruster.label>propulseur détruit</VFEPD_DestroyedLargeThruster.label>
+<!-- EN: This powerful thruster once pushed gravships across space, but now it lies broken. -->
+<VFEPD_DestroyedLargeThruster.description>Ce puissant propulseur poussait autrefois un vaisseau gravitationnel à travers l'espace, mais il est désormais hors d'usage.</VFEPD_DestroyedLargeThruster.description>
+
+<!-- EN: destroyed small astrofuel tank -->
+<VFEPD_DestroyedSmallAstrofuelTank.label>petit réservoir d'astrofuel détruit</VFEPD_DestroyedSmallAstrofuelTank.label>
+<!-- EN: This tank once stored astrofuel for thrusters, but it has been destroyed. -->
+<VFEPD_DestroyedSmallAstrofuelTank.description>Ce réservoir contenait autrefois du astrofuel pour les propulseurs, mais il a été détruit.</VFEPD_DestroyedSmallAstrofuelTank.description>
+
+<!-- EN: destroyed small heatsink -->
+<VFEPD_DestroyedSmallHeatsink.label>petit dissipateur thermique détruit</VFEPD_DestroyedSmallHeatsink.label>
+<!-- EN: This heatsink once cooled the gravship’s systems, but it has burned out. -->
+<VFEPD_DestroyedSmallHeatsink.description>Ce dissipateur thermique refroidissait autrefois les systèmes du vaisseau gravitationnel, mais il a brûlé.</VFEPD_DestroyedSmallHeatsink.description>
+
+<!-- EN: destroyed small oxygen tank -->
+<VFEPD_DestroyedSmallOxygenTank.label>petit réservoir d'oxygène détruit</VFEPD_DestroyedSmallOxygenTank.label>
+<!-- EN: This tank once supplied oxygen to the gravship, but it’s now broken and useless. -->
+<VFEPD_DestroyedSmallOxygenTank.description>Ce réservoir fournissait autrefois de l'oxygène au vaisseau gravitationnel, mais il est désormais cassé et inutilisable.</VFEPD_DestroyedSmallOxygenTank.description>
+
+<!-- EN: destroyed small thruster -->
+<VFEPD_DestroyedSmallThruster.label>petit propulseur détruit</VFEPD_DestroyedSmallThruster.label>
+<!-- EN: This thruster once powered the gravship, but it is now wrecked beyond use. -->
+<VFEPD_DestroyedSmallThruster.description>Ce propulseur propulsait autrefois le vaisseau gravitationnel, mais il est désormais hors d'usage.</VFEPD_DestroyedSmallThruster.description>
+
+<!-- EN: faux plant -->
+<VFEPD_FauxPlant.label>plante artificielle</VFEPD_FauxPlant.label>
+<!-- EN: An artificial plant in a sturdy metal pot. It requires no light, water, or air, making it perfect for adding beauty to even the most inhospitable gravship environments. -->
+<VFEPD_FauxPlant.description>Une plante artificielle dans un pot métallique robuste. Elle ne nécessite ni lumière, ni eau, ni air, ce qui la rend parfaite pour embellir même les environnements les plus inhospitaliers du vaisseau gravitationnel.</VFEPD_FauxPlant.description>
+
+<!-- EN: grav field amplifier -->
+<VFEPD_GravFieldAmplifier.label>expandeur de champ gravitationnel</VFEPD_GravFieldAmplifier.label>
+<!-- EN: An advanced ultratech device that dramatically increases the size of a gravship. Inactive. -->
+<VFEPD_GravFieldAmplifier.description>Dispositif ultratech avancé qui augmente considérablement la taille d'un vaisseau gravitationnel. Inactif.</VFEPD_GravFieldAmplifier.description>
+
+<!-- EN: gravship shelf -->
+<VFEPD_GravshipShelf.label>étagère graviton</VFEPD_GravshipShelf.label>
+<!-- EN: A reinforced storage shelf designed for use aboard gravships. Made out of cardboard, can't hold any items. -->
+<VFEPD_GravshipShelf.description>Une étagère de rangement renforcée conçue pour être utilisée à bord du vaisseau gravitationnel. Fabriqué en carton, ne peut contenir aucun objet.</VFEPD_GravshipShelf.description>
+
+<!-- EN: pilot bridge -->
+<VFEPD_PilotBridge.label>pont de pilotage</VFEPD_PilotBridge.label>
+<!-- EN: An interface that allows launching and piloting a gravhulk. Inactive. -->
+<VFEPD_PilotBridge.description>Une interface qui permet de lancer et de piloter un gravihulk. Inactive.</VFEPD_PilotBridge.description>
+
+<!-- EN: pilot cockpit -->
+<VFEPD_PilotCockpit.label>poste de pilotage</VFEPD_PilotCockpit.label>
+<!-- EN: An interface that allows launching and piloting a gravjumper. Inactive. -->
+<VFEPD_PilotCockpit.description>Une interface qui permet de lancer et de piloter un gravisaut. Inactive.</VFEPD_PilotCockpit.description>
+
+<!-- EN: sealant popper -->
+<VFEPD_SealantPopper.label>colmateur de brèches</VFEPD_SealantPopper.label>
+<!-- EN: An inactive sealant popper. -->
+<VFEPD_SealantPopper.description>Un dispositif de colmateur de brèches inactif.</VFEPD_SealantPopper.description>
+
+<!-- EN: agrocell -->
+<VFEPD_VGE_Agrocell.label>agricellule</VFEPD_VGE_Agrocell.label>
+<!-- EN: An enclosed, space-efficient growing unit designed for use on gravships. Upon closer inspection, it's just a decal! -->
+<VFEPD_VGE_Agrocell.description>Une unité de culture fermée et peu encombrante, conçue pour être utilisée à bord du vaisseau gravitationnel. En y regardant de plus près, ce n'est qu'un autocollant !</VFEPD_VGE_Agrocell.description>
+
+<!-- EN: gauss shell ammo box -->
+<VFEPD_VGE_AmmoBox_GaussShell.label>caisse de munitions d'obus gauss</VFEPD_VGE_AmmoBox_GaussShell.label>
+<!-- EN: A small-sized box containing large fake uranium shells. -->
+<VFEPD_VGE_AmmoBox_GaussShell.description>Une petite boîte contenant de faux gros obus en uranium.</VFEPD_VGE_AmmoBox_GaussShell.description>
+
+<!-- EN: astrofuel drain -->
+<VFEPD_VGE_AstrofuelDrain.label>entrée d'astrofuel</VFEPD_VGE_AstrofuelDrain.label>
+<!-- EN: A hopper-like storage structure meant to input astrofuel into the network, filling up connected tanks. -->
+<VFEPD_VGE_AstrofuelDrain.description>Un bassin de stockage en forme de trémie destiné à injecter de l'astrofuel dans le réseau et à le stocker dans les réservoirs connectés.</VFEPD_VGE_AstrofuelDrain.description>
+
+<!-- EN: astrofuel generator -->
+<VFEPD_VGE_AstrofuelGenerator.label>générateur d'astrofuel</VFEPD_VGE_AstrofuelGenerator.label>
+<!-- EN: Produces power by consuming astrofuel. Much more efficient than chemfuel generators. -->
+<VFEPD_VGE_AstrofuelGenerator.description>Produit de l'énergie en consommant de l'astrofuel. Beaucoup plus efficace que les groupes électrogènes.</VFEPD_VGE_AstrofuelGenerator.description>
+
+<!-- EN: astrofuel pipe -->
+<VFEPD_VGE_AstrofuelPipe.label>conduit d'astrofuel</VFEPD_VGE_AstrofuelPipe.label>
+<!-- EN: Steel pipes. These do not transport anything. -->
+<VFEPD_VGE_AstrofuelPipe.description>Tuyaux en acier. Ceux-ci ne servent à rien.</VFEPD_VGE_AstrofuelPipe.description>
+
+<!-- EN: astrofuel synthesizer -->
+<VFEPD_VGE_AstrofuelSynthesizer.label>synthétiseur d'astrofuel</VFEPD_VGE_AstrofuelSynthesizer.label>
+<!-- EN: A specialized structure that refines chemfuel into high-grade astrofuel. It must be connected to the astrofuel pipe network and linked to at least one astrofuel tank to operate. Once connected, it automatically converts inserted chemfuel into astrofuel for use in engines and systems. -->
+<VFEPD_VGE_AstrofuelSynthesizer.description>Une structure spécialisée qui raffine le chemfuel en astrofuel de haute qualité. Elle doit être connectée au réseau de conduits d'astrofuel et reliée à au moins un réservoir d'astrofuel pour fonctionner. Une fois connectée, elle convertit automatiquement le chemfuel inséré en astrofuel destiné à être utilisé dans les moteurs et les systèmes.</VFEPD_VGE_AstrofuelSynthesizer.description>
+
+<!-- EN: astrofuel tap -->
+<VFEPD_VGE_AstrofuelTap.label>sortie d'astrofuel</VFEPD_VGE_AstrofuelTap.label>
+<!-- EN: A hopper-like storage device meant to hold dispensed astrofuel for use later. -->
+<VFEPD_VGE_AstrofuelTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition de l'astrofuel distribué par les réservoirs connectés en vue d'une utilisation ultérieure.</VFEPD_VGE_AstrofuelTap.description>
+
+<!-- EN: astropurifier -->
+<VFEPD_VGE_Astropurifier.label>astropurificateur</VFEPD_VGE_Astropurifier.label>
+<!-- EN: A gravtech unit that enhances the precision and stability of astrofuel refinement. When placed next to an astrofuel synthesizer, it enables perfect 1:1 conversion from chemfuel to astrofuel, though the process takes twice as long. -->
+<VFEPD_VGE_Astropurifier.description>Une unité gravtech qui améliore la précision et la stabilité du raffinage de l'astrofuel. Placée à côté d'un synthétiseur d'astrofuel, elle permet une conversion parfaite à 1:1 du chemfuel en astrofuel, bien que le processus prenne deux fois plus de temps.</VFEPD_VGE_Astropurifier.description>
+
+<!-- EN: capacitor harmonizer -->
+<VFEPD_VGE_CapacitorHarmonizer.label>harmoniseur de condensateurs</VFEPD_VGE_CapacitorHarmonizer.label>
+<!-- EN: A specialized device that balances and synchronizes energy flow between nearby capacitors. This one is non-functional. -->
+<VFEPD_VGE_CapacitorHarmonizer.description>Dispositif spécialisé qui équilibre et synchronise le flux d'énergie entre les condensateurs proches. Celui-ci ne fonctionne pas.</VFEPD_VGE_CapacitorHarmonizer.description>
+
+<!-- EN: compact drug lab -->
+<VFEPD_VGE_CompactDrugLab.label>laboratoire chimique compact</VFEPD_VGE_CompactDrugLab.label>
+<!-- EN: A space-efficient, gravship-powered drug lab designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactDrugLab.description>Laboratoire chimique peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactDrugLab.description>
+
+<!-- EN: compact fabrication bench -->
+<VFEPD_VGE_CompactFabBench.label>atelier de fabrication compact</VFEPD_VGE_CompactFabBench.label>
+<!-- EN: A space-efficient, gravship-powered fabrication bench designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactFabBench.description>Un atelier de fabrication peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactFabBench.description>
+
+<!-- EN: compact machining table -->
+<VFEPD_VGE_CompactMachiningTable.label>établi d'assemblage compact</VFEPD_VGE_CompactMachiningTable.label>
+<!-- EN: A space-efficient, gravship-powered machining table designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactMachiningTable.description>Un établi d'assemblage peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactMachiningTable.description>
+
+<!-- EN: compact biofuel refinery -->
+<VFEPD_VGE_CompactRefinery.label>raffinerie compacte</VFEPD_VGE_CompactRefinery.label>
+<!-- EN: A space-efficient, gravship-powered biofuel refinery designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactRefinery.description>Une raffinerie peu encombrante, conçue pour être utilisée à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactRefinery.description>
+
+<!-- EN: compact smithy -->
+<VFEPD_VGE_CompactSmithy.label>établi de forgeron compact</VFEPD_VGE_CompactSmithy.label>
+<!-- EN: A space-efficient, gravship-powered smithy designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactSmithy.description>Une forge compacte, conçue pour être utilisée à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactSmithy.description>
+
+<!-- EN: compact stove -->
+<VFEPD_VGE_CompactStove.label>cuisinière compacte</VFEPD_VGE_CompactStove.label>
+<!-- EN: A space-efficient, gravship-powered stove designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactStove.description>Une cuisinière compacte, conçue pour être utilisée à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactStove.description>
+
+<!-- EN: compact tailor bench -->
+<VFEPD_VGE_CompactTailor.label>établi de tissage compact</VFEPD_VGE_CompactTailor.label>
+<!-- EN: A space-efficient, gravship-powered tailor bench designed for use aboard gravships. This one seems to be non-functional. -->
+<VFEPD_VGE_CompactTailor.description>Un établi de couture peu encombrant, conçu pour être utilisé à bord du vaisseau gravitationnel. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactTailor.description>
+
+<!-- EN: engineering console -->
+<VFEPD_VGE_EngineeringConsole.label>console d'ingénierie</VFEPD_VGE_EngineeringConsole.label>
+<!-- EN: An interface used to monitor the maintenance status of all gravship components. It draws power directly from the grav engine. Non-functional. -->
+<VFEPD_VGE_EngineeringConsole.description>Interface utilisée pour surveiller l'état de maintenance de tous les composants du vaisseau gravitationnel. Elle est alimentée directement par le moteur gravitationnel. Hors d'usage.</VFEPD_VGE_EngineeringConsole.description>
+
+<!-- EN: flight computer -->
+<VFEPD_VGE_FlightComputer.label>ordinateur de bord</VFEPD_VGE_FlightComputer.label>
+<!-- EN: An advanced computational unit that optimizes data collection during gravship travel. Non-functional. -->
+<VFEPD_VGE_FlightComputer.description>Une unité de calcul avancée qui optimise la collecte de données pendant les voyages en vaisseau gravitationnel. Hors d'usage.</VFEPD_VGE_FlightComputer.description>
+
+<!-- EN: giant astrofuel tank -->
+<VFEPD_VGE_GiantAstrofuelTank.label>grand réservoir d'astrofuel</VFEPD_VGE_GiantAstrofuelTank.label>
+<!-- EN: A monumental astrofuel storage tank that supplies fuel for thrusters on a gravship. Sealed and empty -->
+<VFEPD_VGE_GiantAstrofuelTank.description>Un réservoir de stockage d'astrofuel massif qui fournit du carburant pour les propulseurs d'un vaisseau gravitationnel. Scellé et vide.</VFEPD_VGE_GiantAstrofuelTank.description>
+
+<!-- EN: giant thruster -->
+<VFEPD_VGE_GiantThruster.label>grand propulseur</VFEPD_VGE_GiantThruster.label>
+<!-- EN: A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to four giant thrusters. -->
+<VFEPD_VGE_GiantThruster.description>Un propulseur astrofuel massif et renforcé, construit à partir d'alliages avancés et d'un revêtement en vaccolithe ultra-dense. Il augmente considérablement la portée et la taille maximale du vaisseau gravitationnel. Les propulseurs nécessitent une zone dégagée, exempte de grands bâtiments et de sous-structure de vaisseau gravitationnel.\n\nNécessite des blocs de vaccolithe, qui peuvent être obtenus à partir d'astéroïdes orbitaux.\n\nUn vaisseau gravitationnel peut supporter jusqu'à quatre grands propulseurs.</VFEPD_VGE_GiantThruster.description>
+
+<!-- EN: gravcore power coil -->
+<VFEPD_VGE_GravcorePowerCoil.label>bobines énergétiques à graviton</VFEPD_VGE_GravcorePowerCoil.label>
+<!-- EN: A massive gravtech reactor that channels and amplifies gravitational wave energy into immense electrical output. This one is non-functional. -->
+<VFEPD_VGE_GravcorePowerCoil.description>Un réacteur gravtech massif qui canalise et amplifie l'énergie des ondes gravitationnelles pour produire une immense quantité d'électricité. Celui-ci ne fonctionne pas.</VFEPD_VGE_GravcorePowerCoil.description>
+
+<!-- EN: gravheat absorber -->
+<VFEPD_VGE_GravheatAbsorber.label>absorbeur à gravichaleur</VFEPD_VGE_GravheatAbsorber.label>
+<!-- EN: A specialized thermal sink that draws all residual heat from the grav engine, instantly clearing its cooldown. The absorbed heat leaves the gravheat absorber inoperable for an extended period while it safely dissipates the stored energy. Non-functional. -->
+<VFEPD_VGE_GravheatAbsorber.description>Un dissipateur thermique spécialisé qui absorbe toute la chaleur résiduelle du moteur à graviton, réduisant instantanément son temps de recharge. La chaleur absorbée rend l'absorbeur à gravichaleur inopérant pendant une période prolongée, le temps qu'il dissipe en toute sécurité l'énergie stockée. Hors d'usage.</VFEPD_VGE_GravheatAbsorber.description>
+
+<!-- EN: gravlift -->
+<VFEPD_VGE_Gravlift.label>gravlift</VFEPD_VGE_Gravlift.label>
+<!-- EN: A complex vertical launch and stabilization platform integrated into the gravship’s core structure. This one is non-functional. -->
+<VFEPD_VGE_Gravlift.description>Une plateforme complexe de lancement vertical et de stabilisation intégrée à la structure centrale du vaisseau gravitationnel. Celui-ci ne fonctionne pas.</VFEPD_VGE_Gravlift.description>
+
+<!-- EN: gravship black box -->
+<VFEPD_VGE_GravshipBlackBox.label>boîte noire gravitationnelle</VFEPD_VGE_GravshipBlackBox.label>
+<!-- EN: An advanced recorder integrated into the gravship’s systems. The only thing this one would do in an accident is be blown to pieces. -->
+<VFEPD_VGE_GravshipBlackBox.description>Un enregistreur sophistiqué intégré aux systèmes du vaisseau gravitationnel. En cas d'accident, ce dispositif ne ferait qu'être réduit en miettes.</VFEPD_VGE_GravshipBlackBox.description>
+
+<!-- EN: gravship capacitor -->
+<VFEPD_VGE_GravshipCapacitor.label>condensateur à graviton</VFEPD_VGE_GravshipCapacitor.label>
+<!-- EN: Stores high amounts of electricity for later use. Or it would, if it wasn't so fake! -->
+<VFEPD_VGE_GravshipCapacitor.description>Stocke de grandes quantités d'électricité pour une utilisation ultérieure. Ou du moins, ce serait le cas si ce n'était pas aussi faux !</VFEPD_VGE_GravshipCapacitor.description>
+
+<!-- EN: gravtech console -->
+<VFEPD_VGE_GravtechConsole.label>console gravtech</VFEPD_VGE_GravtechConsole.label>
+<!-- EN: An interface used to analyze gravdata gathered from gravship launches and travel. Inert. -->
+<VFEPD_VGE_GravtechConsole.description>Interface utilisée pour analyser les gravidonnées recueillies lors des lancements et des déplacements du vaisseau gravitationnel. Inerte.</VFEPD_VGE_GravtechConsole.description>
+
+<!-- EN: gunner subpersona core -->
+<VFEPD_VGE_GunnerSubpersonaCore.label>noyau d'IA artilleur</VFEPD_VGE_GunnerSubpersonaCore.label>
+<!-- EN: A low-grade subpersona specialized in gravship combat. This one lacks the brain, so it can post on Reddit. -->
+<VFEPD_VGE_GunnerSubpersonaCore.description>Une IA de bas niveau spécialisée en combat de vaisseau gravitationnel. Celui-là n'a pas de cerveau, donc ne peut poster sur Reddit.</VFEPD_VGE_GunnerSubpersonaCore.description>
+
+<!-- EN: industrial astrofuel generator -->
+<VFEPD_VGE_IndustrialAstrofuelGenerator.label>générateur industriel d'astrofuel</VFEPD_VGE_IndustrialAstrofuelGenerator.label>
+<!-- EN: Produces a large amount of power by consuming astrofuel. Much more efficient than chemfuel generators. -->
+<VFEPD_VGE_IndustrialAstrofuelGenerator.description>Produit une grande quantité d'énergie en consommant de l'astrofuel. Beaucoup plus efficace que les groupes électrogènes.</VFEPD_VGE_IndustrialAstrofuelGenerator.description>
+
+<!-- EN: large heatsink -->
+<VFEPD_VGE_LargeHeatsink.label>grand dissipateur thermique</VFEPD_VGE_LargeHeatsink.label>
+<!-- EN: A large thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. Non-functional. -->
+<VFEPD_VGE_LargeHeatsink.description>Un grand régulateur thermique qui absorbe la chaleur générée par le déplacement du vaisseau gravitationnel et en convertit lentement une partie en énergie utilisable, tout en empêchant la surchauffe du système et en réduisant la durée de refroidissement du moteur à graviton. Hors d'usage.</VFEPD_VGE_LargeHeatsink.description>
+
+<!-- EN: large mechanoid thruster -->
+<VFEPD_VGE_LargeMechanoidThruster.label>grand propulseur mécanoïde</VFEPD_VGE_LargeMechanoidThruster.label>
+<!-- EN: A massive astrofuel thruster built by the mechanoid core to propel their orbital platforms. This one is non-functional. -->
+<VFEPD_VGE_LargeMechanoidThruster.description>Un énorme propulseur d'astrofuel construit par le noyau mécanoïde pour propulser ses plateformes orbitales. Celui-ci ne fonctionne pas.</VFEPD_VGE_LargeMechanoidThruster.description>
+
+<!-- EN: large oxygen tank -->
+<VFEPD_VGE_LargeOxygenTank.label>grand réservoir d'oxygène</VFEPD_VGE_LargeOxygenTank.label>
+<!-- EN: A large oxygen tank that supplies oxygen to pumps throughout the gravship. -->
+<VFEPD_VGE_LargeOxygenTank.description>Un grand réservoir d'oxygène qui alimente en oxygène les pompes de tout le vaisseau gravitationnel.</VFEPD_VGE_LargeOxygenTank.description>
+
+<!-- EN: algae oxygenator -->
+<VFEPD_VGE_LifeSupportSystem.label>oxygénateur à algues</VFEPD_VGE_LifeSupportSystem.label>
+<!-- EN: A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment. -->
+<VFEPD_VGE_LifeSupportSystem.description>Dispositif essentiel qui transforme les oxyalgues récoltées en oxygène respirable. Il convertit la biomasse en gaz et l'injecte dans le réseau d'oxygène afin d'alimenter les pièces et les équipements pressurisés.</VFEPD_VGE_LifeSupportSystem.description>
+
+<!-- EN: maintenance hub -->
+<VFEPD_VGE_MaintenanceHub.label>centre de maintenance</VFEPD_VGE_MaintenanceHub.label>
+<!-- EN: A centralized system that optimizes and automates routine upkeep across the gravship. This one is non-functional. -->
+<VFEPD_VGE_MaintenanceHub.description>Système centralisé qui optimise et automatise la maintenance courante à bord du vaisseau gravitationnel. Celui-ci ne fonctionne pas.</VFEPD_VGE_MaintenanceHub.description>
+
+<!-- EN: astrofuel node -->
+<VFEPD_VGE_MechanoidAstrofuelNode.label>nœud astrofuel</VFEPD_VGE_MechanoidAstrofuelNode.label>
+<!-- EN: A compact fuel reservoir integrated into mechanoid platforms. Empty and sealed. -->
+<VFEPD_VGE_MechanoidAstrofuelNode.description>Réservoir de carburant compact intégré aux plateformes mécanoïdes. Vide et scellé.</VFEPD_VGE_MechanoidAstrofuelNode.description>
+
+<!-- EN: mechanoid grav engine -->
+<VFEPD_VGE_MechanoidGravEngine.label>moteur à graviton mécanoïde</VFEPD_VGE_MechanoidGravEngine.label>
+<!-- EN: The cold, artificial heart of a mechanoid orbital platform. This one seems inert. -->
+<VFEPD_VGE_MechanoidGravEngine.description>Le cœur froid et artificiel d'une plateforme orbitale mécanoïde. Celui-ci a l'air inerte.</VFEPD_VGE_MechanoidGravEngine.description>
+
+<!-- EN: mechanoid pod launcher -->
+<VFEPD_VGE_MechanoidPodLauncher.label>lanceur de capsules mécanoïdes</VFEPD_VGE_MechanoidPodLauncher.label>
+<!-- EN: A mechanized launch bay that periodically fires drop pods packed with mechanoids. This one is non-functional. -->
+<VFEPD_VGE_MechanoidPodLauncher.description>Une baie de lancement mécanisée qui tire périodiquement des capsules de largage remplies de mécanoïdes. Celui-ci ne fonctionne pas.</VFEPD_VGE_MechanoidPodLauncher.description>
+
+<!-- EN: resource processor -->
+<VFEPD_VGE_MechanoidResourceProcessor.label>processeur de ressources</VFEPD_VGE_MechanoidResourceProcessor.label>
+<!-- EN: A machine-built structure that sustains mechanoid platforms by breaking down cosmic debris and wreckage into usable resources. This one is non-functional. -->
+<VFEPD_VGE_MechanoidResourceProcessor.description>Une structure construite par des machines qui soutient les plateformes mécanoïdes en transformant les débris cosmiques et les épaves en ressources exploitables. Celui-ci ne fonctionne pas.</VFEPD_VGE_MechanoidResourceProcessor.description>
+
+<!-- EN: mechanoid temp shield -->
+<VFEPD_VGE_MechanoidTempShield.label>bouclier mécanoïde temporaire</VFEPD_VGE_MechanoidTempShield.label>
+<!-- EN: A compact defense unit that projects a localized shield around itself. This one is non-functional. -->
+<VFEPD_VGE_MechanoidTempShield.description>Une unité de défense compacte qui projette un bouclier localisé autour d'elle. Celui-ci ne fonctionne pas.</VFEPD_VGE_MechanoidTempShield.description>
+
+<!-- EN: oxyalgae plant -->
+<VFEPD_VGE_OxyalgaePlant.label>oxyalgue</VFEPD_VGE_OxyalgaePlant.label>
+<!-- EN: A fast-growing aquatic plant cultivated in hydroponics and used to generate oxygen when converted in algae oxygenator. This one seems to be a plastic plants. -->
+<VFEPD_VGE_OxyalgaePlant.description>Plante aquatique à croissance rapide cultivée en hydroponie et utilisée pour générer de l'oxygène lorsqu'elle est transformée dans un oxygénateur à algues. Celle-ci semble être une plante en plastique.</VFEPD_VGE_OxyalgaePlant.description>
+
+<!-- EN: oxygen harvester -->
+<VFEPD_VGE_OxygenHarvester.label>collecteur d'oxygène</VFEPD_VGE_OxygenHarvester.label>
+<!-- EN: A device that draws in breathable oxygen from the surrounding atmosphere and stores it in the oxygen network. It functions only on planetary surfaces with an atmosphere and will not operate in vacuum or low-oxygen environments. -->
+<VFEPD_VGE_OxygenHarvester.description>Un dispositif qui aspire l'oxygène respirable de l'atmosphère environnante et le stocke dans le réseau d'oxygène. Il ne fonctionne que sur la surface des planètes dotées d'une atmosphère et ne fonctionne pas dans le vide ou dans des environnements pauvres en oxygène.</VFEPD_VGE_OxygenHarvester.description>
+
+<!-- EN: oxygen pipe -->
+<VFEPD_VGE_OxygenPipe.label>conduit d'oxygène</VFEPD_VGE_OxygenPipe.label>
+<!-- EN: Steel pipes. These do not transport anything. -->
+<VFEPD_VGE_OxygenPipe.description>Tuyaux en acier. Ceux-ci ne servent à rien.</VFEPD_VGE_OxygenPipe.description>
+
+<!-- EN: oxygen reclaimer -->
+<VFEPD_VGE_OxygenReclaimer.label>récupérateur d'oxygène</VFEPD_VGE_OxygenReclaimer.label>
+<!-- EN: A self-contained atmospheric unit that extracts trace oxygen from surrounding gases. It produces oxygen at a slow, steady rate, but requires no input materials. Needs to be connected to an oxygen tank via oxygen pipes to work. -->
+<VFEPD_VGE_OxygenReclaimer.description>Une unité atmosphérique autonome qui extrait les traces d'oxygène des gaz environnants. Elle produit de l'oxygène à un rythme lent mais régulier, sans nécessiter de matières premières. Elle doit être reliée à un réservoir d'oxygène via des conduits d'oxygène pour fonctionner.</VFEPD_VGE_OxygenReclaimer.description>
+
+<!-- EN: small heatsink -->
+<VFEPD_VGE_SmallHeatsink.label>petit dissipateur</VFEPD_VGE_SmallHeatsink.label>
+<!-- EN: A compact thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. Non-functional. -->
+<VFEPD_VGE_SmallHeatsink.description>Un régulateur thermique compact qui absorbe la chaleur générée par le déplacement du vaisseau gravitationnel et en convertit lentement une partie en énergie utilisable, tout en empêchant la surchauffe du système et en réduisant la durée de refroidissement du moteur à graviton. Hors d'usage.</VFEPD_VGE_SmallHeatsink.description>
+
+<!-- EN: small oxygen tank -->
+<VFEPD_VGE_SmallOxygenTank.label>petit réservoir d'oxygène</VFEPD_VGE_SmallOxygenTank.label>
+<!-- EN: An oxygen tank that supplies oxygen to pumps throughout the gravship. -->
+<VFEPD_VGE_SmallOxygenTank.description>Un réservoir d'oxygène qui alimente en oxygène les pompes de tout le vaisseau gravitationnel.</VFEPD_VGE_SmallOxygenTank.description>
+
+<!-- EN: solar panelling -->
+<VFEPD_VGE_SolarPanelling.label>panneau solaire gravlite</VFEPD_VGE_SolarPanelling.label>
+<!-- EN: Fake solar panelling built out of cardboard. This will probably win a high school science fair or something. We don't have those where I live, so I have only seen them in movies. -->
+<VFEPD_VGE_SolarPanelling.description>Faux panneaux solaires fabriqués en carton. Ça va sûrement remporter un prix à un concours scientifique de lycée ou quelque chose comme ça. On n'a pas ce genre de concours là où j'habite, donc je n'en ai vu que dans les films.</VFEPD_VGE_SolarPanelling.description>
+
+<!-- EN: targeting terminal -->
+<VFEPD_VGE_TargetingTerminal.label>terminal de ciblage</VFEPD_VGE_TargetingTerminal.label>
+<!-- EN: A control station dedicated to operating a single gravship artillery piece. Out of order. -->
+<VFEPD_VGE_TargetingTerminal.description>Poste de contrôle dédié à l'utilisation d'une seule pièce d'artillerie gravitationnelle. Hors d'usage.</VFEPD_VGE_TargetingTerminal.description>
+
+<!-- EN: wall firefoam popper -->
+<VFEPD_WallFirefoamPopper.label>extincteur à mousse mural</VFEPD_WallFirefoamPopper.label>
+<!-- EN: A wall-mounted variant of the firefoam popper. It is empty. -->
+<VFEPD_WallFirefoamPopper.description>Une variante murale de l'extincteur à mousse. Il est vide.</VFEPD_WallFirefoamPopper.description>
+
+<!-- EN: wall orbital trade beacon -->
+<VFEPD_WallOrbitalTradeBeacon.label>balise orbitale murale</VFEPD_WallOrbitalTradeBeacon.label>
+<!-- EN: A wall-mounted version of an orbital trade beacon. Inactive. -->
+<VFEPD_WallOrbitalTradeBeacon.description>Version murale d'une balise commerciale orbitale. Inactive.</VFEPD_WallOrbitalTradeBeacon.description>
+
+
+</LanguageData>

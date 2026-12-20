@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Alloy gravlite from vacstone and plasteel -->
+<VFEFactory_AlloyGravlite.label>Alliage de vaccolithe et plastacier en gravlite</VFEFactory_AlloyGravlite.label>
+<!-- EN: Use intense heat to combine plasteel and vacstone, forging the ultra-light gravlite alloy. -->
+<VFEFactory_AlloyGravlite.description>Utiliser une chaleur intense pour combiner du plastacier et du vaccolithe, afin de forger l'alliage de gravlite ultra-léger.</VFEFactory_AlloyGravlite.description>
+<!-- EN: Alloy gravlite from vacstone and plasteel -->
+<VFEFactory_AlloyGravlite.labelOverride>Alliage de vaccolithe et plastacier en gravlite</VFEFactory_AlloyGravlite.labelOverride>
+
+<!-- EN: Alloy plasteel from steel, chemfuel and gold -->
+<VFEFactory_AlloyPlasteel.label>Alliage d'acier, de chemfuel et d'or en plastacier</VFEFactory_AlloyPlasteel.label>
+<!-- EN: Use high heat and pressure to alloy steel, chemfuel, and gold into pure plasteel. -->
+<VFEFactory_AlloyPlasteel.description>Utiliser une chaleur et une pression élevées pour allier l'acier, le chemfuel et l'or afin d'obtenir du plastacier pur.</VFEFactory_AlloyPlasteel.description>
+<!-- EN: Alloy plasteel from steel, chemfuel and gold -->
+<VFEFactory_AlloyPlasteel.labelOverride>Alliage d'acier, de chemfuel et d'or en plastacier</VFEFactory_AlloyPlasteel.labelOverride>
+
+<!-- EN: Create obsidian from stone chunks -->
+<VFEFactory_CreateObsidian.label>Fabrication d'obsidienne à partir de gravats</VFEFactory_CreateObsidian.label>
+<!-- EN: Use extreme heat and rapid cooling processes to transform unrefined stone chunks into obsidian. -->
+<VFEFactory_CreateObsidian.description>Utiliser des températures extrêmes et des processus de refroidissement rapide pour transformer des morceaux de pierre brute en obsidienne.</VFEFactory_CreateObsidian.description>
+<!-- EN: Create obsidian from stone chunks -->
+<VFEFactory_CreateObsidian.labelOverride>Fabriquer de l'obsidienne à partir de gravats</VFEFactory_CreateObsidian.labelOverride>
+
+
+<!-- EN: Make patchleather -->
+<VFEFactory_MakePatchleather.label>Fabrication de patchwork</VFEFactory_MakePatchleather.label>
+<!-- EN: Make patchleather out of leather inserted. -->
+<VFEFactory_MakePatchleather.description>Fabriquer du patchwork à partir de cuir inséré.</VFEFactory_MakePatchleather.description>
+
+<!-- EN: Make synthread -->
+<VFEFactory_MakeSynthread.label>Fabrication de synthé</VFEFactory_MakeSynthread.label>
+<!-- EN: Weave synthread from cloth and synthetic fibers. -->
+<VFEFactory_MakeSynthread.description>Tisser du synthé à partir de tissu et de fibres synthétiques.</VFEFactory_MakeSynthread.description>
+
+
+<!-- EN: Make deadlife shells -->
+<VFEFactory_MakeDeadlifeShells.label>Fabrication d'un obus de résurrection</VFEFactory_MakeDeadlifeShells.label>
+<!-- EN: Use bioferrite to create deadlife shells. -->
+<VFEFactory_MakeDeadlifeShells.description>Utiliser de la bioferrite pour fabriquer un obus de résurrection.</VFEFactory_MakeDeadlifeShells.description>
+<!-- EN: Make deadlife shells -->
+<VFEFactory_MakeDeadlifeShells.labelOverride>Fabriquer un obus de résurrection</VFEFactory_MakeDeadlifeShells.labelOverride>
+
+<!-- EN: Make EMP shells -->
+<VFEFactory_MakeEMPShells.label>Fabrication d'un obus IEM</VFEFactory_MakeEMPShells.label>
+<!-- EN: Combine steel and components to create EMP shells. -->
+<VFEFactory_MakeEMPShells.description>Combiner de l'acier et des composants pour créer un obus à impulsion électromagnétique.</VFEFactory_MakeEMPShells.description>
+<!-- EN: Make EMP shells -->
+<VFEFactory_MakeEMPShells.labelOverride>Fabriquer un obus IEM</VFEFactory_MakeEMPShells.labelOverride>
+
+<!-- EN: Make firefoam shells -->
+<VFEFactory_MakeFirefoamShells.label>Fabrication d'un obus anti-incendie</VFEFactory_MakeFirefoamShells.label>
+<!-- EN: Use steel to create firefoam shells. -->
+<VFEFactory_MakeFirefoamShells.description>Utiliser de l'acier pour fabriquer un obus anti-incendie.</VFEFactory_MakeFirefoamShells.description>
+<!-- EN: Make firefoam shells -->
+<VFEFactory_MakeFirefoamShells.labelOverride>Fabriquer un obus anti-incendie</VFEFactory_MakeFirefoamShells.labelOverride>
+
+<!-- EN: Make high-explosive shells -->
+<VFEFactory_MakeHighExplosiveShells.label>Fabrication d'un obus hautement explosif</VFEFactory_MakeHighExplosiveShells.label>
+<!-- EN: Combine steel and chemfuel to create high-explosive shells. -->
+<VFEFactory_MakeHighExplosiveShells.description>Combiner de l'acier et du chemfuel pour fabriquer un obus hautement explosif.</VFEFactory_MakeHighExplosiveShells.description>
+<!-- EN: Make high-explosive shells -->
+<VFEFactory_MakeHighExplosiveShells.labelOverride>Fabriquer un obus hautement explosif</VFEFactory_MakeHighExplosiveShells.labelOverride>
+
+<!-- EN: Make incendiary shells -->
+<VFEFactory_MakeIncendiaryShells.label>Fabrication d'un obus incendiaire</VFEFactory_MakeIncendiaryShells.label>
+<!-- EN: Combine steel and chemfuel to create incendiary shells. -->
+<VFEFactory_MakeIncendiaryShells.description>Combiner de l'acier et du chemfuel pour fabriquer un obus incendiaire.</VFEFactory_MakeIncendiaryShells.description>
+<!-- EN: Make incendiary shells -->
+<VFEFactory_MakeIncendiaryShells.labelOverride>Fabriquer un obus incendiaire</VFEFactory_MakeIncendiaryShells.labelOverride>
+
+<!-- EN: Make smoke shells -->
+<VFEFactory_MakeSmokeShells.label>Fabrication d'un obus fumigène</VFEFactory_MakeSmokeShells.label>
+<!-- EN: Use steel to create smoke shells. -->
+<VFEFactory_MakeSmokeShells.description>Utiliser de l'acier pour fabriquer un obus fumigène.</VFEFactory_MakeSmokeShells.description>
+<!-- EN: Make smoke shells -->
+<VFEFactory_MakeSmokeShells.labelOverride>Fabriquer un obus fumigène</VFEFactory_MakeSmokeShells.labelOverride>
+
+<!-- EN: Make tox shells -->
+<VFEFactory_MakeToxShells.label>Fabrication d'un obus tox</VFEFactory_MakeToxShells.label>
+<!-- EN: Combine steel and chemfuel to create tox shells. -->
+<VFEFactory_MakeToxShells.description>Combiner de l'acier et du chemfuel pour fabriquer un obus tox.</VFEFactory_MakeToxShells.description>
+<!-- EN: Make tox shells -->
+<VFEFactory_MakeToxShells.labelOverride>Fabriquer un obus tox</VFEFactory_MakeToxShells.labelOverride>
+
+
+<!-- EN: Make an advanced component -->
+<VFEFactory_AssembleAdvancedComponent.label>Fabrication d'un composant avancé</VFEFactory_AssembleAdvancedComponent.label>
+<!-- EN: Assemble an advanced component. -->
+<VFEFactory_AssembleAdvancedComponent.description>Assembler un composant avancé.</VFEFactory_AssembleAdvancedComponent.description>
+<!-- EN: Make an advanced component -->
+<VFEFactory_AssembleAdvancedComponent.labelOverride>Fabriquer un composant avancé</VFEFactory_AssembleAdvancedComponent.labelOverride>
+
+<!-- EN: Make a component -->
+<VFEFactory_AssembleComponent.label>Fabrication d'un composant</VFEFactory_AssembleComponent.label>
+<!-- EN: Assemble a component. -->
+<VFEFactory_AssembleComponent.description>Assembler un composant.</VFEFactory_AssembleComponent.description>
+<!-- EN: Make a component -->
+<VFEFactory_AssembleComponent.labelOverride>Fabriquer un composant</VFEFactory_AssembleComponent.labelOverride>
+
+
+<!-- EN: Make chemfuel from organics -->
+<VFEFactory_MakeChemfuelFromOrganics.label>Raffinage de chemfuel à partir de matières organiques</VFEFactory_MakeChemfuelFromOrganics.label>
+<!-- EN: Make a batch of chemfuel by extracting biofuel from organic feedstocks. Process will consume 30 food items and output 1 chemfuel per each 0.1 nutrition consumed. For example, 30 potatoes will produce 15 chemfuel, while 30 simple meals (0.9 nutrition) will produce 270 chemfuel. -->
+<VFEFactory_MakeChemfuelFromOrganics.description>Fabriquer une quantité de chemfuel en extrayant du biocarburant à partir de matières organiques. Le processus consommera 30 unités de nourriture et produira 1 unité de chemfuel pour chaque 0,1 de nutrition consommée.\nPar exemple, 30 pommes de terre produiront 15 de chemfuel, tandis que 30 plats simples (0,9 de nutrition) en produiront 270.</VFEFactory_MakeChemfuelFromOrganics.description>
+<!-- EN: Make chemfuel from organics -->
+<VFEFactory_MakeChemfuelFromOrganics.labelOverride>Raffiner du chemfuel à partir de matières organiques</VFEFactory_MakeChemfuelFromOrganics.labelOverride>
+
+<!-- EN: Make chemfuel from wood -->
+<VFEFactory_MakeChemfuelFromWood.label>Raffinage de chemfuel à partir de bois</VFEFactory_MakeChemfuelFromWood.label>
+<!-- EN: Make a batch of chemfuel by extracting and condensing wood gas from logs. -->
+<VFEFactory_MakeChemfuelFromWood.description>Produire des barils de chemfuel par la gazéification de bûches de bois.</VFEFactory_MakeChemfuelFromWood.description>
+<!-- EN: Make chemfuel from wood -->
+<VFEFactory_MakeChemfuelFromWood.labelOverride>Raffiner du chemfuel à partir de bois</VFEFactory_MakeChemfuelFromWood.labelOverride>
+
+
+<!-- EN: Burn apparel -->
+<VFEFactory_BurnApparel.label>Brûlage d'un vêtement</VFEFactory_BurnApparel.label>
+<!-- EN: Burn unwanted apparel to completely destroy it. -->
+<VFEFactory_BurnApparel.description>Brûle un vêtement pour s'en débarrasser définitivement.</VFEFactory_BurnApparel.description>
+<!-- EN: Burn apparel -->
+<VFEFactory_BurnApparel.labelOverride>Brûler un vêtement</VFEFactory_BurnApparel.labelOverride>
+
+<!-- EN: Burn drugs -->
+<VFEFactory_BurnDrug.label>Brûlage d'un produit chimique</VFEFactory_BurnDrug.label>
+<!-- EN: Burn unwanted drugs to completely destroy them. -->
+<VFEFactory_BurnDrug.description>Brûle un produit chimique pour s'en débarrasser définitivement.</VFEFactory_BurnDrug.description>
+<!-- EN: Burn drugs -->
+<VFEFactory_BurnDrug.labelOverride>Brûler un produit chimique</VFEFactory_BurnDrug.labelOverride>
+
+<!-- EN: Burn weapon -->
+<VFEFactory_BurnWeapon.label>Brûlage d'une arme</VFEFactory_BurnWeapon.label>
+<!-- EN: Burn unwanted weapon to completely destroy it. -->
+<VFEFactory_BurnWeapon.description>Brûle une arme pour s'en débarrasser définitivement.</VFEFactory_BurnWeapon.description>
+<!-- EN: Burn weapon -->
+<VFEFactory_BurnWeapon.labelOverride>Brûler une arme</VFEFactory_BurnWeapon.labelOverride>
+
+<!-- EN: Cremate animal -->
+<VFEFactory_CremateAnimal.label>Incinération d'un animal</VFEFactory_CremateAnimal.label>
+<!-- EN: Cremate an animal corpse to completely destroy it. -->
+<VFEFactory_CremateAnimal.description>Incinère un corps d'un animal pour le détruire intégralement.</VFEFactory_CremateAnimal.description>
+<!-- EN: Cremate animal -->
+<VFEFactory_CremateAnimal.labelOverride>Incinérer un animal</VFEFactory_CremateAnimal.labelOverride>
+
+<!-- EN: Cremate entity -->
+<VFEFactory_CremateEntities.label>Incinération d'une entité</VFEFactory_CremateEntities.label>
+<!-- EN: Cremate an entity's corpse to completely destroy it. -->
+<VFEFactory_CremateEntities.description>Incinère un corps d'une entité pour le détruire intégralement.</VFEFactory_CremateEntities.description>
+<!-- EN: Cremate entity -->
+<VFEFactory_CremateEntities.labelOverride>Incinérer une entité</VFEFactory_CremateEntities.labelOverride>
+
+<!-- EN: Cremate human -->
+<VFEFactory_CremateHumanlike.label>Incinération d'un humain</VFEFactory_CremateHumanlike.label>
+<!-- EN: Cremate a human corpse to completely destroy it. -->
+<VFEFactory_CremateHumanlike.description>Incinère un corps d'un humain pour le détruire intégralement.</VFEFactory_CremateHumanlike.description>
+<!-- EN: Cremate human -->
+<VFEFactory_CremateHumanlike.labelOverride>Incinérer un humain</VFEFactory_CremateHumanlike.labelOverride>
+
+
+<!-- EN: Make batch of beer from hops -->
+<VFEFactory_MakeBeerFromHops.label>Brassage d'un lot de houblon en bière</VFEFactory_MakeBeerFromHops.label>
+<!-- EN: Rapidly mash hops into wort, and then ferment into beer using automated processes. -->
+<VFEFactory_MakeBeerFromHops.description>Écrase rapidement le houblon en moût, puis le faire fermenter pour obtenir de la bière à l'aide de procédés automatisés.</VFEFactory_MakeBeerFromHops.description>
+<!-- EN: Make batch of beer from hops -->
+<VFEFactory_MakeBeerFromHops.labelOverride>Brasser un lot de houblon en bière</VFEFactory_MakeBeerFromHops.labelOverride>
+
+
+<!-- EN: Dig to harvest a granite chunk -->
+<VFEFactory_DigForGraniteChunk.label>Excavation d'un gravats en granite</VFEFactory_DigForGraniteChunk.label>
+<!-- EN: Dig to harvest a granite chunk. -->
+<VFEFactory_DigForGraniteChunk.description>Excaver pour récolter un gravats en granite.</VFEFactory_DigForGraniteChunk.description>
+<!-- EN: Dig to harvest a granite chunk -->
+<VFEFactory_DigForGraniteChunk.labelOverride>Excaver un gravats en granite</VFEFactory_DigForGraniteChunk.labelOverride>
+
+<!-- EN: Dig to harvest a limestone chunk -->
+<VFEFactory_DigForLimestoneChunk.label>Excavation d'un gravats en calcaire</VFEFactory_DigForLimestoneChunk.label>
+<!-- EN: Dig to harvest a limestone chunk. -->
+<VFEFactory_DigForLimestoneChunk.description>Excaver pour récolter un gravats en calcaire.</VFEFactory_DigForLimestoneChunk.description>
+<!-- EN: Dig to harvest a granite chunk -->
+<VFEFactory_DigForLimestoneChunk.labelOverride>Excaver un gravats en calcaire</VFEFactory_DigForLimestoneChunk.labelOverride>
+
+<!-- EN: Dig to harvest a marble chunk -->
+<VFEFactory_DigForMarbleChunk.label>Excavation d'un gravats en marbre</VFEFactory_DigForMarbleChunk.label>
+<!-- EN: Dig to harvest a marble chunk. -->
+<VFEFactory_DigForMarbleChunk.description>Excaver pour récolter un gravats en marbre.</VFEFactory_DigForMarbleChunk.description>
+<!-- EN: Dig to harvest a granite chunk -->
+<VFEFactory_DigForMarbleChunk.labelOverride>Excaver un gravats en marbre</VFEFactory_DigForMarbleChunk.labelOverride>
+
+<!-- EN: Dig for metals -->
+<VFEFactory_DigForMetals.label>Excavation de métal</VFEFactory_DigForMetals.label>
+<!-- EN: Dig for random metals. Type of metal extracted depends on the deep commonality of the resource. The amount depends on the usual yield of such a deposit. -->
+<VFEFactory_DigForMetals.description>Excaver pour trouver des métaux aléatoires. Le type de métal extrait dépend de la profondeur à laquelle se trouve la ressource. La quantité dépend du rendement habituel d'un tel gisement.</VFEFactory_DigForMetals.description>
+<!-- EN: Dig for metals -->
+<VFEFactory_DigForMetals.labelOverride>Excaver du métal</VFEFactory_DigForMetals.labelOverride>
+
+<!-- EN: Dig to harvest a sandstone chunk -->
+<VFEFactory_DigForSandstoneChunk.label>Excavation d'un gravats en grès</VFEFactory_DigForSandstoneChunk.label>
+<!-- EN: Dig to harvest a sandstone chunk. -->
+<VFEFactory_DigForSandstoneChunk.description>Excaver pour récolter un gravats en grès.</VFEFactory_DigForSandstoneChunk.description>
+<!-- EN: Dig to harvest a granite chunk -->
+<VFEFactory_DigForSandstoneChunk.labelOverride>Excaver un gravats en grès</VFEFactory_DigForSandstoneChunk.labelOverride>
+
+<!-- EN: Dig to harvest a slate chunk -->
+<VFEFactory_DigForSlateChunk.label>Excavation d'un gravats en ardoise</VFEFactory_DigForSlateChunk.label>
+<!-- EN: Dig to harvest a slate chunk. -->
+<VFEFactory_DigForSlateChunk.description>Excaver pour récolter un gravats en ardoise.</VFEFactory_DigForSlateChunk.description>
+<!-- EN: Dig to harvest a granite chunk -->
+<VFEFactory_DigForSlateChunk.labelOverride>Excaver un gravats en ardoise</VFEFactory_DigForSlateChunk.labelOverride>
+
+
+<!-- EN: Shred drone -->
+<VFEFactory_ShredDrone.label>Désassemblage d'un drone</VFEFactory_ShredDrone.label>
+<!-- EN: Use various built-in tools and grinders to shred a drone into steel. 10 steel will be extracted per 1 body size of the drone. -->
+<VFEFactory_ShredDrone.description>Utilise divers outils et broyeurs intégrés pour réduire un drone en acier. 10 d'acier seront extraits par taille du corps de drone.</VFEFactory_ShredDrone.description>
+<!-- EN: Shred drone -->
+<VFEFactory_ShredDrone.labelOverride>Désassembler un drone</VFEFactory_ShredDrone.labelOverride>
+
+<!-- EN: Shred mechanoid -->
+<VFEFactory_ShredMechanoid.label>Désassemblage d'un mécanoïde</VFEFactory_ShredMechanoid.label>
+<!-- EN: Use various built-in tools and grinders to shred a mechanoid into steel. 10 steel will be extracted per 1 body size of the mechanoid. -->
+<VFEFactory_ShredMechanoid.description>Utilise divers outils et broyeurs intégrés pour réduire un mécanoïde en acier. 10 d'acier seront extraits par taille du corps de mécanoïde.</VFEFactory_ShredMechanoid.description>
+<!-- EN: Shred mechanoid -->
+<VFEFactory_ShredMechanoid.labelOverride>Désassembler un mécanoïde</VFEFactory_ShredMechanoid.labelOverride>
+
+
+<!-- EN: Cut 20 blocks from a stone chunk -->
+<VFEFactory_MakeStoneBlocks.label>Taillage d'un gravats en 20 blocs de pierre</VFEFactory_MakeStoneBlocks.label>
+<!-- EN: Cut rock chunks into usable stone blocks. -->
+<VFEFactory_MakeStoneBlocks.description>Taille les morceaux de roche en blocs de pierre utilisables.</VFEFactory_MakeStoneBlocks.description>
+<!-- EN: Make any stone blocks -->
+<VFEFactory_MakeStoneBlocks.labelOverride>Tailler un gravats en blocs</VFEFactory_MakeStoneBlocks.labelOverride>
+
+
+<!-- EN: Mince corpses -->
+<VFEFactory_MinceCorpses.label>Hachage d'un cadavre</VFEFactory_MinceCorpses.label>
+<!-- EN: Chop corpses into raw, edible minced meat suitable for cooking or further processing. -->
+<VFEFactory_MinceCorpses.description>Découpe les cadavres en morceaux de viande transformée crue et comestible, prêts à être cuisinés ou transformés.</VFEFactory_MinceCorpses.description>
+<!-- EN: Mince corpses -->
+<VFEFactory_MinceCorpses.labelOverride>Hacher un cadavre</VFEFactory_MinceCorpses.labelOverride>
+
+<!-- EN: Mince entity corpses -->
+<VFEFactory_MinceEntityCorpses.label>Hachage d'un cadavre d'entité</VFEFactory_MinceEntityCorpses.label>
+<!-- EN: Chop entity corpses into twisted meat. -->
+<VFEFactory_MinceEntityCorpses.description>Découpe les cadavres d'entités en viande difforme.</VFEFactory_MinceEntityCorpses.description>
+<!-- EN: Mince entity corpses -->
+<VFEFactory_MinceEntityCorpses.labelOverride>Hacher un cadavre d'entité</VFEFactory_MinceEntityCorpses.labelOverride>
+
+<!-- EN: Mince human corpses -->
+<VFEFactory_MinceHumanCorpses.label>Hachage d'un cadavre humain</VFEFactory_MinceHumanCorpses.label>
+<!-- EN: Chop human corpses into raw human meat. This may anger colonists, depending on their ideological beliefs. Equipment will all be discarded. -->
+<VFEFactory_MinceHumanCorpses.description>Découpe les cadavres humains pour en faire de la chair humaine crue. Cela risque de mettre les colons en colère, selon leurs convictions idéologiques. Tout l'équipement sera abandonné.</VFEFactory_MinceHumanCorpses.description>
+<!-- EN: Mince human corpses -->
+<VFEFactory_MinceHumanCorpses.labelOverride>Hacher un cadavre humain</VFEFactory_MinceHumanCorpses.labelOverride>
+
+<!-- EN: Mince insectoid corpses -->
+<VFEFactory_MinceInsectoidCorpses.label>Hachage d'un cadavre d'insectoïde</VFEFactory_MinceInsectoidCorpses.label>
+<!-- EN: Chop insectoid corpses into raw insect meat. -->
+<VFEFactory_MinceInsectoidCorpses.description>Découpe les cadavres d'insectoïdes pour en faire de la viande d'insecte crue.</VFEFactory_MinceInsectoidCorpses.description>
+<!-- EN: Mince insectoid corpses -->
+<VFEFactory_MinceInsectoidCorpses.labelOverride>Hacher un cadavre d'insectoïde</VFEFactory_MinceInsectoidCorpses.labelOverride>
+
+
+<!-- EN: Smelt apparel -->
+<VFEFactory_SmeltApparel.label>Recyclage d'un équipement</VFEFactory_SmeltApparel.label>
+<!-- EN: Use heat and strong electromagnets to break down apparel into useful resources. This operation will output 25% of the materials used to craft the apparel, excluding any components or advanced components. -->
+<VFEFactory_SmeltApparel.description>Utilise la chaleur ainsi que de puissants aimants électromagnétiques pour recycler les vêtements en ressources utiles. Ce processus permettra de récupérer 25% des matériaux utilisés pour la fabrication des vêtements, à l'exclusion des composants et des composants avancés.</VFEFactory_SmeltApparel.description>
+<!-- EN: Smelt apparel -->
+<VFEFactory_SmeltApparel.labelOverride>Recycler un équipement</VFEFactory_SmeltApparel.labelOverride>
+
+<!-- EN: Smelt steel from mechanoid -->
+<VFEFactory_SmeltMechanoid.label>Recyclage d'un mécanoïde en acier</VFEFactory_SmeltMechanoid.label>
+<!-- EN: Use extreme heat to extract steel from mechanoid corpses. 10 steel will be extracted per 1 body size of the mechanoid. -->
+<VFEFactory_SmeltMechanoid.description>Utilise une chaleur extrême pour extraire l'acier des cadavres de mécanoïdes. 10 d'acier seront extraits par taille du corps de mécanoïde.</VFEFactory_SmeltMechanoid.description>
+<!-- EN: Smelt steel from mechanoid -->
+<VFEFactory_SmeltMechanoid.labelOverride>Recycler un mécanoïde en acier</VFEFactory_SmeltMechanoid.labelOverride>
+
+<!-- EN: Extract metal from stone chunk -->
+<VFEFactory_SmeltMetalFromChunk.label>Extraction du métal des gravats</VFEFactory_SmeltMetalFromChunk.label>
+<!-- EN: Use heat and strong electromagnets to extract useful metal from stone chunks. -->
+<VFEFactory_SmeltMetalFromChunk.description>Utilise la chaleur ainsi que de puissants aimants électromagnétiques pour extraire le métal des gravats de pierre.</VFEFactory_SmeltMetalFromChunk.description>
+<!-- EN: Extract metal from stone chunk -->
+<VFEFactory_SmeltMetalFromChunk.labelOverride>Extraire le métal de gravats</VFEFactory_SmeltMetalFromChunk.labelOverride>
+
+<!-- EN: Smelt metal from mechanoid slag -->
+<VFEFactory_SmeltMetalFromMechSlag.label>Extraction du métal des débris mécanoïdes</VFEFactory_SmeltMetalFromMechSlag.label>
+<!-- EN: Use heat and strong electromagnets to extract useful metal from mechanoid slag chunks. -->
+<VFEFactory_SmeltMetalFromMechSlag.description>Utilise la chaleur ainsi que de puissants aimants électromagnétiques pour extraire le métal des débris mécanoïdes.</VFEFactory_SmeltMetalFromMechSlag.description>
+<!-- EN: Smelt metal from mechanoid slag -->
+<VFEFactory_SmeltMetalFromMechSlag.labelOverride>Extraire le métal de débris mécanoïdes</VFEFactory_SmeltMetalFromMechSlag.labelOverride>
+
+<!-- EN: Smelt metal from slag -->
+<VFEFactory_SmeltMetalFromSlag.label>Extraction du métal des débris d'acier</VFEFactory_SmeltMetalFromSlag.label>
+<!-- EN: Use heat and strong electromagnets to extract useful metal from slag chunks. -->
+<VFEFactory_SmeltMetalFromSlag.description>Utilise la chaleur ainsi que de puissants aimants électromagnétiques pour extraire le métal des débris d'acier.</VFEFactory_SmeltMetalFromSlag.description>
+<!-- EN: Smelt metal from slag -->
+<VFEFactory_SmeltMetalFromSlag.labelOverride>Extraire le métal de débris d'acier</VFEFactory_SmeltMetalFromSlag.labelOverride>
+
+<!-- EN: Smelt weapons -->
+<VFEFactory_SmeltWeapon.label>Recyclage d'une arme</VFEFactory_SmeltWeapon.label>
+<!-- EN: Use heat and strong electromagnets to break down weapons into useful resources. This operation will output 25% of the materials used to craft the weapon, excluding any components or advanced components. -->
+<VFEFactory_SmeltWeapon.description>Utilise la chaleur ainsi que de puissants aimants électromagnétiques pour recycler les armes en ressources utiles. Cette opération permettra de récupérer 25% des matériaux utilisés pour fabriquer l'arme, à l'exclusion des composants et des composants avancés.</VFEFactory_SmeltWeapon.description>
+<!-- EN: Smelt weapons -->
+<VFEFactory_SmeltWeapon.labelOverride>Recycler une arme</VFEFactory_SmeltWeapon.labelOverride>
+
+
+<!-- EN: Make baby food -->
+<VFEFactory_MakeBabyFood.label>Cuisine la nourriture pour bébé</VFEFactory_MakeBabyFood.label>
+<!-- EN: Make baby food, a nutritionally balanced vegetarian mash for babies. While easy to make in large quantities, only babies appreciate its bland taste and mushy texture. -->
+<VFEFactory_MakeBabyFood.description>Préparer des aliments pour bébés, une purée végétarienne équilibrée sur le plan nutritionnel pour les bébés. Bien que facile à préparer en grande quantité, seuls les bébés apprécient son goût fade et sa texture pâteuse.</VFEFactory_MakeBabyFood.description>
+<!-- EN: Make baby food -->
+<VFEFactory_MakeBabyFood.labelOverride>Cuisiner pour bébé</VFEFactory_MakeBabyFood.labelOverride>
+
+<!-- EN: Make kibble -->
+<VFEFactory_MakeKibble.label>Fabrication de croquettes</VFEFactory_MakeKibble.label>
+<!-- EN: Make animal kibble by combining raw meat and plants. 24 kibble will be produced per every nutrition consumed, so 15 vegetable and 15 meat will output 36 kibble. -->
+<VFEFactory_MakeKibble.description>Fabriquer des croquettes pour animaux en mélangeant de la viande crue et des légumes. 24 croquettes sont produites pour chaque portion de nutrition consommée ; ainsi, 15 unités de légumes et 15 unités de viande permettront d'obtenir 36 croquettes.</VFEFactory_MakeKibble.description>
+<!-- EN: Make kibble -->
+<VFEFactory_MakeKibble.labelOverride>Fabriquer des croquettes</VFEFactory_MakeKibble.labelOverride>
+
+<!-- EN: Make kibble from hay -->
+<VFEFactory_MakeKibbleFromHay.label>Fabrication de croquettes avec du foin</VFEFactory_MakeKibbleFromHay.label>
+<!-- EN: Make animal kibble by combining raw meat and hay. Will always output 36 kibble. -->
+<VFEFactory_MakeKibbleFromHay.description>Fabriquer des croquettes pour animaux en mélangeant de la viande crue et du foin. Vous obtiendrez toujours 36 croquettes.</VFEFactory_MakeKibbleFromHay.description>
+<!-- EN: Make kibble from hay -->
+<VFEFactory_MakeKibbleFromHay.labelOverride>Fabriquer des croquettes avec du foin</VFEFactory_MakeKibbleFromHay.labelOverride>
+
+<!-- EN: Make mass-produced meals -->
+<VFEFactory_MakeMassProducedMeal.label>Cuisine les repas industriels</VFEFactory_MakeMassProducedMeal.label>
+<!-- EN: Cook straightforward, mass-produced meals from a combination of meat and plant ingredients. A total of 2 nutrition will make 4 mass-produced meals. -->
+<VFEFactory_MakeMassProducedMeal.description>Préparer des repas industriels à partir d'un mélange d'ingrédients carnés et végétaux. Avec un total de 2 de nutrition, vous obtiendrez 4 repas industriels.</VFEFactory_MakeMassProducedMeal.description>
+<!-- EN: Make mass-produced meals -->
+<VFEFactory_MakeMassProducedMeal.labelOverride>Cuisiner des repas industriels</VFEFactory_MakeMassProducedMeal.labelOverride>
+
+<!-- EN: Make pemmican -->
+<VFEFactory_MakePemmican.label>Fabrication du pemmican</VFEFactory_MakePemmican.label>
+<!-- EN: Make pemmican, a preserved combination of meat and plant food. It doesn't taste amazing, but lasts a long time without refrigeration. 32 pemmican will be produced per every nutrition consumed, so 5 vegetable and 5 meat will output 16 pemmican. -->
+<VFEFactory_MakePemmican.description>Préparer du pemmican, un mélange de viande et de végétaux destiné à la conservation. Ce n'est pas très bon, mais cela se conserve longtemps sans réfrigération. 32 pemmican sont produits pour chaque unité de nutrition consommée ; ainsi, 5 unités de légumes et 5 unités de viande permettront d'obtenir 16 pemmican.</VFEFactory_MakePemmican.description>
+<!-- EN: Make pemmican -->
+<VFEFactory_MakePemmican.labelOverride>Fabriquer du pemmican</VFEFactory_MakePemmican.labelOverride>
+
+<!-- EN: Make survival meal -->
+<VFEFactory_MakeSurvivalMeal.label>Cuisine des rations de survie</VFEFactory_MakeSurvivalMeal.label>
+<!-- EN: Prepare packaged survival meals from a combination of meat and plant ingredients. Much of the ingredients are wasted in the preservation process. A total of 2.4 nutrition will make 4 survival meals. -->
+<VFEFactory_MakeSurvivalMeal.description>Préparer des rations de survie en combinant des ingrédients d'origine animale et végétale. Une grande partie des ingrédients est perdue lors du processus de conservation. Avec un total de 2,4 nutrition, vous obtiendrez 4 rations de survie.</VFEFactory_MakeSurvivalMeal.description>
+<!-- EN: Make survival meal -->
+<VFEFactory_MakeSurvivalMeal.labelOverride>Cuisiner des rations de survie</VFEFactory_MakeSurvivalMeal.labelOverride>
+
+
+<!-- EN: Brew a batch of psychite tea -->
+<VFEFactory_BrewPsychiteTea.label>Infusion d'un lot de thé Pekoe</VFEFactory_BrewPsychiteTea.label>
+<!-- EN: Brew a batch of psychite tea from psychoid leaves. -->
+<VFEFactory_BrewPsychiteTea.description>Infuser un lot de thé Pekoe à partir de feuilles de psychoïdes.</VFEFactory_BrewPsychiteTea.description>
+<!-- EN: Brew a batch of psychite tea -->
+<VFEFactory_BrewPsychiteTea.labelOverride>Infuser un lot de thé Pekoe</VFEFactory_BrewPsychiteTea.labelOverride>
+
+<!-- EN: Make batch of medicine -->
+<VFEFactory_MakeMedicine.label>Fabrication d'un lot de médicament</VFEFactory_MakeMedicine.label>
+<!-- EN: Make a batch of medicine from cloth, herbal medicine and neutroamine. -->
+<VFEFactory_MakeMedicine.description>Fabriquer un lot de médicament à partir de tissu, d'herbes médicinales et de neutroamine.</VFEFactory_MakeMedicine.description>
+<!-- EN: Make batch of medicine -->
+<VFEFactory_MakeMedicine.labelOverride>Fabriquer un lot de médicament</VFEFactory_MakeMedicine.labelOverride>
+
+<!-- EN: Roll smokeleaf joints -->
+<VFEFactory_RollJoint.label>Fabrication des joints de smokeleaf</VFEFactory_RollJoint.label>
+<!-- EN: Roll smokeleaf into a joint -->
+<VFEFactory_RollJoint.description>Fabriquer des joints de smokeleaf.</VFEFactory_RollJoint.description>
+<!-- EN: Roll smokeleaf joints -->
+<VFEFactory_RollJoint.labelOverride>Fabriquer des joints de smokeleaf</VFEFactory_RollJoint.labelOverride>
+
+<!-- EN: Synthesize a batch of flake -->
+<VFEFactory_SynthesizeFlake.label>Synthétisation d'un lot de flake</VFEFactory_SynthesizeFlake.label>
+<!-- EN: Synthesize a batch of flake from psychoid leaves. -->
+<VFEFactory_SynthesizeFlake.description>Synthetiser un lot de flake à partir de feuilles de psychoïdes.</VFEFactory_SynthesizeFlake.description>
+<!-- EN: Synthesize a batch of flake -->
+<VFEFactory_SynthesizeFlake.labelOverride>Synthétiser un lot de flake</VFEFactory_SynthesizeFlake.labelOverride>
+
+<!-- EN: Synthesize a batch of go-juice -->
+<VFEFactory_SynthesizeGoJuice.label>Synthétisation d'un lot de go-juice</VFEFactory_SynthesizeGoJuice.label>
+<!-- EN: Synthesize a batch of go-juice from neutroamine and yayo. -->
+<VFEFactory_SynthesizeGoJuice.description>Synthetiser un lot de go-juice à partir de neutroamine et de yayo.</VFEFactory_SynthesizeGoJuice.description>
+<!-- EN: Synthesize a batch of go-juice -->
+<VFEFactory_SynthesizeGoJuice.labelOverride>Synthétiser un lot de go-juice</VFEFactory_SynthesizeGoJuice.labelOverride>
+
+<!-- EN: Synthesize penoxycyline -->
+<VFEFactory_SynthesizePenoxycyline.label>Synthétisation d'un lot de penoxycyline</VFEFactory_SynthesizePenoxycyline.label>
+<!-- EN: Synthesize penoxycyline from neutroamine. -->
+<VFEFactory_SynthesizePenoxycyline.description>Synthetiser un lot de penoxycyline à partir de neutroamine.</VFEFactory_SynthesizePenoxycyline.description>
+<!-- EN: Synthesize penoxycyline -->
+<VFEFactory_SynthesizePenoxycyline.labelOverride>Synthétiser un lot de penoxycyline</VFEFactory_SynthesizePenoxycyline.labelOverride>
+
+<!-- EN: Synthesize a batch of wake-up -->
+<VFEFactory_SynthesizeWakeUp.label>Synthétisation d'un lot de wake-up</VFEFactory_SynthesizeWakeUp.label>
+<!-- EN: Synthesize a batch of wake-up from neutroamine. -->
+<VFEFactory_SynthesizeWakeUp.description>Synthetiser un lot de wake-up à partir de neutroamine.</VFEFactory_SynthesizeWakeUp.description>
+<!-- EN: Synthesize a batch of wake-up -->
+<VFEFactory_SynthesizeWakeUp.labelOverride>Synthétiser un lot de wake-up</VFEFactory_SynthesizeWakeUp.labelOverride>
+
+<!-- EN: Synthesize a batch of yayo -->
+<VFEFactory_SynthesizeYayo.label>Synthétisation d'un lot de yayo</VFEFactory_SynthesizeYayo.label>
+<!-- EN: Synthesize a batch of yayo from psychoid leaves. -->
+<VFEFactory_SynthesizeYayo.description>Synthetiser un lot de yayo à partir de feuilles de psychoïdes.</VFEFactory_SynthesizeYayo.description>
+<!-- EN: Synthesize a batch of yayo -->
+<VFEFactory_SynthesizeYayo.labelOverride>Synthétiser un lot de yayo</VFEFactory_SynthesizeYayo.labelOverride>
+
+
+<!-- EN: Synthesize neutroamine -->
+<VFEFactory_SynthesizeNeutroamine.label>Synthétisation de neutroamine</VFEFactory_SynthesizeNeutroamine.label>
+<!-- EN: Synthesize neutroamine from chemfuel and rendered animal fat. -->
+<VFEFactory_SynthesizeNeutroamine.description>Synthétiser de la neutroamine à partir de chemfuel et de graisse animale fondue.</VFEFactory_SynthesizeNeutroamine.description>
+<!-- EN: Synthesize neutroamine -->
+<VFEFactory_SynthesizeNeutroamine.labelOverride>Synthétiser de la neutroamine</VFEFactory_SynthesizeNeutroamine.labelOverride>
+
+
+</LanguageData>

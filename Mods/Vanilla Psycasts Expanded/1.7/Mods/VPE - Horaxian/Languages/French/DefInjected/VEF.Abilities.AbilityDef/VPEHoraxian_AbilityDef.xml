@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Summon Fingerspike swarm -->
+<VPE_BabyFleshSummonSTNL.label>invoquer une digipointe</VPE_BabyFleshSummonSTNL.label>
+<!-- EN: Call forth a swarm of fingerspikes from the Void to overwhelm foes. -->
+<VPE_BabyFleshSummonSTNL.description>Pénètre dans les recoins pourris du néant afin d'invoquer une digipointe pour vous aider au combat.</VPE_BabyFleshSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_BabyFleshSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_BabyFleshSummonSTNL.jobReportString>
+<!-- EN: invoquer une digipointe -->
+<VPE_BabyFleshSummonSTNL.verbProperties.label>invoquer une digipointe</VPE_BabyFleshSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Bulbfreak pack -->
+<VPE_BigFleshSummonSTNL.label>invoquer un bulbodieux</VPE_BigFleshSummonSTNL.label>
+<!-- EN: Manifest a pack of entities composed of twisted flesh. -->
+<VPE_BigFleshSummonSTNL.description>Pénètre dans les recoins pourris du néant afin d'invoquer un bulbodieux pour vous aider au combat.</VPE_BigFleshSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_BigFleshSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_BigFleshSummonSTNL.jobReportString>
+<!-- EN: invoquer un bulbodieux -->
+<VPE_BigFleshSummonSTNL.verbProperties.label>invoquer un bulbodieux</VPE_BigFleshSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Chimera pack -->
+<VPE_ChimeraSummonSTNL.label>invoquer une chimère</VPE_ChimeraSummonSTNL.label>
+<!-- EN: Summon a pack of raging chimeras, these entities will become faster upon taking damage. -->
+<VPE_ChimeraSummonSTNL.description>Pénètre dans les recoins déchaînés du néant pour invoquer une chimère en tant que familier (l'IA semble buggée et n'attaque pas).</VPE_ChimeraSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ChimeraSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_ChimeraSummonSTNL.jobReportString>
+<!-- EN: invoquer une chimère -->
+<VPE_ChimeraSummonSTNL.verbProperties.label>invoquer une chimère</VPE_ChimeraSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Devourer horde -->
+<VPE_DevourerSummonSTNL.label>invoquer un dévoreur</VPE_DevourerSummonSTNL.label>
+<!-- EN: Call forth a horde of Devourers from the Void, these entities will quickly consume enemy creatures. -->
+<VPE_DevourerSummonSTNL.description>Pénètre dans les profondeurs du néant pour invoquer un dévoreur qui vous aidera au combat.</VPE_DevourerSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_DevourerSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_DevourerSummonSTNL.jobReportString>
+<!-- EN: invoquer un dévoreur -->
+<VPE_DevourerSummonSTNL.verbProperties.label>invoquer un dévoreur</VPE_DevourerSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Fleshmass nucleus -->
+<VPE_FleshmassNucleusSummonSTNL.label>invoquer un noyau de chair</VPE_FleshmassNucleusSummonSTNL.label>
+<!-- EN: Conjure a Fleshmass nucleus, this mass of twisted flesh will periodically produce twisted meat. -->
+<VPE_FleshmassNucleusSummonSTNL.description>Pénètre dans les recoins charnus du néant pour invoquer un noyau de chair.</VPE_FleshmassNucleusSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_FleshmassNucleusSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshmassNucleusSummonSTNL.jobReportString>
+<!-- EN: invoquer un noyau de chair -->
+<VPE_FleshmassNucleusSummonSTNL.verbProperties.label>invoquer un noyau de chair</VPE_FleshmassNucleusSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Toughspike swarm -->
+<VPE_FleshSummonSTNL.label>invoquer un robustopointe</VPE_FleshSummonSTNL.label>
+<!-- EN: Conjure a swarm of Toughspikes from the Void. -->
+<VPE_FleshSummonSTNL.description>Pénètre dans les recoins pourris du néant afin d'invoquer un robustopointe pour vous aider au combat.</VPE_FleshSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_FleshSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshSummonSTNL.jobReportString>
+<!-- EN: invoquer un robustopointe -->
+<VPE_FleshSummonSTNL.verbProperties.label>invoquer un robustopointe</VPE_FleshSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Ghoul squad -->
+<VPE_ghoulSummonSTNL.label>invoquer une goule</VPE_ghoulSummonSTNL.label>
+<!-- EN: Displace a group of feral ghouls from the Void to fight the caster's enemies. -->
+<VPE_ghoulSummonSTNL.description>Pénètre dans les recoins pourris du néant afin d'invoquer une goule pour vous aider au combat.</VPE_ghoulSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ghoulSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_ghoulSummonSTNL.jobReportString>
+<!-- EN: invoquer une goule -->
+<VPE_ghoulSummonSTNL.verbProperties.label>invoquer une goule</VPE_ghoulSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Gorehulk pack -->
+<VPE_GorehulkSummonSTNL.label>invoquer un mastomonstre</VPE_GorehulkSummonSTNL.label>
+<!-- EN: Invoke a pack of Gorehulk to assault the caster's enemies. -->
+<VPE_GorehulkSummonSTNL.description>Pénètre dans les recoins immondes du néant pour invoquer un mastomonstre qui vous aidera au combat.</VPE_GorehulkSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_GorehulkSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_GorehulkSummonSTNL.jobReportString>
+<!-- EN: invoquer un mastomonstre -->
+<VPE_GorehulkSummonSTNL.verbProperties.label>invoquer un mastomonstre</VPE_GorehulkSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon unstable Dreadmeld duo -->
+<VPE_MassiveFleshSummonSTNL.label>invoquer un amalgore</VPE_MassiveFleshSummonSTNL.label>
+<!-- EN: Conjure twin Dreadmelds at the target location, these Dreadmelds will produce hostile offspring when damaged and slain. -->
+<VPE_MassiveFleshSummonSTNL.description>Pénètre dans les recoins pourris du néant afin d'invoquer un amalgore pour vous aider au combat. L'amalgore lui-même est amical, ses invocations en revanche...</VPE_MassiveFleshSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MassiveFleshSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_MassiveFleshSummonSTNL.jobReportString>
+<!-- EN: invoquer un amalgore -->
+<VPE_MassiveFleshSummonSTNL.verbProperties.label>invoquer un amalgore</VPE_MassiveFleshSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Metalhorror horde -->
+<VPE_MetalhorrorIMP.label>invoquer une horreur métallique</VPE_MetalhorrorIMP.label>
+<!-- EN: Conjure a horde of Metalhorrors from the Void. These metalhorrors will relentlessly attack enemies. -->
+<VPE_MetalhorrorIMP.description>Pénètre dans l'enfer métallique du néant pour invoquer une horreur métallique qui vous aidera au combat.</VPE_MetalhorrorIMP.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MetalhorrorIMP.jobReportString>Utilise la capacité : {0}</VPE_MetalhorrorIMP.jobReportString>
+<!-- EN: invoquer une horreur métallique -->
+<VPE_MetalhorrorIMP.verbProperties.label>invoquer une horreur métallique</VPE_MetalhorrorIMP.verbProperties.label>
+
+<!-- EN: Summon Nociosphere -->
+<VPE_NociosphereSummonSTNL.label>invoquer une nociosphère</VPE_NociosphereSummonSTNL.label>
+<!-- EN: Manifest a Nociosphere from the Void. This entity may be studied to uncover its secrets. -->
+<VPE_NociosphereSummonSTNL.description>Pénètre dans les recoins douloureux du néant pour invoquer une nociosphère.</VPE_NociosphereSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_NociosphereSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_NociosphereSummonSTNL.jobReportString>
+<!-- EN: invoquer une nociosphère -->
+<VPE_NociosphereSummonSTNL.verbProperties.label>invoquer une nociosphère</VPE_NociosphereSummonSTNL.verbProperties.label>
+
+<!-- EN: Summon Noctol swarm -->
+<VPE_NoctolSummonSTNL.label>invoquer un noctol</VPE_NoctolSummonSTNL.label>
+<!-- EN: Call forth a swarm of Noctol from the Void to fight the caster's enemies. -->
+<VPE_NoctolSummonSTNL.description>Pénètre dans les recoins sombres du néant pour invoquer un noctol qui vous aidera au combat.</VPE_NoctolSummonSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_NoctolSummonSTNL.jobReportString>Utilise la capacité : {0}</VPE_NoctolSummonSTNL.jobReportString>
+<!-- EN: invoquer un noctol -->
+<VPE_NoctolSummonSTNL.verbProperties.label>invoquer un noctol</VPE_NoctolSummonSTNL.verbProperties.label>
+
+<!-- EN: Obelisk Manifestation Study -->
+<VPE_ObeliskmakerSTNL.label>étude sur les obélisques</VPE_ObeliskmakerSTNL.label>
+<!-- EN: Reflect on the origin of the void, causing this pawn to learn how to manifest obelisks at will. -->
+<VPE_ObeliskmakerSTNL.description>Reflète l'origine du néant, ce qui permet à cette personne d'apprendre à manifester des obélisques à sa guise.</VPE_ObeliskmakerSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ObeliskmakerSTNL.jobReportString>Utilise la capacité : {0}</VPE_ObeliskmakerSTNL.jobReportString>
+<!-- EN: étude sur les obélisques -->
+<VPE_ObeliskmakerSTNL.verbProperties.label>étude sur les obélisques</VPE_ObeliskmakerSTNL.verbProperties.label>
+
+<!-- EN: Void node -->
+<VPE_Void_node.label>nœud du néant</VPE_Void_node.label>
+<!-- EN: Creates a node of psychic entropy in the form of a void portal. (Requires the monolith to be activated to work, will also raise its level to 4.) -->
+<VPE_Void_node.description>Crée un nœud d'entropie psychique sous la forme d'un portail du néant. (Nécessite que le monolithe soit activé pour fonctionner, augmente également son niveau à 4)</VPE_Void_node.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Void_node.jobReportString>Utilise la capacité : {0}</VPE_Void_node.jobReportString>
+<!-- EN: nœud du néant -->
+<VPE_Void_node.verbProperties.label>nœud du néant</VPE_Void_node.verbProperties.label>
+
+
+<!-- EN: Mini-Abductor Obelisk -->
+<VPE_AbductorObeliskSTNL.label>mini-obélisque ravisseur</VPE_AbductorObeliskSTNL.label>
+<!-- EN: Conjure an obelisk capable of abducting nearby enemies, causing them to be transported near this obelisk. The obelisk requires focus to upkeep, resulting in a permanent increase of 100 neural heat for as long as it exists.\n\nWon't pull enemies within the red area. -->
+<VPE_AbductorObeliskSTNL.description>Invoque un obélisque capable d'attirer les ennemis proches, les transportant ainsi près de cet obélisque. Le maintien de l'obélisque nécessite de la concentration, ce qui entraîne une réserve permanente de 100 points d'échauffement neuronal tant qu'il persiste.\n\nN'attire pas les ennemis se trouvant dans la zone rouge.</VPE_AbductorObeliskSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_AbductorObeliskSTNL.jobReportString>Utilise la capacité : {0}</VPE_AbductorObeliskSTNL.jobReportString>
+<!-- EN: Mini-Abductor Obelisk -->
+<VPE_AbductorObeliskSTNL.verbProperties.label>mini-obélisque ravisseur</VPE_AbductorObeliskSTNL.verbProperties.label>
+
+<!-- EN: Blood Rain -->
+<VPE_BloodRainSMNSTNL.label>pluie sanglante</VPE_BloodRainSMNSTNL.label>
+<!-- EN: Unleash a rain of blood that will turn anyone in the area mad. -->
+<VPE_BloodRainSMNSTNL.description>Déclenche une pluie sanglante dans la zone. Restez à l'intérieur et observez. (durée 1 jour)</VPE_BloodRainSMNSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_BloodRainSMNSTNL.jobReportString>Utilise la capacité : {0}</VPE_BloodRainSMNSTNL.jobReportString>
+<!-- EN: pluie sanglante -->
+<VPE_BloodRainSMNSTNL.verbProperties.label>pluie sanglante</VPE_BloodRainSMNSTNL.verbProperties.label>
+
+<!-- EN: Deathpall -->
+<VPE_DeathpallSMNSTNL.label>brume funeste</VPE_DeathpallSMNSTNL.label>
+<!-- EN: Unleash a Death pall in the area, the shamblers raised by this phenomenon will attack anyone outside. -->
+<VPE_DeathpallSMNSTNL.description>Déclenche une brume funeste dans la zone, les zombies attaqueront tous ceux qui se trouvent à l'extérieur. Restez à l'intérieur et observez. (durée 1 jour)</VPE_DeathpallSMNSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_DeathpallSMNSTNL.jobReportString>Utilise la capacité : {0}</VPE_DeathpallSMNSTNL.jobReportString>
+<!-- EN: brume funeste -->
+<VPE_DeathpallSMNSTNL.verbProperties.label>brume funeste</VPE_DeathpallSMNSTNL.verbProperties.label>
+
+<!-- EN: Void Rebirth -->
+<VPE_Deathrefusal.label>déni de la mort</VPE_Deathrefusal.label>
+<!-- EN: Manifests a shard of dark origins within the target, allowing them to resurrect shall they meet their end. -->
+<VPE_Deathrefusal.description>Manifeste des archites sombres à l'intérieur de la cible, ce qui lui permet de ressusciter si elle tombe au combat.</VPE_Deathrefusal.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Deathrefusal.jobReportString>Utilise la capacité : {0}</VPE_Deathrefusal.jobReportString>
+<!-- EN: déni de la mort -->
+<VPE_Deathrefusal.verbProperties.label>déni de la mort</VPE_Deathrefusal.verbProperties.label>
+
+<!-- EN: Mini-Frenzy Obelisk -->
+<VPE_FrenzyObeliskTurretSTNL.label>mini-obélisque furieux</VPE_FrenzyObeliskTurretSTNL.label>
+<!-- EN: Conjure an obelisk capable of turning nearby enemies mad, causing them to enter a state of berserk rage. The obelisk requires focus to upkeep, resulting in a permanent increase of 75 neural heat for as long as it exists. -->
+<VPE_FrenzyObeliskTurretSTNL.description>Invoque un obélisque capable de rendre fous les ennemis proches, les plongeant ainsi dans un état de folie furieuse. Le maintien de l'obélisque nécessite une concentration, ce qui entraîne une réserve permanente de 75 points d'échauffement neuronal tant qu'il persiste.</VPE_FrenzyObeliskTurretSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_FrenzyObeliskTurretSTNL.jobReportString>Utilise la capacité : {0}</VPE_FrenzyObeliskTurretSTNL.jobReportString>
+<!-- EN: Mini-Frenzy Obelisk -->
+<VPE_FrenzyObeliskTurretSTNL.verbProperties.label>mini-obélisque furieux</VPE_FrenzyObeliskTurretSTNL.verbProperties.label>
+
+<!-- EN: Partial Ghoulification -->
+<VPE_Ghoulify.label>goulification partielle</VPE_Ghoulify.label>
+<!-- EN: Partially twist the innards of the target while keeping their mind intact, granting them slight regenerative capabilities at the cost of being near psychically deaf.\n\nThe process will cause the target to enter a state of berserk rage. -->
+<VPE_Ghoulify.description>Modifie psychiquement le corps de la cible pour la transformer en une demi goule, le processus provoquera chez la cible un état mental folie furieuse.</VPE_Ghoulify.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Ghoulify.jobReportString>Utilise la capacité : {0}</VPE_Ghoulify.jobReportString>
+<!-- EN: goulification partielle -->
+<VPE_Ghoulify.verbProperties.label>goulification partielle</VPE_Ghoulify.verbProperties.label>
+
+<!-- EN: Void Penumbra -->
+<VPE_HoraxianInvisibility.label>pénombre du néant</VPE_HoraxianInvisibility.label>
+<!-- EN: Partially banishes the target into the void, causing their form to become ethereal, rendering them invisible until used again on the target.\nBeing hit while in this state will disperse the invisibility for a brief moment as the psychic field restabilizes itself. -->
+<VPE_HoraxianInvisibility.description>Bannit partiellement la cible dans le néant, faisant en sorte que son âme reste mais que son corps disparaisse, la rendant ainsi définitivement invisible.</VPE_HoraxianInvisibility.description>
+<!-- EN: Using ability: {0} -->
+<VPE_HoraxianInvisibility.jobReportString>Utilise la capacité : {0}</VPE_HoraxianInvisibility.jobReportString>
+<!-- EN: pénombre du néant -->
+<VPE_HoraxianInvisibility.verbProperties.label>pénombre du néant</VPE_HoraxianInvisibility.verbProperties.label>
+
+<!-- EN: Inhumanization -->
+<VPE_Inhumanization.label>déshumanisation</VPE_Inhumanization.label>
+<!-- EN: Opens the eyes of the affected, causing them to become inhumanized after an humanity break. -->
+<VPE_Inhumanization.description>Ouvre les yeux des personnes affectées, ce qui les rend déshumanisées après une crise identitaire.</VPE_Inhumanization.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Inhumanization.jobReportString>Utilise la capacité : {0}</VPE_Inhumanization.jobReportString>
+<!-- EN: déshumanisation -->
+<VPE_Inhumanization.verbProperties.label>déshumanisation</VPE_Inhumanization.verbProperties.label>
+
+<!-- EN: Mini-Mutator Obelisk -->
+<VPE_MutatorObeliskTurretSTNL.label>mini-obélisque mutateur</VPE_MutatorObeliskTurretSTNL.label>
+<!-- EN: Conjure an obelisk capable of turning nearby enemies into creatures of twisted flesh, the obelisk requires focus to upkeep, resulting in a permanent increase of 75 neural heat for as long as it exists. -->
+<VPE_MutatorObeliskTurretSTNL.description>Invoque un obélisque capable de transformer les ennemis proches en créatures de chair difforme. L'obélisque nécessite de la concentration pour être maintenu, ce qui entraîne une réserve permanente de 75 points d'échauffement neuronal tant qu'il persiste.</VPE_MutatorObeliskTurretSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MutatorObeliskTurretSTNL.jobReportString>Utilise la capacité : {0}</VPE_MutatorObeliskTurretSTNL.jobReportString>
+<!-- EN: Mini-Mutator Obelisk -->
+<VPE_MutatorObeliskTurretSTNL.verbProperties.label>mini-obélisque mutateur</VPE_MutatorObeliskTurretSTNL.verbProperties.label>
+
+<!-- EN: Void Hate -->
+<VPE_RageSpeed.label>haine du néant</VPE_RageSpeed.label>
+<!-- EN: Triggers a strong feeling of hatred inside of the target, making them enter a state of pure rage that will grant them immunity to pain and increased movement speed. -->
+<VPE_RageSpeed.description>Manifeste des archites sombres à l'intérieur de la cible, ce qui la fait entrer dans un état de rage pure, lui conférant une immunité à la douleur et lui permettant de se déplacer plus rapidement.</VPE_RageSpeed.description>
+<!-- EN: Using ability: {0} -->
+<VPE_RageSpeed.jobReportString>Utilise la capacité : {0}</VPE_RageSpeed.jobReportString>
+<!-- EN: haine du néant -->
+<VPE_RageSpeed.verbProperties.label>haine du néant</VPE_RageSpeed.verbProperties.label>
+
+<!-- EN: Bioferrite Transmutation Study -->
+<VPE_ShardmakerSTNL.label>étude sur la bioferrite</VPE_ShardmakerSTNL.label>
+<!-- EN: Reflect on the origin of the void, causing this pawn to learn how to transform bioferrite into shards. -->
+<VPE_ShardmakerSTNL.description>Reflète les origines du néant, ce qui permet à cette personne d'apprendre à transformer la bioferrite en fragments.</VPE_ShardmakerSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ShardmakerSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShardmakerSTNL.jobReportString>
+<!-- EN: étude sur la bioferrite -->
+<VPE_ShardmakerSTNL.verbProperties.label>étude sur la bioferrite</VPE_ShardmakerSTNL.verbProperties.label>
+
+<!-- EN: True Ghoulification -->
+<VPE_TrueGhoulify.label>goulification totale</VPE_TrueGhoulify.label>
+<!-- EN: Violently mutate the target, twisting their flesh and breaking their mind to turn them into a mindless creature that feasts on raw flesh. -->
+<VPE_TrueGhoulify.description>Altère psychiquement le corps de la cible pour la transformer en goule.</VPE_TrueGhoulify.description>
+<!-- EN: Using ability: {0} -->
+<VPE_TrueGhoulify.jobReportString>Utilise la capacité : {0}</VPE_TrueGhoulify.jobReportString>
+<!-- EN: goulification totale -->
+<VPE_TrueGhoulify.verbProperties.label>goulification totale</VPE_TrueGhoulify.verbProperties.label>
+
+<!-- EN: Void Regeneration -->
+<VPE_VoidHealStnl.label>régénération du néant</VPE_VoidHealStnl.label>
+<!-- EN: Temporarily envelop the target with dark archites capable of overloading regenerative capabilities. Granting them unnatural healing for a short time. -->
+<VPE_VoidHealStnl.description>Manifeste des archites sombres à l'intérieur de la cible, ce qui la guérit à un rythme incroyablement rapide. Les archites sombres ne sont pas permanentes.</VPE_VoidHealStnl.description>
+<!-- EN: Using ability: {0} -->
+<VPE_VoidHealStnl.jobReportString>Utilise la capacité : {0}</VPE_VoidHealStnl.jobReportString>
+<!-- EN: régénération du néant -->
+<VPE_VoidHealStnl.verbProperties.label>régénération du néant</VPE_VoidHealStnl.verbProperties.label>
+
+<!-- EN: Void Mutation -->
+<VPE_VoidMutationSTNL.label>synergie du néant</VPE_VoidMutationSTNL.label>
+<!-- EN: Violently mutate the target by infusing them with a large concentration of dark archites, resulting in them turning into a random Void entity. This entity can then be captured if you successfully contain it. -->
+<VPE_VoidMutationSTNL.description>Provoque une mutation violente chez la cible en lui injectant une forte concentration d'archites occultes, ce qui la transforme en une entité du néant choisie au hasard. Cette entité peut ensuite être capturée si vous parvenez à la contenir.</VPE_VoidMutationSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_VoidMutationSTNL.jobReportString>Utilise la capacité : {0}</VPE_VoidMutationSTNL.jobReportString>
+<!-- EN: Void Mutation -->
+<VPE_VoidMutationSTNL.verbProperties.label>synergie du néant</VPE_VoidMutationSTNL.verbProperties.label>
+
+<!-- EN: Overwhelming horrors -->
+<VPE_VOIDPsychicShock.label>horreurs accablantes</VPE_VOIDPsychicShock.label>
+<!-- EN: Psychically force the target into a state of shock by assaulting their mind with horrors of the void. The target will collapse to the ground as their mind fails to comprehend this attack. -->
+<VPE_VOIDPsychicShock.description>Provoque un choc psychique en montrant la véritable forme du néant à la cible. Il y a un risque de lésions cérébrales et c'est un acte ouvertement hostile. Les origines de ce psysort lui permettent d'ignorer la résistance psychique.</VPE_VOIDPsychicShock.description>
+<!-- EN: Using ability: {0} -->
+<VPE_VOIDPsychicShock.jobReportString>Utilise la capacité : {0}</VPE_VOIDPsychicShock.jobReportString>
+<!-- EN: horreurs accablantes -->
+<VPE_VOIDPsychicShock.verbProperties.label>horreurs accablantes</VPE_VOIDPsychicShock.verbProperties.label>
+
+<!-- EN: Neverending Nightmare -->
+<VPE_VOIDpulse.label>cauchemar sans fin</VPE_VOIDpulse.label>
+<!-- EN: Sends out a pulse of incoherent images of the void inside the mind of affected targets, causing them to wander around in terror. -->
+<VPE_VOIDpulse.description>Envoie une impulsion d'images incohérentes du néant à l'intérieur de l'esprit des cibles, les faisant errer avec terreur.</VPE_VOIDpulse.description>
+<!-- EN: Using ability: {0} -->
+<VPE_VOIDpulse.jobReportString>Utilise la capacité : {0}</VPE_VOIDpulse.jobReportString>
+<!-- EN: cauchemar sans fin -->
+<VPE_VOIDpulse.verbProperties.label>cauchemar sans fin</VPE_VOIDpulse.verbProperties.label>
+
+<!-- EN: Soul Scour -->
+<VPE_VoidReap.label>faucheuse d'âme</VPE_VoidReap.label>
+<!-- EN: Rip the consciousness from the targets, only leaving behind lifeless husks.\nCan rip any sort of consciousness, be it natural or unnatural, organic or inorganic. -->
+<VPE_VoidReap.description>Envoie l'âme des cibles dans le néant, les tuant instantanément. Dissipe également les archites sombres présentes dans les zombies.</VPE_VoidReap.description>
+<!-- EN: Using ability: {0} -->
+<VPE_VoidReap.jobReportString>Utilise la capacité : {0}</VPE_VoidReap.jobReportString>
+<!-- EN: faucheuse d'âme -->
+<VPE_VoidReap.verbProperties.label>faucheuse d'âme</VPE_VoidReap.verbProperties.label>
+
+<!-- EN: Void Sight -->
+<VPE_VoidSight.label>vision du néant</VPE_VoidSight.label>
+<!-- EN: Psychically bestow void sight upon the target, allowing them to study void entities with greater efficiency. The target will additionally gain a slight increase to their psychic sensitivity. -->
+<VPE_VoidSight.description>Manifeste des archites sombres à l'intérieur des yeux de la cible, lui donnant la capacité de voir le néant pour ce qu'il est vraiment.</VPE_VoidSight.description>
+<!-- EN: Using ability: {0} -->
+<VPE_VoidSight.jobReportString>Utilise la capacité : {0}</VPE_VoidSight.jobReportString>
+<!-- EN: vision du néant -->
+<VPE_VoidSight.verbProperties.label>vision du néant</VPE_VoidSight.verbProperties.label>
+
+
+</LanguageData>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <!-- Le jeu corrige le defName et il m'est impossible de le traduire. Je remplace directement le label et la description afin de traduire VFEPD_AncientBlastDoor_Frame. -->
+        <li Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEPD_AncientBlastDoor_Frame"]/label</xpath>
+            <value>
+                <label>ancienne porte blindée cadre</label>
+            </value>
+        </li>
+
+        <li Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEPD_AncientBlastDoor_Frame"]/description</xpath>
+            <value>
+                <description>Une porte fortement renforcée fabriquée en polymère ultratech.</description>
+            </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

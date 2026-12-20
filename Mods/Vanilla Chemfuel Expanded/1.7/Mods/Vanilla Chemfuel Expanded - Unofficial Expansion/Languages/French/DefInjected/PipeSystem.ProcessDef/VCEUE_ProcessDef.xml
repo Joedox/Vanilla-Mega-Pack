@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Mold Devilstrand directly from Deepchem -->
+<VCEUE_RawDevilstrandIV.label>Raffinage du deepchem en diabétoffe</VCEUE_RawDevilstrandIV.label>
+<VCEUE_RawDevilstrandIV.description>Transformer du deepchem en diabétoffe.</VCEUE_RawDevilstrandIV.description>
+<VCEUE_RawDevilstrandIV.labelOverride>Raffiner du deepchem en diabétoffe</VCEUE_RawDevilstrandIV.labelOverride>
+
+<!-- EN: Make most Hyperweave from Raw Thread quickest -->
+<VCEUE_RawHyperweaveIV.label>Raffinage du deepchem en hyperfibre</VCEUE_RawHyperweaveIV.label>
+<VCEUE_RawHyperweaveIV.description>Transformer du deepchem et de la neutroamine en hyperfibre.</VCEUE_RawHyperweaveIV.description>
+<VCEUE_RawHyperweaveIV.labelOverride>Raffiner du deepchem et de la neutroamine en hyperfibre</VCEUE_RawHyperweaveIV.labelOverride>
+
+<!-- EN: Make Plasteel directly from Deepchem -->
+<VCEUE_RawPlasteelIV.label>Raffinage du deepchem en plastacier</VCEUE_RawPlasteelIV.label>
+<VCEUE_RawPlasteelIV.description>Transformer du deepchem en plastacier.</VCEUE_RawPlasteelIV.description>
+<VCEUE_RawPlasteelIV.labelOverride>Raffiner du deepchem en plastacier</VCEUE_RawPlasteelIV.labelOverride>
+
+<!-- EN: Make Synthread directly from Chemfuel -->
+<VCEUE_RawSynthreadIV.label>Raffinage du chemfuel en synthé</VCEUE_RawSynthreadIV.label>
+<VCEUE_RawSynthreadIV.description>Transformer du chemfuel en synthé.</VCEUE_RawSynthreadIV.description>
+<VCEUE_RawSynthreadIV.labelOverride>Raffiner du chemfuel en synthé</VCEUE_RawSynthreadIV.labelOverride>
+
+
+<!-- EN: Make Dye from Chemfuel -->
+<VCEUE_ChemfuelIntoDye.label>Raffinage du chemfuel en colorant</VCEUE_ChemfuelIntoDye.label>
+<VCEUE_ChemfuelIntoDye.description>Transformer du chemfuel et de la neutroamine en colorant.</VCEUE_ChemfuelIntoDye.description>
+<VCEUE_ChemfuelIntoDye.labelOverride>Raffiner du chemfuel et de la neutroamine en colorant</VCEUE_ChemfuelIntoDye.labelOverride>
+
+<!-- EN: Make Dye from Chemfuel faster. -->
+<VCEUE_ChemfuelIntoDyeTierII.label>Raffinage du chemfuel en colorant ►</VCEUE_ChemfuelIntoDyeTierII.label>
+<VCEUE_ChemfuelIntoDyeTierII.description>Transformer rapidement du chemfuel et de la neutroamine en colorant.</VCEUE_ChemfuelIntoDyeTierII.description>
+<VCEUE_ChemfuelIntoDyeTierII.labelOverride>Raffiner du chemfuel et de la neutroamine en colorant ►</VCEUE_ChemfuelIntoDyeTierII.labelOverride>
+
+<!-- EN: Make Dye from Chemfuel the fastest way -->
+<VCEUE_ChemfuelIntoDyeTierIII.label>Raffinage du chemfuel en colorant ►►</VCEUE_ChemfuelIntoDyeTierIII.label>
+<VCEUE_ChemfuelIntoDyeTierIII.description>Transformer très rapidement du chemfuel et de la neutroamine en colorant.</VCEUE_ChemfuelIntoDyeTierIII.description>
+<VCEUE_ChemfuelIntoDyeTierIII.labelOverride>Raffiner du chemfuel et de la neutroamine en colorant ►►</VCEUE_ChemfuelIntoDyeTierIII.labelOverride>
+
+
+<!-- EN: Make Neutroamine from Chemfuel -->
+<VCEUE_ChemfuelIntoNeutroamine.label>Raffinage du chemfuel en neutroamine</VCEUE_ChemfuelIntoNeutroamine.label>
+<VCEUE_ChemfuelIntoNeutroamine.description>Transformer du chemfuel en neutroamine.</VCEUE_ChemfuelIntoNeutroamine.description>
+<VCEUE_ChemfuelIntoNeutroamine.labelOverride>Raffiner du chemfuel en neutroamine</VCEUE_ChemfuelIntoNeutroamine.labelOverride>
+
+<!-- EN: Make Neutroamine from Chemfuel -->
+<VCEUE_ChemfuelIntoNeutroamineTierII.label>Raffinage du chemfuel en neutroamine ►</VCEUE_ChemfuelIntoNeutroamineTierII.label>
+<VCEUE_ChemfuelIntoNeutroamineTierII.description>Transformer rapidement du chemfuel en neutroamine.</VCEUE_ChemfuelIntoNeutroamineTierII.description>
+<VCEUE_ChemfuelIntoNeutroamineTierII.labelOverride>Raffiner du chemfuel en neutroamine ►</VCEUE_ChemfuelIntoNeutroamineTierII.labelOverride>
+
+<!-- EN: Make Neutroamine from Chemfuel -->
+<VCEUE_ChemfuelIntoNeutroamineTierIII.label>Raffinage du chemfuel en neutroamine ►►</VCEUE_ChemfuelIntoNeutroamineTierIII.label>
+<VCEUE_ChemfuelIntoNeutroamineTierIII.description>Transformer très rapidement du chemfuel en neutroamine.</VCEUE_ChemfuelIntoNeutroamineTierIII.description>
+<VCEUE_ChemfuelIntoNeutroamineTierIII.labelOverride>Raffiner du chemfuel en neutroamine ►►</VCEUE_ChemfuelIntoNeutroamineTierIII.labelOverride>
+
+
+<!-- EN: Make Neutroamine from Deepchem -->
+<VCEUE_DeepchemIntoNeutroamine.label>Raffinage du deepchem en neutroamine</VCEUE_DeepchemIntoNeutroamine.label>
+<VCEUE_DeepchemIntoNeutroamine.description>Transformer du deepchem en neutroamine.</VCEUE_DeepchemIntoNeutroamine.description>
+<VCEUE_DeepchemIntoNeutroamine.labelOverride>Raffiner du deepchem en neutroamine</VCEUE_DeepchemIntoNeutroamine.labelOverride>
+
+<!-- EN: Make Neutroamine from Deepchem faster. -->
+<VCEUE_DeepchemIntoNeutroamineTierII.label>Raffinage du deepchem en neutroamine ►</VCEUE_DeepchemIntoNeutroamineTierII.label>
+<VCEUE_DeepchemIntoNeutroamineTierII.description>Transformer rapidement du deepchem en neutroamine.</VCEUE_DeepchemIntoNeutroamineTierII.description>
+<VCEUE_DeepchemIntoNeutroamineTierII.labelOverride>Raffiner du deepchem en neutroamine ►</VCEUE_DeepchemIntoNeutroamineTierII.labelOverride>
+
+<!-- EN: Make Neutroamine from Deepchem the fastest way -->
+<VCEUE_DeepchemIntoNeutroamineTierIII.label>Raffinage du deepchem en neutroamine ►►</VCEUE_DeepchemIntoNeutroamineTierIII.label>
+<VCEUE_DeepchemIntoNeutroamineTierIII.description>Transformer très rapidement du deepchem en neutroamine.</VCEUE_DeepchemIntoNeutroamineTierIII.description>
+<VCEUE_DeepchemIntoNeutroamineTierIII.labelOverride>Raffiner du deepchem en neutroamine ►►</VCEUE_DeepchemIntoNeutroamineTierIII.labelOverride>
+
+
+<!-- EN: Make Chemfuel from Deepchem. -->
+<VCEUE_DeepchemIntoChemfuel.label>Raffinage du deepchem en chemfuel</VCEUE_DeepchemIntoChemfuel.label>
+<VCEUE_DeepchemIntoChemfuel.description>Transformer du deepchem en chemfuel.</VCEUE_DeepchemIntoChemfuel.description>
+<VCEUE_DeepchemIntoChemfuel.labelOverride>Raffiner du deepchem en chemfuel</VCEUE_DeepchemIntoChemfuel.labelOverride>
+
+<!-- EN: Make Chemfuel from Deepchem faster. -->
+<VCEUE_DeepchemIntoChemfuelTierII.label>Raffinage du deepchem en chemfuel ►</VCEUE_DeepchemIntoChemfuelTierII.label>
+<VCEUE_DeepchemIntoChemfuelTierII.description>Transformer rapidement du deepchem en chemfuel.</VCEUE_DeepchemIntoChemfuelTierII.description>
+<VCEUE_DeepchemIntoChemfuelTierII.labelOverride>Raffiner du deepchem en chemfuel ►</VCEUE_DeepchemIntoChemfuelTierII.labelOverride>
+
+<!-- EN: Make Chemfuel from Deepchem the fastest way. -->
+<VCEUE_DeepchemIntoChemfuelTierIII.label>Raffinage du deepchem en chemfuel ►►</VCEUE_DeepchemIntoChemfuelTierIII.label>
+<VCEUE_DeepchemIntoChemfuelTierIII.description>Transformer très rapidement du deepchem en chemfuel.</VCEUE_DeepchemIntoChemfuelTierIII.description>
+<VCEUE_DeepchemIntoChemfuelTierIII.labelOverride>Raffiner du deepchem en chemfuel ►►</VCEUE_DeepchemIntoChemfuelTierIII.labelOverride>
+
+
+<!-- EN: Make Devilstrand from Raw Thread -->
+<VCEUE_RawDevilstrandI.label>Tissage de fibre brute en diabétoffe</VCEUE_RawDevilstrandI.label>
+<VCEUE_RawDevilstrandI.description>Transformer de la fibre brute en diabétoffe.</VCEUE_RawDevilstrandI.description>
+<VCEUE_RawDevilstrandI.labelOverride>Tisser de la fibre brute en diabétoffe</VCEUE_RawDevilstrandI.labelOverride>
+
+<!-- EN: Make more Devilstrand from Raw Thread quicker -->
+<VCEUE_RawDevilstrandII.label>Tissage de fibre brute en diabétoffe ►</VCEUE_RawDevilstrandII.label>
+<VCEUE_RawDevilstrandII.description>Transformer rapidement de la fibre brute en diabétoffe.</VCEUE_RawDevilstrandII.description>
+<VCEUE_RawDevilstrandII.labelOverride>Tisser de la fibre brute en diabétoffe ►</VCEUE_RawDevilstrandII.labelOverride>
+
+<!-- EN: Make most Devilstrand from Raw Thread quickest -->
+<VCEUE_RawDevilstrandIII.label>Tissage de fibre brute en diabétoffe ►►</VCEUE_RawDevilstrandIII.label>
+<VCEUE_RawDevilstrandIII.description>Transformer très rapidement de fibre brute en diabétoffe.</VCEUE_RawDevilstrandIII.description>
+<VCEUE_RawDevilstrandIII.labelOverride>Tisser de la fibre brute en diabétoffe ►►</VCEUE_RawDevilstrandIII.labelOverride>
+
+
+<!-- EN: Make Hyperweave from Raw Thread -->
+<VCEUE_RawHyperweaveI.label>Tissage de fibre brute en hyperfibre</VCEUE_RawHyperweaveI.label>
+<VCEUE_RawHyperweaveI.description>Transformer de la fibre brute en hyperfibre.</VCEUE_RawHyperweaveI.description>
+<VCEUE_RawHyperweaveI.labelOverride>Tisser de la fibre brute en hyperfibre</VCEUE_RawHyperweaveI.labelOverride>
+
+<!-- EN: Make more Hyperweave from Raw Thread quicker -->
+<VCEUE_RawHyperweaveII.label>Tissage de fibre brute en hyperfibre ►</VCEUE_RawHyperweaveII.label>
+<VCEUE_RawHyperweaveII.description>Transformer rapidement de la fibre brute en hyperfibre.</VCEUE_RawHyperweaveII.description>
+<VCEUE_RawHyperweaveII.labelOverride>Tisser de la fibre brute en hyperfibre ►</VCEUE_RawHyperweaveII.labelOverride>
+
+<!-- EN: Make most Hyperweave from Raw Thread quickest -->
+<VCEUE_RawHyperweaveIII.label>Tissage de fibre brute en hyperfibre ►►</VCEUE_RawHyperweaveIII.label>
+<VCEUE_RawHyperweaveIII.description>Transformer très rapidement de fibre brute en hyperfibre.</VCEUE_RawHyperweaveIII.description>
+<VCEUE_RawHyperweaveIII.labelOverride>Tisser de la fibre brute en hyperfibre ►►</VCEUE_RawHyperweaveIII.labelOverride>
+
+
+<!-- EN: Make Synthread from Raw Thread -->
+<VCEUE_RawSynthreadI.label>Tissage de fibre brute en synthé</VCEUE_RawSynthreadI.label>
+<VCEUE_RawSynthreadI.description>Transformer de la fibre brute en synthé.</VCEUE_RawSynthreadI.description>
+<VCEUE_RawSynthreadI.labelOverride>Tisser de la fibre brute en synthé</VCEUE_RawSynthreadI.labelOverride>
+
+<!-- EN: Make more Synthread from Raw Thread quicker -->
+<VCEUE_RawSynthreadII.label>Tissage de fibre brute en synthé ►</VCEUE_RawSynthreadII.label>
+<VCEUE_RawSynthreadII.description>Transformer rapidement de la fibre brute en synthé.</VCEUE_RawSynthreadII.description>
+<VCEUE_RawSynthreadII.labelOverride>Tisser de la fibre brute en synthé ►</VCEUE_RawSynthreadII.labelOverride>
+
+<!-- EN: Make most Synthread from Raw Thread quickest -->
+<VCEUE_RawSynthreadIII.label>Tissage de fibre brute en synthé ►►</VCEUE_RawSynthreadIII.label>
+<VCEUE_RawSynthreadIII.description>Transformer très rapidement de fibre brute en synthé.</VCEUE_RawSynthreadIII.description>
+<VCEUE_RawSynthreadIII.labelOverride>Tisser de la fibre brute en synthé ►►</VCEUE_RawSynthreadIII.labelOverride>
+
+
+<!-- EN: Make Plasteel from Raw Plasteel -->
+<VCEUE_RawPlasteelI.label>Raffinage de cristaux de plastacier en plastacier</VCEUE_RawPlasteelI.label>
+<VCEUE_RawPlasteelI.description>Transformer des cristaux de plastacier en plastacier.</VCEUE_RawPlasteelI.description>
+<VCEUE_RawPlasteelI.labelOverride>Raffiner des cristaux de plastacier en plastacier</VCEUE_RawPlasteelI.labelOverride>
+
+<!-- EN: Make more Plasteel from Raw Plasteel quicker -->
+<VCEUE_RawPlasteelII.label>Raffinage de cristaux de plastacier en plastacier ►</VCEUE_RawPlasteelII.label>
+<VCEUE_RawPlasteelII.description>Transformer rapidement des cristaux de plastacier en plastacier.</VCEUE_RawPlasteelII.description>
+<VCEUE_RawPlasteelII.labelOverride>Raffiner des cristaux de plastacier en plastacier ►</VCEUE_RawPlasteelII.labelOverride>
+
+<!-- EN: Make most Plasteel from Raw Plasteel quickest -->
+<VCEUE_RawPlasteelIII.label>Raffinage de cristaux de plastacier en plastacier ►►</VCEUE_RawPlasteelIII.label>
+<VCEUE_RawPlasteelIII.description>Transformer très rapidement de cristaux de plastacier en plastacier.</VCEUE_RawPlasteelIII.description>
+<VCEUE_RawPlasteelIII.labelOverride>Raffiner des cristaux de plastacier en plastacier ►►</VCEUE_RawPlasteelIII.labelOverride>
+
+
+<!-- EN: Make Dye from Waste -->
+<VCEUE_WasteIntoDye.label>Raffinage de déchets toxiques et de neutroamine en colorant</VCEUE_WasteIntoDye.label>
+<VCEUE_WasteIntoDye.description>Transformer des déchets toxiques et de la neutroamine en colorant.</VCEUE_WasteIntoDye.description>
+<VCEUE_WasteIntoDye.labelOverride>Raffiner des déchets toxiques et de la neutroamine en colorant</VCEUE_WasteIntoDye.labelOverride>
+
+<!-- EN: Make Dye from Waste faster -->
+<VCEUE_WasteIntoDyeTierII.label>Raffinage de déchets toxiques et de neutroamine en colorant ►</VCEUE_WasteIntoDyeTierII.label>
+<VCEUE_WasteIntoDyeTierII.description>Transformer rapidement des déchets toxiques et de la neutroamine en colorant.</VCEUE_WasteIntoDyeTierII.description>
+<VCEUE_WasteIntoDyeTierII.labelOverride>Raffiner des déchets toxiques et de la neutroamine en colorant ►</VCEUE_WasteIntoDyeTierII.labelOverride>
+
+<!-- EN: Make Dye from Waste the fastest way -->
+<VCEUE_WasteIntoDyeTierIII.label>Raffinage de déchets toxiques et de neutroamine en colorant ►►</VCEUE_WasteIntoDyeTierIII.label>
+<VCEUE_WasteIntoDyeTierIII.description>Transformer très rapidement de déchets toxiques et de la neutroamine en colorant.</VCEUE_WasteIntoDyeTierIII.description>
+<VCEUE_WasteIntoDyeTierIII.labelOverride>Raffiner des déchets toxiques et de la neutroamine en colorant ►►</VCEUE_WasteIntoDyeTierIII.labelOverride>
+
+
+</LanguageData>

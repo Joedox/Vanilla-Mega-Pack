@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: alpha -->
+<VRE_Alpha>dominant</VRE_Alpha>
+<!-- EN: {0} and {1} are fighting for the alpha title. -->
+<VRE_AlphaFighting>{0} et {1} se disputent le titre de mâle dominant.</VRE_AlphaFighting>
+<!-- EN: Animal gene in this gene tool: "{0}" -->
+<VRE_ToolGene>Gène animal dans cet outil génétique : "{0}"</VRE_ToolGene>
+<!-- EN: Can't apply animal gene "{0}" to {1} -->
+<VRE_CantApply>Impossible d'appliquer le gène animal "{0}" à {1}.</VRE_CantApply>
+<!-- EN: Animal disease: {0} -->
+<VRE_AnimalDisease>Maladie animale : {0}</VRE_AnimalDisease>
+<!-- EN: {0} has acquired an animal disease, {1}. They should be treated as soon as possible. -->
+<VRE_AnimalDiseaseDesc>{0} a contracté une maladie animale, {1}. Il convient de le soigner dès que possible.</VRE_AnimalDiseaseDesc>
+<!-- EN: Animal illnesses -->
+<VRE_AnimalDiseases>Maladies animales</VRE_AnimalDiseases>
+<!-- EN: Animals affected: {0}. They should be treated as soon as possible. -->
+<VRE_AnimalDiseasesDesc>Animaux touchés : {0}. Ils doivent être traités dès que possible.</VRE_AnimalDiseasesDesc>
+<!-- EN: Old age: {0} -->
+<VRE_OldAge>Vieillesse : {0}</VRE_OldAge>
+<!-- EN: {0} is showing signs of old age. Their time may be growing short. -->
+<VRE_OldAgeDesc>{0} commence à montrer des signes de vieillesse. Il se peut que le temps qui lui reste soit compté.</VRE_OldAgeDesc>
+<!-- EN: Reassign animal pen -->
+<VRE_ReassignAnimalPen>Réaffecter un enclos</VRE_ReassignAnimalPen>
+<!-- EN: gamete extracted recently -->
+<VRE_SurgeryDisableReasonGameteExtracted>gamète prélevé récemment</VRE_SurgeryDisableReasonGameteExtracted>
+<!-- EN: This animal doesn't use the Animal Genes system -->
+<VRE_NotACompatibleAnimal>Cet animal n'utilise pas le système de gènes animaux.</VRE_NotACompatibleAnimal>
+<!-- EN: Only female animals can be selected for gamete implantation -->
+<VRE_OnlyFemale>Seules les femelles peuvent être sélectionnées pour l'implantation de gamète.</VRE_OnlyFemale>
+<!-- EN: Only animals of the same family as the sire of the gamete can be selected -->
+<VRE_DifferentFeratype>Seuls les animaux appartenant à la même famille que le géniteur du gamète peuvent être sélectionnés.</VRE_DifferentFeratype>
+<!-- EN: Pregnant animals can’t be selected for gamete implantation -->
+<VRE_AlreadyPregnant>Les animaux gestants ne peuvent pas être sélectionnés pour l'implantation de gamète.</VRE_AlreadyPregnant>
+<!-- EN: You need help -->
+<VRE_YouNeedHelp>Vous avez besoin d'aide</VRE_YouNeedHelp>
+<!-- EN: Can't extract gametes from egg laying animals -->
+<VRE_NotEggLayers>Impossible d'extraire des gamètes chez les animaux ovipares.</VRE_NotEggLayers>
+<!-- EN: Nutrition to store -->
+<VRE_NutritionToStore>Nutrition à stocker</VRE_NutritionToStore>
+<!-- EN: Target nutrition for this trough. Set to 0 to disable automatic refilling. -->
+<VRE_TargetNutrition>Valeur nutritionnelle cible pour cette mangeoire. Régler sur 0 pour désactiver le remplissage automatique.</VRE_TargetNutrition>
+<!-- EN: Refill trough -->
+<VRE_RefillTrough>Remplir la mangeoire</VRE_RefillTrough>
+<!-- EN: Cannot refill trough: no accessible allowed food or free nutrition capacity. -->
+<VRE_CannotRefillTrough>Impossible de remplir la mangeoire : aucune nourriture accessible ou capacité de stockage disponible.</VRE_CannotRefillTrough>
+<!-- EN: Cannot refill trough: incapable of hauling. -->
+<VRE_CannotHaulTrough>Impossible de remplir la mangeoire : incapable de transporter.</VRE_CannotHaulTrough>
+<!-- EN: Nutrition: {0} / {1} -->
+<VRE_TroughNutrition>Nutrition : {0} / {1}</VRE_TroughNutrition>
+<!-- EN: Automatic refilling disabled. -->
+<VRE_TroughDisabled>Le remplissage automatique est désactivé.</VRE_TroughDisabled>
+<!-- EN: Refill batch remaining: {0} nutrition. -->
+<VRE_TroughRefilling>Quantité restante à remplir : {0} nutrition.</VRE_TroughRefilling>
+
+<!-- Stats -->
+
+<!-- EN: Base milk production for this animal is {0} milk. Adjusted by its milk yield factor this will result in {1} milk instead.  -->
+<VRE_MilkYieldFactorDetails>La production laitière de base de cet animal est de {0} lait. Une fois ajustée en fonction de son facteur de production de lait, elle s'élèvera à {1} lait.</VRE_MilkYieldFactorDetails>
+<!-- EN: Base milking interval for this animal is {0} days. Adjusted by its milk interval offset this will result in {1} days instead. This value is capped at a minimum of 1 day. -->
+<VRE_MilkIntervalOffsetDetails>L'intervalle de traite de base pour cet animal est de {0} jour{0_multiple ? s : }. Une fois ajustée en fonction de son décalage d'intervalle de traite, cette valeur donnera {1} jour{1_multiple ? s : }. Cette valeur est plafonnée à un minimum de 1 jour.</VRE_MilkIntervalOffsetDetails>
+<!-- EN: Base wool production for this animal is {0} {1}. Adjusted by its wool yield factor this will result in {2} {1} instead. -->
+<VRE_WoolYieldFactorDetails>La production de laine de base pour cet animal est de {0} {1}. Une fois ajustée en fonction de son facteur de rendement en laine, elle s'élèvera à {2} {1}.</VRE_WoolYieldFactorDetails>
+<!-- EN: Base shearing interval for this animal is {0} days. Adjusted by its wool interval factor this will result in {1} days instead. This value is capped at a minimum of 1 day. -->
+<VRE_WoolIntervalFactorDetails>L'intervalle de tonte de base pour cet animal est de {0} jour{0_multiple ? s : }. Une fois ajusté en fonction de son facteur d'intervalle de tonte, cet intervalle sera donc de {1} jour{1_multiple ? s : }. Cette valeur est plafonnée à un minimum de 1 jour.</VRE_WoolIntervalFactorDetails>
+<!-- EN: Egg laying interval for this animal is {0} days. Adjusted by its egg interval factor this will result in {1} days instead. -->
+<VRE_EggIntervalFactorDetails>L'intervalle entre deux pontes pour cet animal est de {0} jour{0_multiple ? s : }. Une fois ajusté en fonction de son facteur d'intervalle de ponte, cet intervalle sera en réalité de {1} jour{0_multiple ? s : }.</VRE_EggIntervalFactorDetails>
+<!-- EN: Base egg yield for this animal is {0}-{1} eggs. Adjusted by its egg yield offset this will result in {2}-{3} eggs instead. This value is capped at a minimum of 1 eggs. -->
+<VRE_EggYieldOffsetDetails>La production d'œufs de base de cet animal est de {0} à {1} œuf{1_multiple ? s : }. Une fois ajustée en fonction de son décalage de production d'œufs, cette valeur donnera {2} à {3} œufs. Cette valeur est plafonnée à un minimum de 1 œuf.</VRE_EggYieldOffsetDetails>
+
+
+</LanguageData>

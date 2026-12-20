@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: connection timed out -->
+<VQE_ConnectionTimedOut.label>délai de connexion dépassé</VQE_ConnectionTimedOut.label>
+<!-- EN: Malfunctioning: Connection timed out -->
+<VQE_ConnectionTimedOut.baseInspectLine>Dysfonctionnement : délai de connexion dépassé</VQE_ConnectionTimedOut.baseInspectLine>
+
+<!-- EN: desync -->
+<VQE_Desync.label>désynchronisation</VQE_Desync.label>
+<!-- EN: Malfunctioning: Desync -->
+<VQE_Desync.baseInspectLine>Dysfonctionnement : désynchronisation</VQE_Desync.baseInspectLine>
+
+<!-- EN: diagnostic loop -->
+<VQE_DiagnosticLoop.label>boucle de diagnostic</VQE_DiagnosticLoop.label>
+<!-- EN: Malfunctioning: Diagnostic loop -->
+<VQE_DiagnosticLoop.baseInspectLine>Dysfonctionnement : boucle de diagnostic</VQE_DiagnosticLoop.baseInspectLine>
+
+<!-- EN: fluid leak -->
+<VQE_FluidLeak.label>fuite de liquide</VQE_FluidLeak.label>
+<!-- EN: Malfunctioning: Fluid leak -->
+<VQE_FluidLeak.baseInspectLine>Dysfonctionnement : fuite de liquide</VQE_FluidLeak.baseInspectLine>
+
+<!-- EN: hardcrash -->
+<VQE_Hardcrash.label>plantage complet</VQE_Hardcrash.label>
+<!-- EN: Malfunctioning: Hardcrash -->
+<VQE_Hardcrash.baseInspectLine>Dysfonctionnement : plantage complet</VQE_Hardcrash.baseInspectLine>
+
+<!-- EN: hardware failure -->
+<VQE_HardwareFailure.label>panne matérielle</VQE_HardwareFailure.label>
+<!-- EN: Malfunctioning: Hardware failure -->
+<VQE_HardwareFailure.baseInspectLine>Dysfonctionnement : panne matérielle</VQE_HardwareFailure.baseInspectLine>
+
+<!-- EN: hoarding loop -->
+<VQE_HoardingLoop.label>boucle de thésaurisation</VQE_HoardingLoop.label>
+<!-- EN: Malfunctioning: Hoarding loop -->
+<VQE_HoardingLoop.baseInspectLine>Dysfonctionnement : boucle de thésaurisation</VQE_HoardingLoop.baseInspectLine>
+
+<!-- EN: indexing -->
+<VQE_Indexing.label>indexation</VQE_Indexing.label>
+<!-- EN: Malfunctioning: Indexing -->
+<VQE_Indexing.baseInspectLine>Dysfonctionnement : indexation</VQE_Indexing.baseInspectLine>
+
+<!-- EN: killswitch -->
+<VQE_Killswitch.label>arrêt d’urgence</VQE_Killswitch.label>
+<!-- EN: Malfunctioning: Killswitch -->
+<VQE_Killswitch.baseInspectLine>Dysfonctionnement : arrêt d’urgence</VQE_Killswitch.baseInspectLine>
+
+<!-- EN: overclock -->
+<VQE_Overclock.label>surcadençage</VQE_Overclock.label>
+<!-- EN: Malfunctioning: Overclock -->
+<VQE_Overclock.baseInspectLine>Dysfonctionnement : surcadençage</VQE_Overclock.baseInspectLine>
+
+<!-- EN: rebooting -->
+<VQE_Reboot.label>redémarrage</VQE_Reboot.label>
+<!-- EN: Malfunctioning: Rebooting -->
+<VQE_Reboot.baseInspectLine>Dysfonctionnement : redémarrage</VQE_Reboot.baseInspectLine>
+
+<!-- EN: self-decommission -->
+<VQE_SelfDecommission.label>auto-désactivation</VQE_SelfDecommission.label>
+<!-- EN: Malfunctioning: Self-decommission -->
+<VQE_SelfDecommission.baseInspectLine>Dysfonctionnement : auto-désactivation</VQE_SelfDecommission.baseInspectLine>
+
+<!-- EN: sensor lag -->
+<VQE_SensorLag.label>délai du capteur</VQE_SensorLag.label>
+<!-- EN: Malfunctioning: Sensor lag -->
+<VQE_SensorLag.baseInspectLine>Dysfonctionnement : délai du capteur</VQE_SensorLag.baseInspectLine>
+
+
+</LanguageData>

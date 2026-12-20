@@ -1,59 +1,152 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
-<!-- EN: Global Warming -->
-<GlobalWarming.label>réchauffement climatique</GlobalWarming.label>
-<!-- EN: Global temperatures have suddenly risen to dangerous levels.\n\nFlora and Fauna is suffering from these changes as biomes shift into their warmer counterparts. Resources become scarce, forcing factions into conflict.\n\nIt will last anywhere between a season to several years. -->
-<GlobalWarming.description>Les températures mondiales ont soudainement atteint des niveaux dangereux.\n\nLa flore et la faune souffrent de ces changements alors que les biomes se transforment en leurs homologues plus chauds. Les ressources deviennent rares, forçant les factions à entrer en conflit.\n\nIl durera entre une saison et plusieurs années.</GlobalWarming.description>
-<!-- EN: The global warming is ending -->
-<GlobalWarming.endMessage>Le réchauffement climatique se termine</GlobalWarming.endMessage>
-
-<!-- EN: Ice Age -->
-<IceAge.label>ère glaciaire</IceAge.label>
-<!-- EN: Atmospheric composition of the planet drastically changed resulting in a significant drop in temperature.\n\nFlora and Fauna is suffering from these changes as biomes shift into their colder counterparts. Resources become scarce, forcing factions into conflict.\n\nIt will last anywhere between a season to several years. -->
-<IceAge.description>La composition atmosphérique de la planète a radicalement changé, entraînant une baisse significative de la température.\n\nLa flore et la faune souffrent de ces changements alors que les biomes se transforment en leurs homologues plus froids. Les ressources deviennent rares, forçant les factions à entrer en conflit.\n\nElle durera entre une saison et plusieurs années.</IceAge.description>
-<!-- EN: The ice age is ending -->
-<IceAge.endMessage>L'ère glaciaire se termine.</IceAge.endMessage>
-
-<!-- EN: Long Night -->
-<LongNight.label>longue nuit</LongNight.label>
-<!-- EN: A space entity of unimaginable size has covered a local star, resulting in a long lasting eclipse.\n\nTerrified of this supernatural phenomenon, other factions will use this time to wage war and conflict across the surface.\n\nIt will last anywhere between a season to several years. -->
-<LongNight.description>Une entité spatiale de taille inimaginable a recouvert une étoile locale, ce qui provoque une éclipse de longue durée.\n\nTerrifiées par ce phénomène surnaturel, d'autres factions l’utiliseront comme prétexte pour faire la guerre et des conflits éclateront à travers le monde.\n\nElle durera entre une saison et plusieurs années.</LongNight.description>
-<!-- EN: The long night is ending -->
-<LongNight.endMessage>La longue nuit se termine</LongNight.endMessage>
-
-<!-- EN: Psychic Bloom -->
-<PsychicBloom.label>floraison psychique</PsychicBloom.label>
-<!-- EN: A strong psychic pulse emitted by a long forgotten entity changed the very genetical structure of local flora. Whilst the sky filled with a seemingly endless auroras, colourful flowers started sprouting everywhere. \n\nAll pawns will gain a positive mood buff for the time of the event. The rapidly spreading flowers will overgrow everything, including your fields. \n\nIt will last anywhere between a few days to a season. -->
-<PsychicBloom.description>Une forte impulsion psychique émise par une entité longtemps oubliée a modifié la structure génétique même de la flore locale. Tandis que le ciel se remplissait d'aurores apparemment sans fin, des fleurs colorées se sont mises à fleurir partout.\n\nTous les colons gagneront une humeur positive le temps de l'événement. Les fleurs qui se répandent rapidement vont tout envahir, y compris vos champs.\n\nElle durera entre quelques jours et une saison.</PsychicBloom.description>
-<!-- EN: The psychic bloom is ending -->
-<PsychicBloom.endMessage>La floraison psychique se termine</PsychicBloom.endMessage>
-
 <!-- EN: Psychic Rain -->
 <PsychicRain.label>pluie psychique</PsychicRain.label>
 <!-- EN: A dangerous psychic entity caused disturbance on subatomic levels, resonating across all particles of the atmosphere.\n\nA seemingly endless supernatural rain has begun, altering the very composition of time. Any person or creature not under the roof will age significantly faster.\n\nIt will last anywhere between a season to several years. -->
 <PsychicRain.description>Une entité psychique dangereuse a provoqué des perturbations aux niveaux subatomiques, résonnant à travers toutes les particules de l'atmosphère.\n\nUne pluie surnaturelle apparemment interminable a commencé, modifiant la composition même du temps. Toute personne ou créature qui n'est pas sous un toit vieillira beaucoup plus rapidement.\n\nElle durera entre une saison et plusieurs années.</PsychicRain.description>
 <!-- EN: The psychic rain is ending -->
-<PsychicRain.endMessage>La pluie psychique se termine</PsychicRain.endMessage>
+<PsychicRain.endMessage>La pluie psychique se termine.</PsychicRain.endMessage>
 
+<!-- EN: long night -->
+<VEE_LongNight.label>longue nuit</VEE_LongNight.label>
+<!-- EN: A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness. -->
+<VEE_LongNight.description>Une éclipse céleste catastrophique plonge le monde dans un crépuscule glacial et sans fin, obligeant l'humanité à s'adapter à la lumière artificielle et à une sensibilité psychique accrue, tandis que des prédateurs nocturnes et des menaces souterraines surgissent des ténèbres.</VEE_LongNight.description>
+<!-- EN: The long night is ending -->
+<VEE_LongNight.endMessage>La longue nuit touche à sa fin.</VEE_LongNight.endMessage>
+<!-- EN: the penumbra -->
+<VEE_LongNight.modExtensions.0.stages.0.letterLabel>la pénombre</VEE_LongNight.modExtensions.0.stages.0.letterLabel>
+<!-- EN: A space entity of unimaginable size has made first contact with a local star, resulting in the beginning of a long lasting eclipse.\n\nThe daylight is beginning to dim, casting a vast penumbra over the planet. Solar output and temperatures will continue to drop as the eclipse deepens. Prepare your power grids and indoor agriculture before the true darkness arrives. -->
+<VEE_LongNight.modExtensions.0.stages.0.letterText>Une entité spatiale aux dimensions inimaginables est entrée en contact pour la première fois avec une étoile locale, provoquant ainsi le début d'une éclipse de longue durée.\n\nLa lumière du jour commence à s'atténuer, projetant une vaste pénombre sur la planète. Le rayonnement solaire et les températures continueront de baisser à mesure que l'éclipse s'intensifiera. Préparez vos réseaux électriques et vos cultures en intérieur avant que l'obscurité totale ne s'installe.</VEE_LongNight.modExtensions.0.stages.0.letterText>
+<!-- EN: the umbra -->
+<VEE_LongNight.modExtensions.0.stages.1.letterLabel>l'ombre</VEE_LongNight.modExtensions.0.stages.1.letterLabel>
+<!-- EN: The celestial entity has begun to cross the center of the sun.\n\nThe planet has been plunged into a deep, freezing twilight. Solar generators are now struggling to produce power, and surface flora is dying. Rely on artificial lights and indoor heating to survive the coming black. -->
+<VEE_LongNight.modExtensions.0.stages.1.letterText>L'entité céleste a commencé à passer devant le centre du soleil.\n\nLa planète est plongée dans un crépuscule profond et glacial. Les panneaux solaires peinent désormais à produire de l'électricité, et la flore de surface se meurt. Comptez sur l'éclairage artificiel et le chauffage intérieur pour survivre à l'obscurité qui s'annonce.</VEE_LongNight.modExtensions.0.stages.1.letterText>
+<!-- EN: the totality -->
+<VEE_LongNight.modExtensions.0.stages.2.letterLabel>la totalité</VEE_LongNight.modExtensions.0.stages.2.letterLabel>
+<!-- EN: The sun has been completely blotted out. \n\nTotality has been achieved, and an endless, freezing night has fallen across the world. The celestial entity is emitting a heavy cosmic resonance. Your colonists will tire much faster than normal, and their psychic sensitivity has been dangerously amplified.\n\nThe animals became a lot more aggressive. Guard your brightly lit base against the nocturnal predators and subterranean insectoids. -->
+<VEE_LongNight.modExtensions.0.stages.2.letterText>Le soleil a été complètement occulté.\n\nLa totalité est atteinte, et une nuit glaciale et sans fin s'est abattue sur le monde. L'entité céleste émet une puissante résonance cosmique. Vos colons se fatigueront beaucoup plus vite que d'habitude, et leur sensibilité psychique s'est dangereusement amplifiée.\n\nLes animaux sont devenus beaucoup plus agressifs. Protégez votre base, parfaitement éclairée, contre les prédateurs nocturnes et les insectoïdes souterrains.</VEE_LongNight.modExtensions.0.stages.2.letterText>
+<!-- EN: the emergence -->
+<VEE_LongNight.modExtensions.0.stages.3.letterLabel>l'émergence</VEE_LongNight.modExtensions.0.stages.3.letterLabel>
+<!-- EN: A brilliant flash of light has pierced the horizon!\n\nThe cosmic entity is finally shifting away from the sun's center. Totality has ended. The absolute darkness has broken into twilight. Your solar panels will begin generating power once again, and plants will resume growth as the temperature increases. -->
+<VEE_LongNight.modExtensions.0.stages.3.letterText>Un éclair de lumière éblouissant a transpercé l'horizon !\n\nL'entité cosmique s'éloigne enfin du centre du soleil. La phase de totalité est terminée. L'obscurité totale a laissé place au crépuscule. Vos panneaux solaires vont recommencer à produire de l'électricité, et les plantes reprendront leur croissance à mesure que la température augmentera.</VEE_LongNight.modExtensions.0.stages.3.letterText>
+<!-- EN: the restoration -->
+<VEE_LongNight.modExtensions.0.stages.4.letterLabel>le rétablissement</VEE_LongNight.modExtensions.0.stages.4.letterLabel>
+<!-- EN: The celestial object is making its final pass across the sun.\n\nThe long night is ending. Over the coming days, the remaining shadows will clear, temperatures will normalize, and the planet will fully awaken from the dark. -->
+<VEE_LongNight.modExtensions.0.stages.4.letterText>L'objet céleste effectue son dernier passage devant le soleil.\n\nLa longue nuit touche à sa fin. Au cours des prochains jours, les dernières ombres se dissiperont, les températures reviendront à la normale et la planète sortira pleinement de l'obscurité.</VEE_LongNight.modExtensions.0.stages.4.letterText>
+
+<!-- EN: psychic bloom -->
+<VEE_PsychicBloom.label>floraison psychique</VEE_PsychicBloom.label>
+<!-- EN: A dimensional rift tears through the sky, blanketing the world in a perpetual purple aurora while alien seedlings sprout and mutate local flora into psychic lotuses, forcing the world to manage rapidly growing, otherworldly vegetation and intensifying psychic pressure. -->
+<VEE_PsychicBloom.description>Une faille dimensionnelle déchire le ciel, plongeant le monde dans une aurore violette perpétuelle tandis que des germes extraterrestres poussent et transforment la flore locale en lotus psychiques, obligeant le monde à faire face à une végétation surnaturelle qui se développe rapidement et à une pression psychique qui ne cesse de s'intensifier.</VEE_PsychicBloom.description>
+<!-- EN: The psychic bloom is ending -->
+<VEE_PsychicBloom.endMessage>La floraison psychique se termine.</VEE_PsychicBloom.endMessage>
+<!-- EN: the seeding -->
+<VEE_PsychicBloom.modExtensions.0.stages.0.letterLabel>l'ensemencement</VEE_PsychicBloom.modExtensions.0.stages.0.letterLabel>
+<!-- EN: The veil between our reality and somewhere else is wearing dangerously thin.\n\nA tear in the dimensional fabric has ignited a permanent, unnatural purple aurora across the sky. Where the psychic energy bleeds through to the surface, bizarre, alien seedlings are manifesting in the soil. While they are harmless for now, they do not belong in this dimension. You may want to uproot them before they anchor themselves to our reality. -->
+<VEE_PsychicBloom.modExtensions.0.stages.0.letterText>Le voile qui sépare notre réalité d’un autre monde s’amincit dangereusement.\n\nUne déchirure dans le tissu dimensionnel a déclenché une aurore violette permanente et surnaturelle qui illumine le ciel. Là où l’énergie psychique s’échappe à la surface, des pousses étranges et inconnues apparaissent dans le sol. Bien qu’elles soient inoffensives pour l’instant, elles n’ont pas leur place dans cette dimension. Vous feriez bien de les déraciner avant qu’elles ne s’ancrent dans notre réalité.</VEE_PsychicBloom.modExtensions.0.stages.0.letterText>
+<!-- EN: the bloom -->
+<VEE_PsychicBloom.modExtensions.0.stages.1.letterLabel>la floraison</VEE_PsychicBloom.modExtensions.0.stages.1.letterLabel>
+<!-- EN: The dimensional overlap is widening. The seedlings have matured into psychic lotuses, and they are actively terraforming our world to match their own.\n\nThe lotuses are mutating nearby flora into vibrant, otherworldly variants, and the ambient psychic sensitivity of everyone in the region has doubled.\n\nBeware the weather, as clouds from the other side are bleeding through. Psychic rain can have devastating effects on anyone caught outside, as time behaves differently in its home dimension. -->
+<VEE_PsychicBloom.modExtensions.0.stages.1.letterText>La superposition dimensionnelle s'amplifie. Les jeunes pousses sont devenues des lotus psychiques, et elles s'emploient activement à terraformer notre monde pour le faire correspondre au leur.\n\nLes lotus transforment la flore environnante en variétés éclatantes et surnaturelles, et la sensibilité psychique ambiante de tous les habitants de la région a doublé.\n\nMéfiez-vous des conditions météorologiques, car des nuages provenant de l’autre côté font irruption. La pluie psychique peut avoir des effets dévastateurs sur toute personne surprise à l’extérieur, car le temps s’écoule différemment dans sa dimension d’origine.</VEE_PsychicBloom.modExtensions.0.stages.1.letterText>
+<!-- EN: the superbloom -->
+<VEE_PsychicBloom.modExtensions.0.stages.2.letterLabel>la superfloraison</VEE_PsychicBloom.modExtensions.0.stages.2.letterLabel>
+<!-- EN: The boundary between realities has completely collapsed!\n\nThe otherworldly flora has entered a catastrophic superbloom, spreading at an uncontrollable rate. Worse, the psychic lotuses are acting as conduits for the crushing psychic weight of an entirely different universe. The intensity of this maddening drone is directly tied to how many lotuses are anchoring the rift to your map.\n\nYou must sever their connection by cutting down the lotuses immediately, or the sheer psychic pressure of another dimension will drive your colonists insane. -->
+<VEE_PsychicBloom.modExtensions.0.stages.2.letterText>La frontière entre les réalités s'est complètement effondrée !\n\nLa flore d'un autre monde est entrée dans une phase de floraison catastrophique, se propageant à un rythme incontrôlable. Pire encore, les lotus psychiques servent de conduits au poids psychique écrasant d'un univers totalement différent. L'intensité de ce bourdonnement affolant est directement liée au nombre de lotus qui ancrent la faille sur votre carte.\n\nVous devez rompre ce lien en coupant immédiatement les lotus, sinon la pression psychique écrasante d’une autre dimension rendra vos colons fous.</VEE_PsychicBloom.modExtensions.0.stages.2.letterText>
+<!-- EN: the withering -->
+<VEE_PsychicBloom.modExtensions.0.stages.3.letterLabel>le flétrissement</VEE_PsychicBloom.modExtensions.0.stages.3.letterLabel>
+<!-- EN: Reality has violently reasserted itself.\n\nThe dimensional rift has snapped shut. Cut off from the psychic energy of their home universe, the superbloom has instantly collapsed into a hideous, withered wasteland. The maddening drone is gone, but the dead flora will take years to decay naturally. You will need to burn or chop away these wilted plants to make room for your crops to return.\n\nPsychic Rain remains a lingering threat until the sky fully heals and the aurora dissipates. -->
+<VEE_PsychicBloom.modExtensions.0.stages.3.letterText>La réalité s'est violemment imposée.\n\nLa faille dimensionnelle s'est refermée d'un coup sec. Privée de l'énergie psychique de son univers d'origine, la superfloraison s'est instantanément effondrée pour laisser place à un désert hideux et flétri. Le bourdonnement assourdissant a disparu, mais il faudra des années pour que cette flore morte se décompose naturellement. Vous devrez brûler ou couper ces plantes fanées pour faire de la place et permettre à vos cultures de repousser.\n\nLa pluie psychique reste une menace persistante jusqu’à ce que le ciel se rétablisse complètement et que l’aurore se dissipe.</VEE_PsychicBloom.modExtensions.0.stages.3.letterText>
+
+<!-- EN: Scorch -->
+<VEE_Scorch.label>fournaise</VEE_Scorch.label>
+<!-- EN: A catastrophic global heatwave that plunges the planet into extreme heat, halting all outdoor farming and travel while forcing the world to survive an extended, dangerous summer. -->
+<VEE_Scorch.description>Une vague de chaleur catastrophique à l'échelle mondiale qui plonge la planète dans une chaleur extrême, paralysant toute activité agricole en extérieur et tous les déplacements, et obligeant le monde entier à survivre à un été particulièrement long et dangereux.</VEE_Scorch.description>
+<!-- EN: The scorch ending -->
+<VEE_Scorch.endMessage>La fournaise se termine.</VEE_Scorch.endMessage>
+<!-- EN: the swelter -->
+<VEE_Scorch.modExtensions.0.stages.0.letterLabel>la canicule</VEE_Scorch.modExtensions.0.stages.0.letterLabel>
+<!-- EN: The planet's atmosphere is beginning to trap immense amounts of solar radiation, bathing the region in an unnatural, oppressive heat.\n\nTravellers warn that this is just the beginning of a massive thermal event. Temperatures will continue to rise drastically. You have a short window to secure your food supply, build coolers, and tailor protective headgear for your colonists before the sun becomes deadly. -->
+<VEE_Scorch.modExtensions.0.stages.0.letterText>L'atmosphère de la planète commence à retenir d'immenses quantités de rayonnement solaire, plongeant la région dans une chaleur artificielle et oppressante.\n\nLes voyageurs préviennent que ce n'est que le début d'un phénomène thermique de grande ampleur. Les températures vont continuer à grimper de manière spectaculaire. Vous disposez d'un laps de temps très court pour vous approvisionner en nourriture, construire des climatiseurs et confectionner des casques de protection pour vos colons avant que le soleil ne devienne mortel.</VEE_Scorch.modExtensions.0.stages.0.letterText>
+<!-- EN: the scorch -->
+<VEE_Scorch.modExtensions.0.stages.1.letterLabel>la fournaise</VEE_Scorch.modExtensions.0.stages.1.letterLabel>
+<!-- EN: The heat has reached dangerous levels, and rain clouds have vanished completely.\n\nOutdoor crops are struggling to grow in the baked earth. Furthermore, the intense UV radiation is causing sun sickness for anyone caught outside without a hat. This sickness makes victims extremely susceptible to heatstroke. Keep your colonists under roofs or ensure they are wearing headgear. -->
+<VEE_Scorch.modExtensions.0.stages.1.letterText>La chaleur a atteint des niveaux dangereux et les nuages de pluie ont complètement disparu.\n\nLes cultures en extérieur peinent à pousser dans cette terre desséchée. De plus, le rayonnement UV intense provoque des maux dus au soleil chez toute personne se trouvant à l'extérieur sans chapeau. Ces maux rendent les victimes extrêmement vulnérables au coup de chaleur. Veillez à ce que vos colons restent à l'abri ou à ce qu'ils portent un couvre-chef.</VEE_Scorch.modExtensions.0.stages.1.letterText>
+<!-- EN: the inferno -->
+<VEE_Scorch.modExtensions.0.stages.2.letterLabel>l'enfer</VEE_Scorch.modExtensions.0.stages.2.letterLabel>
+<!-- EN: The heat has peaked into a catastrophic inferno. \n\nA thick, sweltering haze has settled over the area, and outdoor plant growth has completely halted. Worse yet, the superheated atmosphere is generating massive dry thunderstorms. Expect frequent lightning strikes and devastating wildfires.\n\nStay indoors, keep the coolers running, and wait for the rain to come back. -->
+<VEE_Scorch.modExtensions.0.stages.2.letterText>La chaleur a atteint son paroxysme, se transformant en un véritable brasier catastrophique.\n\nUne brume épaisse et étouffante s'est installée sur la région, et la croissance des plantes en extérieur s'est complètement arrêtée. Pire encore, l'atmosphère surchauffée génère d'énormes orages secs. Attendez-vous à de fréquentes tempêtes d'éclairs et à des feux de forêt dévastateurs.\n\nRestez à l'intérieur, faites fonctionner les climatiseurs et attendez que la pluie revienne.</VEE_Scorch.modExtensions.0.stages.2.letterText>
+<!-- EN: the relief -->
+<VEE_Scorch.modExtensions.0.stages.3.letterLabel>le soulagement</VEE_Scorch.modExtensions.0.stages.3.letterLabel>
+<!-- EN: The oppressive haze is finally lifting, and the sun's glare seems less deadly today.\n\nThe scorch is ending. Temperatures will slowly return to normal over the coming days, and rain clouds will soon return. -->
+<VEE_Scorch.modExtensions.0.stages.3.letterText>La brume étouffante se dissipe enfin, et l'éclat du soleil semble moins accablant aujourd'hui.\n\nLa fournaise touche à sa fin. Les températures reviendront progressivement à la normale au cours des prochains jours, et les nuages de pluie ne tarderont pas à réapparaître.</VEE_Scorch.modExtensions.0.stages.3.letterText>
+
+<!-- EN: whiteout -->
+<VEE_Whiteout.label>voile blanc</VEE_Whiteout.label>
+<!-- EN: A catastrophic global deep freeze that plunges the planet into extreme cold, halting all human travel and trade while forcing the world to survive an extended, dangerous winter. -->
+<VEE_Whiteout.description>Une vague de froid catastrophique à l'échelle mondiale qui plonge la planète dans un froid extrême, paralysant tous les déplacements et les échanges commerciaux, et obligeant le monde entier à survivre à un hiver long et périlleux.</VEE_Whiteout.description>
+<!-- EN: The whiteout is ending. -->
+<VEE_Whiteout.endMessage>Le voile blanc se termine.</VEE_Whiteout.endMessage>
+<!-- EN: the frost -->
+<VEE_Whiteout.modExtensions.0.stages.0.letterLabel>le gel</VEE_Whiteout.modExtensions.0.stages.0.letterLabel>
+<!-- EN: Atmospheric temperatures are steadily dropping across the planet.\n\nThis is not a standard cold snap. You predict a catastrophic deep freeze is approaching, eventually leading to a complete whiteout. You have a short window to stockpile fuel, harvest your remaining crops, and build heaters before the true cold sets in. -->
+<VEE_Whiteout.modExtensions.0.stages.0.letterText>Les températures atmosphériques ne cessent de baisser partout sur la planète.\n\nIl ne s'agit pas d'une simple vague de froid. Vous pressentez l'arrivée d'une vague de froid catastrophique qui finira par plonger le monde d'un manteau blanc. Vous disposez d'un laps de temps très court pour faire des réserves de combustible, récolter ce qui reste de vos cultures et fabriquer des appareils de chauffage avant que le véritable froid ne s'installe.</VEE_Whiteout.modExtensions.0.stages.0.letterText>
+<!-- EN: the deep freeze -->
+<VEE_Whiteout.modExtensions.0.stages.1.letterLabel>le grand gel</VEE_Whiteout.modExtensions.0.stages.1.letterLabel>
+<!-- EN: The cold has deepened drastically.\n\nWildlife is fleeing the region, and the flora is dying off. Ensure your colony stays indoors and that your power grid can handle the immense strain of constant heating. The worst is still yet to come. -->
+<VEE_Whiteout.modExtensions.0.stages.1.letterText>Le froid s'est considérablement intensifié.\n\nLa faune quitte la région et la flore se meurt. Veillez à ce que votre colonie reste à l'abri et à ce que votre réseau électrique puisse supporter la charge énorme liée au chauffage continu. Le pire est encore à venir.</VEE_Whiteout.modExtensions.0.stages.1.letterText>
+<!-- EN: the whiteout -->
+<VEE_Whiteout.modExtensions.0.stages.2.letterLabel>le voile blanc</VEE_Whiteout.modExtensions.0.stages.2.letterLabel>
+<!-- EN: The whiteout has arrived.\n\nTemperatures have plummeted to unsurvivable levels. Human travel across the planet is now entirely unadvised; you will receive no trade caravans or human raids. However, the bitter cold does not bother mechanoids.\n\nIf you persevere, the freeze will eventually break. -->
+<VEE_Whiteout.modExtensions.0.stages.2.letterText>Le voile blanc est arrivé.\n\nLes températures ont chuté à des niveaux incompatibles avec la survie. Il est désormais totalement déconseillé de voyager à travers la planète ; vous ne recevrez ni caravanes commerciales ni raids humains. Cependant, le froid glacial n’affecte pas les mécanoïdes.\n\nSi vous persévérez, le gel finira par céder.</VEE_Whiteout.modExtensions.0.stages.2.letterText>
+<!-- EN: the thaw -->
+<VEE_Whiteout.modExtensions.0.stages.3.letterLabel>le dégel</VEE_Whiteout.modExtensions.0.stages.3.letterLabel>
+<!-- EN: The skies are finally clearing and the bitter cold is beginning to recede.\n\nThe whiteout is ending. Temperatures will slowly return to normal over the next quadrum, and life will eventually return. -->
+<VEE_Whiteout.modExtensions.0.stages.3.letterText>Le ciel s'éclaircit enfin et le froid glacial commence à s'atténuer.\n\nLe voile blanc se dissipe. Les températures reviendront progressivement à la normale au cours du prochain quadrum, et la vie reprendra peu à peu son cours.</VEE_Whiteout.modExtensions.0.stages.3.letterText>
+
+
+<!-- EN: orbital ship crash -->
+<SpaceBattle.label>crash d'un vaisseau orbital</SpaceBattle.label>
+<!-- EN: A massive orbital ship has suffered a catastrophic structural failure in orbit directly above your region! -->
+<SpaceBattle.description>Un immense vaisseau orbital a subi une défaillance structurelle catastrophique en orbite, juste au-dessus de votre région !</SpaceBattle.description>
+<!-- EN: The orbital ship crash is ending. -->
+<SpaceBattle.endMessage>Le crash du vaisseau orbital se termine.</SpaceBattle.endMessage>
 
 <!-- EN: Drought -->
-<Drought.label>sécheresse</Drought.label>
-<!-- EN: An unusual drought has set in.\n\nDrought is devastating for plant life and will quickly destroy all the crops not planted in the hydroponics. Be sure to quickly harvest any plants you can. -->
-<Drought.description>Une sécheresse inhabituelle s'est installée.\n\nLa sécheresse est dévastatrice pour la vie végétale et détruira rapidement toutes les cultures non plantées en basin hydroponique. Assurez-vous de récolter rapidement toutes les plantes que vous pouvez.</Drought.description>
+<VEE_Drought.label>sécheresse</VEE_Drought.label>
+<!-- EN: An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected. -->
+<VEE_Drought.description>Une sécheresse extrême s'est abattue sur la région. Les nuages de pluie ont disparu et le soleil brûle la terre.\n\nLes cultures en extérieur et les plantes sauvages souffriront énormément du manque d'humidité, ce qui ralentira considérablement leur croissance et finira par les faire dépérir. Les incendies se propageront beaucoup plus rapidement.\n\nLes plantes cultivées en hydroponie ne sont pas affectées.</VEE_Drought.description>
 <!-- EN: The drought is ending. -->
-<Drought.endMessage>La sécheresse se termine</Drought.endMessage>
-<!-- EN: An unusual drought has set in.\n\nDrought is devastating for plant life and will quickly prevent all the crops not planted in hydroponics or high fertility soil to grow. -->
-<Drought.letterText>Une sécheresse inhabituelle s'est installée.\n\nLa sécheresse est dévastatrice pour la vie végétale et détruira rapidement toutes les cultures non plantées en basin hydroponique. Assurez-vous de récolter rapidement toutes les plantes que vous pouvez.</Drought.letterText>
+<VEE_Drought.endMessage>La sécheresse prend fin.</VEE_Drought.endMessage>
+<!-- EN: An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected. -->
+<VEE_Drought.letterText>Une sécheresse extrême s'est abattue sur la région. Les nuages de pluie ont disparu et le soleil brûle la terre.\n\nLes cultures en extérieur et les plantes sauvages souffriront énormément du manque d'humidité, ce qui ralentira considérablement leur croissance et finira par les faire dépérir. Les incendies se propageront beaucoup plus rapidement.\n\nLes plantes cultivées en hydroponie ne sont pas affectées.</VEE_Drought.letterText>
 
-<!-- EN: Space battle -->
-<SpaceBattle.label>bataille spatiale</SpaceBattle.label>
-<!-- EN: A space battle is raging in the sky, may last up to half a day. -->
-<SpaceBattle.description>Une bataille spatiale fait rage dans le ciel, peut durer jusqu'à 1 jour.</SpaceBattle.description>
-<!-- EN: The space battle is ending. -->
-<SpaceBattle.endMessage>La bataille spatiale se termine</SpaceBattle.endMessage>
-<!-- EN: Several massive spaceships have engaged in combat in the planet’s orbit. Missed shots and debris can impact the ground in the area. This can lead to massive fires. -->
-<SpaceBattle.letterText>Plusieurs vaisseaux spatiaux massifs ont engagé le combat dans l'orbite de la planète. Les tirs manqués et les débris peuvent avoir un impact sur le sol dans cette zone. Cela peut conduire à de grands incendies.</SpaceBattle.letterText>
+<!-- EN: psychic hum -->
+<VEE_PsychicHum.label>bourdonnement psychique</VEE_PsychicHum.label>
+<!-- EN: A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random. -->
+<VEE_PsychicHum.description>Un bourdonnement psychique étrange et discordant résonne dans l'esprit de certaines personnes, choisies apparemment au hasard.</VEE_PsychicHum.description>
+<!-- EN: The psychic hum is ending. -->
+<VEE_PsychicHum.endMessage>Le bourdonnement psychique se termine.</VEE_PsychicHum.endMessage>
+<!-- EN: A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.\n\nThey are unable to rest or find any relief, and their mental state is rapidly deteriorating as their exhaustion and need for recreation skyrocket.\n\nColonists affected:\n\n{0}. -->
+<VEE_PsychicHum.letterText>Un bourdonnement psychique étrange et discordant résonne dans l'esprit de certaines personnes, choisies apparemment au hasard.\n\nElles sont incapables de se reposer ou de trouver le moindre répit, et leur état mental se détériore rapidement à mesure que leur épuisement et leur besoin de détente montent en flèche.\n\nColons affectés :\n\n{0}</VEE_PsychicHum.letterText>
+
+<!-- EN: psychic overdrive -->
+<VEE_PsychicOverdrive.label>surcharge psychique</VEE_PsychicOverdrive.label>
+<!-- EN: A wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists! -->
+<VEE_PsychicOverdrive.description>Une vague d'énergie psychique s'est abattue sur la colonie, entrant en résonance tout particulièrement avec l'esprit de certains de vos colons !</VEE_PsychicOverdrive.description>
+<!-- EN: The psychic overdrive is ending. -->
+<VEE_PsychicOverdrive.endMessage>La surcharge psychique se termine.</VEE_PsychicOverdrive.endMessage>
+<!-- EN: Every {0} colonist focuses much more on their work!\n\nA wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!\n\nTheir thoughts are racing, and their bodies are moving with newfound efficiency. For the next few days, their work speed will be significantly boosted by this psychic overcharge. -->
+<VEE_PsychicOverdrive.letterText>Tous les colons {0}s se concentrent désormais bien davantage à leur travail !\n\nUne vague d'énergie psychique a déferlé sur la colonie, entrant en résonance avec l'esprit de certains de vos colons en particulier !\n\nLeurs pensées s'emballent et leurs corps agissent avec une efficacité nouvelle. Au cours des prochains jours, leur rythme de travail sera considérablement accéléré par cette surcharge psychique.</VEE_PsychicOverdrive.letterText>
+
+<!-- EN: psychic stimulation -->
+<VEE_PsychicStimulation.label>stimulation psychique</VEE_PsychicStimulation.label>
+<!-- EN: Some distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. -->
+<VEE_PsychicStimulation.description>Une source lointaine de joie a émis des vibrations psychiques qui ont envahi la région, trouvant un écho particulier dans l'esprit d'un groupe démographique bien précis.</VEE_PsychicStimulation.description>
+<!-- EN: The psychic stimulation is ending. -->
+<VEE_PsychicStimulation.endMessage>La stimulation psychique se termine.</VEE_PsychicStimulation.endMessage>
+<!-- EN: Every {0} colonist seems more joyful!\n\nSome distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. Your colonists feel a deep, soothing calm as their minds are stimulated by the ethereal energy. They are finding great relaxation in this mental state. For a few days, their recreation will be completely satisfied. -->
+<VEE_PsychicStimulation.letterText>Tous les colons {0}s semblent plus joyeux !\n\nUne source de joie lointaine a émis des vibrations psychiques qui ont envahi la région, trouvant un écho particulier dans l'esprit d'un groupe démographique spécifique. Vos colons ressentent un calme profond et apaisant tandis que leur esprit est stimulé par cette énergie éthérée. Ils trouvent une grande détente dans cet état d'esprit. Pendant quelques jours, leurs besoins en matière de loisirs seront pleinement satisfaits.</VEE_PsychicStimulation.letterText>
 
 
 </LanguageData>

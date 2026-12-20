@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: alpha fighting -->
+<VRE_AlphaFighting.label>combat alpha</VRE_AlphaFighting.label>
+<!-- EN: Mental state: Alpha fighting -->
+<VRE_AlphaFighting.baseInspectLine>État mental : combat alpha</VRE_AlphaFighting.baseInspectLine>
+
+<!-- EN: animal tantrum -->
+<VRE_AnimalTantrum.label>crise de colère animale</VRE_AnimalTantrum.label>
+<!-- EN: Mental state: Animal Tantrum -->
+<VRE_AnimalTantrum.baseInspectLine>État mental : crise de colère animale</VRE_AnimalTantrum.baseInspectLine>
+<!-- EN: {0} is having an animal tantrum.\n\n[PAWN_pronoun] will smash up random furniture, items and structures. -->
+<VRE_AnimalTantrum.beginLetter>{0} est en pleine crise de colère animale.\n\n{PAWN_pronoun} va s'acharner sur des meubles, des objets et des structures au hasard.</VRE_AnimalTantrum.beginLetter>
+<!-- EN: {0} is no longer having an animal tantrum. -->
+<VRE_AnimalTantrum.recoveryMessage>{0} n'est plus en pleine crise de colère animale.</VRE_AnimalTantrum.recoveryMessage>
+
+
+</LanguageData>

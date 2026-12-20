@@ -7,7 +7,9 @@
 		<li>1.4</li>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
+	<modVersion>1.7.0.0</modVersion>
 	<packageId>Joedox.VanillaMegaPack.Fr</packageId>
 	<description>
 Ce mod traduira uniquement les mods Vanilla activés (en fonction de la liste ci-dessous), les autres mods seront ignorés (ne chargera pas des traductions inutiles (ou presque)).
@@ -18,7 +20,7 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 - En&lt;size=20&gt;&lt;color=#F66077&gt; &#9632; &lt;/color&gt;&lt;/size&gt;les mods compatibles avec la version 1.3.
 - En&lt;size=20&gt;&lt;color=#56C1CE&gt; &#9632; &lt;/color&gt;&lt;/size&gt;les mods compatibles avec la version 1.4.
 - En&lt;size=20&gt;&lt;color=#B7D457&gt; &#9632; &lt;/color&gt;&lt;/size&gt;les mods compatibles avec la version 1.5.
-- En&lt;size=20&gt;&lt;color=#9175BD&gt; &#9632; &lt;/color&gt;&lt;/size&gt;les mods compatibles avec la version 1.6.
+- En&lt;size=20&gt;&lt;color=#9175BD&gt; &#9632; &lt;/color&gt;&lt;/size&gt;les mods compatibles avec la version 1.6 et 1.7.
 
 
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Achievements Expanded
@@ -65,6 +67,7 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Christmas Expanded
 
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Cooking Expanded
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Cooking Expanded - Bakery
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Cooking Expanded - Haute
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Cooking Expanded - Stews
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Cooking Expanded - Sushi
@@ -98,16 +101,20 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Architect
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Art
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Factory
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Farming
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Medical Module
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Power
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Production
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Props and Decor
-&lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Security
+&lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Security
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Furniture Expanded - Spacer Module
 
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Genetics Expanded
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Genetics Expanded - More Lab Stuff
+
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Gravship Expanded - Chapter 1
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Gravship Expanded - Chapter 2
 
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Hair Expanded
 
@@ -122,6 +129,8 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Ideology Expanded - Sophian Style
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Ideology Expanded - Splits and Schisms
 
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Landmarks Expanded
+
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Nutrient Paste Expanded
 
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Outposts Expanded
@@ -129,6 +138,7 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Persona Weapons Expanded
 
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Plants Expanded
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Plants Expanded - Flowers
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Plants Expanded - More Plants
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Plants Expanded - Mushrooms
 &lt;color=#F66077&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Plants Expanded - Succulents
@@ -137,8 +147,10 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Psycasts Expanded - Hemosage
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Psycasts Expanded - Puppeteer
 
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Quests Expanded - Ancients
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Quests Expanded - Cryptoforge
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Quests Expanded - Deadlife
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Quests Expanded - Drone Factory
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Quests Expanded - The Generator
 
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Races Expanded - Android
@@ -156,6 +168,8 @@ Vous pouvez ajouter ou supprimer le mod à n’importe quelle sauvegarde, car ce
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Races Expanded - Saurid
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Races Expanded - Starjack
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Races Expanded - Waster
+
+&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Ranching Expanded
 
 &lt;color=#333333&gt;&#x2611;&lt;/color&gt;&lt;color=#56C1CE&gt;&#x2611;&lt;/color&gt;&lt;color=#B7D457&gt;&#x2611;&lt;/color&gt;&lt;color=#9175BD&gt;&#x2611;&lt;/color&gt; Vanilla Recycling Expanded
 
@@ -346,6 +360,16 @@ Oskar Potocki, Kentington, Sarg Bjornson, Erdelf, Kikohi, Chowder, Taranchuk, Is
 
 <!-- 1.6 -->
 	<li>vanillaracesexpanded.starjack</li>
+	<li>vanillaexpanded.vcookebakery</li>
+	<li>vanillaexpanded.gravship</li>
+	<li>vanillaquestsexpanded.ancients</li>
+	<li>pumpkin.morephytokinxenotypes</li>
+	<li>vanillaexpanded.vpeflowers</li>
+	<li>vanillaquestsexpanded.dronefactory</li>
+
+<!-- 1.7 -->
+	<li>vanillaexpanded.ranching</li>
+
 </loadAfter>
 
 <incompatibleWith>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Extract {THINGEXTRACTCOUNT} oxygen canisters -->
+<VGE_ExtractOxygen>Extraire {THINGEXTRACTCOUNT} bouteilles d'oxygène</VGE_ExtractOxygen>
+<!-- EN: Extract {THINGEXTRACTCOUNT} oxygen canisters from the tank. A pawn will come to extract it. -->
+<VGE_ExtractOxygenDesc>Extrait {THINGEXTRACTCOUNT} bouteilles d'oxygène du réservoir. Un colon viendra bientôt pour les extraire.</VGE_ExtractOxygenDesc>
+<!-- EN: you need at least {RESOURCEMIN}u³ of oxygen in the tank -->
+<VGE_ExtractOxygenDisabled>Vous avez besoin d'au moins {RESOURCEMIN}u³ d'oxygène dans le réservoir.</VGE_ExtractOxygenDisabled>
+
+<!-- EN: Switches oxygen flow on/off. -->
+<VSGE_OxygenValve>Ouvrir / Fermer</VSGE_OxygenValve>
+<!-- EN: Switches oxygen flow on/off. A pawn will come open/close the valve. -->
+<VSGE_OxygenValveDesc>Ouvre / Ferme le flux d'oxygène. Un colon viendra bientôt pour actionner la vanne.</VSGE_OxygenValveDesc>
+
+<!-- EN: Can’t harvest oxygen: No atmosphere. -->
+<VGE_DisabledNoAtmosphere>Impossible de récolter de l'oxygène : absence d'atmosphère.</VGE_DisabledNoAtmosphere>
+<!-- EN: Requires a connection to the astrofuel network and astrofuel in the tank to work. -->
+<VGE_DisabledNoFuel>Nécessite une connexion au réseau d'astrofuel et de l'astrofuel dans le réservoir pour fonctionner.</VGE_DisabledNoFuel>
+
+<!-- EN: Extract astrofuel -->
+<VGE_ExtractAstrofuel>Extraire astrofuel</VGE_ExtractAstrofuel>
+<!-- EN: Extract all astrofuel from the tank. A pawn will come to extract it. -->
+<VGE_ExtractAstrofuelDesc>Extrait tout l'astrofuel du réservoir. Un colon viendra bientôt pour l'extraire.</VGE_ExtractAstrofuelDesc>
+<!-- EN: you need at least {RESOURCEMIN}l of astrofuel in the tank -->
+<VGE_ExtractAstrofuelDisabled>Vous devez avoir au moins {RESOURCEMIN} L d'astrofuel dans le réservoir.</VGE_ExtractAstrofuelDisabled>
+
+<!-- EN: Switches astrofuel flow on/off. -->
+<VGE_AstrofuelValve>Ouvrir / Fermer</VGE_AstrofuelValve>
+<!-- EN: Switches astrofuel flow on/off. A pawn will come open/close the valve. -->
+<VGE_AstrofuelValveDesc>Ouvre / Ferme le flux d'astrofuel. Un colon viendra bientôt pour actionner la vanne.</VGE_AstrofuelValveDesc>
+
+
+</LanguageData>

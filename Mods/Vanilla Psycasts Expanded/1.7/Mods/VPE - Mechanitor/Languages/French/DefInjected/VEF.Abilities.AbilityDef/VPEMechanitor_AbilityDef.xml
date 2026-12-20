@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Mechanitor Precept: Apocritia -->
+<VPE_ApoSTNL.label>précepte méchanitor : Apocrite</VPE_ApoSTNL.label>
+<!-- EN: Repair and resurrect the target mechanoid by remotely mending its components. The process will drain the target mechanoid's energy down to 10% of its maximum value. -->
+<VPE_ApoSTNL.description>Utilise le pouvoir du lien psychique pour améliorer le mécalien pour une durée de 24 heures, ce qui vous permet de ressusciter tous les mechs alliés, à l'exception des super lourds, pendant cette période.</VPE_ApoSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ApoSTNL.jobReportString>Utilise la capacité : {0}</VPE_ApoSTNL.jobReportString>
+<!-- EN: précepte méchanitor : Apocrite -->
+<VPE_ApoSTNL.verbProperties.label>précepte méchanitor : Apocrite</VPE_ApoSTNL.verbProperties.label>
+
+<!-- EN: Assisted control -->
+<VPE_BandwidthAssistSTNL.label>commande assistée</VPE_BandwidthAssistSTNL.label>
+<!-- EN: Permanently halve the bandwidth cost of the target mechanoid. -->
+<VPE_BandwidthAssistSTNL.description>Réduit de moitié de manière permanente le coût de bande passante du mécanoïde ciblé.</VPE_BandwidthAssistSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_BandwidthAssistSTNL.jobReportString>Utilise la capacité : {0}</VPE_BandwidthAssistSTNL.jobReportString>
+<!-- EN: Assisted control -->
+<VPE_BandwidthAssistSTNL.verbProperties.label>commande assistée</VPE_BandwidthAssistSTNL.verbProperties.label>
+
+<!-- EN: Precept: ambush -->
+<VPE_EngagedAmbushMode.label>précepte : Embuscade</VPE_EngagedAmbushMode.label>
+<!-- EN: Psychically hack an experimental ambush precept into a mechanoid, causing it to go invisible until an offensive action is taken. Very effective on worker models, allowing them to continue work while staying mostly undetected. -->
+<VPE_EngagedAmbushMode.description>Pirate psychiquement un précepte expérimental d'embuscade dans un mécanoïde, le rendant invisible jusqu'à ce qu'une action offensive soit entreprise. Très efficace sur les modèles travailleurs, il leur permet de continuer à travailler tout en restant pratiquement indétectables.</VPE_EngagedAmbushMode.description>
+<!-- EN: Using ability: {0} -->
+<VPE_EngagedAmbushMode.jobReportString>Utilise la capacité : {0}</VPE_EngagedAmbushMode.jobReportString>
+<!-- EN: précepte : Embuscade -->
+<VPE_EngagedAmbushMode.verbProperties.label>précepte : Embuscade</VPE_EngagedAmbushMode.verbProperties.label>
+
+<!-- EN: Project omega: inferno -->
+<VPE_FireTurretSTNL.label>projet Omega : Inferno</VPE_FireTurretSTNL.label>
+<!-- EN: Hack a distant mechanoid factory to produce an inferno auto turret and skip it directly to you. -->
+<VPE_FireTurretSTNL.description>Pirate une usine mécanoïde éloignée pour produire une tourelle inferno automatique et vous la fait parvenir directement à l'endroit ciblé.</VPE_FireTurretSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_FireTurretSTNL.jobReportString>Utilise la capacité : {0}</VPE_FireTurretSTNL.jobReportString>
+<!-- EN: projet Omega : Inferno -->
+<VPE_FireTurretSTNL.verbProperties.label>projet Omega : Inferno</VPE_FireTurretSTNL.verbProperties.label>
+
+<!-- EN: Mech network upgrade -->
+<VPE_Mechanitor_GlobalUpgrade_STNL.label>amélioration du réseau mech</VPE_Mechanitor_GlobalUpgrade_STNL.label>
+<!-- EN: Quickly alter all controlled mechanoids in this mechanitor's network with a selection of various experimental modifications. -->
+<VPE_Mechanitor_GlobalUpgrade_STNL.description>Modifie rapidement tous les mécanoïdes contrôlés du réseau de ce méchanitor grâce à une sélection de diverses modifications expérimentales.</VPE_Mechanitor_GlobalUpgrade_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Mechanitor_GlobalUpgrade_STNL.jobReportString>Utilise la capacité : {0}</VPE_Mechanitor_GlobalUpgrade_STNL.jobReportString>
+<!-- EN: Mech network upgrade -->
+<VPE_Mechanitor_GlobalUpgrade_STNL.verbProperties.label>amélioration du réseau mech</VPE_Mechanitor_GlobalUpgrade_STNL.verbProperties.label>
+
+<!-- EN: Summon heavy class mechanoid -->
+<VPE_Mechanitor_HeavyWeight_Summon_STNL.label>invoquer classe lourde</VPE_Mechanitor_HeavyWeight_Summon_STNL.label>
+<!-- EN: Abduct and psychically manipulate a heavy class mechanoid to add it to the caster's control network. -->
+<VPE_Mechanitor_HeavyWeight_Summon_STNL.description>Invoque et manipule psychiquement un mécanoïde de classe lourde afin de l'intégrer au réseau de contrôle du psylanceur.</VPE_Mechanitor_HeavyWeight_Summon_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Mechanitor_HeavyWeight_Summon_STNL.jobReportString>Utilise la capacité : {0}</VPE_Mechanitor_HeavyWeight_Summon_STNL.jobReportString>
+<!-- EN: Summon heavy class mechanoid -->
+<VPE_Mechanitor_HeavyWeight_Summon_STNL.verbProperties.label>invoquer classe lourde</VPE_Mechanitor_HeavyWeight_Summon_STNL.verbProperties.label>
+
+<!-- EN: Summon light mechanoid -->
+<VPE_Mechanitor_LightWeight_Summon_STNL.label>invoquer classe légère</VPE_Mechanitor_LightWeight_Summon_STNL.label>
+<!-- EN: Abduct and psychically manipulate a light class mechanoid to add it to the caster's control network. -->
+<VPE_Mechanitor_LightWeight_Summon_STNL.description>Invoque et manipule psychiquement un mécanoïde de classe légère afin de l'intégrer au réseau de contrôle du psylanceur.</VPE_Mechanitor_LightWeight_Summon_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Mechanitor_LightWeight_Summon_STNL.jobReportString>Utilise la capacité : {0}</VPE_Mechanitor_LightWeight_Summon_STNL.jobReportString>
+<!-- EN: Summon light mechanoid -->
+<VPE_Mechanitor_LightWeight_Summon_STNL.verbProperties.label>invoquer classe légère</VPE_Mechanitor_LightWeight_Summon_STNL.verbProperties.label>
+
+<!-- EN: Summon medium class mechanoid -->
+<VPE_Mechanitor_MediumWeight_Summon_STNL.label>invoquer classe moyenne</VPE_Mechanitor_MediumWeight_Summon_STNL.label>
+<!-- EN: Abduct and psychically manipulate a medium class mechanoid to add it to the caster's control network. -->
+<VPE_Mechanitor_MediumWeight_Summon_STNL.description>Invoque et manipule psychiquement un mécanoïde de classe moyenne afin de l'intégrer au réseau de contrôle du psylanceur.</VPE_Mechanitor_MediumWeight_Summon_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Mechanitor_MediumWeight_Summon_STNL.jobReportString>Utilise la capacité : {0}</VPE_Mechanitor_MediumWeight_Summon_STNL.jobReportString>
+<!-- EN: Summon medium class mechanoid -->
+<VPE_Mechanitor_MediumWeight_Summon_STNL.verbProperties.label>invoquer classe moyenne</VPE_Mechanitor_MediumWeight_Summon_STNL.verbProperties.label>
+
+<!-- EN: Passive: Structural reconstruction -->
+<VPE_Mechanitor_StructuralReconstruction_STNL.label>reconstruction structurelle</VPE_Mechanitor_StructuralReconstruction_STNL.label>
+<!-- EN: Passive Skill: Unlocking this skill will automatically apply its effects:\n\nAllows this Mechanitor's mechanoids to passively recover from light physical damage.\n\nMechanoids who have lost their weapon will obtain a brand new one.\n\nEvolutive Passive:\n\nEvolution Effect: The healing effectiveness increases as more abilities of the Mechanitor Psy-Tree are unlocked. (1% per ability, 1% base heal. Prioritizes critically damaged parts. 0.1 HP minimum heal).\n\nFinal Evolution: Allows mechanoids to passively recover their missing parts.\n\nEvolution Requirement: Fully master the Mechanitor Psy-Tree. -->
+<VPE_Mechanitor_StructuralReconstruction_STNL.description>Capacité passive : Le déblocage de cette compétence applique automatiquement ses effets.\n\n - Permet aux mécanoïdes de ce méchanitor de récupérer passivement après avoir subi des dégâts physiques légers.\n - Les mécanoïdes ayant perdu leur arme en recevront une toute nouvelle.\n\nÉvolution passive :\n\nEffet d’évolution : L’efficacité des réparations augmente à mesure que davantage de capacités de l’arbre psychique du méchanitor sont débloquées (1% par capacité, 1% de réparation de base. Priorité aux pièces gravement endommagées. Réparation minimale de 0,1 PV).\n\nÉvolution finale : Permet aux mécanoïdes de récupérer passivement leurs parties manquantes.\n\nCondition d’évolution : Maîtriser entièrement l’arbre psychique du méchanitor.</VPE_Mechanitor_StructuralReconstruction_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Mechanitor_StructuralReconstruction_STNL.jobReportString>Utilise la capacité : {0}</VPE_Mechanitor_StructuralReconstruction_STNL.jobReportString>
+<!-- EN: Passive: Structural reconstruction -->
+<VPE_Mechanitor_StructuralReconstruction_STNL.verbProperties.label>reconstruction structurelle</VPE_Mechanitor_StructuralReconstruction_STNL.verbProperties.label>
+
+<!-- EN: Summon elite class mechanoid -->
+<VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.label>invoquer classe ultra-lourde</VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.label>
+<!-- EN: Abduct and psychically manipulate an elite class mechanoid to add it to the caster's control network. -->
+<VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.description>Invoque et manipule psychiquement un mécanoïde de classe ultra-lourde afin de l'intégrer au réseau de contrôle du psylanceur.</VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.jobReportString>Utilise la capacité : {0}</VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.jobReportString>
+<!-- EN: Summon elite class mechanoid -->
+<VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.verbProperties.label>invoquer classe ultra-lourde</VPE_Mechanitor_UltraHeavyWeight_Summon_STNL.verbProperties.label>
+
+<!-- EN: Manifest mechlink -->
+<VPE_MechlinkSTNL.label>mécalien</VPE_MechlinkSTNL.label>
+<!-- EN: Uses the power of the psylink to create a mechlink inside the caster's own brain. -->
+<VPE_MechlinkSTNL.description>Utilise le pouvoir du lien psychique pour créer un mécalien.</VPE_MechlinkSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MechlinkSTNL.jobReportString>Utilise la capacité : {0}</VPE_MechlinkSTNL.jobReportString>
+<!-- EN: mécalien -->
+<VPE_MechlinkSTNL.verbProperties.label>mécalien</VPE_MechlinkSTNL.verbProperties.label>
+
+<!-- EN: Psy-mechlink upgrade -->
+<VPE_MechmindlinkSTNL.label>améliorer le psy-mécalien</VPE_MechmindlinkSTNL.label>
+<!-- EN: Uses the power of the psylink to upgrade the mechlink granting the user +10 Bandwidth and +1 additional control group per cast up to 10 times. -->
+<VPE_MechmindlinkSTNL.description>Utilise le pouvoir du lien psychique pour améliorer le mécalien en vous accordant +10 bande passante et +1 groupes de contrôle supplémentaire.</VPE_MechmindlinkSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MechmindlinkSTNL.jobReportString>Utilise la capacité : {0}</VPE_MechmindlinkSTNL.jobReportString>
+<!-- EN: améliorer le psy-mécalien -->
+<VPE_MechmindlinkSTNL.verbProperties.label>améliorer le psy-mécalien</VPE_MechmindlinkSTNL.verbProperties.label>
+
+<!-- EN: Mechanitor precept: total conversion -->
+<VPE_MechstripSTNL.label>précepte méchanitor : Conversion partielle</VPE_MechstripSTNL.label>
+<!-- EN: Strip the mechanoid's systems out of the grasp of the mech-hive, the mechanoid will be bound to the caster if the latter has a mechlink. -->
+<VPE_MechstripSTNL.description>Retire les systèmes du mécanoïde de l'emprise de la ruche mécanoïde, le mécanoïde peut être piraté si vous souhaitez le revendiquer.</VPE_MechstripSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MechstripSTNL.jobReportString>Utilise la capacité : {0}</VPE_MechstripSTNL.jobReportString>
+<!-- EN: précepte méchanitor : Conversion partielle -->
+<VPE_MechstripSTNL.verbProperties.label>précepte méchanitor : Conversion partielle</VPE_MechstripSTNL.verbProperties.label>
+
+<!-- EN: Project zeta: charge -->
+<VPE_MechTurretSTNL.label>projet Zeta : Blaster</VPE_MechTurretSTNL.label>
+<!-- EN: Hack a distant mechanoid factory to produce a charge blaster auto turret and skip it directly to you. -->
+<VPE_MechTurretSTNL.description>Pirate une usine mécanoïde éloignée pour produire une tourelle blaster de charge automatique et vous la fait parvenir directement à l'endroit ciblé.</VPE_MechTurretSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MechTurretSTNL.jobReportString>Utilise la capacité : {0}</VPE_MechTurretSTNL.jobReportString>
+<!-- EN: projet Zeta : Blaster -->
+<VPE_MechTurretSTNL.verbProperties.label>projet Zeta : Blaster</VPE_MechTurretSTNL.verbProperties.label>
+
+<!-- EN: Overdrive -->
+<VPE_MilianChargeSTNL.label>surrégime</VPE_MilianChargeSTNL.label>
+<!-- EN: Raises the data processing and movement speed stats of nearby mechs. -->
+<VPE_MilianChargeSTNL.description>Augmente les statistiques de vitesse de traitement et de déplacement des mécanoïdes situés à proximité.</VPE_MilianChargeSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MilianChargeSTNL.jobReportString>Utilise la capacité : {0}</VPE_MilianChargeSTNL.jobReportString>
+<!-- EN: Overdrive -->
+<VPE_MilianChargeSTNL.verbProperties.label>surrégime</VPE_MilianChargeSTNL.verbProperties.label>
+
+<!-- EN: Mind-link -->
+<VPE_MililinkSTNL.label>lien-esprit</VPE_MililinkSTNL.label>
+<!-- EN: Link the caster's psylink to the target mechanoid's subcore, resulting in both entities powering each other up.\n\nCaster: Halved psyfocus and heat cost from psycasts\n\nMechanoid: Doubled consciousness and attack speed. -->
+<VPE_MililinkSTNL.description>Relie le lien psychique du psylanceur au sous-noyau du mécanoïde cible, ce qui permet aux deux entités de se renforcer mutuellement.\n\n - Psylanceur : Réduction de moitié du coût en concentration psychique et en échauffement neuronal des psysorts.\n - Mécanoïde : Doublement de la conscience et de la vitesse d'attaque.</VPE_MililinkSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MililinkSTNL.jobReportString>Utilise la capacité : {0}</VPE_MililinkSTNL.jobReportString>
+<!-- EN: Mind-link -->
+<VPE_MililinkSTNL.verbProperties.label>lien-esprit</VPE_MililinkSTNL.verbProperties.label>
+
+<!-- EN: Project alpha: mortar -->
+<VPE_MortarTurretSTNL.label>projet Alpha : Mortier</VPE_MortarTurretSTNL.label>
+<!-- EN: Hack a distant mechanoid factory to produce an auto mortar and skip it directly to you. -->
+<VPE_MortarTurretSTNL.description>Pirate une usine mécanoïde éloignée pour produire un mortier automatique et vous le fait parvenir directement à l'endroit ciblé.</VPE_MortarTurretSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_MortarTurretSTNL.jobReportString>Utilise la capacité : {0}</VPE_MortarTurretSTNL.jobReportString>
+<!-- EN: projet Alpha : Mortier -->
+<VPE_MortarTurretSTNL.verbProperties.label>projet Alpha : Mortier</VPE_MortarTurretSTNL.verbProperties.label>
+
+<!-- EN: Optimize mech -->
+<VPE_OverdriveSTNL.label>optimiser mech</VPE_OverdriveSTNL.label>
+<!-- EN: Psychically rewrite the code of the mechanoid's internal subroutines to remove unnecessary safety measures, allowing the mechanoid to move and fight faster. -->
+<VPE_OverdriveSTNL.description>Réécrit psychiquement le code des sous-programmes internes du mécanoïde pour supprimer les mesures de sécurité inutiles, ce qui permet au mécanoïde de se déplacer et de se battre plus rapidement.</VPE_OverdriveSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_OverdriveSTNL.jobReportString>Utilise la capacité : {0}</VPE_OverdriveSTNL.jobReportString>
+<!-- EN: optimiser mech -->
+<VPE_OverdriveSTNL.verbProperties.label>optimiser mech</VPE_OverdriveSTNL.verbProperties.label>
+
+<!-- EN: Recharge mech -->
+<VPE_RechargeMechSTNL.label>recharger mech</VPE_RechargeMechSTNL.label>
+<!-- EN: Reactivate the chemicals present within the mechanoid's battery to recharge it.\n\nEnabling autocast will enable this mechanitor to automatically recharge their mechanoids at a distance with reduced efficiency. -->
+<VPE_RechargeMechSTNL.description>Réactive les substances chimiques présentes dans la batterie du mécanoïde pour le recharger.\n\nL'activation de la fonction lancement automatique permettra à ce méchanitor de recharger automatiquement ses mécanoïdes à distance, mais avec une efficacité réduite.</VPE_RechargeMechSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_RechargeMechSTNL.jobReportString>Utilise la capacité : {0}</VPE_RechargeMechSTNL.jobReportString>
+<!-- EN: Recharge mech -->
+<VPE_RechargeMechSTNL.verbProperties.label>recharger mech</VPE_RechargeMechSTNL.verbProperties.label>
+
+<!-- EN: Reinforce mech -->
+<VPE_ReinforceSTNL.label>renforcer mech</VPE_ReinforceSTNL.label>
+<!-- EN: Psychically enchant the mechanoid's component with a low energy archite field that reduces the amount of damage taken upon being hit. -->
+<VPE_ReinforceSTNL.description>Enchante psychiquement les composants du mécanoïde avec un champ d'archites à faible énergie qui réduit la quantité de dégâts subis lorsqu'il est touché.</VPE_ReinforceSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ReinforceSTNL.jobReportString>Utilise la capacité : {0}</VPE_ReinforceSTNL.jobReportString>
+<!-- EN: renforcer mech -->
+<VPE_ReinforceSTNL.verbProperties.label>renforcer mech</VPE_ReinforceSTNL.verbProperties.label>
+
+<!-- EN: Epsilon shutdown -->
+<VPE_ShutDownSTNL.label>arrêt Epsilon</VPE_ShutDownSTNL.label>
+<!-- EN: Psychically hack the target mechanoid to shut it off. -->
+<VPE_ShutDownSTNL.description>Pirate psychiquement un mécanoïde pour l'éteindre.</VPE_ShutDownSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_ShutDownSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShutDownSTNL.jobReportString>
+<!-- EN: arrêt Epsilon -->
+<VPE_ShutDownSTNL.verbProperties.label>arrêt Epsilon</VPE_ShutDownSTNL.verbProperties.label>
+
+<!-- EN: Engage stealth -->
+<VPE_StealthSTNL.label>activer la furtivité</VPE_StealthSTNL.label>
+<!-- EN: Psychically shroud the mechanoid in light-refracting archites, causing it to become virtually invisible. This effect cannot be sustained for long but allows the mechanoid to keep attacking without revealing itself. -->
+<VPE_StealthSTNL.description>Enveloppe psychiquement le mécanoïde d'archites réfractant la lumière, ce qui le rend virtuellement invisible. Le processus ne peut cependant pas durer longtemps.</VPE_StealthSTNL.description>
+<!-- EN: Using ability: {0} -->
+<VPE_StealthSTNL.jobReportString>Utilise la capacité : {0}</VPE_StealthSTNL.jobReportString>
+<!-- EN: activer la furtivité -->
+<VPE_StealthSTNL.verbProperties.label>activer la furtivité</VPE_StealthSTNL.verbProperties.label>
+
+
+</LanguageData>

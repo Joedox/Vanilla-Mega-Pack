@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: non-lethal turret gun -->
+<VFES_Gun_NonLethalTurret.label>canon de tourelle non létal</VFES_Gun_NonLethalTurret.label>
+<!-- EN: A non-lethal rubber bullet gun made to be mounted on a turret. -->
+<VFES_Gun_NonLethalTurret.description>Un canon à balles en caoutchouc non létales conçu pour être monté sur une tourelle.</VFES_Gun_NonLethalTurret.description>
+<!-- EN: non-lethal turret gun -->
+<VFES_Gun_NonLethalTurret.verbs.Verb_Shoot.label>canon de tourelle non létal</VFES_Gun_NonLethalTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: non-lethal turret -->
+<VFES_Turret_NonLethalTurret.label>tourelle non létale</VFES_Turret_NonLethalTurret.label>
+<!-- EN: A turret designed to fire rubber bullets at intruders or unruly colonists. It causes pain and blunt trauma with low chance of fatal injury, making it ideal for non-lethal suppression. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+<VFES_Turret_NonLethalTurret.description>Une tourelle conçue pour tirer des balles en caoutchouc sur les intrus ou les colons indisciplinés. Elle provoque des douleurs et des traumatismes contondants avec un faible risque de blessures mortelles, ce qui la rend idéale pour une répression non létale. Peut exploser lorsqu'elle est endommagée. Son cerveau IA limité ne peut pas être directement contrôlé, alors méfiez-vous des tirs fratricides.</VFES_Turret_NonLethalTurret.description>
+<!-- EN: Barrel durability -->
+<VFES_Turret_NonLethalTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_NonLethalTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Shots until barrel change -->
+<VFES_Turret_NonLethalTurret.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</VFES_Turret_NonLethalTurret.comps.CompRefuelable.fuelLabel>
+<!-- EN: Needs new barrel -->
+<VFES_Turret_NonLethalTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_NonLethalTurret.comps.CompRefuelable.outOfFuelMessage>
+
+
+</LanguageData>

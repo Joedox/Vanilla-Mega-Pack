@@ -45,6 +45,13 @@
 <!-- EN: While caravaning, produces {0} {1} every:  -->
 <VEF_WhileCaravaning>En caravane, produit {0} {1} tous les : </VEF_WhileCaravaning>
 
+<!-- EN: Base special animal products production for this animal is {0} {1}. Adjusted by its animal product yield factor this will result in {2} {1} instead. -->
+<VEF_AnimalProductYieldFactorDetails>La production de base de produits d'origine animale pour cet animal est de {0} {1}. Une fois ajustée en fonction de son facteur de rendement des produits animaliers, elle s'élèvera plutôt à {2} {1}.</VEF_AnimalProductYieldFactorDetails>
+<!-- EN: Base special animal products production for this animal is {0} of a selection of randomized or terrain dependent items. Adjusted by its animal product yield factor this will result in {1} units instead. -->
+<VEF_AnimalProductYieldFactorDetails_Random>La production de base de produits d'origine animale pour cet animal est de {0} parmi une sélection d’objets aléatoires ou dépendant du terrain. Une fois ajustée en fonction de son facteur de rendement des produits animaliers, cette production s'élèvera en réalité à {1} unité.</VEF_AnimalProductYieldFactorDetails_Random>
+<!-- EN: Base special animal products interval for this animal is {0} days. Adjusted by its animal products interval factor this will result in {1} days instead. This value is capped at a minimum of 1 day. -->
+<VEF_AnimalProductIntervalFactorDetails>L'intervalle de base pour les produits d'origine animale de cet animal est de {0} jour{0_multiple ? s : }. Après ajustement en fonction de son facteur d'intervalle des produits animaliers, cet intervalle sera de {1} jour{1_multiple ? s : }. Cette valeur est plafonnée à 1 jour au minimum.</VEF_AnimalProductIntervalFactorDetails>
+
 <!-- Mod options -->
 
 <!-- EN: These animal behaviours options will affect all animal mods that share code from the Vanilla Expanded Framework -->

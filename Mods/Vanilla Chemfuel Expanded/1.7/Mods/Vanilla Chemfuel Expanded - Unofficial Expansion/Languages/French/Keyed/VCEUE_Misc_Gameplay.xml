@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- Autoclave -->
+
+
+<!-- EN: plasteel to cure -->
+<VCEUE_InsertCuringDesc>Choisir l’ingrédient brut pour le durcir en plastacier.</VCEUE_InsertCuringDesc>
+
+<!-- EN: Begin Curing -->
+<VCEUE_StartCuringInsertion>Commencer</VCEUE_StartCuringInsertion>
+<!-- EN: Begin curing plasteel in the autoclave -->
+<VCEUE_StartCuringInsertionDesc>Commence le durcissement du plastacier dans l'autoclave.</VCEUE_StartCuringInsertionDesc>
+
+<!-- EN: Cancel Curing -->
+<VCEUE_CancelCuring>Annuler</VCEUE_CancelCuring>
+<!-- EN: Cancel curing plasteel in the autoclave. -->
+<VCEUE_CancelCuringDesc>Annule le durcissement du plastacier dans l'autoclave.</VCEUE_CancelCuringDesc>
+
+<!-- EN: The curing process has failed due to a lack of power in the autoclave -->
+<VCEUE_CuringFailurePower>Le processus de durcissement a échoué en raison d'un manque d'énergie de l'autoclave.</VCEUE_CuringFailurePower>
+<!-- EN: The curing process is in danger of failing due to a lack of power in the autoclave -->
+<VCEUE_CuringFailurePowerWarning>Le processus de durcissement risque d'échouer en raison d'un manque d'énergie de l'autoclave.</VCEUE_CuringFailurePowerWarning>
+
+<!-- EN: The plasteel has finished a simple curing process and is ready for retrieval -->
+<VCEUE_FinishedCuring>Le plastacier a terminé son processus de durcissement et est prêt à être récupéré.</VCEUE_FinishedCuring>
+
+<!-- Autoweave -->
+
+
+<!-- EN: weave to weave -->
+<VCEUE_InsertWeavingDesc>Choisir l’ingrédient brut pour le tisser en hyperfibre, synthé ou diabétoffe</VCEUE_InsertWeavingDesc>
+
+<!-- EN: Begin Weaving -->
+<VCEUE_StartWeavingInsertion>Commencer</VCEUE_StartWeavingInsertion>
+<!-- EN: Begin weaving a thread of your choice in the autoweave -->
+<VCEUE_StartWeavingInsertionDesc>Commence le tissage de la matière choisie dans l'auto-tissage.</VCEUE_StartWeavingInsertionDesc>
+
+<!-- EN: Cancel Weaving -->
+<VCEUE_CancelWeaving>Annuler</VCEUE_CancelWeaving>
+<!-- EN: Cancel weaving a thread of your choice in the autoweave. -->
+<VCEUE_CancelWeavingDesc>Annule le tissage dans l'auto-tissage.</VCEUE_CancelWeavingDesc>
+
+<!-- EN: The weaving process has failed due to a lack of power in the autoweave -->
+<VCEUE_WeavingFailurePower>Le processus de tissage a échoué en raison d'un manque d'énergie de l'auto-tissage.</VCEUE_WeavingFailurePower>
+<!-- EN: The weaving process is in danger of failing due to a lack of power in the autoweave -->
+<VCEUE_WeavingFailurePowerWarning>Le processus de tissage risque d'échouer en raison d'un manque d'énergie de l'auto-tissage.</VCEUE_WeavingFailurePowerWarning>
+
+<!-- EN: The autoweave has finished weaving a thread of your choice and is ready for retrieval -->
+<VCEUE_FinishedWeaving>L'auto-tissage a terminé son tissage de la matière choisie et est prêt à être récupéré.</VCEUE_FinishedWeaving>
+
+
+</LanguageData>

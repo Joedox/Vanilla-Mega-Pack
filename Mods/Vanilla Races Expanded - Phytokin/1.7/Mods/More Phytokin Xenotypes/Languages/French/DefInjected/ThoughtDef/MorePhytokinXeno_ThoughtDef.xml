@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: ate cooked meat mush -->
+<MPX_AteCookedMeatMush.stages.ate_cooked_meat_mush.label>a mangé de la bouillie de viande cuite</MPX_AteCookedMeatMush.stages.ate_cooked_meat_mush.label>
+<!-- EN: I still want to eat some decent meat. -->
+<MPX_AteCookedMeatMush.stages.ate_cooked_meat_mush.description>J'ai toujours envie de manger de la viande de bonne qualité.</MPX_AteCookedMeatMush.stages.ate_cooked_meat_mush.description>
+
+<!-- EN: ate raw meat mush -->
+<MPX_AteMeatMush.stages.ate_raw_meat_mush.label>a mangé de la bouillie de viande</MPX_AteMeatMush.stages.ate_raw_meat_mush.label>
+<!-- EN: So the only difference from eating a corpse is that someone spread it out evenly? -->
+<MPX_AteMeatMush.stages.ate_raw_meat_mush.description>Donc, la seule différence par rapport à manger un cadavre, c'est que quelqu'un l'a disséminé uniformément ?</MPX_AteMeatMush.stages.ate_raw_meat_mush.description>
+
+<!-- EN: abhorrent carrionkin lineage -->
+<MPX_DeathTreeAversionSocial.label>lignée abjecte des nécrophagkins</MPX_DeathTreeAversionSocial.label>
+<!-- EN: The competing carrionkin lineage provokes instinctive hostility. -->
+<MPX_DeathTreeAversionSocial.description>La lignée rivale des nécrophagkins suscite une hostilité instinctive.</MPX_DeathTreeAversionSocial.description>
+<!-- EN: abhorrent carrionkin lineage -->
+<MPX_DeathTreeAversionSocial.stages.abhorrent_carrionkin_lineage.label>lignée abjecte des nécrophagkins</MPX_DeathTreeAversionSocial.stages.abhorrent_carrionkin_lineage.label>
+
+<!-- EN: carrionkin in colony -->
+<MPX_DeathTreeInColony.label>nécrophagkin dans la colonie</MPX_DeathTreeInColony.label>
+<!-- EN: I hate these carrionkin. They are crowding out the living space of harbinger trees and the harbingerkin. -->
+<MPX_DeathTreeInColony.description>Je déteste ces nécrophagkins. Ils envahissent l'espace vital des arbres-hérauts et des hérautkins.</MPX_DeathTreeInColony.description>
+<!-- EN: carrionkin in colony -->
+<MPX_DeathTreeInColony.stages.carrionkin_in_colony.label>nécrophagkin dans la colonie</MPX_DeathTreeInColony.stages.carrionkin_in_colony.label>
+<!-- EN: I hate these carrionkin. They are crowding out the living space of harbinger trees and the harbingerkin. -->
+<MPX_DeathTreeInColony.stages.carrionkin_in_colony.description>Je déteste ces nécrophagkins. Ils envahissent l'espace vital des arbres-hérauts et des hérautkins.</MPX_DeathTreeInColony.stages.carrionkin_in_colony.description>
+
+<!-- EN: harbinger tree in colony -->
+<MPX_GloomTreePresence.label>arbre-héraut dans la colonie</MPX_GloomTreePresence.label>
+<!-- EN: There are many harbinger trees in the colony. Horax's power is growing. -->
+<MPX_GloomTreePresence.description>La colonie compte de nombreux arbres-hérauts. Le pouvoir d'Horax ne cesse de croître.</MPX_GloomTreePresence.description>
+<!-- EN: harbinger tree in colony -->
+<MPX_GloomTreePresence.stages.harbinger_tree_in_colony.label>arbre-héraut dans la colonie</MPX_GloomTreePresence.stages.harbinger_tree_in_colony.label>
+<!-- EN: There are many harbinger trees in the colony. Horax's power is growing. -->
+<MPX_GloomTreePresence.stages.harbinger_tree_in_colony.description>La colonie compte de nombreux arbres-hérauts. Le pouvoir d'Horax ne cesse de croître.</MPX_GloomTreePresence.stages.harbinger_tree_in_colony.description>
+
+<!-- EN: witnessed an entity's death -->
+<MPX_HumanlikeEntityDied.label>a assisté à la mort d'une entité</MPX_HumanlikeEntityDied.label>
+<!-- EN: I saw an entity being killed. Those entities and I are all creations of Horax. They will come to kill me next! -->
+<MPX_HumanlikeEntityDied.description>J'ai vu une entité se faire tuer. Ces entités et moi sommes toutes des créations d'Horax. Ce sera à mon tour ensuite !</MPX_HumanlikeEntityDied.description>
+<!-- EN: witnessed an entity's death -->
+<MPX_HumanlikeEntityDied.stages.witnessed_an_entitys_death.label>a assisté à la mort d'une entité</MPX_HumanlikeEntityDied.stages.witnessed_an_entitys_death.label>
+<!-- EN: I saw an entity being killed. Those entities and I are all creations of Horax. They will come to kill me next! -->
+<MPX_HumanlikeEntityDied.stages.witnessed_an_entitys_death.description>J'ai vu une entité se faire tuer. Ces entités et moi sommes toutes des créations d'Horax. Ce sera à mon tour ensuite !</MPX_HumanlikeEntityDied.stages.witnessed_an_entitys_death.description>
+
+<!-- EN: entity -->
+<MPX_HumanlikeEntitySocial.label>entité</MPX_HumanlikeEntitySocial.label>
+<!-- EN: This person is an entity. -->
+<MPX_HumanlikeEntitySocial.description>Cette personne est une entité.</MPX_HumanlikeEntitySocial.description>
+<!-- EN: entity -->
+<MPX_HumanlikeEntitySocial.stages.entity.label>entité</MPX_HumanlikeEntitySocial.stages.entity.label>
+
+<!-- EN: killed an entity -->
+<MPX_KilledEntityHonorable.label>a tué une entité</MPX_KilledEntityHonorable.label>
+<!-- EN: I killed an entity. Oh, these twisted, inhuman horrors deserve to die! -->
+<MPX_KilledEntityHonorable.description>J'ai tué une entité. Oh, ces horreurs difformes et inhumaines méritent de mourir !</MPX_KilledEntityHonorable.description>
+<!-- EN: killed an entity -->
+<MPX_KilledEntityHonorable.stages.killed_an_entity.label>a tué une entité</MPX_KilledEntityHonorable.stages.killed_an_entity.label>
+<!-- EN: I killed an entity. Oh, these twisted, inhuman horrors deserve to die! -->
+<MPX_KilledEntityHonorable.stages.killed_an_entity.description>J'ai tué une entité. Oh, ces horreurs difformes et inhumaines méritent de mourir !</MPX_KilledEntityHonorable.stages.killed_an_entity.description>
+
+<!-- EN: killed an entity -->
+<MPX_KilledHumanlikeEntity.label>a tué une entité</MPX_KilledHumanlikeEntity.label>
+<!-- EN: Horax created me, yet I killed another entity with my own hands. I still remember the days when we lived together in peace. -->
+<MPX_KilledHumanlikeEntity.description>C'est Horax qui m'a créé, et pourtant j'ai tué une autre entité de mes propres mains. Je me souviens encore de l'époque où nous vivions ensemble en paix.</MPX_KilledHumanlikeEntity.description>
+<!-- EN: killed an entity -->
+<MPX_KilledHumanlikeEntity.stages.killed_an_entity.label>a tué une entité</MPX_KilledHumanlikeEntity.stages.killed_an_entity.label>
+<!-- EN: Horax created me, yet I killed another entity with my own hands. I still remember the days when we lived together in peace. -->
+<MPX_KilledHumanlikeEntity.stages.killed_an_entity.description>C'est Horax qui m'a créé, et pourtant j'ai tué une autre entité de mes propres mains. Je me souviens encore de l'époque où nous vivions ensemble en paix.</MPX_KilledHumanlikeEntity.stages.killed_an_entity.description>
+
+<!-- EN: no harbinger tree in colony -->
+<MPX_NoGloomTree.label>aucun arbre-héraut dans la colonie</MPX_NoGloomTree.label>
+<!-- EN: There are no harbinger trees anywhere in the colony. What purpose do we harbingerkin have, then? -->
+<MPX_NoGloomTree.description>Aucun arbre-héraut dans toute la colonie. À quoi servons-nous donc, nous les enfants des hérautkins ?</MPX_NoGloomTree.description>
+<!-- EN: no harbinger tree in colony -->
+<MPX_NoGloomTree.stages.no_harbinger_tree_in_colony.label>aucun arbre-héraut dans la colonie</MPX_NoGloomTree.stages.no_harbinger_tree_in_colony.label>
+<!-- EN: There are no harbinger trees anywhere in the colony. What purpose do we harbingerkin have, then? -->
+<MPX_NoGloomTree.stages.no_harbinger_tree_in_colony.description>Aucun arbre-héraut dans toute la colonie. À quoi servons-nous donc, nous les enfants des hérautkins ?</MPX_NoGloomTree.stages.no_harbinger_tree_in_colony.description>
+
+<!-- EN: witnessed an entity's death -->
+<MPX_WitnessedEntityDeathHonorable.label>a assisté à la mort d'une entité</MPX_WitnessedEntityDeathHonorable.label>
+<!-- EN: A dead entity is a good entity. -->
+<MPX_WitnessedEntityDeathHonorable.description>Une entité morte est une bonne entité.</MPX_WitnessedEntityDeathHonorable.description>
+<!-- EN: witnessed an entity's death -->
+<MPX_WitnessedEntityDeathHonorable.stages.witnessed_an_entitys_death.label>a assisté à la mort d'une entité</MPX_WitnessedEntityDeathHonorable.stages.witnessed_an_entitys_death.label>
+<!-- EN: A dead entity is a good entity. -->
+<MPX_WitnessedEntityDeathHonorable.stages.witnessed_an_entitys_death.description>Une entité morte est une bonne entité.</MPX_WitnessedEntityDeathHonorable.stages.witnessed_an_entitys_death.description>
+
+
+</LanguageData>

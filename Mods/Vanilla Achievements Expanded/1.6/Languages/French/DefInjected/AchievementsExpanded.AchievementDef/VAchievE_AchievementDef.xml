@@ -3,7 +3,7 @@
 
 		<!-- +++++ Building +++++ -->
 <comfierThanUsual.label>Plus confortable que d'habitude</comfierThanUsual.label>
-<comfierThanUsual.description>Construire un fauteuil en cuir humain.</comfierThanUsual.description>
+<comfierThanUsual.description>Construire un fauteuil en peau humaine.</comfierThanUsual.description>
 
 <theArchitect.label>L'architecte</theArchitect.label>
 <theArchitect.description>Construire 1 000 murs.</theArchitect.description>
@@ -63,8 +63,8 @@
 <oneStepCloser.label>Un pas de plus</oneStepCloser.label>
 <oneStepCloser.description>Obtenir un noyau IA de personnalité.</oneStepCloser.description>
 
-<humanLeatherHat.label>Chapeau de cow-boy en cuir humain</humanLeatherHat.label>
-<humanLeatherHat.description>Fabriquer un chapeau de cow-boy en cuir humain.</humanLeatherHat.description>
+<humanLeatherHat.label>Chapeau de cow-boy en peau humaine</humanLeatherHat.label>
+<humanLeatherHat.description>Fabriquer un chapeau de cow-boy en peau humaine.</humanLeatherHat.description>
 
 <midas.label>Midas</midas.label>
 <midas.description>Avoir 5 000 d'or.</midas.description>
@@ -438,6 +438,106 @@
 
 <VAE_VeryCapable.label>Très compétent</VAE_VeryCapable.label>
 <VAE_VeryCapable.description>Obtenir un total de 100 capacités sur l'ensemble de vos colons. Mode difficile : sans DLC ni mods (impossible).</VAE_VeryCapable.description>
+
+<!-- v4.1 -->
+<VAE_GravshipLanding.label>Là où aucun homme n'est allé auparavant</VAE_GravshipLanding.label>
+<VAE_GravshipLanding.description>Atterrisser 10 fois avec votre vaisseau gravitationnel.</VAE_GravshipLanding.description>
+
+<VAE_GravshipLandingIncidents.label>Cours accéléré</VAE_GravshipLandingIncidents.label>
+<VAE_GravshipLandingIncidents.description>Atterrisser 10 fois avec votre vaisseau gravitationnel en provoquant un incident d'atterrissage.</VAE_GravshipLandingIncidents.description>
+
+<VAE_VisitMaps.label>Tour du monde</VAE_VisitMaps.label>
+<VAE_VisitMaps.description>Visiter 30 régions différentes à travers le monde.</VAE_VisitMaps.description>
+
+<VAE_VisitDeserts.label>Asséché et sec</VAE_VisitDeserts.label>
+<VAE_VisitDeserts.description>Visiter un désert et un désert extrême.</VAE_VisitDeserts.description>
+
+<VAE_VisitIcy.label>Sub-Zero</VAE_VisitIcy.label>
+<VAE_VisitIcy.description>Visiter une toundra, une banquise et un glacier.</VAE_VisitIcy.description>
+
+<VAE_VisitSwamps.label>Sors de mon marais !</VAE_VisitSwamps.label>
+<VAE_VisitSwamps.description>Visiter un marais tropical, un marais tempéré et une tourbière.</VAE_VisitSwamps.description>
+
+<VAE_OdysseyBiomes.label>Ulysse</VAE_OdysseyBiomes.label>
+<VAE_OdysseyBiomes.description>Visiter les 5 nouveaux biomes introduits dans Odyssey.</VAE_OdysseyBiomes.description>
+
+<VAE_VisitScar.label>Scarifié et déformé</VAE_VisitScar.label>
+<VAE_VisitScar.description>Visiter une cicatrice de terraformation.</VAE_VisitScar.description>
+
+<VAE_VisitAtoll.label>Paradis tropical</VAE_VisitAtoll.label>
+<VAE_VisitAtoll.description>Visiter un atoll côtier.</VAE_VisitAtoll.description>
+
+<VAE_VisitRefinery.label>Besoin de plus d’énergie</VAE_VisitRefinery.label>
+<VAE_VisitRefinery.description>Visiter une ancienne raffinerie de chemfuel.</VAE_VisitRefinery.description>
+
+<VAE_VisitRivers.label>Laisse-toi porter</VAE_VisitRivers.label>
+<VAE_VisitRivers.description>Visiter une rivière, un delta, une source, une confluence de rivière et une île fluviale.</VAE_VisitRivers.description>
+
+<VAE_VisitIcyFeatures.label>Trésors gelés</VAE_VisitIcyFeatures.label>
+<VAE_VisitIcyFeatures.description>Visiter un iceberg, des dunes de glace et des ruines gelées.</VAE_VisitIcyFeatures.description>
+
+<VAE_VisitLakes.label>Ambiance balnéaire</VAE_VisitLakes.label>
+<VAE_VisitLakes.description>Visiter un lac, un lac asséché, un lac toxique et un lac de lave.</VAE_VisitLakes.description>
+
+<VAE_VisitAsteroid.label>Caillou dans le ciel</VAE_VisitAsteroid.label>
+<VAE_VisitAsteroid.description>Visiter un astéroïde ordinaire.</VAE_VisitAsteroid.description>
+
+<VAE_VisitDestroyedSpaceSettlement.label>Pillards de l'espace</VAE_VisitDestroyedSpaceSettlement.label>
+<VAE_VisitDestroyedSpaceSettlement.description>Visiter une colonie spatiale.</VAE_VisitDestroyedSpaceSettlement.description>
+
+<VAE_AbandonMaps.label>Désastre écologique</VAE_AbandonMaps.label>
+<VAE_AbandonMaps.description>Abandonner (et détruire) 20 régions du monde à bord de votre vaisseau gravitationnel.</VAE_AbandonMaps.description>
+
+<VAE_Substructure_Minor.label>Poser les bases</VAE_Substructure_Minor.label>
+<VAE_Substructure_Minor.description>Obtenir 200 supports de sous-structure dans votre vaisseau gravitationnel (vérification quotidienne).</VAE_Substructure_Minor.description>
+
+<VAE_Substructure_Medium.label>Frégate des cieux</VAE_Substructure_Medium.label>
+<VAE_Substructure_Medium.description>Obtenir 500 supports de sous-structure dans votre vaisseau gravitationnel (vérification quotidienne).</VAE_Substructure_Medium.description>
+
+<VAE_Substructure_Major.label>Cuirassé opérationnel</VAE_Substructure_Major.label>
+<VAE_Substructure_Major.description>Obtenir 1 500 supports de sous-structure dans votre vaisseau gravitationnel (vérification quotidienne).</VAE_Substructure_Major.description>
+
+<VAE_HostilesWithin.label>Ennemi à bord</VAE_HostilesWithin.label>
+<VAE_HostilesWithin.description>Décoller avec 5 humains hostiles à bord de votre vaisseau gravitationnel.</VAE_HostilesWithin.description>
+
+<VAE_LeaveHostilesOutside.label>Adieu, bande d'imbéciles !</VAE_LeaveHostilesOutside.label>
+<VAE_LeaveHostilesOutside.description>Décoller avec 50 humains hostiles à l'extérieur de votre vaisseau gravitationnel.</VAE_LeaveHostilesOutside.description>
+
+<VAE_LeftBehind.label>Laissés pour compte</VAE_LeftBehind.label>
+<VAE_LeftBehind.description>Laisser l'un de vos colons sur place lors du décollage de votre vaisseau gravitationnel.</VAE_LeftBehind.description>
+
+<VAE_DiverseCrew.label>Équipage varié</VAE_DiverseCrew.label>
+<VAE_DiverseCrew.description>Décoller avec 10 membres d'équipage à bord de votre vaisseau gravitationnel.</VAE_DiverseCrew.description>
+
+<VAE_SpaceChickens.label>Kurzgesagt</VAE_SpaceChickens.label>
+<VAE_SpaceChickens.description>Décoller avec 10 poulets à bord de votre vaisseau gravitationnel.</VAE_SpaceChickens.description>
+
+<VAE_LargeThrusters.label>Poussée maximale</VAE_LargeThrusters.label>
+<VAE_LargeThrusters.description>Construire 6 grands propulseurs sur votre vaisseau gravitationnel.</VAE_LargeThrusters.description>
+
+<VAE_DestroyMechHive.label>Hasta la Vista, Bébé</VAE_DestroyMechHive.label>
+<VAE_DestroyMechHive.description>Détruire une ruche mécanoïde.</VAE_DestroyMechHive.description>
+
+<VAE_GravlitePanels.label>Accumulateur de gravlite</VAE_GravlitePanels.label>
+<VAE_GravlitePanels.description>Amasser un total de 1 000 panneaux de gravlite.</VAE_GravlitePanels.description>
+
+<VAE_SmarterThrumbo.label>Le plus malin du coin</VAE_SmarterThrumbo.label>
+<VAE_SmarterThrumbo.description>Utiliser un catalyseur de sentience sur un thrumbo Alpha.</VAE_SmarterThrumbo.description>
+
+<VAE_StayInHotSprings.label>Peau fripée</VAE_StayInHotSprings.label>
+<VAE_StayInHotSprings.description>Avoir un colon qui a passé une année entière dans des sources chaudes.</VAE_StayInHotSprings.description>
+
+<VAE_StayInSpace.label>La dernière frontière</VAE_StayInSpace.label>
+<VAE_StayInSpace.description>Avoir un colon qui a passé une année entière dans l’espace.</VAE_StayInSpace.description>
+
+<VAE_GravshipBuildings.label>Lancements optimisés</VAE_GravshipBuildings.label>
+<VAE_GravshipBuildings.description>Décoller avec un optimiseur de carburant, un noyau d'IA pilote et un générateur de bouclier pour vaisseau sur votre vaisseau gravitationnel.</VAE_GravshipBuildings.description>
+
+<VAE_UniqueWeapons.label>Guerre non conventionnelle</VAE_UniqueWeapons.label>
+<VAE_UniqueWeapons.description>Posséder 10 armes uniques.</VAE_UniqueWeapons.description>
+
+<VAE_VacuumExposure.label>Personne ne vous entendra crier</VAE_VacuumExposure.label>
+<VAE_VacuumExposure.description>Faire mourir un colon dans l'espace à la suite d'une exposition au vide.</VAE_VacuumExposure.description>
 
 
 </LanguageData>

@@ -178,9 +178,9 @@
 
 
 <!-- EN: neutro drain -->
-<VREA_NeutroDrain.label>vidange de neutroamine</VREA_NeutroDrain.label>
+<VREA_NeutroDrain.label>entrée de neutroamine</VREA_NeutroDrain.label>
 <!-- EN: A hopper-like storage basin meant to input neutroamine into the network, filling up connected tanks. -->
-<VREA_NeutroDrain.description>Un bassin de stockage en forme de trémie destiné à introduire de la neutroamine dans le réseau, en remplissant les réservoirs connectés.</VREA_NeutroDrain.description>
+<VREA_NeutroDrain.description>Un bassin de stockage en forme de trémie destiné à injecter de la neutroamine dans le réseau et à la stocker dans les réservoirs connectés.</VREA_NeutroDrain.description>
 
 <!-- EN: neutro pipe -->
 <VREA_NeutroPipe.label>conduit de neutroamine</VREA_NeutroPipe.label>
@@ -193,9 +193,9 @@
 <VREA_NeutroTank.description>Un réservoir de stockage de liquide léger et stérile destiné à entreposer la neutroamine livrée par le réseau de tuyaux. Il est généralement nécessaire pour les machines permettant de synthétiser des formes de vie, qui consomment beaucoup trop de neutroamine pour être raisonnablement rechargées manuellement.</VREA_NeutroTank.description>
 
 <!-- EN: neutro tap -->
-<VREA_NeutroTap.label>robinet de neutroamine</VREA_NeutroTap.label>
+<VREA_NeutroTap.label>sortie de neutroamine</VREA_NeutroTap.label>
 <!-- EN: A hopper-like storage basin meant to hold dispensed neutroamine from tanks periodically for use later. -->
-<VREA_NeutroTap.description>Un bassin de stockage en forme de trémie destiné à contenir la neutroamine distribuée périodiquement à partir des réservoirs en vue d'une utilisation ultérieure.</VREA_NeutroTap.description>
+<VREA_NeutroTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition de la neutroamine distribuée par les réservoirs connectés en vue d'une utilisation ultérieure.</VREA_NeutroTap.description>
 
 <!-- EN: hidden neutro pipe -->
 <VREA_SubterraneanNeutroPipe.label>conduit de neutroamine enterré</VREA_SubterraneanNeutroPipe.label>

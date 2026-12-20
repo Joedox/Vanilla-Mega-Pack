@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: conveyor -->
+<VFEFactory_Conveyor.label>convoyeur</VFEFactory_Conveyor.label>
+<!-- EN: A simple conveyor belt capable of moving an item from one place to the other. Due to safety reasons, items on the conveyor belt cannot be interacted with. -->
+<VFEFactory_Conveyor.description>Un simple convoyeur permettant de déplacer un objet d'un endroit à un autre. Pour des raisons de sécurité, il n'est pas possible d'interagir avec les objets placés sur le convoyeur.</VFEFactory_Conveyor.description>
+
+<!-- EN: underground conveyor entrance -->
+<VFEFactory_UndergroundConveyorEntrance.label>entrée de convoyeur souterrain</VFEFactory_UndergroundConveyorEntrance.label>
+<!-- EN: A simple entrance tunnel for the conveyor belt, allowing it to travel a short distance underground. Needs to be linked to a nearby underground conveyor exit to work. -->
+<VFEFactory_UndergroundConveyorEntrance.description>Un simple tunnel d'entrée pour le convoyeur, lui permettant de parcourir une courte distance souterraine. Il doit être relié à une sortie de convoyeur souterrain à proximité pour fonctionner.</VFEFactory_UndergroundConveyorEntrance.description>
+
+<!-- EN: underground conveyor exit -->
+<VFEFactory_UndergroundConveyorExit.label>sortie de convoyeur souterrain</VFEFactory_UndergroundConveyorExit.label>
+<!-- EN: A simple exit tunnel for the conveyor belt, allowing it to travel a short distance underground. Needs to be linked to a nearby underground conveyor entrance to work. -->
+<VFEFactory_UndergroundConveyorExit.description>Un simple tunnel de sortie pour le convoyeur, lui permettant de parcourir une courte distance souterraine. Il doit être relié à une entrée de convoyeur souterrain à proximité pour fonctionner.</VFEFactory_UndergroundConveyorExit.description>
+
+
+<!-- EN: automated fishfarm -->
+<VFEFactory_AutomatedFishfarm.label>pisciculture automatisée</VFEFactory_AutomatedFishfarm.label>
+<!-- EN: An industrial fish breeding and harvesting facility designed to automatically extract fish from bodies of water with fish populations.\n\nFactory buildings need factory hoppers for input and output. Needs to be constructed in shallow water. -->
+<VFEFactory_AutomatedFishfarm.description>Une installation industrielle d'élevage et de récolte de poissons conçue pour extraire automatiquement les poissons des plans d'eau abritant des populations de poissons.\n\nLes bâtiments industriels ont besoin de trémies d'entrée et de sortie. L'installation doit être construite en eaux peu profondes.</VFEFactory_AutomatedFishfarm.description>
+
+
+<!-- EN: autofarmer -->
+<VFEFactory_Autofarmer.label>cultivateur automatisé</VFEFactory_Autofarmer.label>
+<!-- EN: A large, automated machine that combines the functions of a sower and harvester, moving back and forth across a designated outdoor zone to harvest mature plants and sow new crops. It deposits harvested goods into attached factory hoppers or drops them on the ground if hoppers are not present, and its operation can be set to automatically cycle once the majority of plants in the zone are fully grown. -->
+<VFEFactory_Autofarmer.description>Une grande machine automatisée qui combine les fonctions d'un semoir et d'une moissonneuse, se déplaçant d'avant en arrière dans une zone extérieure délimitée pour récolter les plantes arrivées à maturité et semer de nouvelles cultures. Elle dépose les produits récoltés dans des trémies qui y sont rattachées ou les laisse tomber au sol si aucune trémie n'est présente, et son fonctionnement peut être réglé pour s'exécuter automatiquement une fois que la majorité des plantes de la zone ont atteint leur pleine maturité.</VFEFactory_Autofarmer.description>
+
+<!-- EN: autoloom -->
+<VFEFactory_Autoloom.label>tissage automatisé</VFEFactory_Autoloom.label>
+<!-- EN: An industrial-grade loom designed for the automatic production of textiles and apparel, it efficiently weaves materials like cloth and leather into various finished goods. It can only output goods of normal quality.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_Autoloom.description>Métier à tisser de qualité industrielle conçu pour la production automatique de textiles et de vêtements ; il tisse efficacement des matériaux tels que le tissu et le cuir pour en faire divers produits finis. Ne peut produire que des articles de qualité normale.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_Autoloom.description>
+
+<!-- EN: automated alloy forge -->
+<VFEFactory_AutomatedAlloyForge.label>forge d'alliages automatisée</VFEFactory_AutomatedAlloyForge.label>
+<!-- EN: A colossal industrial furnace built to contain the immense heat and pressure needed to bond base materials into exotic alloys like plasteel.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedAlloyForge.description>Un four industriel colossal conçu pour supporter la chaleur et la pression extrêmes nécessaires à la fusion de matériaux de base en alliages exotiques tels que le plastacier.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedAlloyForge.description>
+
+<!-- EN: automated ammunition press -->
+<VFEFactory_AutomatedAmmunitionPress.label>presse à munitions automatisée</VFEFactory_AutomatedAmmunitionPress.label>
+<!-- EN: An industrial-grade press capable of automatically manufacturing various artillery shells from raw materials.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedAmmunitionPress.description>Une presse de qualité industrielle capable de fabriquer automatiquement divers obus d'artillerie à partir de matières premières.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedAmmunitionPress.description>
+
+<!-- EN: automated assembler -->
+<VFEFactory_AutomatedAssembler.label>assembleur automatisé</VFEFactory_AutomatedAssembler.label>
+<!-- EN: An automated industrial machine for assembling complex items like components and advanced components.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedAssembler.description>Une machine industrielle automatisée destinée à l'assemblage d'éléments complexes, tels que des composants et des composants avancés.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedAssembler.description>
+
+<!-- EN: automated biofuel refinery -->
+<VFEFactory_AutomatedBiofuelRefinery.label>raffinerie automatisée</VFEFactory_AutomatedBiofuelRefinery.label>
+<!-- EN: Automatically refines biological matter like wood or plant matter into chemfuel.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedBiofuelRefinery.description>Transforme automatiquement les matières biologiques telles que le bois ou les végétaux en chemfuel.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedBiofuelRefinery.description>
+
+<!-- EN: conveyor crematorium -->
+<VFEFactory_AutomatedCrematorium.label>crématorium à convoyeur</VFEFactory_AutomatedCrematorium.label>
+<!-- EN: An industrial-grade furnace designed for the automated destruction of unwanted items, especially corpses and tainted apparel, using extreme heat.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedCrematorium.description>Un four de qualité industrielle conçu pour la destruction automatisée d'objets indésirables, notamment de cadavres et de vêtements contaminés, par le biais d'une chaleur extrême.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedCrematorium.description>
+
+<!-- EN: automated distillery -->
+<VFEFactory_AutomatedDistillery.label>distillerie automatisée</VFEFactory_AutomatedDistillery.label>
+<!-- EN: An automated industrial distilling system for the mass production of beer and spirits from raw crops, requiring no manual labor.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedDistillery.description>Système de distillation industriel automatisé destiné à la production en série de bière et de spiritueux à partir de matières premières agricoles, ne nécessitant aucune intervention manuelle.\n\nLes bâtiments industriels ont besoin de trémies d'entrée et de sortie. Ces distilleries génèrent une chaleur importante et consomment beaucoup d'énergie. Elles doivent être construites sur un sol d'usine.</VFEFactory_AutomatedDistillery.description>
+
+<!-- EN: automated drill platform -->
+<VFEFactory_AutomatedDrillPlatform.label>foreuse automatisée</VFEFactory_AutomatedDrillPlatform.label>
+<!-- EN: An automated deep-crust drilling rig for extracting minerals from deep under the surface. Capable of extracting stone chunks, but also any metal it finds.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. -->
+<VFEFactory_AutomatedDrillPlatform.description>Une foreuse automatisée pour l'extraction de minéraux en profondeur. Elle permet d'extraire des gravats de pierre, mais aussi tout métal qu'elle rencontre.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie.</VFEFactory_AutomatedDrillPlatform.description>
+
+<!-- EN: automated machining bay -->
+<VFEFactory_AutomatedMachiningBay.label>baie d'assemblage automatisée</VFEFactory_AutomatedMachiningBay.label>
+<!-- EN: An automated industrial facility designed for the precision manufacturing of various weapons, armor, and complex equipment. It can only output goods of normal quality.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedMachiningBay.description>Une installation industrielle automatisée conçue pour la fabrication de précision de diverses armes, armures et équipements complexes. Elle ne peut produire que des produits de qualité normale.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedMachiningBay.description>
+
+<!-- EN: automated masonry saw -->
+<VFEFactory_AutomatedMasonrySaw.label>maçonnerie automatisée</VFEFactory_AutomatedMasonrySaw.label>
+<!-- EN: An industrial machine capable of cutting stone chunks into usable blocks.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedMasonrySaw.description>Une machine industrielle capable de découper des morceaux de pierre en blocs utilisables.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedMasonrySaw.description>
+
+<!-- EN: automated mincer -->
+<VFEFactory_AutomatedMincer.label>hachoir automatisé</VFEFactory_AutomatedMincer.label>
+<!-- EN: A series of automated saws and mincers capable of processing corpses into processed mince.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedMincer.description>Une série de scies et de hachoirs automatisés capables de transformer des cadavres en viande transformée.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedMincer.description>
+
+<!-- EN: automated smelter -->
+<VFEFactory_AutomatedSmelter.label>fonderie automatisée</VFEFactory_AutomatedSmelter.label>
+<!-- EN: Extracts usable metal from slag chunks, broken-down weapons, apparel, stone chunks, and mechanoid corpses using strong electromagnets and heat.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_AutomatedSmelter.description>Extrait le métal exploitable des débris, des armes démantelées, des vêtements, des morceaux de pierre et des cadavres mécanoïdes à l'aide de la chaleur ainsi que de puissants aimants électromagnétiques.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_AutomatedSmelter.description>
+
+<!-- EN: conveyor oven -->
+<VFEFactory_ConveyorOven.label>four à convoyeur</VFEFactory_ConveyorOven.label>
+<!-- EN: An industrial oven for the automated mass-production of simple, shelf-stable, and packaged meals.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_ConveyorOven.description>Un four industriel destiné à la production automatisée en série de plats simples, de repas industriels et des rations de survie.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_ConveyorOven.description>
+
+<!-- EN: medicine granulator -->
+<VFEFactory_MedicineGranulator.label>granulateur pharmaceutique</VFEFactory_MedicineGranulator.label>
+<!-- EN: An advanced pharmaceutical processor for the mass-production of basic medical supplies and drug batches from raw materials. It efficiently grinds, synthesizes, and packages items like medicine, psychite drugs, and smokeleaf joints.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_MedicineGranulator.description>Une machine pharmaceutique de pointe destinée à la production en série de fournitures médicales de base et de lots de médicaments à partir de matières premières. Elle permet de broyer, de synthétiser et de conditionner efficacement des produits tels que des médicaments, des psychotropes et des joints de smokeleaf.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_MedicineGranulator.description>
+
+<!-- EN: neutroamine synthesizer -->
+<VFEFactory_NeutroamineSynthesizer.label>synthétiseur neutroamine</VFEFactory_NeutroamineSynthesizer.label>
+<!-- EN: An advanced chemical facility designed for the automated synthesis of neutroamine from organic feedstocks. It operates by converting rendered animal fat and chemfuel into neutroamine.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor. -->
+<VFEFactory_NeutroamineSynthesizer.description>Une installation chimique de pointe conçue pour la synthèse automatisée de neutroamine à partir de matières premières organiques. Elle fonctionne en transformant la graisse animale fondue et du chemfuel en neutroamine.\n\nLes bâtiments d’usine nécessitent des trémies d’usine pour l’entrée et la sortie. Ils produisent une quantité importante de chaleur et consomment beaucoup d’énergie, mais peuvent être surcadencés pour améliorer leur efficacité, ce qui augmente à la fois la production de chaleur et la consommation d’énergie. Doivent être construits sur un sol d’usine.</VFEFactory_NeutroamineSynthesizer.description>
+
+
+<!-- EN: factory hopper -->
+<VFEFactory_FactoryHopper.label>trémie d'usine</VFEFactory_FactoryHopper.label>
+<!-- EN: Holds resources for use by factory machines. -->
+<VFEFactory_FactoryHopper.description>Contient des ressources destinées aux machines d'usine.</VFEFactory_FactoryHopper.description>
+
+
+<!-- EN: factory booster -->
+<VFEFactory_Booster.label>amplificateur d'usine</VFEFactory_Booster.label>
+<!-- EN: A sensitive micro-processor array designed to enhance the speed and efficiency of industrial factory buildings. It links with nearby factory machines to extend their maximum overclocking limit by an additional 100 percent, allowing for drastically increased production speeds. One factory can use up to three factory boosters. -->
+<VFEFactory_Booster.description>Un réseau de microprocesseurs de haute sensibilité conçu pour améliorer la vitesse et l'efficacité des bâtiments industriels. Se connecte aux machines d'usine situées à proximité afin d'augmenter leur limite maximale de surcadençage de 100% supplémentaires, ce qui permet d'accroître considérablement les cadences de production. Une usine peut utiliser jusqu'à trois amplificateur d'usine.</VFEFactory_Booster.description>
+
+<!-- EN: factory heatsink -->
+<VFEFactory_Heatsink.label>dissipateur thermique d'usine</VFEFactory_Heatsink.label>
+<!-- EN: A cooling system designed to draw excess heat away from industrial factory buildings. It links with nearby factory machines to reduce their total heat output by 25%, mitigating the risk of overheating and fire. One factory can use up to four factory heatsinks. -->
+<VFEFactory_Heatsink.description>Un système de refroidissement conçu pour évacuer la chaleur excédentaire des bâtiments industriels. Il est relié aux machines de l'usine à proximité afin de réduire leur production totale de chaleur de 25%, ce qui atténue les risques de surchauffe et d'incendie. Une usine peut utiliser jusqu'à quatre dissipateurs thermiques.</VFEFactory_Heatsink.description>
+
+
+<!-- EN: mass-produced meal -->
+<VFEFactory_MassProducedMeal.label>repas industriel</VFEFactory_MassProducedMeal.label>
+<!-- EN: A mass-produced meal assembled by machine from processed ingredients. -->
+<VFEFactory_MassProducedMeal.description>Un plat préparé en série, assemblé par une machine à partir d'ingrédients transformés.</VFEFactory_MassProducedMeal.description>
+
+
+<!-- EN: processed mince -->
+<VFEFactory_ProcessedMince.label>viande transformée</VFEFactory_ProcessedMince.label>
+<!-- EN: A block of heavily processed minced meat, safe to eat but with an unappetizing taste. -->
+<VFEFactory_ProcessedMince.description>Un bloc de viande hachée fortement transformée, sans danger pour la santé mais au goût peu appétissant.</VFEFactory_ProcessedMince.description>
+
+
+</LanguageData>

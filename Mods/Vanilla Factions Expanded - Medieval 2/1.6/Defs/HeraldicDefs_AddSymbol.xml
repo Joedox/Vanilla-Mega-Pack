@@ -1,6 +1,6 @@
 <Defs>
 
-<!-- Divers -->
+<!-- Rimworld & DLC -->
   <VFEMedieval.HeraldicSymbol>
     <defName>VFEM2_Core</defName>
     <label>Rimworld</label>
@@ -61,6 +61,18 @@
     <defName>VFEM2_GameOfRoles</defName>
     <label>Game Of Roles</label>
     <path>Things/Heraldics/Symbols/HeraldrySymbol_GameOfRoles</path>
+  </VFEMedieval.HeraldicSymbol>
+
+  <VFEMedieval.HeraldicSymbol>
+    <defName>VFEM2_Aegis</defName>
+    <label>Aegis</label>
+    <path>Things/Heraldics/Symbols/HeraldrySymbol_Aegis</path>
+  </VFEMedieval.HeraldicSymbol>
+
+  <VFEMedieval.HeraldicSymbol>
+    <defName>VFEM2_Warhorse</defName>
+    <label>Warhorse</label>
+    <path>Things/Heraldics/Symbols/HeraldrySymbol_Warhorse</path>
   </VFEMedieval.HeraldicSymbol>
 
 
@@ -180,6 +192,12 @@
     <defName>VFEM2_MaisonHesse</defName>
     <label>Maison Hesse</label>
     <path>Things/Heraldics/Symbols/HeraldrySymbol_MaisonHesse</path>
+  </VFEMedieval.HeraldicSymbol>
+
+  <VFEMedieval.HeraldicSymbol>
+    <defName>VFEM2_MaisonIgnivar</defName>
+    <label>Maison Ignivar</label>
+    <path>Things/Heraldics/Symbols/HeraldrySymbol_MaisonIgnivar</path>
   </VFEMedieval.HeraldicSymbol>
 
   <VFEMedieval.HeraldicSymbol>

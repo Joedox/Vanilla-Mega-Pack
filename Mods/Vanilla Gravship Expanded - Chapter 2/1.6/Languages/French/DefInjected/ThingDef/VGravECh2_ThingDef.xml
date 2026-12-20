@@ -1,0 +1,1348 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: gravship bombardment targeter -->
+<VGE_GravshipBombardmentTargeter.label>cibleur de bombardement pour vaisseau</VGE_GravshipBombardmentTargeter.label>
+<!-- EN: A compact targeting apparatus tuned to interface with gravship artillery systems. When activated, it designates a ground position and transmits firing coordinates to a linked gravship turret within range. The turret will automatically fire on the marked location. After a short cooldown, the targeter can be used again. -->
+<VGE_GravshipBombardmentTargeter.description>Appareil de ciblage compact conçu pour s'interfacer avec les systèmes d'artillerie des vaisseaux gravitationnels. Une fois activé, il désigne une position au sol et transmet les coordonnées de tir à une tourelle pour vaisseau gravitationnel connectée se trouvant à portée. La tourelle tirera automatiquement sur la position marquée. Après un court temps de recharge, le dispositif de ciblage peut être réutilisé.</VGE_GravshipBombardmentTargeter.description>
+<!-- EN: gravship bombardment targeter -->
+<VGE_GravshipBombardmentTargeter.verbs.Verb_BombardmentTargeter.label>cibleur de bombardement pour vaisseau</VGE_GravshipBombardmentTargeter.verbs.Verb_BombardmentTargeter.label>
+
+
+<!-- EN: combat vacsuit -->
+<VGE_Apparel_CombatVacsuit.label>combinaison pressurisée de combat</VGE_Apparel_CombatVacsuit.label>
+<!-- EN: A heavy-duty suit of powered armor designed for combat in the vacuum of space. The multi-layered, reinforced plating offers superior protection against ballistic attacks compared to standard vacsuits. While neuro-memetic assistors partially mitigate the bulk, the suit still imposes a penalty on movement speed and manipulation, though less severe than the standard model. -->
+<VGE_Apparel_CombatVacsuit.description>Une armure motorisée ultra-résistante conçue pour le combat dans le vide spatial. Son blindage multicouche renforcé offre une protection supérieure contre les attaques balistiques par rapport aux combinaisons pressurisées standard. Bien que des assistants neuro-mémétiques atténuent en partie son encombrement, cette armure impose tout de même une pénalité en termes de vitesse de déplacement et de dextérité, bien que celle-ci soit moins importante que sur le modèle standard.</VGE_Apparel_CombatVacsuit.description>
+
+<!-- EN: combat vacsuit helmet -->
+<VGE_Apparel_CombatVacsuitHelmet.label>casque pressurisé de combat</VGE_Apparel_CombatVacsuitHelmet.label>
+<!-- EN: A heavy-duty, reinforced helmet for the combat vacsuit. It features layered plasteel-weave armor, a built-in status computer, and superior protection. Efficiently recycling oxygen, it permits extended vacuum operation, though periodic repressurization is required. -->
+<VGE_Apparel_CombatVacsuitHelmet.description>Un casque renforcé et ultra-résistant destiné à la combinaison pressurisée de combat. Il est doté d'un blindage en plastacier tissé multicouche, d'un ordinateur de bord intégré et offre une protection supérieure. Grâce à un système efficace de recyclage de l'oxygène, il permet une utilisation prolongée dans le vide, bien qu'une repressurisation périodique soit nécessaire.</VGE_Apparel_CombatVacsuitHelmet.description>
+
+
+<!-- EN: astrorig -->
+<VGE_Apparel_Astrorig.label>propulseur spatial</VGE_Apparel_Astrorig.label>
+<!-- EN: A specialized personal movement pack designed for rapid traversal in zero-gravity environments. Utilizing a contained oxygen supply for controlled thrust, it allows for long-distance, high-speed jumps in space. The pack's design eliminates movement penalties on space terrain, though the amount of long range jumps is limited by the oxygen supply. -->
+<VGE_Apparel_Astrorig.description>Un équipement de déplacement individuel spécialisé, conçu pour se déplacer rapidement en apesanteur. Utilisant une réserve d’oxygène intégrée pour assurer une poussée contrôlée, il permet d’effectuer des sauts longue distance à grande vitesse dans l’espace. Sa conception élimine les pénalités de déplacement sur les terrains spatiaux, mais le nombre de sauts longue distance est limité par la réserve d’oxygène.</VGE_Apparel_Astrorig.description>
+<!-- EN: oxygen u³ -->
+<VGE_Apparel_Astrorig.comps.CompApparelOxygenProvider.chargeNoun>oxygène</VGE_Apparel_Astrorig.comps.CompApparelOxygenProvider.chargeNoun>
+<!-- EN: jump -->
+<VGE_Apparel_Astrorig.comps.CompApparelVerbOwner_Oxygen.chargeNoun>saut</VGE_Apparel_Astrorig.comps.CompApparelVerbOwner_Oxygen.chargeNoun>
+<!-- EN: jump -->
+<VGE_Apparel_Astrorig.verbs.jump.label>saut</VGE_Apparel_Astrorig.verbs.jump.label>
+
+<!-- EN: disposable oxygen pack -->
+<VGE_Apparel_DisposableOxygenPack.label>pack d'oxygène jetable</VGE_Apparel_DisposableOxygenPack.label>
+<!-- EN: A single-use utility pack containing a supply of compressed oxygen. When worn with vacuum-sealed apparel, it provides full immunity to vacuum by supplying breathable air until depleted. Once spent or unequipped, the seal is compromised and the pack is destroyed. -->
+<VGE_Apparel_DisposableOxygenPack.description>Pack utilitaire à usage unique contenant une réserve d'oxygène comprimé. Lorsqu'il est porté avec une combinaison étanche au vide, il assure une protection totale contre le vide en fournissant de l'air respirable jusqu'à épuisement de la réserve. Une fois la réserve épuisée ou le pack retiré, l'étanchéité n'est plus assurée et le pack est détruit.</VGE_Apparel_DisposableOxygenPack.description>
+<!-- EN: oxygen u³ -->
+<VGE_Apparel_DisposableOxygenPack.comps.CompApparelOxygenProvider.chargeNoun>oxygène</VGE_Apparel_DisposableOxygenPack.comps.CompApparelOxygenProvider.chargeNoun>
+
+
+<!-- EN: auxiliary astrofuel tank -->
+<VGE_AuxiliaryAstrofuelTank.label>réservoir auxiliaire d'astrofuel</VGE_AuxiliaryAstrofuelTank.label>
+<!-- EN: A compact, low-volume astrofuel storage tank that supplies fuel for thrusters on a gravship. -->
+<VGE_AuxiliaryAstrofuelTank.description>Un réservoir de stockage d'astrofuel compact et de faible capacité, destiné à alimenter les propulseurs d'un vaisseau gravitationnel.</VGE_AuxiliaryAstrofuelTank.description>
+
+
+<!-- EN: airlock door (2x1) -->
+<VGE_Airlock2x1Door.label>porte anti-vide (2x1)</VGE_Airlock2x1Door.label>
+<!-- EN: A specialized, heavily reinforced door that functions as a physical security barrier and an automated atmospheric seal. When powered, it ensures a rapid, safe transition between pressurized and vacuum areas by maintaining an atmospheric seal and managing pressure during operation. Colonists will not cross it without required vacuum resistance. -->
+<VGE_Airlock2x1Door.description>Une porte spécialisée et fortement renforcée qui fait office à la fois de barrière de sécurité physique et de joint d'étanchéité atmosphérique automatisé. Lorsqu'elle est alimentée, elle assure un passage rapide et sûr entre les zones pressurisées et les zones sous vide en maintenant un joint d'étanchéité atmosphérique et en régulant la pression pendant son fonctionnement. Les colons ne pourront pas la franchir sans disposer de la résistance au vide requise.</VGE_Airlock2x1Door.description>
+
+<!-- EN: airlock door (3x1) -->
+<VGE_Airlock3x1Door.label>porte anti-vide (3x1)</VGE_Airlock3x1Door.label>
+<!-- EN: A specialized, heavily reinforced door that functions as a physical security barrier and an automated atmospheric seal. When powered, it ensures a rapid, safe transition between pressurized and vacuum areas by maintaining an atmospheric seal and managing pressure during operation. Colonists will not cross it without required vacuum resistance. -->
+<VGE_Airlock3x1Door.description>Une porte spécialisée et fortement renforcée qui fait office à la fois de barrière de sécurité physique et de joint d'étanchéité atmosphérique automatisé. Lorsqu'elle est alimentée, elle assure un passage rapide et sûr entre les zones pressurisées et les zones sous vide en maintenant un joint d'étanchéité atmosphérique et en régulant la pression pendant son fonctionnement. Les colons ne pourront pas la franchir sans disposer de la résistance au vide requise.</VGE_Airlock3x1Door.description>
+
+<!-- EN: airlock door (5x1) -->
+<VGE_Airlock5x1Door.label>porte anti-vide (5x1)</VGE_Airlock5x1Door.label>
+<!-- EN: A specialized, heavily reinforced door that functions as a physical security barrier and an automated atmospheric seal. When powered, it ensures a rapid, safe transition between pressurized and vacuum areas by maintaining an atmospheric seal and managing pressure during operation. Colonists will not cross it without required vacuum resistance. -->
+<VGE_Airlock5x1Door.description>Une porte spécialisée et fortement renforcée qui fait office à la fois de barrière de sécurité physique et de joint d'étanchéité atmosphérique automatisé. Lorsqu'elle est alimentée, elle assure un passage rapide et sûr entre les zones pressurisées et les zones sous vide en maintenant un joint d'étanchéité atmosphérique et en régulant la pression pendant son fonctionnement. Les colons ne pourront pas la franchir sans disposer de la résistance au vide requise.</VGE_Airlock5x1Door.description>
+
+<!-- EN: airlock door (1x1) -->
+<VGE_AirlockDoor.label>porte anti-vide (1x1)</VGE_AirlockDoor.label>
+<!-- EN: A specialized, heavily reinforced door that functions as a physical security barrier and an automated atmospheric seal. When powered, it ensures a rapid, safe transition between pressurized and vacuum areas by maintaining an atmospheric seal and managing pressure during operation. Colonists will not cross it without required vacuum resistance. -->
+<VGE_AirlockDoor.description>Une porte spécialisée et fortement renforcée qui fait office à la fois de barrière de sécurité physique et de joint d'étanchéité atmosphérique automatisé. Lorsqu'elle est alimentée, elle assure un passage rapide et sûr entre les zones pressurisées et les zones sous vide en maintenant un joint d'étanchéité atmosphérique et en régulant la pression pendant son fonctionnement. Les colons ne pourront pas la franchir sans disposer de la résistance au vide requise.</VGE_AirlockDoor.description>
+
+
+<!-- EN: anticraft emitter -->
+<VGE_AnticraftEmitter.label>émetteur anti-navire</VGE_AnticraftEmitter.label>
+<!-- EN: A large, gravship-mounted energy weapon that projects a concentrated cutting beam capable of slicing through armor and hull plating. Designed to counter enemy gravships in orbit, it unleashes devastating continuous fire. Requires a linked targeting terminal with an operator to function. Uses a lot of power to fire. -->
+<VGE_AnticraftEmitter.description>Une arme énergétique de grande taille, montée sur un vaisseau gravitationnel, qui projette un faisceau tranchant concentré capable de transpercer les blindages et le blindage de coque. Conçue pour contrer les vaisseaux gravitationnels ennemis en orbite, elle déchaîne un feu continu dévastateur. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Son tir consomme beaucoup d'énergie.</VGE_AnticraftEmitter.description>
+
+<!-- EN: anticraft emitter beam -->
+<VGE_Bullet_AnticraftEmitter.label>faisceau d'émetteur anti-navire</VGE_Bullet_AnticraftEmitter.label>
+
+<!-- EN: Gauss howitzer shot -->
+<VGE_Bullet_GaussHowitzer.label>tir d'obusier gauss</VGE_Bullet_GaussHowitzer.label>
+
+<!-- EN: autocannon shell -->
+<VGE_Bullet_GravshipAutocannon.label>obus d'autocanon</VGE_Bullet_GravshipAutocannon.label>
+
+<!-- EN: uranium slug -->
+<VGE_Bullet_GravshipUraniumSlug.label>projectile d'uranium</VGE_Bullet_GravshipUraniumSlug.label>
+
+<!-- EN: gauss howitzer -->
+<VGE_GaussHowitzer.label>obusier gauss</VGE_GaussHowitzer.label>
+<!-- EN: A triple-barrel electromagnetic artillery piece that fires dense uranium slugs at high velocity. Designed for both local bombardments and long-range engagements, it can also target other gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+<VGE_GaussHowitzer.description>Pièce d'artillerie électromagnétique à triple canon qui tire des projectiles d'uranium dense à grande vitesse. Conçue aussi bien pour les bombardements locaux que pour les engagements à longue portée, elle peut également prendre pour cible d'autres vaisseaux gravitationnels en orbite. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Elle est alimentée directement par le moteur à graviton.</VGE_GaussHowitzer.description>
+<!-- EN: Uranium slugs -->
+<VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>Projectile d'uranium</VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Uranium slugs -->
+<VGE_GaussHowitzer.comps.CompRefuelable.fuelLabel>Projectile d'uranium</VGE_GaussHowitzer.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: gravmine -->
+<VGE_Gravmine.label>mine à graviton</VGE_Gravmine.label>
+<!-- EN: A high-explosive device designed for space-based combat. It features a large detection radius that triggers a powerful blast detonation upon the approach of any target, including enemy gravships. It can only be constructed in space. -->
+<VGE_Gravmine.description>Dispositif hautement explosif conçu pour le combat spatial. Il dispose d'un large rayon de détection qui déclenche une puissante déflagration dès l'approche de n'importe quelle cible, y compris les vaisseaux gravitationnels ennemis. Ne peut être construit que dans l'espace.</VGE_Gravmine.description>
+
+<!-- EN: gravship autocannon turret -->
+<VGE_GravshipAutocannonTurret.label>tourelle autocanon pour vaisseau</VGE_GravshipAutocannonTurret.label>
+<!-- EN: A compact gravship-mounted automatic turret. Its large-caliber shells do heavy damage over significant ranges, but despite its efficiency, the barrel must be refurbished after heavy use. It cannot fire at close-up targets, and may explode when damaged. Needs to be constructed on substructure. -->
+<VGE_GravshipAutocannonTurret.description>Une tourelle automatique compacte montée sur un vaisseau gravitationnel. Ses obus de gros calibre infligent d'importants dégâts à des portées considérables, mais malgré son efficacité, le canon doit être remis en état après une utilisation intensive. Elle ne peut pas tirer sur des cibles rapprochées et peut exploser lorsqu'elle est endommagée. Doit être construite sur une sous-structure.</VGE_GravshipAutocannonTurret.description>
+<!-- EN: Steel -->
+<VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelGizmoLabel>Munition</VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Steel -->
+<VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelLabel>Munition (acier)</VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: gravship minigun turret -->
+<VGE_GravshipMinigunTurret.label>tourelle minigun pour vaisseau</VGE_GravshipMinigunTurret.label>
+<!-- EN: A compact gravship-mounted heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged. -->
+<VGE_GravshipMinigunTurret.description>Une tourelle automatique lourde et compacte montée sur un vaisseau gravitationnel. Son mécanisme à canons multiples permet un tir soutenu à grande vitesse, réduisant en miettes les cibles légèrement blindées à moyenne portée. Elle peut exploser lorsqu'elle est endommagée. Doit être construite sur une sous-structure.</VGE_GravshipMinigunTurret.description>
+<!-- EN: Steel -->
+<VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>Munition</VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Steel -->
+<VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelLabel>Munition (acier)</VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: gravship uranium slug turret -->
+<VGE_GravshipUraniumSlugTurret.label>tourelle de précision pour vaisseau</VGE_GravshipUraniumSlugTurret.label>
+<!-- EN: A compact gravship-mounted armor-piercing turret. Its ultra-dense uranium shells can punch through heavy armor, but it requires new uranium slugs to be loaded after use. More efficient than its ground version, it consumes fewer slugs per shot. It's more accurate at longer ranges, and can't fire at all close up. May explode when damaged. Needs to be constructed on substructure. -->
+<VGE_GravshipUraniumSlugTurret.description>Une tourelle compacte perforante montée sur un vaisseau gravitationnel. Ses projectiles en uranium ultra-dense peuvent transpercer les blindages lourds, mais nécessite le rechargement de nouveaux projectiles en uranium après chaque utilisation. Plus efficace que sa version terrestre, elle consomme moins de projectiles par tir. Elle est plus précise à longue portée et ne peut pas du tout tirer de près. Peut exploser lorsqu'elle est endommagée. Doit être construite sur une sous-structure.</VGE_GravshipUraniumSlugTurret.description>
+<!-- EN: Uranium -->
+<VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>Munition</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Uranium -->
+<VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelLabel>Munition (uranium)</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: anticraft emitter -->
+<VGE_Gun_AnticraftEmitter.label>émetteur anti-navire</VGE_Gun_AnticraftEmitter.label>
+<!-- EN: A large energy weapon that projects a cutting beam. -->
+<VGE_Gun_AnticraftEmitter.description>Une arme à énergie de grande taille qui projette un faisceau tranchant.</VGE_Gun_AnticraftEmitter.description>
+<!-- EN: anticraft emitter -->
+<VGE_Gun_AnticraftEmitter.verbs.Verb_ShootWithWorldTargeting.label>émetteur anti-navire</VGE_Gun_AnticraftEmitter.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: gauss howitzer -->
+<VGE_Gun_GaussHowitzer.label>obusier gauss</VGE_Gun_GaussHowitzer.label>
+<!-- EN: A triple-barrel electromagnetic artillery piece. -->
+<VGE_Gun_GaussHowitzer.description>Une pièce d'artillerie électromagnétique à triple canon.</VGE_Gun_GaussHowitzer.description>
+<!-- EN: gauss howitzer -->
+<VGE_Gun_GaussHowitzer.verbs.Verb_ShootWithSmoke.label>obusier gauss</VGE_Gun_GaussHowitzer.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: gravship autocannon -->
+<VGE_Gun_GravshipAutocannon.label>autocanon pour vaisseau</VGE_Gun_GravshipAutocannon.label>
+<!-- EN: gravship autocannon -->
+<VGE_Gun_GravshipAutocannon.verbs.Verb_Shoot.label>autocanon pour vaisseau</VGE_Gun_GravshipAutocannon.verbs.Verb_Shoot.label>
+
+<!-- EN: gravship minigun -->
+<VGE_Gun_GravshipMinigun.label>minigun pour vaisseau</VGE_Gun_GravshipMinigun.label>
+<!-- EN: gravship minigun -->
+<VGE_Gun_GravshipMinigun.verbs.Verb_Shoot.label>minigun pour vaisseau</VGE_Gun_GravshipMinigun.verbs.Verb_Shoot.label>
+
+<!-- EN: gravship uranium slug gun -->
+<VGE_Gun_GravshipUraniumSlug.label>canon de précision pour vaisseau</VGE_Gun_GravshipUraniumSlug.label>
+<!-- EN: gravship uranium slug gun -->
+<VGE_Gun_GravshipUraniumSlug.verbs.Verb_Shoot.label>canon de précision pour vaisseau</VGE_Gun_GravshipUraniumSlug.verbs.Verb_Shoot.label>
+
+<!-- EN: javelin launcher -->
+<VGE_Gun_JavelinLauncher.label>lanceur de javelots</VGE_Gun_JavelinLauncher.label>
+<!-- EN: A multi-tube javelin launcher for gravship use. Requires a linked, manned targeting terminal to operate. -->
+<VGE_Gun_JavelinLauncher.description>Un lanceur de javelots à tubes multiples destiné aux vaisseaux gravitationnels. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner.</VGE_Gun_JavelinLauncher.description>
+<!-- EN: javelin launcher -->
+<VGE_Gun_JavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>lanceur de javelots</VGE_Gun_JavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: javelin launcher -->
+<VGE_JavelinLauncher.label>lanceur de javelots</VGE_JavelinLauncher.label>
+<!-- EN: A heavy multi-tube missile platform that fires a spread of 12 long-range guided astrofuel-propelled javelins. Designed for saturation strikes against surface targets and rival gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+<VGE_JavelinLauncher.description>Une plateforme lourde à tubes multiples capable de lancer une salve de 12 javelots guidés à longue portée, propulsés à l'astrofuel. Conçue pour mener des frappes de saturation contre des cibles au sol et des vaisseaux gravitationnels adverses en orbite. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Elle est alimentée directement par le moteur à graviton.</VGE_JavelinLauncher.description>
+<!-- EN: Astrofuel -->
+<VGE_JavelinLauncher.comps.CompRefuelable.fuelGizmoLabel>Astrofuel</VGE_JavelinLauncher.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Astrofuel -->
+<VGE_JavelinLauncher.comps.CompRefuelable.fuelLabel>Astrofuel</VGE_JavelinLauncher.comps.CompRefuelable.fuelLabel>
+<!-- EN: Missing rockets -->
+<VGE_JavelinLauncher.comps.CompRefuelable.outOfFuelMessage>Roquettes manquantes</VGE_JavelinLauncher.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: large gravship shield generator -->
+<VGE_LargeGravshipShieldGenerator.label>grand générateur de bouclier pour vaisseau</VGE_LargeGravshipShieldGenerator.label>
+<!-- EN: A large-scale shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use. Active shields generate structural heat which if not absorbed by heatsinks, will be vented into the gravship. One gravship can support two large gravship shield generators. -->
+<VGE_LargeGravshipShieldGenerator.description>Dispositif de bouclier à grande échelle capable de protéger un vaisseau gravitationnel. Il module le champ gravitationnel afin de créer une surface répulsive de courte durée qui bloque les projectiles. Il est efficace contre les tirs normaux et les obus de mortier. Les occupants peuvent continuer à tirer vers l'extérieur. Il doit être chargé avant utilisation. Les boucliers actifs génèrent de la chaleur structurelle qui, si elle n'est pas absorbée par des dissipateurs thermiques, sera évacuée à l'intérieur du vaisseau gravitationnel. Un vaisseau gravitationnel peut accueillir deux grands générateurs de bouclier pour vaisseau.</VGE_LargeGravshipShieldGenerator.description>
+<!-- EN: activate -->
+<VGE_LargeGravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>activer</VGE_LargeGravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
+
+<!-- EN: Javelin rocket -->
+<VGE_Rocket_JavelinLauncherRocket.label>roquette javelot</VGE_Rocket_JavelinLauncherRocket.label>
+
+<!-- EN: targeting console -->
+<VGE_TargetingConsole.label>console de ciblage</VGE_TargetingConsole.label>
+<!-- EN: A large targeting console capable of managing up to three gravship artillery pieces. Requires a crew member to manually aim and fire the weapons. It draws power directly from the grav engine. -->
+<VGE_TargetingConsole.description>Une grande console de ciblage capable de gérer jusqu'à trois pièces d'artillerie du vaisseau gravitationnel. Elle nécessite la présence d'un membre d'équipage, un opérateur, pour viser et tirer manuellement avec les armes. Elle est alimentée directement par le moteur à graviton.</VGE_TargetingConsole.description>
+
+
+<!-- EN: destroyed astrofuel generator -->
+<VGE_DestroyedAstrofuelGenerator.label>générateur d'astrofuel détruit</VGE_DestroyedAstrofuelGenerator.label>
+<!-- EN: Destroyed astrofuel generator, which was once capable of converting astrofuel into power. -->
+<VGE_DestroyedAstrofuelGenerator.description>Générateur d'astrofuel détruit, qui était autrefois capable de transformer l'astrofuel en énergie.</VGE_DestroyedAstrofuelGenerator.description>
+
+<!-- EN: destroyed astrofuel synthesizer -->
+<VGE_DestroyedAstrofuelSynthesizer.label>synthétiseur d'astrofuel détruit</VGE_DestroyedAstrofuelSynthesizer.label>
+<!-- EN: The ruined remains of a specialized structure that once refined chemfuel into high-grade astrofuel. It is no longer connected to the astrofuel pipe network or any astrofuel tanks and cannot operate. -->
+<VGE_DestroyedAstrofuelSynthesizer.description>Les vestiges d'une installation spécialisée qui servait autrefois à transformer du chemfuel en astrofuel de haute qualité. Elle n'est plus reliée au réseau de conduit d'astrofuel ni à aucun réservoir d'astrofuel et ne peut plus fonctionner.</VGE_DestroyedAstrofuelSynthesizer.description>
+
+<!-- EN: destroyed astropurifier -->
+<VGE_DestroyedAstropurifier.label>astropurificateur détruit</VGE_DestroyedAstropurifier.label>
+<!-- EN: A gravtech unit that enhanced the precision and stability of astrofuel refinement. Broken down beyond repair now. -->
+<VGE_DestroyedAstropurifier.description>Une unité gravtech qui améliorait la précision et la stabilité du raffinage de l'astrofuel. Elle est désormais hors d'usage.</VGE_DestroyedAstropurifier.description>
+
+<!-- EN: destroyed auxiliary astrofuel tank -->
+<VGE_DestroyedAuxiliaryAstrofuelTank.label>réservoir auxiliaire d'astrofuel détruit</VGE_DestroyedAuxiliaryAstrofuelTank.label>
+<!-- EN: This compact tank once stored astrofuel for thrusters, but it has been destroyed. Its frame still holds recoverable materials. -->
+<VGE_DestroyedAuxiliaryAstrofuelTank.description>Ce réservoir compact contenait autrefois de l'astrofuel pour les propulseurs, mais il a été détruit. Sa structure renferme encore des matériaux récupérables.</VGE_DestroyedAuxiliaryAstrofuelTank.description>
+
+<!-- EN: destroyed auxiliary oxygen tank -->
+<VGE_DestroyedAuxiliaryOxygenTank.label>réservoir d'oxygène auxiliaire détruit</VGE_DestroyedAuxiliaryOxygenTank.label>
+<!-- EN: This compact tank once supplied oxygen to the gravship, but it’s now broken and useless. Some steel can still be salvaged from it. -->
+<VGE_DestroyedAuxiliaryOxygenTank.description>Ce réservoir compact alimentait autrefois le vaisseau gravitationnel en oxygène, mais il est désormais hors d'usage et ne sert plus à rien. On peut toutefois en récupérer un peu d'acier.</VGE_DestroyedAuxiliaryOxygenTank.description>
+
+<!-- EN: destroyed capacitor harmonizer -->
+<VGE_DestroyedCapacitorHarmonizer.label>harmoniseur de condensateurs détruit</VGE_DestroyedCapacitorHarmonizer.label>
+<!-- EN: A blown up device that balanced and synchronized energy flow between capacitors. Can be deconstructed to yield some resources back. -->
+<VGE_DestroyedCapacitorHarmonizer.description>Un dispositif qui a explosé et qui assurait l'équilibre et la synchronisation du flux d'énergie entre les condensateurs. Il peut être démonté pour récupérer quelques ressources.</VGE_DestroyedCapacitorHarmonizer.description>
+
+<!-- EN: destroyed co-pilot console -->
+<VGE_DestroyedCopilotConsole.label>console de copilote détruite</VGE_DestroyedCopilotConsole.label>
+<!-- EN: A broken control panel that once supported the pilot console, now reduced to scrap. -->
+<VGE_DestroyedCopilotConsole.description>Un panneau de commande cassé qui, autrefois, soutenait la console de pilotage, et qui n'est plus aujourd'hui qu'un tas de ferraille.</VGE_DestroyedCopilotConsole.description>
+
+<!-- EN: destroyed engineering console -->
+<VGE_DestroyedEngineeringConsole.label>console d'ingénierie détruite</VGE_DestroyedEngineeringConsole.label>
+<!-- EN: A shattered interface that was used to monitor the maintenance status of all gravship components. Can be salvaged for some scrap. -->
+<VGE_DestroyedEngineeringConsole.description>Une interface brisée qui servait à surveiller l'état de maintenance de tous les composants du vaisseau gravitationnel. Peut être recyclée pour en tirer un peu de ferraille.</VGE_DestroyedEngineeringConsole.description>
+
+<!-- EN: destroyed flight computer -->
+<VGE_DestroyedFlightComputer.label>ordinateur de bord détruit</VGE_DestroyedFlightComputer.label>
+<!-- EN: A completely destroyed computational unit that used to optimize gravdata collection. Can be disassembled to yield whatever components it has left. -->
+<VGE_DestroyedFlightComputer.description>Une unité de calcul entièrement détruite qui servait à optimiser la collecte de gravidonnées. Elle peut être démontée pour récupérer les composants restants.</VGE_DestroyedFlightComputer.description>
+
+<!-- EN: destroyed astrofuel optimizer -->
+<VGE_DestroyedFuelOptimizer.label>optimiseur d'astrofuel détruit</VGE_DestroyedFuelOptimizer.label>
+<!-- EN: A destroyed gravtech unit that once allowed grav engine lift to coordinate more efficiently with traditional thrusters. Nothing but scrap now. -->
+<VGE_DestroyedFuelOptimizer.description>Une unité gravtech détruite qui, autrefois, permettait à la portance du moteur à graviton de se coordonner plus efficacement avec les propulseurs traditionnels. Ce n'est plus qu'un tas de ferraille aujourd'hui.</VGE_DestroyedFuelOptimizer.description>
+
+<!-- EN: destroyed giant astrofuel tank -->
+<VGE_DestroyedGiantAstrofuelTank.label>grand réservoir d'astrofuel détruit</VGE_DestroyedGiantAstrofuelTank.label>
+<!-- EN: The shattered remains of a monumental astrofuel storage tank, once used to supply fuel for the thrusters on a gravship. Its frame still holds recoverable materials. -->
+<VGE_DestroyedGiantAstrofuelTank.description>Les débris d'un immense réservoir d'astrofuel, qui servait autrefois à alimenter les propulseurs d'un vaisseau gravitationnel. Sa structure contient encore des matériaux récupérables.</VGE_DestroyedGiantAstrofuelTank.description>
+
+<!-- EN: destroyed giant electric thruster -->
+<VGE_DestroyedGiantElectricThruster.label>grand propulseur électrique détruit</VGE_DestroyedGiantElectricThruster.label>
+<!-- EN: This colossal thruster once propelled massive gravships across the orbit, but is now a wreck of twisted metal. Its sheer size means a substantial haul of salvageable materials remains. -->
+<VGE_DestroyedGiantElectricThruster.description>Ce propulseur colossal propulsait autrefois d'énormes vaisseaux gravitationnels à travers l'orbite, mais il n'est plus qu'un amas de métal tordu. Compte tenu de sa taille impressionnante, il reste encore une quantité considérable de matériaux récupérables.</VGE_DestroyedGiantElectricThruster.description>
+
+<!-- EN: destroyed giant thruster -->
+<VGE_DestroyedGiantThruster.label>propulseur électrique détruit</VGE_DestroyedGiantThruster.label>
+<!-- EN: This colossal thruster once propelled massive gravships across the orbit, but is now a wreck of twisted metal. Its sheer size means a substantial haul of salvageable materials remains. -->
+<VGE_DestroyedGiantThruster.description>Ce propulseur colossal propulsait autrefois d'énormes vaisseaux gravitationnels à travers l'orbite, mais il n'est plus qu'un amas de métal tordu. Compte tenu de sa taille impressionnante, il reste encore une quantité considérable de matériaux récupérables.</VGE_DestroyedGiantThruster.description>
+
+<!-- EN: destroyed giant weapon platform -->
+<VGE_DestroyedGiantWeaponPlatform.label>plateforme d'armement géante détruite</VGE_DestroyedGiantWeaponPlatform.label>
+<!-- EN: The remains of a giant orbital station artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage. -->
+<VGE_DestroyedGiantWeaponPlatform.description>Les vestiges d'une gigantesque plateforme d'artillerie de station orbitale, tordue et détruite après la destruction de l'arme qu'elle abritait autrefois. Maintenant, elle ne sert plus qu'à la récupération de matériaux.</VGE_DestroyedGiantWeaponPlatform.description>
+
+<!-- EN: destroyed gravcore power cell -->
+<VGE_DestroyedGravcorePowerCell.label>cellules énergétiques à graviton détruites</VGE_DestroyedGravcorePowerCell.label>
+<!-- EN: A destroyed power generator, once capable of passively harvesting gravitational wave energy and amplifying adjacent power cells. Some resources may still be salvaged from it. -->
+<VGE_DestroyedGravcorePowerCell.description>n générateur d'énergie détruit, qui était autrefois capable de capter passivement l'énergie des ondes gravitationnelles et d'amplifier les cellules d'énergie adjacentes. Il est peut-être encore possible d'en récupérer certaines ressources.</VGE_DestroyedGravcorePowerCell.description>
+
+<!-- EN: destroyed gravcore power coil -->
+<VGE_DestroyedGravcorePowerCoil.label>bobines énergétiques à graviton détruites</VGE_DestroyedGravcorePowerCoil.label>
+<!-- EN: A massive gravtech reactor, now utterly destroyed, with its reinforced coils twisted and inert, can be salvaged for its valuable components. -->
+<VGE_DestroyedGravcorePowerCoil.description>Un réacteur gravtech gigantesque, aujourd'hui complètement détruit, dont les bobines renforcées sont tordues et hors d'usage, peut être récupéré pour ses composants de grande valeur.</VGE_DestroyedGravcorePowerCoil.description>
+
+<!-- EN: destroyed gravship engine -->
+<VGE_DestroyedGravEngine.label>moteur à graviton détruit</VGE_DestroyedGravEngine.label>
+<!-- EN: The collapsed remains of a gravship engine, no longer capable of lifting the vessel. It seems the gravity field collapse did not result in any detonation, so it can still be salvaged for a valuable gravcore. -->
+<VGE_DestroyedGravEngine.description>Les débris d'un moteur à graviton, désormais incapable de faire décoller le vaisseau. Il semble que l'effondrement du champ gravitationnel n'ait provoqué aucune détonation ; il est donc encore possible de le récupérer pour en extraire un cœur à graviton de grande valeur.</VGE_DestroyedGravEngine.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_DestroyedGravEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_DestroyedGravEngine.comps.CompInspectString.inspectString>
+
+<!-- EN: destroyed grav field amplifier -->
+<VGE_DestroyedGravFieldAmplifier.label>expandeur de champ gravitationnel détruit</VGE_DestroyedGravFieldAmplifier.label>
+<!-- EN: The shattered remains of an advanced ultratech device that once dramatically increased a gravship's size and build area. The core systems are utterly destroyed, but a specialized gravcore may still be salvaged from the wreckage. -->
+<VGE_DestroyedGravFieldAmplifier.description>Les débris d'un dispositif ultratech avancé qui, autrefois, augmentait considérablement la taille et la surface de construction d'un vaisseau gravitationnel. Les systèmes centraux sont complètement détruits, mais un cœur à graviton spécialisé pourrait encore être récupéré parmi les débris.</VGE_DestroyedGravFieldAmplifier.description>
+
+<!-- EN: destroyed gravheat absorber -->
+<VGE_DestroyedGravheatAbsorber.label>absorbeur à gravichaleur détruit</VGE_DestroyedGravheatAbsorber.label>
+<!-- EN: A warped, scorched, and inoperable specialized thermal sink, originally used to instantly cool a grav engine, is now useless for its primary function due to melted internal systems and cracked shielding. However, its dense, exotic metal casing and components can still be salvaged. -->
+<VGE_DestroyedGravheatAbsorber.description>Un dissipateur thermique spécialisé, déformé, brûlé et hors d'état de fonctionner, qui servait à l'origine à refroidir instantanément un moteur à graviton, est désormais inutilisable pour sa fonction première en raison de la fusion de ses systèmes internes et de la fissuration de son blindage. Cependant, son boîtier et ses composants, fabriqués dans un métal exotique très dense, peuvent encore être récupérés.</VGE_DestroyedGravheatAbsorber.description>
+
+<!-- EN: destroyed gravhulk engine -->
+<VGE_DestroyedGravhulkEngine.label>moteur à gravihulk détruit</VGE_DestroyedGravhulkEngine.label>
+<!-- EN: The huge, destroyed wreck of a gravhulk engine, no longer operational. It seems the gravity field collapse did not result in any detonation, so it can still be salvaged for a valuable gravcore. -->
+<VGE_DestroyedGravhulkEngine.description>L'énorme épave d'un moteur à gravihulk, détruite et hors d'état de fonctionner. Il semble que l'effondrement du champ gravitationnel n'ait provoqué aucune détonation ; il est donc encore possible d'en récupérer le précieux cœur à graviton.</VGE_DestroyedGravhulkEngine.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_DestroyedGravhulkEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_DestroyedGravhulkEngine.comps.CompInspectString.inspectString>
+
+<!-- EN: destroyed gravjumper engine -->
+<VGE_DestroyedGravjumperEngine.label>moteur à gravisaut détruit</VGE_DestroyedGravjumperEngine.label>
+<!-- EN: The mangled remains of a gravjumper engine, now useless for short-range jumps. It seems the gravity field collapse did not result in any detonation, so it can still be salvaged for a valuable gravcore. -->
+<VGE_DestroyedGravjumperEngine.description>Les restes déchiquetés d'un moteur à gravisaut, désormais inutilisable pour les sauts à courte portée. Il semble que l'effondrement du champ gravitationnel n'ait provoqué aucune détonation ; il est donc encore possible d'en récupérer le précieux cœur à graviton.</VGE_DestroyedGravjumperEngine.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_DestroyedGravjumperEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_DestroyedGravjumperEngine.comps.CompInspectString.inspectString>
+
+<!-- EN: destroyed gravlift -->
+<VGE_DestroyedGravlift.label>gravlift détruit</VGE_DestroyedGravlift.label>
+<!-- EN: A mangled wreck of a complex stabilization device. The core thrusters are fused and the gravitic dampeners shattered, rendering it useless for flight or stability, however, its mass of exotic metals and components can be deconstructed for a valuable resource yield. -->
+<VGE_DestroyedGravlift.description>L'épave déchiquetée d'un dispositif de stabilisation complexe. Les propulseurs centraux ont fondu et les amortisseurs gravitationnels sont brisés, ce qui le rend inutilisable tant pour le vol que pour la stabilité ; toutefois, sa masse de métaux et de composants exotiques peut être démantelée pour en tirer des ressources précieuses.</VGE_DestroyedGravlift.description>
+
+<!-- EN: destroyed gravlock tether -->
+<VGE_DestroyedGravlockTether.label>ancrage à graviton détruit</VGE_DestroyedGravlockTether.label>
+<!-- EN: The ruined remains of a gravlock tether that once anchored an orbital station in place. The core stabilization systems are completely shattered, but its bulky frame can still be deconstructed to yield valuable salvage, including a gravcore. -->
+<VGE_DestroyedGravlockTether.description>Les vestiges d'un ancrage à graviton qui, autrefois, maintenait une station orbitale en place. Les systèmes de stabilisation centraux sont complètement détruits, mais sa structure massive peut encore être démontée pour en récupérer des matériaux de récupération de grande valeur, notamment un cœur à graviton.</VGE_DestroyedGravlockTether.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_DestroyedGravlockTether.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_DestroyedGravlockTether.comps.CompInspectString.inspectString>
+
+<!-- EN: destroyed gravlaunch cloaker -->
+<VGE_DestroyedGravlunchCloaker.label>camouflage de lancement à graviton détruit</VGE_DestroyedGravlunchCloaker.label>
+<!-- EN: The shattered remains of a gravlaunch cloaker that once masked a gravship's energy signature. While it can no longer hide launch signatures, its frame and components can still be salvaged for valuable components. -->
+<VGE_DestroyedGravlunchCloaker.description>Les débris d'un dispositif de camouflage de lancement à graviton qui, autrefois, masquait la signature énergétique d'un vaisseau gravitationnel. Bien qu'il ne puisse plus dissimuler les signatures de lancement, sa structure et ses composants peuvent encore être récupérés pour en extraire des pièces de grande valeur.</VGE_DestroyedGravlunchCloaker.description>
+
+<!-- EN: destroyed gravtech console -->
+<VGE_DestroyedGravtechConsole.label>console gravtech détruite</VGE_DestroyedGravtechConsole.label>
+<!-- EN: An interface used to analyze gravdata, now shattered and useless. The screens are dark and cracked, and the delicate gravdata analysis components are twisted and inoperable. It is nothing more than salvage now. -->
+<VGE_DestroyedGravtechConsole.description>Une interface servant à analyser les gravidonnées, désormais brisée et hors d'usage. Les écrans sont sombres et fissurés, et les composants délicats d'analyse des gravidonnées sont tordus et inutilisables. Ce n'est plus qu'un tas de ferraille désormais.</VGE_DestroyedGravtechConsole.description>
+
+<!-- EN: destroyed gunner subpersona core -->
+<VGE_DestroyedGunnerSubpersonaCore.label>noyau d'IA artilleur détruit</VGE_DestroyedGunnerSubpersonaCore.label>
+<!-- EN: A shattered and inert gravship gunnery core. The advanced processing unit that once housed a specialized combat subpersona is cracked, and the core's connection ports are twisted and useless. It can be salvaged for some complex components. -->
+<VGE_DestroyedGunnerSubpersonaCore.description>Un noyau d'artillerie de vaisseau gravitationnel brisé et hors service. L'unité de traitement avancée qui abritait autrefois une intelligence artificielle de combat spécialisée est fissurée, et les ports de connexion du noyau sont tordus et hors d'usage. Il peut être récupéré pour en extraire certains composants complexes.</VGE_DestroyedGunnerSubpersonaCore.description>
+
+<!-- EN: destroyed industrial astrofuel generator -->
+<VGE_DestroyedIndustrialAstrofuelGenerator.label>générateur industriel d'astrofuel détruit</VGE_DestroyedIndustrialAstrofuelGenerator.label>
+<!-- EN: An industrial-sized, destroyed astrofuel generator, which was once capable of converting astrofuel into power. -->
+<VGE_DestroyedIndustrialAstrofuelGenerator.description>Un générateur d'astrofuel de taille industrielle, aujourd'hui détruit, qui était autrefois capable de transformer l'astrofuel en énergie.</VGE_DestroyedIndustrialAstrofuelGenerator.description>
+
+<!-- EN: destroyed large astrofuel tank -->
+<VGE_DestroyedLargeChemfuelTank.label>réservoir d'astrofuel détruit</VGE_DestroyedLargeChemfuelTank.label>
+<!-- EN: The shattered remains of a massive astrofuel storage tank, once used to supply fuel for the thrusters on a gravship. Its frame still holds recoverable materials. -->
+<VGE_DestroyedLargeChemfuelTank.description>Les débris d'un réservoir de stockage d'astrofuel, qui servait autrefois à alimenter les propulseurs d'un vaisseau gravitationnel. Sa structure contient encore des matériaux récupérables.</VGE_DestroyedLargeChemfuelTank.description>
+
+<!-- EN: destroyed large electric thruster -->
+<VGE_DestroyedLargeElectricThruster.label>propulseur électrique détruit</VGE_DestroyedLargeElectricThruster.label>
+<!-- EN: This powerful thruster once pushed gravships across space, but now it lies broken. Even ruined, it holds some useful salvage. -->
+<VGE_DestroyedLargeElectricThruster.description>Ce puissant propulseur propulsait autrefois des vaisseaux gravitationnels à travers l'espace, mais il gît désormais en ruines. Même dans cet état, il recèle encore quelques pièces récupérables.</VGE_DestroyedLargeElectricThruster.description>
+
+<!-- EN: destroyed large heatsink -->
+<VGE_DestroyedLargeHeatsink.label>grand dissipateur thermique détruit</VGE_DestroyedLargeHeatsink.label>
+<!-- EN: This large heatsink once cooled the gravship’s systems, but it has burned out. Some steel can still be recovered from the wreck. -->
+<VGE_DestroyedLargeHeatsink.description>Ce grand dissipateur thermique servait autrefois à refroidir les systèmes du vaisseau gravitationnel, mais il a grillé. Il est encore possible de récupérer un peu d'acier dans l'épave.</VGE_DestroyedLargeHeatsink.description>
+
+<!-- EN: destroyed large oxygen tank -->
+<VGE_DestroyedLargeOxygenTank.label>grand réservoir d'oxygène détruit</VGE_DestroyedLargeOxygenTank.label>
+<!-- EN: This massive tank once held the gravship's life support, but it is now ruptured and useless. Its immense structure can still yield a good amount of scrap metal. -->
+<VGE_DestroyedLargeOxygenTank.description>Cet immense réservoir abritait autrefois le système de survie du vaisseau gravitationnel, mais il est aujourd'hui fissuré et hors d'usage. Sa structure imposante peut toutefois encore fournir une bonne quantité de ferraille.</VGE_DestroyedLargeOxygenTank.description>
+
+<!-- EN: destroyed large weapon platform -->
+<VGE_DestroyedLargeWeaponPlatform.label>grande plateforme d'armement détruite</VGE_DestroyedLargeWeaponPlatform.label>
+<!-- EN: The remains of a large gravship artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage. -->
+<VGE_DestroyedLargeWeaponPlatform.description>Les vestiges d'une imposante plateforme d'artillerie de vaisseau gravitationnel, tordue et détruite après la destruction de l'arme qu'elle abritait autrefois. Elle ne sert désormais plus qu'à la récupération de ferraille.</VGE_DestroyedLargeWeaponPlatform.description>
+
+<!-- EN: destroyed algae oxygenator -->
+<VGE_DestroyedLifeSupportSystem.label>oxygénateur à algues détruit</VGE_DestroyedLifeSupportSystem.label>
+<!-- EN: A destroyed device that once processed harvested oxyalgae into breathable oxygen. The conversion components are ruptured, and it no longer supplies gas to the oxygen network. -->
+<VGE_DestroyedLifeSupportSystem.description>Un appareil hors d'usage qui, autrefois, transformait les oxyalgues récoltées en oxygène respirable. Ses composants de conversion sont endommagés et il n'alimente plus le réseau d'oxygène.</VGE_DestroyedLifeSupportSystem.description>
+
+<!-- EN: destroyed maintenance hub -->
+<VGE_DestroyedMaintenanceHub.label>centre de maintenance détruit</VGE_DestroyedMaintenanceHub.label>
+<!-- EN: A completely destroyed system that used to optimize and automate routines across the gravship. Can be salvaged for some resources. -->
+<VGE_DestroyedMaintenanceHub.description>Un système entièrement détruit qui servait autrefois à optimiser et à automatiser les routines à bord du vaisseau gravitationnel. Il est possible d'en récupérer certaines ressources.</VGE_DestroyedMaintenanceHub.description>
+
+<!-- EN: destroyed medium weapon platform -->
+<VGE_DestroyedMediumWeaponPlatform.label>plateforme d'armement détruite</VGE_DestroyedMediumWeaponPlatform.label>
+<!-- EN: The remains of a medium gravship artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage. -->
+<VGE_DestroyedMediumWeaponPlatform.description>Les restes d'une plateforme d'artillerie de taille moyenne pour vaisseau gravitationnel, tordue et détruite après la destruction de l'arme qu'elle abritait autrefois. Elle ne sert désormais plus qu'à la récupération de ferraille.</VGE_DestroyedMediumWeaponPlatform.description>
+
+<!-- EN: destroyed oxygen reclaimer -->
+<VGE_DestroyedOxygenReclaimer.label>récupérateur d'oxygène détruit</VGE_DestroyedOxygenReclaimer.label>
+<!-- EN: A broken down unit that extracted traces of oxygen from surrounding gases. Wrecked beyond repair now, can be salvaged for scrap. -->
+<VGE_DestroyedOxygenReclaimer.description>Un appareil hors d'usage qui extrayait des quantités infimes d'oxygène des gaz environnants. Désormais irréparable, il peut être récupéré pour la ferraille.</VGE_DestroyedOxygenReclaimer.description>
+
+<!-- EN: destroyed pilot bridge -->
+<VGE_DestroyedPilotBridge.label>pont de pilotage détruit</VGE_DestroyedPilotBridge.label>
+<!-- EN: The remains of a gravhulk's control interface, shattered and useless for piloting, but still containing salvageable scrap metal. -->
+<VGE_DestroyedPilotBridge.description>Les restes de l'interface de commande d'un gravihulk, brisée et inutilisable pour le pilotage, mais contenant encore de la ferraille récupérable.</VGE_DestroyedPilotBridge.description>
+
+<!-- EN: destroyed pilot cockpit -->
+<VGE_DestroyedPilotCockpit.label>poste de pilotage détruit</VGE_DestroyedPilotCockpit.label>
+<!-- EN: The remains of a gravjumper's control interface, shattered and useless for piloting, but still containing salvageable scrap metal. -->
+<VGE_DestroyedPilotCockpit.description>Les restes de l'interface de commande d'un gravisaut, brisée et inutilisable pour le pilotage, mais contenant encore de la ferraille récupérable.</VGE_DestroyedPilotCockpit.description>
+
+<!-- EN: destroyed pilot console -->
+<VGE_DestroyedPilotConsole.label>console de pilotage détruit</VGE_DestroyedPilotConsole.label>
+<!-- EN: The remains of a gravship's control interface, shattered and useless for piloting, but still containing salvageable scrap metal. -->
+<VGE_DestroyedPilotConsole.description>Les restes de l'interface de commande d'un vaisseau gravitationnel, brisée et inutilisable pour le pilotage, mais contenant encore de la ferraille récupérable.</VGE_DestroyedPilotConsole.description>
+
+<!-- EN: destroyed small electric thruster -->
+<VGE_DestroyedSmallElectricThruster.label>petit propulseur électrique détruit</VGE_DestroyedSmallElectricThruster.label>
+<!-- EN: This thruster once powered the gravship, but it is now wrecked beyond use. Scraps of metal and components can still be taken. -->
+<VGE_DestroyedSmallElectricThruster.description>Ce propulseur alimentait autrefois le vaisseau gravitationnel, mais il est désormais hors d'usage. Il est toutefois encore possible de récupérer des morceaux de métal et des composants.</VGE_DestroyedSmallElectricThruster.description>
+
+<!-- EN: destroyed small weapon platform -->
+<VGE_DestroyedSmallWeaponPlatform.label>petite plateforme d'armement détruite</VGE_DestroyedSmallWeaponPlatform.label>
+<!-- EN: The remains of a small gravship artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage. -->
+<VGE_DestroyedSmallWeaponPlatform.description>Les vestiges d'une petite plateforme d'artillerie de vaisseau gravitationnel, tordue et détruite après la destruction de l'arme qu'elle abritait autrefois. Elle ne sert désormais plus qu'à la récupération de ferraille.</VGE_DestroyedSmallWeaponPlatform.description>
+
+<!-- EN: destroyed targeting console -->
+<VGE_DestroyedTargetingConsole.label>console de ciblage détruite</VGE_DestroyedTargetingConsole.label>
+<!-- EN: The shattered remains of a large targeting console. Its screens are cracked and dark, and its sensitive aiming mechanisms are twisted and inoperable. It is nothing more than salvage now. -->
+<VGE_DestroyedTargetingConsole.description>Les débris d'une grande console de ciblage. Ses écrans sont fissurés et éteints, et ses mécanismes de visée sensibles sont tordus et hors d'usage. Ce n'est plus qu'un tas de ferraille désormais.</VGE_DestroyedTargetingConsole.description>
+
+<!-- EN: destroyed targeting terminal -->
+<VGE_DestroyedTargetingTerminal.label>terminal de ciblage détruit</VGE_DestroyedTargetingTerminal.label>
+<!-- EN: The shattered remains of a targeting terminal. Its screens are cracked and dark, and its sensitive aiming mechanisms are twisted and inoperable. It is nothing more than salvage now. -->
+<VGE_DestroyedTargetingTerminal.description>Les débris d'un terminal de ciblage. Ses écrans sont fissurés et éteints, et ses mécanismes de visée sensibles sont tordus et hors d'usage. Ce n'est plus qu'un tas de ferraille désormais.</VGE_DestroyedTargetingTerminal.description>
+
+<!-- EN: destroyed warcomputer -->
+<VGE_DestroyedWarComputer.label>ordinateur de combat détruit</VGE_DestroyedWarComputer.label>
+<!-- EN: The shattered remains of a warcomputer. Its advanced tactical processing systems are offline and completely unresponsive. While the unit is beyond repair, the core housing contains a valuable, intact gravcore that can still be salvaged. -->
+<VGE_DestroyedWarComputer.description>Les débris d'un ordinateur de combat. Ses systèmes avancés de traitement tactique sont hors service et ne répondent plus du tout. Bien que l'appareil soit irréparable, son boîtier central renferme un cœur à graviton intact et de grande valeur qui peut encore être récupéré.</VGE_DestroyedWarComputer.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_DestroyedWarComputer.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_DestroyedWarComputer.comps.CompInspectString.inspectString>
+
+<!-- EN: grav junk -->
+<VGE_GravJunk.label>débris gravitationnel</VGE_GravJunk.label>
+<!-- EN: A twisted chunk of a grav engine. Doesn't contain anything of value. -->
+<VGE_GravJunk.description>Un morceau tordu d'un moteur gravitationnel. Ne contient rien de valeur.</VGE_GravJunk.description>
+
+
+<!-- EN: ancient gravmine -->
+<VGE_AncientGravmine.label>ancienne mine à graviton</VGE_AncientGravmine.label>
+<!-- EN: An ancient and incredibly unstable high-explosive device designed for space-based combat. It features a large detection radius that triggers a powerful blast detonation upon the approach. -->
+<VGE_AncientGravmine.description>Un engin explosif puissant, ancien et extrêmement instable, conçu pour le combat spatial. Il dispose d'un large rayon de détection qui déclenche une puissante déflagration dès qu'un objet s'en approche.</VGE_AncientGravmine.description>
+
+<!-- EN: ancient signal jammer -->
+<VGE_AncientSignalJammer.label>ancien brouilleur de signaux</VGE_AncientSignalJammer.label>
+<!-- EN: An archaic broadcasting array emitting a high-frequency interference field that cripples long-range communications and disrupts gravship navigational locks. As long as it’s active, gravship or shuttle launches from this area will not be possible, and comms consoles will not be able to be used. It contains a valuable gravcore. -->
+<VGE_AncientSignalJammer.description>Un réseau de diffusion archaïque émettant un champ d'interférences à haute fréquence qui paralyse les communications à longue portée et perturbe les verrouillages de navigation des vaisseaux gravitationnels. Tant qu'il restera actif, aucun lancement de vaisseau gravitationnel ou de navette ne sera possible depuis cette zone, et les consoles de communication ne pourront pas être utilisées. Il contient un cœur à graviton de grande valeur.</VGE_AncientSignalJammer.description>
+<!-- EN: Signal jammer -->
+<VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>Brouilleur de signaux</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered an ancient signal jammer actively preventing vessels from leaving the area. Destroy it to lift the lockdown and obtain a gravcore. -->
+<VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>Vous avez découvert un ancien brouilleur de signaux qui empêche activement les vaisseaux de quitter la zone. Détruisez-le pour stopper les interférences et obtenir un cœur à graviton.</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>
+<!-- EN: Contains: Gravcore -->
+<VGE_AncientSignalJammer.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_AncientSignalJammer.comps.CompInspectString.inspectString>
+
+<!-- EN: anticraft beam -->
+<VGE_Bullet_AnticraftBeam.label>faisceau anti-navire</VGE_Bullet_AnticraftBeam.label>
+
+<!-- EN: defender turret bullet -->
+<VGE_Bullet_DefenderTurret.label>balle de tourelle de défense</VGE_Bullet_DefenderTurret.label>
+
+<!-- EN: gauss bombard shot -->
+<VGE_Bullet_GaussBombard.label>tir de bombarde gauss</VGE_Bullet_GaussBombard.label>
+
+<!-- EN: gauss cannon shot -->
+<VGE_Bullet_GaussCannon.label>tir de supercanon gauss</VGE_Bullet_GaussCannon.label>
+
+<!-- EN: enemy algae oxygenator -->
+<VGE_EnemyAlgaeOxygenator.label>oxygénateur à algues ennemi</VGE_EnemyAlgaeOxygenator.label>
+<!-- EN: A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyAlgaeOxygenator.description>Dispositif essentiel qui transforme les oxyalgues récoltées en oxygène respirable. Il convertit la biomasse en gaz et l'injecte dans le réseau d'oxygène afin d'alimenter les pièces et les équipements pressurisés.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyAlgaeOxygenator.description>
+
+<!-- EN: enemy anticraft beam -->
+<VGE_EnemyAnticraftBeam.label>faisceau anti-navire ennemi</VGE_EnemyAnticraftBeam.label>
+<!-- EN: A massive anti-ship beam weapon intended to destroy flying craft, but also capable of firing onto the surface from space. Ships using ultratech signal jammers can delay the targeting of these weapons.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be destroyed to yield some valuable resources, including a gravcore. -->
+<VGE_EnemyAnticraftBeam.description>Une arme à faisceau anti-navire de grande envergure destinée à détruire les engins volants, mais également capable de tirer depuis l'espace vers la surface. Les vaisseaux équipés de brouilleurs de signaux ultratech peuvent retarder le ciblage de ces armes.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être détruit afin d’en récupérer des ressources précieuses, notamment un cœur à graviton.</VGE_EnemyAnticraftBeam.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_EnemyAnticraftBeam.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyAnticraftBeam.comps.CompInspectString.inspectString>
+<!-- EN: Beam emitter -->
+<VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>Émetteur de faisceau</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered an anticraft beam. This powerful orbital weapon can annihilate any gravship that challenges it. Destroy it to secure the airspace and obtain a gravcore. -->
+<VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>Vous avez découvert un faisceau anti-navire. Cette puissante arme orbitale est capable d'anéantir n'importe quel vaisseau gravitationnel qui oserait l'affronter. Détruisez-le pour sécuriser l'espace aérien et obtenir un cœur à graviton.</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>
+
+<!-- EN: anticraft beam strike -->
+<VGE_EnemyAnticraftBeamStrike.label>frappe de faisceau anti-navire</VGE_EnemyAnticraftBeamStrike.label>
+
+<!-- EN: enemy anticraft caster -->
+<VGE_EnemyAnticraftCaster.label>projecteur tactique ennemi</VGE_EnemyAnticraftCaster.label>
+<!-- EN: A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyAnticraftCaster.description>Une arme à énergie de taille moyenne montée sur un vaisseau gravitationnel, qui tire de courtes rafales de faisceaux tranchants comme des lames de rasoir avec une précision chirurgicale. Conçue pour percer des trous dans les systèmes critiques, cette arme privilégie les frappes rapides et précises au détriment d’un tir de suppression soutenu. Elle est alimentée directement par le moteur à graviton et ne nécessite pas de terminal connecté pour fonctionner.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyAnticraftCaster.description>
+
+<!-- EN: enemy astrofuel synthesizer -->
+<VGE_EnemyAstrofuelSynthesizer.label>synthétiseur d'astrofuel ennemi</VGE_EnemyAstrofuelSynthesizer.label>
+<!-- EN: A specialized structure that refines chemfuel into high-grade astrofuel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyAstrofuelSynthesizer.description>Une structure spécialisée qui raffine le chemfuel en astrofuel de haute qualité.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyAstrofuelSynthesizer.description>
+
+<!-- EN: enemy gauss bombard -->
+<VGE_EnemyGaussBombard.label>bombarde gauss ennemi</VGE_EnemyGaussBombard.label>
+<!-- EN: A heavy, slow-firing electromagnetic launcher that discharges bursts of two kinetic impactors. Designed to bombard locations designated by an orbital bombardment targeter.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGaussBombard.description>Un lanceur électromagnétique lourd à cadence de tir réduite qui projette des salves de deux projectiles cinétiques. Conçu pour bombarder des cibles désignées par un système de ciblage de bombardement orbital.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGaussBombard.description>
+
+<!-- EN: enemy gauss cannon -->
+<VGE_EnemyGaussCannon.label>supercanon gauss ennemi</VGE_EnemyGaussCannon.label>
+<!-- EN: A massive, single-barrel anti-ship cannon that uses powerful electromagnets to launch large metallic darts at extreme velocities. While formidable, ships equipped with ultratech signal jammers can temporarily paralyze its targeting systems, rendering it unable to fire during the disruption.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be destroyed to yield some valuable resources, including a gravcore. -->
+<VGE_EnemyGaussCannon.description>Un canon anti-navire massif à un seul tube qui utilise de puissants électroaimants pour propulser de gros projectiles métalliques à des vitesses extrêmes. Bien que redoutable, les vaisseaux équipés de brouilleurs de signaux de technologie ultratech peuvent temporairement paralyser ses systèmes de ciblage, l'empêchant ainsi de tirer pendant la durée de l'interférence.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être détruit afin d’en récupérer des ressources précieuses, notamment un cœur à graviton.</VGE_EnemyGaussCannon.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_EnemyGaussCannon.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGaussCannon.comps.CompInspectString.inspectString>
+<!-- EN: Gauss cannon -->
+<VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>Supercanon gauss</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered a gauss cannon, a devastating piece of orbital artillery. Destroy it to eliminate the threat and obtain a gravcore. -->
+<VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>Vous avez découvert un supercanon gauss, une pièce d'artillerie orbitale d'une puissance dévastatrice. Détruisez-le pour éliminer la menace et obtenir un cœur à graviton.</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>
+
+<!-- EN: enemy gauss gun -->
+<VGE_EnemyGaussGun.label>canon gauss ennemi</VGE_EnemyGaussGun.label>
+<!-- EN: A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGaussGun.description>Un petit canon électromagnétique à un seul tube qui propulse des projectiles d'uranium compacts à des vitesses extrêmes. Conçu aussi bien pour les bombardements locaux que pour les combats à moyenne portée, il peut également viser d'autres vaisseaux gravitationnels en orbite. Il est alimenté directement par le moteur à graviton et ne nécessite pas de terminal connecté pour fonctionner.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGaussGun.description>
+
+<!-- EN: enemy gauss howitzer -->
+<VGE_EnemyGaussHowitzer.label>obusier gauss ennemi</VGE_EnemyGaussHowitzer.label>
+<!-- EN: A triple-barrel electromagnetic artillery piece that fires dense uranium slugs at high velocity. Designed for both local bombardments and long-range engagements, it can also target other gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGaussHowitzer.description>Pièce d'artillerie électromagnétique à triple canon qui tire des projectiles d'uranium dense à grande vitesse. Conçue aussi bien pour les bombardements locaux que pour les engagements à longue portée, elle peut également prendre pour cible d'autres vaisseaux gravitationnels en orbite. Il est alimenté directement par le moteur à graviton et ne nécessite pas de terminal connecté pour fonctionner.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGaussHowitzer.description>
+
+<!-- EN: enemy giant thruster -->
+<VGE_EnemyGiantThruster.label>grand propulseur ennemi</VGE_EnemyGiantThruster.label>
+<!-- EN: A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGiantThruster.description>Un propulseur astrofuel massif et renforcé, construit à partir d'alliages avancés et d'un revêtement en vaccolithe ultra-dense. Il augmente considérablement la portée et la taille maximale du vaisseau gravitationnel.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGiantThruster.description>
+
+<!-- EN: enemy gravship engine -->
+<VGE_EnemyGravEngine.label>moteur à graviton ennemi</VGE_EnemyGravEngine.label>
+<!-- EN: The ultratech heart of a gravship. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
+<VGE_EnemyGravEngine.description>Le cœur ultratech d'un vaisseau gravitationnel. Le moteur à graviton génère une levée en inversant et en intensifiant l'effet de la gravité dans un champ autour de lui. Ce moteur peut soulever vers le haut, mais ne produit pas de poussée vers l'avant.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses, notamment un cœur à graviton.</VGE_EnemyGravEngine.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_EnemyGravEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravEngine.comps.CompInspectString.inspectString>
+<!-- EN: Gravship engine -->
+<VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>Moteur à graviton</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered an enemy gravship engine. Destroy it to obtain a gravcore and permanently disable the ship's ability to move. -->
+<VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>Vous avez découvert un moteur à graviton ennemi. Détruisez-le pour obtenir un cœur à graviton et empêcher définitivement le vaisseau de se déplacer.</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>
+
+<!-- EN: enemy grav field amplifier -->
+<VGE_EnemyGravFieldAmplifier.label>expandeur de champ gravitationnel ennemi</VGE_EnemyGravFieldAmplifier.label>
+<!-- EN: An advanced ultratech device that dramatically increases the size of a gravship.  It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGravFieldAmplifier.description>Dispositif ultratech avancé qui augmente considérablement la taille d'un vaisseau gravitationnel. Il étend la zone dans laquelle une sous-structure peut être construite et augmente la quantité de sous-structure qu'un vaisseau gravitationnel peut supporter.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGravFieldAmplifier.description>
+
+<!-- EN: enemy grav field extender -->
+<VGE_EnemyGravFieldExtender.label>amplificateur de champ gravitationnel ennemi</VGE_EnemyGravFieldExtender.label>
+<!-- EN: An ultratech device used to increase the size of a gravship. It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGravFieldExtender.description>Un dispositif ultratech utilisé pour augmenter la taille d'un vaisseau gravitationnel. Il étend la zone dans laquelle la sous-structure peut être construite, et augmente la quantité de sous-structure qu'un vaisseau gravitationnel peut supporter.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGravFieldExtender.description>
+
+<!-- EN: enemy gravhulk engine -->
+<VGE_EnemyGravhulkEngine.label>moteur à gravihulk ennemi</VGE_EnemyGravhulkEngine.label>
+<!-- EN: The gravhulk is a colossal class of gravship, engineered to transport entire megacolonies, orbital platforms, or mobile city-cores across the skies of a planet. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
+<VGE_EnemyGravhulkEngine.description>Le gravihulk est un vaisseau gravitationnel de classe colossale, conçu pour transporter des méga-colonies entières, des plateformes orbitales ou des centres urbains mobiles à travers le ciel d'une planète. Le moteur à graviton génère une levée en inversant et en intensifiant l'effet de la gravité dans un champ autour de lui. Ce moteur peut soulever vers le haut, mais ne produit pas de poussée vers l'avant. Il ne peut pas fonctionner loin d'un puits gravitationnel massif comme une planète, il est donc inutile pour les voyages interplanétaires.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses, notamment un cœur à graviton.</VGE_EnemyGravhulkEngine.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_EnemyGravhulkEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravhulkEngine.comps.CompInspectString.inspectString>
+<!-- EN: Gravhulk engine -->
+<VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>Moteur à gravihulk</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered an enemy gravhulk engine. Destroy it to obtain a gravcore and permanently cripple this massive vessel's mobility. -->
+<VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>Vous avez repéré un moteur à gravihulk ennemi. Détruisez-le pour récupérer un cœur à graviton et paralyser définitivement la mobilité de cet immense vaisseau.</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>
+
+<!-- EN: enemy gravjumper engine -->
+<VGE_EnemyGravjumperEngine.label>moteur à gravisaut ennemi</VGE_EnemyGravjumperEngine.label>
+<!-- EN: A compact gravtech engine designed for short-range jumps within a planet's atmosphere. The gravjumper engine creates a brief, localized distortion in gravitational flow, allowing rapid vertical lift, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
+<VGE_EnemyGravjumperEngine.description>Un moteur gravtech compact conçu pour les sauts à courte portée dans l'atmosphère d'une planète. Le moteur à gravisaut crée une brève de distorsion localisée dans le flux gravitationnel, permettant une ascension verticale rapide, mais ne produit pas de poussée vers l'avant. Il ne peut pas fonctionner loin d'un puits gravitationnel massif comme une planète, il est donc inutile pour les voyages interplanétaires.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses, notamment un cœur à graviton.</VGE_EnemyGravjumperEngine.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_EnemyGravjumperEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravjumperEngine.comps.CompInspectString.inspectString>
+<!-- EN: Gravjumper engine -->
+<VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>Moteur à gravisaut</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered an enemy gravjumper engine. Destroy it to obtain a gravcore and permanently disable the vessel's ability to move. -->
+<VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>Vous avez découvert un moteur à gravisaut ennemi. Détruisez-le pour récupérer un cœur à graviton et empêcher définitivement le vaisseau de se déplacer.</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>
+
+<!-- EN: enemy gravlock tether -->
+<VGE_EnemyGravlockTether.label>ancrage à graviton ennemi</VGE_EnemyGravlockTether.label>
+<!-- EN: The gravlock tether is the core stabilization unit of an orbital station, anchoring it in a fixed position. A specialized conversion of the gravhulk engine, this device generates a stabilized gravitational field to maintain the station's orbital trajectory.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
+<VGE_EnemyGravlockTether.description>L’ancrage à graviton est l’unité centrale de stabilisation d’une station orbitale, la maintenant à une position fixe. Dérivé d’une conversion spécialisée du moteur à gravihulk, ce dispositif génère un champ gravitationnel stabilisé afin de maintenir la trajectoire orbitale de la station.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses, notamment un cœur à graviton.</VGE_EnemyGravlockTether.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_EnemyGravlockTether.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravlockTether.comps.CompInspectString.inspectString>
+<!-- EN: Gravlock tether -->
+<VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>Ancrage à graviton</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered an enemy gravlock tether, anchoring an orbital base in place. Destroy it to obtain a gravcore. -->
+<VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>Vous avez repéré un ancrage à graviton ennemi qui maintient une base orbitale en place. Détruisez-le pour obtenir un cœur à graviton.</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>
+
+<!-- EN: enemy gravship autocannon turret -->
+<VGE_EnemyGravshipAutocannonTurret.label>tourelle autocanon pour vaisseau ennemi</VGE_EnemyGravshipAutocannonTurret.label>
+<!-- EN: A compact gravship-mounted automatic turret. Its large-caliber shells do heavy damage over significant ranges, but despite its efficiency, the barrel must be refurbished after heavy use. It cannot fire at close-up targets, and may explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGravshipAutocannonTurret.description>Une tourelle automatique compacte montée sur un vaisseau gravitationnel. Ses obus de gros calibre infligent d'importants dégâts à des portées considérables, mais malgré son efficacité, le canon doit être remis en état après une utilisation intensive. Elle ne peut pas tirer sur des cibles rapprochées et peut exploser lorsqu'elle est endommagée.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGravshipAutocannonTurret.description>
+
+<!-- EN: enemy gravship light -->
+<VGE_EnemyGravshipLight_red.label>lumière pour vaisseau ennemi</VGE_EnemyGravshipLight_red.label>
+<!-- EN: An ancient light containing a long-lasting battery. -->
+<VGE_EnemyGravshipLight_red.description>Une ancienne lampe équipée d'une batterie longue durée.</VGE_EnemyGravshipLight_red.description>
+
+<!-- EN: enemy gravship minigun turret -->
+<VGE_EnemyGravshipMinigunTurret.label>tourelle minigun pour vaisseau ennemi</VGE_EnemyGravshipMinigunTurret.label>
+<!-- EN: A compact gravship-mounted heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGravshipMinigunTurret.description>Une tourelle automatique lourde et compacte montée sur un vaisseau gravitationnel. Son mécanisme à canons multiples permet un tir soutenu à grande vitesse, réduisant en miettes les cibles légèrement blindées à moyenne portée. Elle peut exploser lorsqu'elle est endommagée. Doit être construite sur une sous-structure.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGravshipMinigunTurret.description>
+
+<!-- EN: enemy gravship uranium slug turret -->
+<VGE_EnemyGravshipUraniumSlugTurret.label>tourelle de précision pour vaisseau ennemi</VGE_EnemyGravshipUraniumSlugTurret.label>
+<!-- EN: A compact gravship-mounted armor-piercing turret. Its ultra-dense uranium shells can punch through heavy armor, but it requires new uranium slugs to be loaded after use. More efficient than its ground version, it consumes fewer slugs per shot. It's more accurate at longer ranges, and can't fire at all close up. May explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyGravshipUraniumSlugTurret.description>Une tourelle compacte perforante montée sur un vaisseau gravitationnel. Ses projectiles en uranium ultra-dense peuvent transpercer les blindages lourds, mais nécessite le rechargement de nouveaux projectiles en uranium après chaque utilisation. Plus efficace que sa version terrestre, elle consomme moins de projectiles par tir. Elle est plus précise à longue portée et ne peut pas du tout tirer de près. Peut exploser lorsqu'elle est endommagée.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyGravshipUraniumSlugTurret.description>
+
+<!-- EN: enemy javelin launcher -->
+<VGE_EnemyJavelinLauncher.label>lanceur de javelots ennemi</VGE_EnemyJavelinLauncher.label>
+<!-- EN: A heavy multi-tube missile platform that fires a spread of 12 long-range guided astrofuel-propelled javelins. Designed for saturation strikes against surface targets and rival gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyJavelinLauncher.description>Une plateforme lourde à tubes multiples capable de lancer une salve de 12 javelots guidés à longue portée, propulsés à l'astrofuel. Conçue pour mener des frappes de saturation contre des cibles au sol et des vaisseaux gravitationnels adverses en orbite. Il est alimenté directement par le moteur à graviton et ne nécessite pas de terminal connecté pour fonctionner.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyJavelinLauncher.description>
+
+<!-- EN: enemy javelin pod -->
+<VGE_EnemyJavelinPod.label>lance-javelots multiples ennemi</VGE_EnemyJavelinPod.label>
+<!-- EN: A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyJavelinPod.description>Une plateforme compacte à tubes multiples qui lance une salve de six javelots guidés d'astrofuel. Conçue pour des frappes rapides et puissantes contre les vaisseaux gravitationnels exposés et les forces de surface non blindées. Il est alimenté directement par le moteur à graviton et ne nécessite pas de terminal connecté pour fonctionner.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyJavelinPod.description>
+
+<!-- EN: large enemy shield generator -->
+<VGE_EnemyLargeShieldGenerator.label>grand générateur de bouclier ennemi</VGE_EnemyLargeShieldGenerator.label>
+<!-- EN: A large-scale shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyLargeShieldGenerator.description>Dispositif de bouclier à grande échelle capable de protéger un vaisseau gravitationnel. Il module le champ gravitationnel afin de créer une surface répulsive de courte durée qui bloque les projectiles. Il est efficace contre les tirs normaux et les obus de mortier. Les occupants peuvent continuer à tirer vers l'extérieur. Il doit être chargé avant utilisation.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyLargeShieldGenerator.description>
+
+<!-- EN: enemy large thruster -->
+<VGE_EnemyLargeThruster.label>propulseur ennemi</VGE_EnemyLargeThruster.label>
+<!-- EN: An advanced astrofuel thruster with a heat-resistant vacstone liner. It greatly increases the range and maximum size of the gravship.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyLargeThruster.description>Un propulseur avancé d'astrofuel avec un revêtement en vaccolithe résistant à la chaleur. Il augmente considérablement la portée et la taille maximale du vaisseau gravitationnel.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyLargeThruster.description>
+
+<!-- EN: enemy oxygen pump -->
+<VGE_EnemyOxygenPump.label>pompe à oxygène ennemi</VGE_EnemyOxygenPump.label>
+<!-- EN: A unit connected to the gravship’s life support network. It keeps rooms heated and pressurized. -->
+<VGE_EnemyOxygenPump.description>Une unité reliée au réseau de survie du vaisseau gravitationnel. Elle assure le confort thermique et la pressurisation des pièces.</VGE_EnemyOxygenPump.description>
+
+<!-- EN: enemy pilot bridge -->
+<VGE_EnemyPilotBridge.label>pont de pilotage ennemi</VGE_EnemyPilotBridge.label>
+<!-- EN: An interface that allows launching and piloting a gravhulk. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyPilotBridge.description>Une interface qui permet de lancer et de piloter un gravihulk. Elle tire son énergie directement du moteur à gravihulk.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyPilotBridge.description>
+
+<!-- EN: enemy pilot cockpit -->
+<VGE_EnemyPilotCockpit.label>poste de pilotage ennemi</VGE_EnemyPilotCockpit.label>
+<!-- EN: An interface that allows launching and piloting a gravjumper. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyPilotCockpit.description>Une interface qui permet de lancer et de piloter un gravisaut. Elle tire son énergie directement du moteur à gravisaut.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyPilotCockpit.description>
+
+<!-- EN: enemy pilot console -->
+<VGE_EnemyPilotConsole.label>console de pilotage ennemi</VGE_EnemyPilotConsole.label>
+<!-- EN: An interface that allows launching and piloting a gravship. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyPilotConsole.description>Une interface qui permet de lancer et de piloter un vaisseau gravitationnel. Elle puise l'énergie directement du moteur à graviton.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyPilotConsole.description>
+
+<!-- EN: enemy point defense turret -->
+<VGE_EnemyPointDefenseTurret.label>tourelle de défense ponctuelle ennemi</VGE_EnemyPointDefenseTurret.label>
+<!-- EN: A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyPointDefenseTurret.description>Une tourelle défensive spécialisée conçue exclusivement pour le vaisseau gravitationnel. Elle intercepte les projectiles explosifs et les capsules de largage entrantes dans son rayon de protection, mais ne peut pas engager de cibles au sol. Les chances d'interception varient en fonction de la vitesse de la cible.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyPointDefenseTurret.description>
+
+<!-- EN: enemy shield generator -->
+<VGE_EnemyShieldGenerator.label>générateur de bouclier ennemi</VGE_EnemyShieldGenerator.label>
+<!-- EN: A shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyShieldGenerator.description>Un dispositif de bouclier qui peut protéger un vaisseau gravitationnel. Il module le champ gravitationnel pour créer une surface de répulsion de courte durée qui bloque les projectiles. Il fonctionne contre les tirs normaux et les mortiers. Ceux à l'intérieur peuvent toujours tirer vers l'extérieur.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyShieldGenerator.description>
+
+<!-- EN: enemy signal jammer -->
+<VGE_EnemySignalJammer.label>brouilleur de signaux ennemi</VGE_EnemySignalJammer.label>
+<!-- EN: An advanced jamming array that disrupts local guidance signals, preventing the deployment of gravships and drop pods in its immediate vicinity. This particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemySignalJammer.description>Un système de brouillage avancé qui perturbe les signaux de guidage locaux, empêchant ainsi le déploiement de vaisseaux gravitationnels et de capsules de largage à proximité immédiate.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemySignalJammer.description>
+
+<!-- EN: enemy small thruster -->
+<VGE_EnemySmallThruster.label>petit propulseur ennemi</VGE_EnemySmallThruster.label>
+<!-- EN: An astrofuel thruster that increases the range and maximum size of the gravship.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemySmallThruster.description>Un propulseur d'astrofuel qui augmente la portée et la taille maximale d'un vaisseau gravitationnel.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemySmallThruster.description>
+
+<!-- EN: enemy targeting console -->
+<VGE_EnemyTargetingConsole.label>console de ciblage ennemi</VGE_EnemyTargetingConsole.label>
+<!-- EN: A large, enemy targeting console responsible for calibrating the reload sequence of nearby gravship artillery pieces.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyTargetingConsole.description>Une grande console de ciblage ennemi chargée de calibrer la séquence de rechargement des pièces d'artillerie des vaisseaux gravitationnels situés à proximité.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyTargetingConsole.description>
+
+<!-- EN: enemy targeting terminal -->
+<VGE_EnemyTargetingTerminal.label>terminal de ciblage ennemi</VGE_EnemyTargetingTerminal.label>
+<!-- EN: An enemy control terminal responsible for calibrating the nearby gravship artillery turrets.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
+<VGE_EnemyTargetingTerminal.description>Un terminal de contrôle ennemi chargé de calibrer les tourelles d'artillerie des vaisseaux gravitationnels situés à proximité.\n\nCe dispositif appartient à l’ennemi et ne peut être déchiffré ni déverrouillé. Il peut néanmoins être démantelé afin d’en récupérer des ressources précieuses.</VGE_EnemyTargetingTerminal.description>
+
+<!-- EN: defender turret gun -->
+<VGE_Gun_DefenderTurret.label>canon de tourelle de défense</VGE_Gun_DefenderTurret.label>
+<!-- EN: A simple automatic gun made to be mounted on a turret. -->
+<VGE_Gun_DefenderTurret.description>Une mitrailleuse simple, conçue pour être montée sur une tourelle.</VGE_Gun_DefenderTurret.description>
+<!-- EN: defender turret gun -->
+<VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>canon de tourelle de défense</VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>
+
+<!-- EN: enemy anticraft beam -->
+<VGE_Gun_EnemyAnticraftBeam.label>faisceau anti-navire ennemi</VGE_Gun_EnemyAnticraftBeam.label>
+<!-- EN: enemy anticraft beam -->
+<VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>faisceau anti-navire ennemi</VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>
+
+<!-- EN: enemy anticraft caster -->
+<VGE_Gun_EnemyAnticraftCaster.label>projecteur tactique ennemi</VGE_Gun_EnemyAnticraftCaster.label>
+<!-- EN: enemy anticraft caster -->
+<VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>projecteur tactique ennemi</VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: enemy gauss bombard -->
+<VGE_Gun_EnemyGaussBombard.label>bombarde gauss ennemi</VGE_Gun_EnemyGaussBombard.label>
+<!-- EN: A heavy, slow-firing electromagnetic launcher. -->
+<VGE_Gun_EnemyGaussBombard.description>Un lanceur électromagnétique lourd à cadence de tir réduite.</VGE_Gun_EnemyGaussBombard.description>
+<!-- EN: enemy gauss bombard -->
+<VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>bombarde gauss ennemi</VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: enemy gauss cannon -->
+<VGE_Gun_EnemyGaussCannon.label>supercanon gauss ennemi</VGE_Gun_EnemyGaussCannon.label>
+<!-- EN: An incredibly powerful anti-ship gauss artillery mounted on an orbital station. -->
+<VGE_Gun_EnemyGaussCannon.description>Une artillerie gauss anti-navire d'une puissance incroyable, installée sur une station orbitale.</VGE_Gun_EnemyGaussCannon.description>
+<!-- EN: enemy gauss cannon -->
+<VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>supercanon gauss ennemi</VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: enemy gauss gun -->
+<VGE_Gun_EnemyGaussGun.label>canon gauss ennemi</VGE_Gun_EnemyGaussGun.label>
+<!-- EN: enemy gauss gun -->
+<VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>canon gauss ennemi</VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: enemy gauss howitzer -->
+<VGE_Gun_EnemyGaussHowitzer.label>obusier gauss ennemi</VGE_Gun_EnemyGaussHowitzer.label>
+<!-- EN: enemy gauss howitzer -->
+<VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>obusier gauss ennemi</VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: gravship autocannon -->
+<VGE_Gun_EnemyGravshipAutocannon.label>autocanon ennemi</VGE_Gun_EnemyGravshipAutocannon.label>
+<!-- EN: gravship autocannon -->
+<VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>autocanon ennemi</VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>
+
+<!-- EN: gravship minigun -->
+<VGE_Gun_EnemyGravshipMinigun.label>minigun ennemi</VGE_Gun_EnemyGravshipMinigun.label>
+<!-- EN: gravship minigun -->
+<VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>minigun ennemi</VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>
+
+<!-- EN: gravship uranium slug gun -->
+<VGE_Gun_EnemyGravshipUraniumSlug.label>canon de précision ennemi</VGE_Gun_EnemyGravshipUraniumSlug.label>
+<!-- EN: gravship uranium slug gun -->
+<VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>canon de précision ennemi</VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>
+
+<!-- EN: enemy javelin launcher -->
+<VGE_Gun_EnemyJavelinLauncher.label>lanceur de javelots ennemi</VGE_Gun_EnemyJavelinLauncher.label>
+<!-- EN: enemy javelin launcher -->
+<VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>lanceur de javelots ennemi</VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: enemy javelin pod -->
+<VGE_Gun_EnemyJavelinPod.label>lance-javelots multiples ennemi</VGE_Gun_EnemyJavelinPod.label>
+<!-- EN: enemy javelin pod -->
+<VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>lance-javelots multiples ennemi</VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: point defense gun -->
+<VGE_Gun_EnemyPointDefense.label>canon de défense ponctuelle ennemi</VGE_Gun_EnemyPointDefense.label>
+<!-- EN: A rapid-fire gun for point-defense applications. -->
+<VGE_Gun_EnemyPointDefense.description>Un canon à tir rapide pour les applications de défense ponctuelle.</VGE_Gun_EnemyPointDefense.description>
+<!-- EN: point defense gun -->
+<VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>canon de défense ponctuelle ennemi</VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>
+
+<!-- EN: hostile warcomputer -->
+<VGE_HostileWarcomputer.label>ordinateur de combat hostile</VGE_HostileWarcomputer.label>
+<!-- EN: The tactical core of an orbital warplatform. This advanced supercomputer maintains active target locks and manages the platform's long-range artillery systems. It can be accessed and hacked to download a payload of gravdata, scaling based on progress on the currently selected gravtech research project. Destroying or hacking the warcomputer will disable the platform entirely. -->
+<VGE_HostileWarcomputer.description>Le cœur tactique d'une plateforme de combat orbitale. Ce superordinateur avancé maintient le verrouillage actif des cibles et gère les systèmes d'artillerie à longue portée de la plateforme. Il est possible d'y accéder et de le pirater pour télécharger une quantité de gravidonnées, dont le volume dépend de l'avancement du projet de recherche en technologie gravitationnelle actuellement sélectionné. La destruction ou le piratage de l'ordinateur de combat désactivera complètement la plateforme.</VGE_HostileWarcomputer.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_HostileWarcomputer.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_HostileWarcomputer.comps.CompInspectString.inspectString>
+<!-- EN: Warcomputer -->
+<VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>Ordinateur de combat</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>
+<!-- EN: You've discovered a hostile warcomputer running an orbital warplatform. Destroy it to disable all platform weaponry and obtain a gravcore. -->
+<VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>Vous avez repéré un ordinateur de combat hostile qui contrôle une plateforme de combat orbitale. Détruisez-le pour neutraliser l'ensemble des armes de la plateforme et récupérer un cœur à graviton.</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>
+
+<!-- EN: Mote -->
+<VGE_Mote_AnticraftBeam.label>Mote</VGE_Mote_AnticraftBeam.label>
+
+<!-- EN: defender turret -->
+<VGE_Turret_DefenderTurret.label>tourelle de défense</VGE_Turret_DefenderTurret.label>
+<!-- EN: An armored security turret containing containing a built-in power source. -->
+<VGE_Turret_DefenderTurret.description>Une tourelle de sécurité blindée équipée d'une source d'alimentation intégrée.</VGE_Turret_DefenderTurret.description>
+
+
+<!-- EN: exoworm -->
+<VGE_GiantWormspitter_Releaser.label>exo-ver</VGE_GiantWormspitter_Releaser.label>
+<!-- EN: An incoming exoworm. -->
+<VGE_GiantWormspitter_Releaser.description>Un exo-ver en approche.</VGE_GiantWormspitter_Releaser.description>
+
+<!-- EN: space infestation spawner -->
+<VGE_SpaceInfestationSpawner.label>infestation spatiale</VGE_SpaceInfestationSpawner.label>
+<!-- EN: An invisible spawner for space infestation. -->
+<VGE_SpaceInfestationSpawner.description>Une apparition invisible d'une infestation spatiale.</VGE_SpaceInfestationSpawner.description>
+
+
+<!-- EN: charge battery shot -->
+<VGE_Bullet_ChargeBattery.label>tir de batterie de charge</VGE_Bullet_ChargeBattery.label>
+
+<!-- EN: inferno artillery shot -->
+<VGE_Bullet_InfernoArtillery.label>tir d'artillerie inferno</VGE_Bullet_InfernoArtillery.label>
+
+<!-- EN: charge battery -->
+<VGE_Gun_MechanoidChargeBattery.label>batterie de charge</VGE_Gun_MechanoidChargeBattery.label>
+<!-- EN: A massive, pulse-charged artillery battery. -->
+<VGE_Gun_MechanoidChargeBattery.description>Une batterie d'artillerie massive, dotée d'un système à impulsions.</VGE_Gun_MechanoidChargeBattery.description>
+<!-- EN: charge battery -->
+<VGE_Gun_MechanoidChargeBattery.verbs.Verb_ShootWithSmoke.label>batterie de charge</VGE_Gun_MechanoidChargeBattery.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: inferno artillery -->
+<VGE_Gun_MechanoidInfernoArtillery.label>artillerie inferno</VGE_Gun_MechanoidInfernoArtillery.label>
+<!-- EN: A massive, long-range bombardment cannon built by mechanoids. -->
+<VGE_Gun_MechanoidInfernoArtillery.description>Un canon de bombardement massif à longue portée construit par des mécanoïdes.</VGE_Gun_MechanoidInfernoArtillery.description>
+<!-- EN: inferno artillery -->
+<VGE_Gun_MechanoidInfernoArtillery.verbs.Verb_ShootWithSmoke.label>artillerie inferno</VGE_Gun_MechanoidInfernoArtillery.verbs.Verb_ShootWithSmoke.label>
+
+<!-- EN: mechanoid artillery loader -->
+<VGE_MechanoidArtilleryLoader.label>chargeur d'artillerie mécanoïde</VGE_MechanoidArtilleryLoader.label>
+<!-- EN: A specialized, heavily-reinforced conveyor system designed to rapidly feed slugs into mechanoid mass drivers. It dramatically decreases the reload time of linked gravship artillery. -->
+<VGE_MechanoidArtilleryLoader.description>Un système de convoyeur spécialisé et fortement renforcé, conçu pour acheminer rapidement des projectiles vers des propulseurs de masse mécanoïdes. Il réduit considérablement le temps de rechargement de l'artillerie des vaisseaux gravitationnels reliés.</VGE_MechanoidArtilleryLoader.description>
+
+<!-- EN: mechanoid processor -->
+<VGE_MechanoidAuxiliaryProcessor.label>processeur mécanoïde</VGE_MechanoidAuxiliaryProcessor.label>
+<!-- EN: An auxiliary mechanoid computer. -->
+<VGE_MechanoidAuxiliaryProcessor.description>Un ordinateur mécanoïde auxiliaire.</VGE_MechanoidAuxiliaryProcessor.description>
+
+<!-- EN: charge battery -->
+<VGE_MechanoidChargeBattery.label>batterie de charge</VGE_MechanoidChargeBattery.label>
+<!-- EN: A massive, pulse-charged artillery battery for indiscriminate, wide-area saturation. It’s capable of firing long, inaccurate bursts of fast-moving explosive projectiles. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms. -->
+<VGE_MechanoidChargeBattery.description>Une batterie d'artillerie massive à impulsion, destinée à un tir de saturation aveugle sur une vaste zone. Elle est capable de tirer de longues salves imprécises de projectiles explosifs se déplaçant à grande vitesse. Cette arme est entièrement autonome et pilotée par un cerveau artificiel ne nécessitant aucun équipage. On la retrouve couramment sur les plateformes de bombardement orbitales.</VGE_MechanoidChargeBattery.description>
+
+<!-- EN: mechanoid gravcapacitor -->
+<VGE_MechanoidGravcapacitor.label>condensateur à graviton mécanoïde</VGE_MechanoidGravcapacitor.label>
+<!-- EN: A dense, complex energy reservoir used to store power for essential mechanoid systems. Its volatile charge is contained by powerful magnetic fields. If severely damaged, the released energy will detonate as a powerful EMP blast. -->
+<VGE_MechanoidGravcapacitor.description>Un réservoir d'énergie dense et complexe servant à stocker l'énergie nécessaire au fonctionnement des systèmes mécanoïdes essentiels. Sa charge instable est contenue par de puissants champs magnétiques. En cas de dommages importants, l'énergie libérée provoquera une puissante explosion électromagnétique.</VGE_MechanoidGravcapacitor.description>
+
+<!-- EN: mechanoid gravfield amplifier -->
+<VGE_MechanoidGravfieldAmplifier.label>expandeur de champ gravitationnel mécanoïde</VGE_MechanoidGravfieldAmplifier.label>
+<!-- EN: A complex array of gravimetric resonators designed to stabilize and enhance the output of mechanoid grav engines. This amplifier allows orbital platforms to expand to colossal dimensions while maintaining structural integrity in space. -->
+<VGE_MechanoidGravfieldAmplifier.description>Un ensemble complexe de résonateurs gravimétriques conçu pour stabiliser et optimiser le rendement des moteurs gravitationnels mécanoïdes. Cet expandeur permet aux plateformes orbitales d'atteindre des dimensions colossales tout en conservant leur intégrité structurelle dans l'espace.</VGE_MechanoidGravfieldAmplifier.description>
+
+<!-- EN: mechanoid gravfield extender -->
+<VGE_MechanoidGravfieldExtender.label>amplificateur de champ gravitationnel mécanoïde</VGE_MechanoidGravfieldExtender.label>
+<!-- EN: A support structure that stabilizes the localized gravity field of a mechanoid platform. By connecting to the primary grav engines, it extends the reach of the field, enabling more complex platform configurations and better structural integrity. -->
+<VGE_MechanoidGravfieldExtender.description>Une structure de soutien qui stabilise le champ gravitationnel localisé d'une plateforme mécanoïde. En se connectant aux moteurs gravitationnels principaux, elle étend la portée du champ, permettant ainsi des configurations de plateforme plus complexes et une meilleure intégrité structurelle.</VGE_MechanoidGravfieldExtender.description>
+
+<!-- EN: mechanoid grav tether -->
+<VGE_MechanoidGravTether.label>ancrage à graviton mécanoïde</VGE_MechanoidGravTether.label>
+<!-- EN: A vast, artificial core of colossal mechanoid orbital platforms. Unlike human-built grav engines, these are constructed by the mechanoid core itself, optimized for ruthless efficiency and unending operation. They generate monumental lift and stabilization fields that allow entire, sprawling space stations to remain suspended in orbit, forming the backbone of mechanoid dominance in space. While largely incompatible with human systems, they can be destroyed to yield a gravcore, a rare and valuable prize for any who dare to challenge them. -->
+<VGE_MechanoidGravTether.description>Un vaste noyau artificiel constitué de colossales plateformes orbitales mécanoïdes. Contrairement aux moteurs gravitationnels construits par les humains, ceux-ci sont fabriqués par le noyau mécanoïde lui-même, optimisés pour une efficacité impitoyable et un fonctionnement ininterrompu. Ils génèrent des champs de portance et de stabilisation monumentaux qui permettent à des stations spatiales entières et tentaculaires de rester en suspension en orbite, formant ainsi l'épine dorsale de la domination mécanoïde dans l'espace. Bien qu'ils soient largement incompatibles avec les systèmes humains, ils peuvent être détruits pour en extraire un cœur à graviton, un butin rare et précieux pour quiconque ose les défier.</VGE_MechanoidGravTether.description>
+
+<!-- EN: mechanoid heatsink -->
+<VGE_MechanoidHeatsink.label>dissipateur thermique mécanoïde</VGE_MechanoidHeatsink.label>
+<!-- EN: A long, skeletal thermal regulator strut, built into the structure of mechanoid platforms to ensure total thermal stability. It absorbs waste heat from active mechanoid systems and converts a fraction of it into operational power, thus preventing core overheating and maintaining maximum efficiency. -->
+<VGE_MechanoidHeatsink.description>Une longue entretoise de régulation thermique, intégrée à la structure des plateformes mécanoïdes afin d'assurer une stabilité thermique totale. Elle absorbe la chaleur résiduelle dégagée par les systèmes actifs des mécanoïdes et en convertit une partie en énergie opérationnelle, empêchant ainsi la surchauffe du noyau et garantissant une efficacité maximale.</VGE_MechanoidHeatsink.description>
+
+<!-- EN: mechanoid hull platform -->
+<VGE_MechanoidHullPlatform.label>plateforme de coque mécanoïde</VGE_MechanoidHullPlatform.label>
+<!-- EN: A dense, structural building block used to form mechanoid orbital platforms. Due to the special gravlite alloys used to create them, they are impervious to damage. They are a constant fixture on mechanoid orbital platforms. -->
+<VGE_MechanoidHullPlatform.description>Un élément de construction dense et structurel utilisé pour former les plateformes orbitales mécanoïdes. Grâce aux alliages spéciaux de gravlite utilisés pour leur fabrication, ils sont résistants à tout dommage. Ils constituent un élément incontournable des plateformes orbitales mécanoïdes.</VGE_MechanoidHullPlatform.description>
+
+<!-- EN: inferno artillery -->
+<VGE_MechanoidInfernoArtillery.label>artillerie inferno</VGE_MechanoidInfernoArtillery.label>
+<!-- EN: A massive, long-range bombardment cannon built by mechanoids. It launches superheated astrofuel rods that detonate upon impact, unleashing a conflagration of astrofire capable of burning in the vacuum of space. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms. -->
+<VGE_MechanoidInfernoArtillery.description>Un canon de bombardement massif à longue portée construit par des mécanoïdes. Il lance des barres d'astrofuel surchauffées qui explosent à l'impact, déclenchant une conflagration d'astrofeu capable de brûler dans le vide spatial. Cette arme est entièrement autonome et pilotée par un cerveau artificiel ne nécessitant aucun équipage. On la retrouve couramment sur les plateformes de bombardement orbitales.</VGE_MechanoidInfernoArtillery.description>
+
+<!-- EN: mechanoid information spire -->
+<VGE_MechanoidInformationSpire.label>flèche d'information mécanoïde</VGE_MechanoidInformationSpire.label>
+<!-- EN: A support structure that stabilizes the localized gravity field of a mechanoid platform. By connecting to the primary grav engines, it extends the reach of the field, enabling more complex platform configurations and better structural integrity. -->
+<VGE_MechanoidInformationSpire.description>Une structure de soutien qui stabilise le champ gravitationnel localisé d'une plateforme mécanoïde. En se connectant aux moteurs gravitationnels principaux, elle étend la portée du champ, permettant ainsi des configurations de plateforme plus complexes et une meilleure intégrité structurelle.</VGE_MechanoidInformationSpire.description>
+
+<!-- EN: mechanoid overshield -->
+<VGE_MechanoidOvershieldGenerator.label>super-bouclier mécanoïde</VGE_MechanoidOvershieldGenerator.label>
+<!-- EN: A colossal defensive structure that projects a powerful, static energy shield with a huge radius. This barrier intercepts all incoming projectiles but permits fire from within. Once its substantial energy is depleted, the shield collapses, and the generator must endure a lengthy 15-day recharge cycle before the overshield can be redeployed. -->
+<VGE_MechanoidOvershieldGenerator.description>Une structure défensive colossale qui projette un puissant bouclier énergétique statique d'un rayon considérable. Cette barrière intercepte tous les projectiles ennemis, mais permet de tirer depuis l'intérieur. Une fois son importante réserve d'énergie épuisée, le bouclier s'effondre et le générateur doit subir un long cycle de recharge de 15 jours avant que le super-bouclier puisse être redéployé.</VGE_MechanoidOvershieldGenerator.description>
+
+<!-- EN: mechanoid resource crate -->
+<VGE_MechanoidResourceCrate.label>caisse de ressources mécanoïde</VGE_MechanoidResourceCrate.label>
+<!-- EN: A mechanoid resource container. It appears impossible to open, and nobody knows what could be stored inside. -->
+<VGE_MechanoidResourceCrate.description>Un conteneur de ressources mécanoïde. Il semble impossible à ouvrir, et personne ne sait ce qu'il pourrait contenir.</VGE_MechanoidResourceCrate.description>
+
+<!-- EN: mechanoid sensor node -->
+<VGE_MechanoidSensorNode.label>nœud de capteurs mécanoïde</VGE_MechanoidSensorNode.label>
+<!-- EN: A sophisticated sensor array utilizing advanced optics and gravimetric scanners to monitor orbital activity, feeding real-time data and faction movements back to the mechanoid swarm. -->
+<VGE_MechanoidSensorNode.description>Un réseau de capteurs sophistiqué, utilisant des technologies optiques de pointe et des scanners gravimétriques pour surveiller l'activité orbitale, transmet en temps réel des données et les mouvements des factions à l'essaim mécanoïde.</VGE_MechanoidSensorNode.description>
+
+<!-- EN: mechanoid signal jammer -->
+<VGE_MechanoidSignalJammer.label>brouilleur de signaux mécanoïde</VGE_MechanoidSignalJammer.label>
+<!-- EN: A sophisticated array of sensors and emitters that broadcast localized interference across the immediate vicinity. By saturating the area with conflicting gravimetric signals, it prevents the approach of any gravship or drop pod, creating an impenetrable exclusion zone around the installation. -->
+<VGE_MechanoidSignalJammer.description>Un réseau sophistiqué de capteurs et d'émetteurs qui diffusent des interférences localisées dans les environs proches. En saturant la zone de signaux gravimétriques contradictoires, il empêche tout vaisseau gravitationnel ou capsule de largage de s'approcher, créant ainsi une zone d'exclusion impénétrable autour de l'installation.</VGE_MechanoidSignalJammer.description>
+
+<!-- EN: mechanoid solar panel -->
+<VGE_MechanoidSolarPanel.label>panneau solaire mécanoïde</VGE_MechanoidSolarPanel.label>
+<!-- EN: A dense array of hexagonal gravlite solar panels, arranged in a tight grid across mechanoid platforms. They efficiently convert solar radiation into power, maintaining the endless operational cycle of mechanoid systems. -->
+<VGE_MechanoidSolarPanel.description>Un réseau dense de panneaux solaires hexagonaux en gravlite, disposés en une grille serrée sur des plateformes mécanoïdes. Ils convertissent efficacement le rayonnement solaire en énergie, assurant ainsi le cycle de fonctionnement ininterrompu des systèmes mécanoïdes.</VGE_MechanoidSolarPanel.description>
+
+<!-- EN: mechanoid stabilizer -->
+<VGE_MechanoidStabilizer.label>stabilisateur mécanoïde</VGE_MechanoidStabilizer.label>
+<!-- EN: A compact astrofuel thruster built by the mechanoid core to propel their orbital platforms. Its construction mirrors human design but is reinforced with mechanical precision, lined with thick vacstone plating that shrugs off extreme heat and stress. These smaller thrusters assist platforms with fine-tuned maneuvering and position-holding in orbit. While unusable for human gravships, destroying one will yield a tiny supply of precious vacstone blocks. -->
+<VGE_MechanoidStabilizer.description>Un propulseur compact fonctionnant à l'astrofuel, construit par le noyau mécanoïde pour propulser ses plateformes orbitales. Sa conception s'inspire de celle des humains, mais elle est renforcée par une précision mécanique et recouverte d'un épais blindage en vaccolithe capable de résister à des températures et à des contraintes extrêmes. Ces petits propulseurs aident les plateformes à effectuer des manœuvres de précision et à maintenir leur position en orbite. Bien qu'ils soient inutilisables pour les vaisseaux gravitationnels humains, leur destruction permet d'obtenir une petite quantité de précieux blocs de vaccolithe.</VGE_MechanoidStabilizer.description>
+
+<!-- EN: mechanoid targeting relay -->
+<VGE_MechanoidTargetingRelay.label>relais de ciblage mécanoïde</VGE_MechanoidTargetingRelay.label>
+<!-- EN: A specialized relay that transmits precise targeting parameters to all nearby mechanoid artillery pieces. The constant stream of data dramatically improves their accuracy, ensuring devastatingly precise bombardment. -->
+<VGE_MechanoidTargetingRelay.description>Un relais spécialisé qui transmet des paramètres de ciblage précis à toutes les pièces d'artillerie mécanoïdes situées à proximité. Ce flux constant de données améliore considérablement leur précision, garantissant ainsi un bombardement d'une précision redoutable.</VGE_MechanoidTargetingRelay.description>
+
+<!-- EN: mech nav beacon -->
+<VGE2_MechNavBeacon.label>balise de navigation mécanoïde</VGE2_MechNavBeacon.label>
+<!-- EN: A specialized beacon used by mechanoid orbital platforms to broadcast precise docking vectors and formation coordinates. -->
+<VGE2_MechNavBeacon.description>Une balise spécialisée utilisée par les plateformes orbitales mécanoïdes pour diffuser des vecteurs d'amarrage précis et des coordonnées de formation.</VGE2_MechNavBeacon.description>
+
+<!-- EN: mech vertex -->
+<VGE2_MechVertex.label>vertex mécanoïde</VGE2_MechVertex.label>
+<!-- EN: A mysterious, autonomous mechanoid node with unknown purpose. While these nodes are rich in extractable resources, they are exceptionally delicate, and any significant damage will trigger a catastrophic failure in their micro power cells. -->
+<VGE2_MechVertex.description>Un nœud mécanoïde mystérieux et autonome dont la fonction reste inconnue. Bien que ces nœuds recèlent d'importantes ressources exploitables, ils sont extrêmement fragiles, et tout dommage important provoquera une défaillance catastrophique de leurs micro-cellules énergétiques.</VGE2_MechVertex.description>
+
+
+<!-- EN: exoworm egg sac -->
+<VGE_EggSac.label>sac d'œufs d'exo-ver</VGE_EggSac.label>
+<!-- EN: A slimy sac containing an exoworm. The larval gestation process generates a faint bioluminescent glow. -->
+<VGE_EggSac.description>Un sac visqueux contenant un exo-ver. Le processus de gestation larvaire produit une faible lueur bioluminescente.</VGE_EggSac.description>
+
+<!-- EN: exohive -->
+<VGE_ExoHive_Building.label>exo-ruche</VGE_ExoHive_Building.label>
+<!-- EN: A hive of giant insects of an exo-geneline. If activated, it will spawn additional insects and hives over time, as well as valuable insect jelly. It may occasionally move and fight when threatened. -->
+<VGE_ExoHive_Building.description>Une ruche d'insectes géants appartenant à l'exo-lignée. Une fois activée, elle engendrera progressivement de nouveaux insectes et de nouvelles ruches, ainsi qu’une précieuse gelée d'insecte. Elle peut occasionnellement se déplacer et combattre lorsqu’elle est menacée.</VGE_ExoHive_Building.description>
+
+<!-- EN: exoworm cocoon -->
+<VGE_ExowormCocoon.label>cocon d'exo-ver</VGE_ExowormCocoon.label>
+<!-- EN: A stasis cocoon containing an exoworm.\n\nWhen conditions are inhospitable, insects sometimes form stasis cocoons and burrow underground. These cocoons keep insects safe from fire, extreme temperatures, and other threats for years.\n\nPollutants can stimulate cocoons and cause them to resurface, and strong pollutants can attract cocoons from great distances.\n\nCocoons do nothing if they are not disturbed. If a cocoon is disturbed or destroyed, the insect within will awaken and attack, triggering other nearby cocoons in the process. -->
+<VGE_ExowormCocoon.description>Un cocon de stase contenant un exo-ver.\n\nLorsque les conditions sont inhospitalières, ces insectes forment parfois des cocons de stase et s'enterrent. Ces cocons protègent les insectes du feu, des températures extrêmes et d'autres menaces pendant des années.\n\nLes polluants peuvent stimuler les cocons et les faire remonter à la surface, et des polluants forts peuvent attirer les cocons sur de grandes distances.\n\nLes cocons ne font rien s'ils ne sont pas perturbés. Si un cocon est perturbé ou détruit, l'insecte à l'intérieur se réveillera et attaquera, déclenchant d'autres cocons à proximité.</VGE_ExowormCocoon.description>
+
+<!-- EN: giant wormspitter -->
+<VGE_GiantWormspitter.label>cracheur géant d'exo-vers</VGE_GiantWormspitter.label>
+<!-- EN: A massive megaworm partially buried within an asteroid, with only its spitting apparatus exposed. This creature is adept at launching specialized pods over considerable distances that rupture on impact, releasing aggressive exoworms. It serves as a long-range defense for the infested asteroids and exohives. -->
+<VGE_GiantWormspitter.description>Un méga-ver gigantesque partiellement enfoui dans un astéroïde, dont seul l'appareil de projection est visible. Cette créature est capable de lancer des capsules spécialisées sur de longues distances ; celles-ci éclatent à l'impact, libérant des exo-vers agressifs. Elle assure la défense à longue portée des astéroïdes infestés et des exo-ruches.</VGE_GiantWormspitter.description>
+
+<!-- EN: giant wormspitter -->
+<VGE_GiantWormspitter_Gun.label>cracheur géant d'exo-vers</VGE_GiantWormspitter_Gun.label>
+<!-- EN: A massive megaworm partially buried within an asteroid, with only its spitting apparatus exposed. This creature is adept at launching specialized pods over considerable distances that rupture on impact, releasing aggressive exoworms. It serves as a long-range defense for the infested asteroids and exohives. -->
+<VGE_GiantWormspitter_Gun.description>Un méga-ver gigantesque partiellement enfoui dans un astéroïde, dont seul l'appareil de projection est visible. Cette créature est capable de lancer des capsules spécialisées sur de longues distances ; celles-ci éclatent à l'impact, libérant des exo-vers agressifs. Elle assure la défense à longue portée des astéroïdes infestés et des exo-ruches.</VGE_GiantWormspitter_Gun.description>
+<!-- EN: giant wormspitter -->
+<VGE_GiantWormspitter_Gun.verbs.Verb_Shoot.label>cracheur géant d'exo-vers</VGE_GiantWormspitter_Gun.verbs.Verb_Shoot.label>
+
+<!-- EN: giant wormspitter projectile -->
+<VGE_GiantWormspitter_Projectile.label>exo-ver</VGE_GiantWormspitter_Projectile.label>
+
+
+<!-- EN: astrofuel pod launcher -->
+<VGE_AstrofuelPodLauncher.label>lanceur de capsules astrofuel</VGE_AstrofuelPodLauncher.label>
+<!-- EN: A compact fueling port for launching one transport pod. Utilizing highly efficient astrofuel, this launcher is significantly smaller than traditional designs. Pod launchers can launch as a group - but the launchers must be placed adjacent to each other. -->
+<VGE_AstrofuelPodLauncher.description>Une station de ravitaillement compacte permettant de lancer une capsule de transport. Grâce à l'utilisation d'astrofuel hautement efficace, ce lanceur est nettement plus petit que les modèles traditionnels. Les lanceurs de capsules peuvent effectuer des lancements groupés, mais ils doivent alors être placés les uns à côté des autres.</VGE_AstrofuelPodLauncher.description>
+
+<!-- EN: escape pod -->
+<VGE_EscapePod.label>capsule de sauvetage</VGE_EscapePod.label>
+<!-- EN: A floor-mounted, pre-fueled single use escape pod designed to quickly evacuate a single colonist with whatever gear they happened to carry at the time. The escape pod launches immediately upon the crewmember entering it, and will launch directly down to surface. Needs to be placed on gravship substructure. Only works in orbit. -->
+<VGE_EscapePod.description>Une capsule de sauvetage à usage unique, fixée au sol et pré-ravitaillée en carburant, conçue pour évacuer rapidement un colon seul avec tout l'équipement qu'il porte sur lui à ce moment-là. La capsule de sauvetage est lancée dès qu'un membre d'équipage y pénètre, et descend directement vers la surface. Doit être placée sur la sous-structure d'un vaisseau gravitationnel. Ne fonctionne qu'en orbite.</VGE_EscapePod.description>
+
+<!-- EN: vacuum warning light -->
+<VGE_VacuumWarningLight.label>voyant d'alerte de dépressurisation</VGE_VacuumWarningLight.label>
+<!-- EN: An electrical warning lamp that emits flashing orange light if the vacuum in the room reaches dangerous levels. Undrafted crewmembers will make their way out of the room when the warning light turns on. Draws power directly from the grav engine. -->
+<VGE_VacuumWarningLight.description>Un voyant d'alerte électrique qui émet une lumière orange clignotante lorsque la dépressurisation dans la pièce atteint des niveaux dangereux. Les membres d'équipage non affectés à une mission quitteront la pièce dès que le voyant d'alerte s'allumera. Il est alimenté directement par le moteur à graviton.</VGE_VacuumWarningLight.description>
+
+
+<!-- EN: ancient warning light -->
+<VGE_AncientEmergencyLight_Orange.label>ancien voyant d'alerte</VGE_AncientEmergencyLight_Orange.label>
+<!-- EN: An ancient light containing a long-lasting battery. -->
+<VGE_AncientEmergencyLight_Orange.description>Une ancienne lampe équipée d'une batterie longue durée.</VGE_AncientEmergencyLight_Orange.description>
+
+<!-- EN: glowstick pile -->
+<VGE_GlowstickPile_Blue.label>tas de bâtons lumineux</VGE_GlowstickPile_Blue.label>
+<!-- EN: A jumbled heap of glowsticks still spilling a soft, ethereal luminescence across the floor. -->
+<VGE_GlowstickPile_Blue.description>Un amas désordonné de bâtons lumineux qui diffuse encore une lueur douce et éthérée sur le sol.</VGE_GlowstickPile_Blue.description>
+
+<!-- EN: glowstick pile -->
+<VGE_GlowstickPile_Green.label>tas de bâtons lumineux</VGE_GlowstickPile_Green.label>
+<!-- EN: A jumbled heap of glowsticks still spilling a soft, ethereal luminescence across the floor. -->
+<VGE_GlowstickPile_Green.description>Un amas désordonné de bâtons lumineux qui diffuse encore une lueur douce et éthérée sur le sol.</VGE_GlowstickPile_Green.description>
+
+<!-- EN: glowstick pile -->
+<VGE_GlowstickPile_Orange.label>tas de bâtons lumineux</VGE_GlowstickPile_Orange.label>
+<!-- EN: A jumbled heap of glowsticks still spilling a soft, ethereal luminescence across the floor. -->
+<VGE_GlowstickPile_Orange.description>Un amas désordonné de bâtons lumineux qui diffuse encore une lueur douce et éthérée sur le sol.</VGE_GlowstickPile_Orange.description>
+
+<!-- EN: infested gravlock tether -->
+<VGE_InfestedGravlockTether.label>ancrage à graviton infesté</VGE_InfestedGravlockTether.label>
+<!-- EN: A corrupted gravlock tether that has been hollowed out and repurposed into a gigantic exoinsectoid hive. Integrated directly into the station's ventilation system, this pulsing structure continuously pumps larvae through the vents, spawning new insectoids that spread throughout the station.\n\nDestroy the infested gravlock tether to obtain a gravcore. -->
+<VGE_InfestedGravlockTether.description>Un ancrage à graviton corrompu, évidé et transformé en un gigantesque nid exo-insectoïde. Intégrée directement au système de ventilation de la station, cette structure palpitante propulse en continu des larves à travers les conduits, donnant naissance à de nouveaux insectoïdes qui se répandent dans toute la station.\n\nDétruisez l'ancrage à graviton infesté pour obtenir un cœur à graviton.</VGE_InfestedGravlockTether.description>
+<!-- EN: Contains: Gravcore -->
+<VGE_InfestedGravlockTether.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_InfestedGravlockTether.comps.CompInspectString.inspectString>
+<!-- EN: Infested gravlock tether -->
+<VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.label>Ancrage à graviton infesté</VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.label>
+<!-- EN: You detect the heavy signs of the exoinsectoid mega-hive nearby. The infested gravlock tether must be destroyed to yield valuable gravcore and stop the ongoing infestation. -->
+<VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.text>Vous percevez les signes évidents de la présence d'un méga-nid exo-insectoïde à proximité. L'ancrage à graviton infesté doit être détruit afin de récupérer le précieux cœur à graviton et de mettre fin à l'infestation en cours.</VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.text>
+
+<!-- EN: infested vent -->
+<VGE_InfestedVent.label>évent infesté</VGE_InfestedVent.label>
+<!-- EN: A broken down vent leading deeper into the orbital station installation. Chittering and movement can be heard down below. -->
+<VGE_InfestedVent.description>Une bouche d’aération en mauvais état menant plus profondément dans les installations de la station orbitale. Des cliquetis et des bruits de mouvements se font entendre en contrebas.</VGE_InfestedVent.description>
+
+<!-- EN: fortified wall -->
+<VGE_OrbitalPirateFortifiedWall.label>mur fortifié</VGE_OrbitalPirateFortifiedWall.label>
+<!-- EN: A reinforced wall made of an ultratech polymer and patched up with whatever salvagers found. -->
+<VGE_OrbitalPirateFortifiedWall.description>Un mur renforcé, fabriqué à partir d'un polymère ultratech et rafistolé avec tout ce que les récupérateurs ont pu trouver.</VGE_OrbitalPirateFortifiedWall.description>
+
+<!-- EN: salvager dropship -->
+<VGE_SalvagerDropship.label>navette des récupérateurs</VGE_SalvagerDropship.label>
+<!-- EN: A chemfuel-powered heavily armored dropship equipped with rocketswarm launchers. Designed for carpet bombing and incursions into enemy territory. This particular dropship seems to belong to salvagers. -->
+<VGE_SalvagerDropship.description>Une navette de débarquement lourdement blindée, propulsée au chemfuel et équipée de lance-roquettes à salves multiples. Conçue pour les bombardements intensifs et les incursions en territoire ennemi. Cette navette semble appartenir à des récupérateurs.</VGE_SalvagerDropship.description>
+
+<!-- EN: spacer component box -->
+<VGE_SpacerBox_ComponentIndustrial.label>boîte spatiale de composants</VGE_SpacerBox_ComponentIndustrial.label>
+<!-- EN: A spacer logistical box filled with valuable components. They’re intact and very usable. -->
+<VGE_SpacerBox_ComponentIndustrial.description>Une boîte logistique spatiale remplie de composants précieux. Ils sont intacts et parfaitement utilisables.</VGE_SpacerBox_ComponentIndustrial.description>
+
+<!-- EN: spacer electronics box -->
+<VGE_SpacerBox_ComponentSpacer.label>boîte spatiale d’électronique</VGE_SpacerBox_ComponentSpacer.label>
+<!-- EN: A spacer logistical box filled with electronics and advanced components. Everything seems to work fine. -->
+<VGE_SpacerBox_ComponentSpacer.description>Une boîte logistique spatiale remplie de matériel électronique et de composants avancés. Tout semble parfaitement fonctionner.</VGE_SpacerBox_ComponentSpacer.description>
+
+<!-- EN: spacer gravlite box -->
+<VGE_SpacerBox_Gravlite.label>boîte spatiale de gravlite</VGE_SpacerBox_Gravlite.label>
+<!-- EN: A spacer logistical box filled with gravlite panel chunks. While most of it seems like gravlite waste, some chunks appear intact. -->
+<VGE_SpacerBox_Gravlite.description>Une boîte logistique spatiale remplie de morceaux de panneaux de gravlite. Bien que la plupart semblent être des déchets de gravlite, certains morceaux paraissent intacts.</VGE_SpacerBox_Gravlite.description>
+
+<!-- EN: spacer steel box -->
+<VGE_SpacerBox_Steel.label>boîte spatiale d’acier</VGE_SpacerBox_Steel.label>
+<!-- EN: A spacer logistical box filled with steel scrap. It's heavy but might contain some recoverable metal. -->
+<VGE_SpacerBox_Steel.description>Une boîte logistique spatiale remplie de ferraille. Elle est lourde, mais pourrait contenir du métal récupérable.</VGE_SpacerBox_Steel.description>
+
+<!-- EN: spacer medicine pallet -->
+<VGE_SpacerPallet_Medicine.label>palette spatiale de médicaments</VGE_SpacerPallet_Medicine.label>
+<!-- EN: A pallet containing medical supplies. Can be looted to yield medicine. -->
+<VGE_SpacerPallet_Medicine.description>Une palette contenant du matériel médical. Peut être fouillée pour récupérer des médicaments.</VGE_SpacerPallet_Medicine.description>
+
+<!-- EN: spacer rations pallet -->
+<VGE_SpacerPallet_SurvivalMeals.label>palette spatiale de rations</VGE_SpacerPallet_SurvivalMeals.label>
+<!-- EN: A pallet containing stacked rations. Can be looted to yield survival meals. -->
+<VGE_SpacerPallet_SurvivalMeals.description>Une palette contenant des rations empilées. Peut être fouillée pour obtenir des rations de survie.</VGE_SpacerPallet_SurvivalMeals.description>
+
+<!-- EN: station light -->
+<VGE_StationLight.label>éclairage de station</VGE_StationLight.label>
+<!-- EN: A special light panel wired to the station's main power source. -->
+<VGE_StationLight.description>Un panneau lumineux spécial raccordé à l'alimentation électrique principale de la station.</VGE_StationLight.description>
+
+<!-- EN: station light -->
+<VGE_StationLight_Blue.label>éclairage de station</VGE_StationLight_Blue.label>
+<!-- EN: A special light panel wired to the station's main power source. -->
+<VGE_StationLight_Blue.description>Un panneau lumineux spécial raccordé à l'alimentation électrique principale de la station.</VGE_StationLight_Blue.description>
+
+<!-- EN: astrofuel barrel -->
+<VGE2_AstrofuelBarrel.label>baril d'astrofuel</VGE2_AstrofuelBarrel.label>
+<!-- EN: A barrel of volatile astrofuel. It will explode if damaged. -->
+<VGE2_AstrofuelBarrel.description>Un baril d'astrofuel volatil. Il explosera s'il est endommagé.</VGE2_AstrofuelBarrel.description>
+
+<!-- EN: astrofuel pipe segment -->
+<VGE2_AstrofuelPipeSegment.label>segment de tuyau d'astrofuel</VGE2_AstrofuelPipeSegment.label>
+<!-- EN: A long segment of an overground astrofuel pipe. It will explode if damaged, and will leak astrofuel when damaged. -->
+<VGE2_AstrofuelPipeSegment.description>Un long tronçon de conduit d'astrofuel en surface. Il explosera s'il est endommagé et laissera échapper de l'astrofuel en cas de dommage.</VGE2_AstrofuelPipeSegment.description>
+
+<!-- EN: explosives crate -->
+<VGE2_ExplosivesCrate.label>caisse d'explosifs</VGE2_ExplosivesCrate.label>
+<!-- EN: A container of mining charges. It will explode if damaged. -->
+<VGE2_ExplosivesCrate.description>Un conteneur de charges minières. Il explosera s'il est endommagé.</VGE2_ExplosivesCrate.description>
+
+<!-- EN: floor oxygen vent -->
+<VGE2_FloorOxygenVent.label>grille d'oxygène au sol</VGE2_FloorOxygenVent.label>
+<!-- EN: An oxygen vent leading to a deeper oxygen installation, continuously pushing oxygen into the room. -->
+<VGE2_FloorOxygenVent.description>Un conduit d'oxygène menant à une installation d'oxygène située plus en profondeur, qui alimente en continu la pièce en oxygène.</VGE2_FloorOxygenVent.description>
+
+<!-- EN: locked shuttle -->
+<VGE2_LockedShuttle.label>navette verrouillée</VGE2_LockedShuttle.label>
+<!-- EN: A chemfuel-powered shuttle designed for long-distance travel, typically utilized by the trading guild. Heavy magnetic clamps prevent it from being operated without authorization, but it can still be deconstructed to obtain the shuttle engine. -->
+<VGE2_LockedShuttle.description>Une navette fonctionnant au chemfuel, conçue pour les longs trajets et généralement utilisée par la guilde des marchands. De puissantes pinces magnétiques empêchent toute utilisation non autorisée, mais il est tout de même possible de la démonter pour récupérer son moteur.</VGE2_LockedShuttle.description>
+
+<!-- EN: nav beacon -->
+<VGE2_NavBeacon.label>balise de navigation</VGE2_NavBeacon.label>
+<!-- EN: A ship navigation beacon. Used to help shuttles and larger vessels with docking procedures. -->
+<VGE2_NavBeacon.description>Une balise de navigation pour vaisseaux, utilisée pour aider les navettes et les bâtiments de plus grande taille lors des procédures d’amarrage.</VGE2_NavBeacon.description>
+
+<!-- EN: orbital light -->
+<VGE2_OrbitalLight.label>éclairage orbital</VGE2_OrbitalLight.label>
+<!-- EN: An internally powered standing lamp that lights an area. People need light to move and work at full speed. In case of loss of pressure, the light will turn red. -->
+<VGE2_OrbitalLight.description>Un lampadaire à alimentation interne qui éclaire une zone. Les personnes ont besoin de lumière pour se déplacer et travailler à toute vitesse. En cas de perte de pressurisation, la lumière devient rouge.</VGE2_OrbitalLight.description>
+
+<!-- EN: oxyfarm -->
+<VGE2_Oxyfarm.label>oxyferme</VGE2_Oxyfarm.label>
+<!-- EN: A small, self-contained tank filled with engineered oxyalgae, capable of producing oxygen in small, steady quantities. -->
+<VGE2_Oxyfarm.description>Un petit réservoir autonome contenant des oxyalgues modifiées génétiquement, capable de produire de l'oxygène en petites quantités constantes.</VGE2_Oxyfarm.description>
+
+<!-- EN: pos beacon -->
+<VGE2_PosBeacon_Green.label>balise de position</VGE2_PosBeacon_Green.label>
+<!-- EN: An orbital station positioning beacon. Used to ensure the orbital station does not drift off-orbit. -->
+<VGE2_PosBeacon_Green.description>Une balise de positionnement de station orbitale. Elle sert à garantir que la station orbitale ne s'écarte pas de son orbite.</VGE2_PosBeacon_Green.description>
+
+<!-- EN: pos beacon -->
+<VGE2_PosBeacon_Red.label>balise de position</VGE2_PosBeacon_Red.label>
+<!-- EN: An orbital station positioning beacon. Used to ensure the orbital station does not drift off-orbit. -->
+<VGE2_PosBeacon_Red.description>Une balise de positionnement de station orbitale. Elle sert à garantir que la station orbitale ne s'écarte pas de son orbite.</VGE2_PosBeacon_Red.description>
+
+<!-- EN: power socket -->
+<VGE2_PowerSocket.label>prise électrique</VGE2_PowerSocket.label>
+<!-- EN: A medium-sized power socket emerging from a deeper capacitor bank under the floor. Constantly generates a steady supply of power. -->
+<VGE2_PowerSocket.description>Une prise électrique de taille moyenne reliée à une batterie de condensateurs située sous le plancher. Elle génère en permanence une alimentation électrique stable.</VGE2_PowerSocket.description>
+
+<!-- EN: small station console -->
+<VGE2_SmallStationConsole.label>petite console de station</VGE2_SmallStationConsole.label>
+<!-- EN: A special console used to monitor and control various subsystems of the orbital station. -->
+<VGE2_SmallStationConsole.description>Une console spéciale utilisée pour surveiller et contrôler divers sous-systèmes de la station orbitale.</VGE2_SmallStationConsole.description>
+
+<!-- EN: spacer crate -->
+<VGE2_SpacerCrate.label>caisse spatiale</VGE2_SpacerCrate.label>
+<!-- EN: A spacer, futuristic crate with nothing of value in it. -->
+<VGE2_SpacerCrate.description>Une caisse spatiale futuriste ne contenant rien de valeur.</VGE2_SpacerCrate.description>
+
+<!-- EN: station antenna -->
+<VGE2_StationAntenna.label>antenne de station</VGE2_StationAntenna.label>
+<!-- EN: A precise but fragile antenna used to transmit communications between the orbital stations. -->
+<VGE2_StationAntenna.description>Une antenne précise mais fragile servant à transmettre les communications entre les stations orbitales.</VGE2_StationAntenna.description>
+
+<!-- EN: station console -->
+<VGE2_StationConsole.label>console de station</VGE2_StationConsole.label>
+<!-- EN: A special console used to monitor and control various subsystems of the orbital station. -->
+<VGE2_StationConsole.description>Une console spéciale utilisée pour surveiller et contrôler divers sous-systèmes de la station orbitale.</VGE2_StationConsole.description>
+
+<!-- EN: station equipment block -->
+<VGE2_StationEquipmentBlock.label>blocs d'équipement de station</VGE2_StationEquipmentBlock.label>
+<!-- EN: A modular array of station equipment blocks, kept in perfect working order. These units handle critical station logistics and system maintenance. -->
+<VGE2_StationEquipmentBlock.description>Un ensemble modulaire de blocs d'équipements de station, maintenus en parfait état de fonctionnement. Ces unités assurent la logistique essentielle de la station et la maintenance des systèmes.</VGE2_StationEquipmentBlock.description>
+
+<!-- EN: station filing cabinet -->
+<VGE2_StationFilingCabinet.label>armoire à dossiers de station</VGE2_StationFilingCabinet.label>
+<!-- EN: A filing cabinet containing some documents, critical and not, related to the orbital station. -->
+<VGE2_StationFilingCabinet.description>Une armoire contenant divers documents, certains essentiels, d'autres non, relatifs à la station orbitale.</VGE2_StationFilingCabinet.description>
+
+<!-- EN: station locker bank -->
+<VGE2_StationLockerBank.label>casiers de consigne de station</VGE2_StationLockerBank.label>
+<!-- EN: A bank of lockers. Used on orbital stations to hold personal belongings of crewmembers. -->
+<VGE2_StationLockerBank.description>Une rangée de casiers. Utilisés dans les stations orbitales pour ranger les effets personnels des membres d'équipage.</VGE2_StationLockerBank.description>
+
+<!-- EN: station system rack -->
+<VGE2_StationSystemRack.label>rack d'appareils de station</VGE2_StationSystemRack.label>
+<!-- EN: A rack unit packed with unidentifiable devices. Nothing on it seems particularly valuable. -->
+<VGE2_StationSystemRack.description>Une armoire remplie d'appareils non identifiables. Rien ne semble avoir une grande valeur.</VGE2_StationSystemRack.description>
+
+<!-- EN: trading container -->
+<VGE2_TradingContainer.label>conteneur de commerce</VGE2_TradingContainer.label>
+<!-- EN: A large sealed container belonging to some sort of orbital trader’s stockpile. It may contain valuable supplies, but needs to be destroyed to release them. -->
+<VGE2_TradingContainer.description>Un grand conteneur scellé appartenant aux réserves d’un marchand orbital. Il peut contenir des fournitures précieuses, mais doit être détruit pour pouvoir les récupérer.</VGE2_TradingContainer.description>
+
+
+<!-- EN: emergency gravship generator -->
+<VGE_EmergencyGenerator.label>générateur de secours de vaisseau</VGE_EmergencyGenerator.label>
+<!-- EN: An emergency power source capable of fully powering a gravship by adjusting its output to match demand. It is designed to be kept for emergencies, as it will always cause a critical breakdown and an EMP detonation when it produces all the power it’s able to generate. It is capable of producing up to 50,000 W/d before it breaks down. -->
+<VGE_EmergencyGenerator.description>Une source d'alimentation de secours capable d'alimenter entièrement un vaisseau gravitationnel en adaptant sa puissance à la demande. Elle est conçue pour être utilisée uniquement en cas d'urgence, car elle provoque systématiquement une panne critique et une détonation électromagnétique lorsqu'elle produit toute la puissance dont elle est capable. Elle peut produire jusqu'à 50 000 W/j avant de tomber en panne.</VGE_EmergencyGenerator.description>
+<!-- EN: activate emergency gravship generator -->
+<VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.jobString>activer le générateur de secours de vaisseau</VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.jobString>
+<!-- EN: unstable -->
+<VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.onCooldownString>instable</VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.onCooldownString>
+
+
+<!-- EN: astrofire launcher -->
+<VGE_AstrofireLauncher.label>lanceur astrofeu</VGE_AstrofireLauncher.label>
+<!-- EN: A compact multi-tube missile platform that shoots a volley of four rapid missiles that explode and carry a payload of astrofuel, setting the area hit on astrofire. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+<VGE_AstrofireLauncher.description>Une plateforme de missiles compacte à tubes multiples qui lance une salve de quatre missiles à grande vitesse qui transportent une charge utile d'astrofuel et explosent, provoquant un astrofeu dans la zone touchée. Destinée à des frappes rapides et puissantes contre des vaisseaux gravitationnels exposés et des forces de surface non blindées. Nécessite un terminal de ciblage connecté et manipulé par un opérateur pour fonctionner. Elle est alimentée directement par le moteur à graviton.</VGE_AstrofireLauncher.description>
+<!-- EN: Astrofuel -->
+<VGE_AstrofireLauncher.comps.CompRefuelable.fuelGizmoLabel>Astrofuel</VGE_AstrofireLauncher.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Astrofuel -->
+<VGE_AstrofireLauncher.comps.CompRefuelable.fuelLabel>Astrofuel</VGE_AstrofireLauncher.comps.CompRefuelable.fuelLabel>
+<!-- EN: Missing rockets -->
+<VGE_AstrofireLauncher.comps.CompRefuelable.outOfFuelMessage>Roquettes manquantes</VGE_AstrofireLauncher.comps.CompRefuelable.outOfFuelMessage>
+
+<!-- EN: grav field dilutor -->
+<VGE_GravFieldDilutor.label>dilueur de champ gravitationnel</VGE_GravFieldDilutor.label>
+<!-- EN: An advanced ultratech device that dramatically increases the size of a gravship but makes the gravity field slightly weaker, resulting in a decrease to the amount of substructure that can be built. Must be built near a grav engine.\n\nA gravship can support only one grav field dilutor. -->
+<VGE_GravFieldDilutor.description>Un dispositif ultratech avancé qui augmente considérablement la taille d'un vaisseau gravitationnel, mais affaiblit légèrement son champ gravitationnel, ce qui réduit la quantité de sous-structure pouvant être construite. Doit être construit à proximité d'un moteur gravitationnel.\n\nUn vaisseau gravitationnel ne peut accueillir qu'un seul dilueur de champ gravitationnel.</VGE_GravFieldDilutor.description>
+
+<!-- EN: gravlaunch cloaker -->
+<VGE_GravlaunchCloaker.label>camouflage de lancement à graviton</VGE_GravlaunchCloaker.label>
+<!-- EN: A specialized device that masks the energy signature of a gravship launch, reducing the impact the gravship launch has on other inhabitants of the planet, making it less likely that the gravship will be detected.\n\nA gravship can support two gravlaunch cloakers. -->
+<VGE_GravlaunchCloaker.description>Un dispositif spécialisé qui masque la signature énergétique du lancement d'un vaisseau gravitationnel, réduisant ainsi l'impact de ce lancement sur les autres habitants de la planète et diminuant le risque que le vaisseau soit détecté.\n\nUn vaisseau gravitationnel peut embarquer deux dispositifs de camouflage de lancement à graviton.</VGE_GravlaunchCloaker.description>
+
+<!-- EN: astrofire launcher -->
+<VGE_Gun_AstrofireLauncher.label>lanceur astrofeu</VGE_Gun_AstrofireLauncher.label>
+<!-- EN: A compact multi-tube missile platform capable of launching astrofire missiles. -->
+<VGE_Gun_AstrofireLauncher.description>Une plateforme compacte à tubes multiples capable de lancer des missiles astrofeu.</VGE_Gun_AstrofireLauncher.description>
+<!-- EN: astrofire launcher -->
+<VGE_Gun_AstrofireLauncher.verbs.Verb_ShootWithWorldTargeting.label>lanceur astrofeu</VGE_Gun_AstrofireLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: Astrofire rocket -->
+<VGE_Rocket_AstrofireMissile.label>missile astrofeu</VGE_Rocket_AstrofireMissile.label>
+
+<!-- EN: warcomputer -->
+<VGE_Warcomputer.label>ordinateur de combat</VGE_Warcomputer.label>
+<!-- EN: The tactical supercomputer core of a gravship. It enhances the weapons and defenses of the gravship: it makes gauss artillery more accurate, javelin missiles fire faster, anticraft beam weaponry fire longer bursts, and point defense turrets intercept projectiles at greater distances. It draws power directly from the grav engine. -->
+<VGE_Warcomputer.description>Le cœur tactique du superordinateur d'un vaisseau gravitationnel. Il améliore les armes et les défenses du vaisseau : il rend l'artillerie gauss plus précise, accélère la cadence de tir des missiles javelots, prolonge la durée des salves des armes à faisceau anti-navire et permet aux tourelles de défense ponctuelle d'intercepter les projectiles à plus grande distance. Il est alimenté directement par le moteur à graviton.</VGE_Warcomputer.description>
+
+
+<!-- EN: gravship armor -->
+<VGE_GravshipArmor.label>blindage de vaisseau</VGE_GravshipArmor.label>
+<!-- EN: A heavily reinforced airtight wall designed to withstand extreme impacts and hostile fire in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship. -->
+<VGE_GravshipArmor.description>Une paroi hermétique fortement renforcée, conçue pour résister à des chocs extrêmes et aux tirs ennemis dans le vide spatial. Cette paroi est directement reliée à la sous-structure sous-jacente, ce qui signifie qu'elle ne peut être construite que sur un vaisseau gravitationnel.</VGE_GravshipArmor.description>
+
+<!-- EN: twisted electronics -->
+<VGE_TwistedElectronics.label>électronique difforme</VGE_TwistedElectronics.label>
+<!-- EN: The fused remains of high-tech wiring and circuit boards, warped and damaged by orbital debris and temperature extremes. It can be salvaged for advanced components. -->
+<VGE_TwistedElectronics.description>Les restes fondus de câblages et de circuits imprimés high-tech, déformés et endommagés par les débris orbitaux et les températures extrêmes. Peuvent être récupérés pour obtenir des composants avancés.</VGE_TwistedElectronics.description>
+
+<!-- EN: twisted gravlite -->
+<VGE_TwistedGravlite.label>gravlite difforme</VGE_TwistedGravlite.label>
+<!-- EN: A section of warped and shattered gravlite paneling, barely recognizable after enduring intense orbital conditions. Can be salvaged for gravlite panels. -->
+<VGE_TwistedGravlite.description>Une section de panneaux de gravlite déformés et brisés, à peine reconnaissables après avoir subi les conditions extrêmes de l’orbite. Peut être récupérée pour obtenir des panneaux de gravlite.</VGE_TwistedGravlite.description>
+
+<!-- EN: twisted machinery -->
+<VGE_TwistedMachinery.label>machinerie difforme</VGE_TwistedMachinery.label>
+<!-- EN: Ancient machinery, compacted and twisted by centuries of impacts and extreme temperatures in orbit. Can be mined for useful components. -->
+<VGE_TwistedMachinery.description>Des machines anciennes, compactées et déformées par des siècles d’impacts et de températures extrêmes en orbite. Peuvent être exploitées pour récupérer des composants utiles.</VGE_TwistedMachinery.description>
+
+<!-- EN: twisted steel -->
+<VGE_TwistedSteel.label>acier difforme</VGE_TwistedSteel.label>
+<!-- EN: The collapsed remains of an ancient orbital vessel, bent and fused by countless years in the harsh vacuum. Rich in steel. -->
+<VGE_TwistedSteel.description>Les vestiges effondrés d’un ancien vaisseau orbital, déformés et fondus par d’innombrables années passées dans le vide hostile. Riche en acier.</VGE_TwistedSteel.description>
+
+
+<!-- EN: giant electric thruster -->
+<VGE_GiantElectricThruster.label>grand propulseur électrique</VGE_GiantElectricThruster.label>
+<!-- EN: A massive, reinforced electric thruster built with advanced alloys and ultra-dense vacstone plating. Needs to be fully charged in order to be used. Unlike astrofuel thrusters, electric thrusters do not increase maximum substructure size, but the low energy footprint lowers the chances of the gravship being detected during travel. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to four giant thrusters. -->
+<VGE_GiantElectricThruster.description>Un propulseur électrique massif et renforcé, fabriqué à partir d'alliages avancés et recouvert d'un revêtement en vaccolithe ultra-dense. Il doit être entièrement chargé pour pouvoir être utilisé. Contrairement aux propulseurs d'astrofuel, les propulseurs électriques n'augmentent pas la taille maximale de la sous-structure, mais leur faible empreinte énergétique réduit les risques que le vaisseau gravitationnel soit détecté pendant le voyage. Les propulseurs nécessitent une zone dégagée, exempte de grands bâtiments et de sous-structure de vaisseau gravitationnel.\n\nNécessite des blocs de vaccolithe, qui peuvent être obtenus à partir d'astéroïdes orbitaux.\n\nUn vaisseau gravitationnel peut supporter jusqu'à quatre grands propulseurs électriques.</VGE_GiantElectricThruster.description>
+
+<!-- EN: large electric thruster -->
+<VGE_LargeElectricThruster.label>propulseur électrique</VGE_LargeElectricThruster.label>
+<!-- EN: An advanced electric thruster with a heat-resistant vacstone liner. Needs to be fully charged in order to be used. Unlike astrofuel thrusters, electric thrusters do not increase maximum substructure size, but the low energy footprint lowers the chances of the gravship being detected during travel. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to six large thrusters. -->
+<VGE_LargeElectricThruster.description>Un propulseur électrique avancé avec un revêtement en vaccolithe résistant à la chaleur. Il doit être entièrement chargé pour pouvoir être utilisé. Contrairement aux propulseurs d'astrofuel, les propulseurs électriques n’augmentent pas la taille maximale de la sous-structure, mais leur faible empreinte énergétique réduit les risques que le vaisseau gravitationnel soit détecté pendant le voyage. Les propulseurs nécessitent une zone dégagée, exempte de grands bâtiments et de sous-structure de vaisseau gravitationnel.\n\nNécessite des blocs de vaccolithe, qui peuvent être obtenus à partir d'astéroïdes orbitaux.\n\nUn vaisseau gravitationnel peut supporter jusqu'à six propulseurs électriques.</VGE_LargeElectricThruster.description>
+
+<!-- EN: small electric thruster -->
+<VGE_SmallElectricThruster.label>petit propulseur électrique</VGE_SmallElectricThruster.label>
+<!-- EN: An electric thruster that increases the range of the gravship. Needs to be fully charged in order to be used. Unlike astrofuel thrusters, electric thrusters do not increase maximum substructure size, but the low energy footprint lowers the chances of the gravship being detected during travel. Thrusters require an unobstructed area free of large buildings and gravship substructure. A gravship can support up to ten small thrusters. -->
+<VGE_SmallElectricThruster.description>Un propulseur électrique qui augmente l'autonomie du vaisseau gravitationnel. Il doit être entièrement chargé pour pouvoir être utilisé. Contrairement aux propulseurs d'astrofuel, les propulseurs électriques n'augmentent pas la taille maximale de la sous-structure, mais leur faible empreinte énergétique réduit les risques que le vaisseau gravitationnel soit détecté pendant son voyage. Les propulseurs nécessitent une zone dégagée, exempte de grands bâtiments et de sous-structure de vaisseau gravitationnel.\n\nUn vaisseau gravitationnel peut supporter jusqu'à dix petits propulseurs électriques.</VGE_SmallElectricThruster.description>
+
+
+<!-- EN: antigrain warpod -->
+<VGE_Warpod_Antigrain.label>capsule de combat antimatière</VGE_Warpod_Antigrain.label>
+<!-- EN: A launchable sub-orbital missile pod designed to deliver a devastating antimatter payload at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations, completely obliterating the target area. Explodes when damaged. -->
+<VGE_Warpod_Antigrain.description>Une capsule de missile suborbitale lançable, conçue pour acheminer une charge dévastatrice d'antimatière à une vitesse extrême. Sa vitesse lui permet d'échapper à l'interception des systèmes de défense ponctuels, ce qui lui permet de pénétrer à l'intérieur des vaisseaux gravitationnels et des stations orbitales ennemis pour y exploser, anéantissant complètement la zone ciblée. Explose lorsqu'elle est endommagée.</VGE_Warpod_Antigrain.description>
+
+<!-- EN: EMP warpod -->
+<VGE_Warpod_EMP.label>capsule de combat IEM</VGE_Warpod_EMP.label>
+<!-- EN: A launchable sub-orbital missile pod designed to deliver a powerful electromagnetic pulse device at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations, temporarily disabling electronics. Explodes when damaged. -->
+<VGE_Warpod_EMP.description>Une capsule de missile suborbitale lançable, conçue pour acheminer un puissant dispositif à impulsion électromagnétique à une vitesse extrême. Sa vitesse lui permet d'échapper à l'interception des systèmes de défense ponctuels, ce qui lui permet de pénétrer à l'intérieur des vaisseaux gravitationnels et des stations orbitales ennemis pour y exploser, mettant temporairement hors service leurs systèmes électroniques. Explose lorsqu'elle est endommagée.</VGE_Warpod_EMP.description>
+
+<!-- EN: hellpod -->
+<VGE_Warpod_Hellpod.label>capsule infernale</VGE_Warpod_Hellpod.label>
+<!-- EN: A launchable sub-orbital combat pod designed to carry people, items, or animals. Traveling at extreme speed, it avoids interception by point defense systems, but detonates on impact before immediately ejecting its cargo. It is ideal for surprise attacks, reinforcing battles, or transporting critical supplies and personnel to a specific location. -->
+<VGE_Warpod_Hellpod.description>Une capsule de combat suborbitale lançable, conçue pour transporter des personnes, du matériel ou des animaux. Se déplaçant à une vitesse extrême, elle échappe à l'interception des systèmes de défense ponctuels, mais explose à l'impact avant d'éjecter immédiatement sa cargaison. Elle est idéale pour mener des attaques surprises, renforcer des combats ou acheminer du matériel et du personnel essentiels vers un lieu précis.</VGE_Warpod_Hellpod.description>
+
+<!-- EN: high-explosive warpod -->
+<VGE_Warpod_HighExplosive.label>capsule de combat explosive</VGE_Warpod_HighExplosive.label>
+<!-- EN: A launchable sub-orbital missile pod designed to deliver a high-explosive payload at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations. Explodes when damaged. -->
+<VGE_Warpod_HighExplosive.description>Une capsule de missile suborbitale lançable, conçue pour acheminer une charge utile hautement explosive à une vitesse extrême. Sa vitesse lui permet d'échapper à l'interception des systèmes de défense ponctuels, ce qui lui permet de pénétrer à l'intérieur des vaisseaux gravitationnels et des stations orbitales ennemis pour y exploser. Explose lorsqu'elle est endommagée.</VGE_Warpod_HighExplosive.description>
+
+<!-- EN: incendiary warpod -->
+<VGE_Warpod_Incendiary.label>capsule de combat incendiaire</VGE_Warpod_Incendiary.label>
+<!-- EN: A launchable sub-orbital missile pod designed to deliver a massive astrofuel payload at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations, unleashing a large astrofuel explosion. Explodes when damaged. -->
+<VGE_Warpod_Incendiary.description>Une capsule de missile suborbitale lançable, conçue pour acheminer une charge utile massive d'astrofuelà une vitesse extrême. Sa vitesse lui permet d'échapper à l'interception des systèmes de défense ponctuels, ce qui lui permet de pénétrer à l'intérieur des vaisseaux gravitationnels et des stations orbitales ennemis pour y exploser, provoquant une puissante explosion d'astrofuel. Explose lorsqu'elle est endommagée.</VGE_Warpod_Incendiary.description>
+
+<!-- EN: warpod (incoming) -->
+<VGE_WarpodIncoming.label>capsule de combat (en approche)</VGE_WarpodIncoming.label>
+
+<!-- EN: warpod (leaving) -->
+<VGE_WarpodLeaving.label>capsule de combat (en partance)</VGE_WarpodLeaving.label>
+
+
+<!-- EN: drop pod (leaving) -->
+<VGE_EscapePodLeaving.label>capsule de largage (en partance)</VGE_EscapePodLeaving.label>
+
+<!-- EN: landing structure -->
+<VGE_LandingStructure_EnemyGravjumper.label>structure d'atterrissage</VGE_LandingStructure_EnemyGravjumper.label>
+
+<!-- EN: landing structure -->
+<VGE_LandingStructure_EnemyGravjumperCaptured.label>structure d'atterrissage</VGE_LandingStructure_EnemyGravjumperCaptured.label>
+
+<!-- EN: landing structure -->
+<VGE_LandingStructure_EnemyGravship.label>structure d'atterrissage</VGE_LandingStructure_EnemyGravship.label>
+
+<!-- EN: landing structure -->
+<VGE_LandingStructure_EnemyGravshipRaid.label>structure d'atterrissage</VGE_LandingStructure_EnemyGravshipRaid.label>
+
+<!-- EN: landing structure -->
+<VGE_LandingStructure_StructureSet.label>structure d'atterrissage</VGE_LandingStructure_StructureSet.label>
+
+<!-- EN: salvager dropship (incoming) -->
+<VGE_SalvagerDropshipIncoming.label>navette des récupérateurs (en approche)</VGE_SalvagerDropshipIncoming.label>
+
+<!-- EN: salvager dropship (leaving) -->
+<VGE_SalvagerDropshipLeaving.label>navette des récupérateurs (en partance)</VGE_SalvagerDropshipLeaving.label>
+
+
+<!-- EN: Mote -->
+<VGE_GravmineRadius.label>Mote</VGE_GravmineRadius.label>
+
+<!-- EN: Mote -->
+<VGE_SignalJammerRadius.label>Mote</VGE_SignalJammerRadius.label>
+
+
+<!-- EN: auxiliary oxygen tank -->
+<VGE_AuxiliaryOxygenTank.label>réservoir d'oxygène auxiliaire</VGE_AuxiliaryOxygenTank.label>
+<!-- EN: A compact, low-volume oxygen tank that supplies oxygen to pumps throughout the gravship. -->
+<VGE_AuxiliaryOxygenTank.description>Un réservoir d'oxygène compact et de faible capacité qui alimente en oxygène les pompes de l'ensemble du vaisseau gravitationnel.</VGE_AuxiliaryOxygenTank.description>
+
+
+<!-- EN: grav junk -->
+<VGE_Projectile_GravJunk.label>débris gravitationnel</VGE_Projectile_GravJunk.label>
+
+<!-- EN: large infested chunk -->
+<VGE_Projectile_InfestedChunkLarge.label>grand débris infesté</VGE_Projectile_InfestedChunkLarge.label>
+
+<!-- EN: medium infested chunk -->
+<VGE_Projectile_InfestedChunkMedium.label>débris infesté</VGE_Projectile_InfestedChunkMedium.label>
+
+
+<!-- EN: moving exohive -->
+<VGE_Exohive.label>exo-ruche mouvante</VGE_Exohive.label>
+<!-- EN: A massive, mobile hive of giant exo-geneline insects, propelled by the coordinated effort of numerous emerging exoworms. When sufficiently threatened, the entire structure animates to actively defend itself, attacking nearby foes. -->
+<VGE_Exohive.description>Une ruche mobile gigantesque composée d’insectes géants appartenant à l'exo-lignée, propulsée par l’effort coordonné de nombreux exo-vers émergents. Lorsqu’elle est suffisamment menacée, la structure tout entière s’anime pour se défendre activement et attaque les ennemis à proximité.</VGE_Exohive.description>
+<!-- EN: mouths -->
+<VGE_Exohive.tools.mouths.label>bouches</VGE_Exohive.tools.mouths.label>
+<!-- EN: shell -->
+<VGE_Exohive.tools.shell.label>carapace</VGE_Exohive.tools.shell.label>
+
+
+<!-- EN: exoleech -->
+<VGE_Exoleech.label>exo-sangsue</VGE_Exoleech.label>
+<!-- EN: Not actually a leech, an exoleech is a bioengineered insectoid roughly the size of a bear, adapted to survive the frigid vacuum of space. It possesses an incredibly sharp mouth capable of dealing substantial damage in combat. While heavily protected by thick chitinous armor and deadly at close quarters, It is quite slow in open terrain. -->
+<VGE_Exoleech.description>Loin d’être une véritable sangsue, l’exo-sangsue est un insectoïde issu de la bio-ingénierie, de la taille d’un ours environ, adapté pour survivre au vide glacial de l’espace. Elle possède une bouche incroyablement acérée, capable d’infliger des dégâts considérables au combat. Bien que solidement protégée par une épaisse armure chitineuse et redoutable au corps à corps, elle se montre assez lente en terrain découvert.</VGE_Exoleech.description>
+<!-- EN: bitejaw -->
+<VGE_Exoleech.tools.bitejaw.label>mordgueule</VGE_Exoleech.tools.bitejaw.label>
+<!-- EN: head -->
+<VGE_Exoleech.tools.head.label>tête</VGE_Exoleech.tools.head.label>
+
+
+<!-- EN: exopede -->
+<VGE_Exopede.label>exo-pède</VGE_Exopede.label>
+<!-- EN: A large bioengineered insectoid roughly the size of a deer. The exopede is heavily armored and adapted to survive the frigid vacuum of space, and functions as a middle-caste hive worker, performing most tasks and defending the hive with its powerful appendages. While heavily protected and dangerous in combat, its movement is relatively slow on open ground. -->
+<VGE_Exopede.description>Un grand insectoïde issu de la bio-ingénierie, de la taille d'un cerf environ. L'exo-pède est doté d'une armure très résistante et adapté pour survivre au vide glacial de l'espace ; il occupe le rôle d'ouvrier de caste intermédiaire au sein de la ruche, effectuant la plupart des tâches et défendant celle-ci grâce à ses puissants appendices. Bien qu'il soit très bien protégé et dangereux au combat, ses déplacements sont relativement lents en terrain découvert.</VGE_Exopede.description>
+<!-- EN: head claw -->
+<VGE_Exopede.tools.head_claw.label>corne frontale</VGE_Exopede.tools.head_claw.label>
+<!-- EN: head -->
+<VGE_Exopede.tools.head.label>tête</VGE_Exopede.tools.head.label>
+
+
+<!-- EN: exoworm -->
+<VGE_Exoworm.label>exo-ver</VGE_Exoworm.label>
+<!-- EN: A large, genetically-engineered worm-like insectoid, adapted to survive in the vacuum of space. Once the worker caste of an artificial ecosystem designed to fight mechanoid invasions, it is now often encountered without its deadlier insectoid cousins. Still, its size and rapidly regenerating body makes it a durable and dangerous foe in combat. A eusocial creature, it cannot reproduce individually. -->
+<VGE_Exoworm.description>Un grand insectoïde de type ver, issu de la génétique, adapté à la survie dans le vide spatial. Autrefois membre de la caste des ouvriers d’un écosystème artificiel conçu pour lutter contre les invasions de mécanoïdes, on le rencontre aujourd’hui souvent sans ses cousins insectoïdes, plus meurtriers. Sa taille et son corps à régénération rapide en font néanmoins un adversaire tenace et dangereux au combat. Créature eusociale, il ne peut se reproduire individuellement.</VGE_Exoworm.description>
+<!-- EN: mandibles -->
+<VGE_Exoworm.tools.mandibles.label>mandibules</VGE_Exoworm.tools.mandibles.label>
+<!-- EN: head -->
+<VGE_Exoworm.tools.head.label>tête</VGE_Exoworm.tools.head.label>
+
+
+<!-- EN: exoworm knot -->
+<VGE_ExowormKnot.label>amas d'exo-vers</VGE_ExowormKnot.label>
+<!-- EN: A massive, writhing knot of bioengineered exoworms, tangled together in a singular, terrifying entity. Its formidable size and complex, interwoven bodies grant it extreme durability, but damage causes individual exoworms to violently rupture from the mass and continue the fight. Its bite carries a risk of implanting parasitic exoworm larvae, which gestate slowly within the host. -->
+<VGE_ExowormKnot.description>Un énorme enchevêtrement grouillant d’exo-vers issus de la bio-ingénierie, entremêlés pour former une entité unique et terrifiante. Sa taille impressionnante et la structure complexe de ses corps entrelacés lui confèrent une résistance extrême, mais tout dommage subi provoque la rupture violente de certains exo-vers de la masse, qui continuent alors à se battre. Sa morsure comporte le risque d’implanter des larves parasitaires d’exo-vers, qui se développent lentement à l’intérieur de l’hôte.</VGE_ExowormKnot.description>
+<!-- EN: mouths -->
+<VGE_ExowormKnot.tools.mouths.label>bouches</VGE_ExowormKnot.tools.mouths.label>
+<!-- EN: head -->
+<VGE_ExowormKnot.tools.head.label>tête</VGE_ExowormKnot.tools.head.label>
+
+
+<!-- EN: nullipede -->
+<VFEI2_Nullipede.label>nullipède</VFEI2_Nullipede.label>
+<!-- EN: An incredibly rare and monstrously large insectoid of the Exo geneline, the nullipede is an insect leviathan perfectly adapted to the frigid vacuum of space. It possesses extreme cellular regeneration, allowing it to knit together grievous wounds and heal damage almost instantly. Direct exposure to fire completely shuts down its biological repair systems. Its sheer resilience makes it a dreaded, virtually indestructible horror among the stars, and the main reason many adventurers prefer to stay planet-side. -->
+<VFEI2_Nullipede.description>Un insectoïde incroyablement rare et d’une taille monstrueuse issu de l'exo-lignée, le nullipède est un léviathan insecte parfaitement adapté au vide glacial de l’espace. Il possède une capacité de régénération cellulaire extrême, qui lui permet de refermer des blessures graves et de guérir ses lésions presque instantanément. Une exposition directe au feu désactive complètement ses systèmes de régénération biologique. Sa résilience hors du commun en fait une créature redoutable et pratiquement indestructible parmi les étoiles, et c’est la principale raison pour laquelle de nombreux aventuriers préfèrent rester sur les planètes.</VFEI2_Nullipede.description>
+<!-- EN: mandible -->
+<VFEI2_Nullipede.tools.mandible.label>mandibules</VFEI2_Nullipede.tools.mandible.label>
+<!-- EN: tail -->
+<VFEI2_Nullipede.tools.tail.label>queue</VFEI2_Nullipede.tools.tail.label>
+<!-- EN: pincers -->
+<VFEI2_Nullipede.tools.pincers.label>pinces</VFEI2_Nullipede.tools.pincers.label>
+
+
+</LanguageData>

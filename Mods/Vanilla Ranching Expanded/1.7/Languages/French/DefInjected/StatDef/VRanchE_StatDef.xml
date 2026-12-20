@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: additional butcher products yield factor -->
+<VRE_AdditionalButcherProductsFactor.label>facteur de rendement du dépeçage</VRE_AdditionalButcherProductsFactor.label>
+<!-- EN: A multiplier on the amount of additional butcher products produced by this animal. -->
+<VRE_AdditionalButcherProductsFactor.description>Un multiplicateur appliqué à la quantité de produits du dépeçage supplémentaires issus de cet animal.</VRE_AdditionalButcherProductsFactor.description>
+
+<!-- EN: egg interval factor -->
+<VRE_EggIntervalFactor.label>facteur d'intervalle de ponte</VRE_EggIntervalFactor.label>
+<!-- EN: A multiplier on the interval of time needed for this animal to lay an egg. -->
+<VRE_EggIntervalFactor.description>Un multiplicateur de la durée nécessaire à cet animal pour pondre un œuf.</VRE_EggIntervalFactor.description>
+
+<!-- EN: egg yield offset -->
+<VRE_EggYieldOffset.label>décalage de production d'œufs</VRE_EggYieldOffset.label>
+<!-- EN: An offset to the amount of eggs produced by this animal. -->
+<VRE_EggYieldOffset.description>Un décalage par rapport à la quantité d'œufs produite par cet animal.</VRE_EggYieldOffset.description>
+
+<!-- EN: hunger rate factor -->
+<VRE_HungerRateFactor.label>facteur du niveau de faim</VRE_HungerRateFactor.label>
+<!-- EN: A multiplier on the hunger rate of this animal. -->
+<VRE_HungerRateFactor.description>Un multiplicateur du taux de faim de cet animal.</VRE_HungerRateFactor.description>
+
+<!-- EN: manhunter on damage factor -->
+<VRE_ManhunterOnDamageFactor.label>facteur après une nuisance</VRE_ManhunterOnDamageFactor.label>
+<!-- EN: A multiplier on the chance this animal has of going manhunter after being damaged. -->
+<VRE_ManhunterOnDamageFactor.description>Un multiplicateur de la probabilité que cet animal attaque après avoir été blessé.</VRE_ManhunterOnDamageFactor.description>
+
+<!-- EN: manhunter on damage offset -->
+<VRE_ManhunterOnDamageOffset.label>décalage après une nuisance</VRE_ManhunterOnDamageOffset.label>
+<!-- EN: An offset on the chance this animal has of going manhunter after being damaged. -->
+<VRE_ManhunterOnDamageOffset.description>Un décalage de la probabilité que cet animal attaque après avoir été blessé.</VRE_ManhunterOnDamageOffset.description>
+
+<!-- EN: manhunter on roping chance -->
+<VRE_ManhunterOnRopingChance.label>vengeance lors de l'attachement</VRE_ManhunterOnRopingChance.label>
+<!-- EN: The chance this animal has of going manhunter after being roped. -->
+<VRE_ManhunterOnRopingChance.description>La probabilité que cet animal attaque après avoir été attaché.</VRE_ManhunterOnRopingChance.description>
+
+<!-- EN: manhunter on tame fail factor -->
+<VRE_ManhunterOnTameFailFactor.label>facteur d'apprivoisement ratée</VRE_ManhunterOnTameFailFactor.label>
+<!-- EN: A multiplier on the chance this animal has of going manhunter after a failed tame attempt. -->
+<VRE_ManhunterOnTameFailFactor.description>Un multiplicateur de la probabilité que cet animal attaque après une tentative d'apprivoisement ratée.</VRE_ManhunterOnTameFailFactor.description>
+
+<!-- EN: manhunter on tame fail offset -->
+<VRE_ManhunterOnTameFailOffset.label>décalage d'apprivoisement ratée</VRE_ManhunterOnTameFailOffset.label>
+<!-- EN: An offset on the chance this animal has of going manhunter after a failed tame attempt. -->
+<VRE_ManhunterOnTameFailOffset.description>Un décalage de la probabilité que cet animal attaque après une tentative d'apprivoisement ratée.</VRE_ManhunterOnTameFailOffset.description>
+
+<!-- EN: milk interval offset -->
+<VRE_MilkIntervalOffset.label>décalage d'intervalle de traite</VRE_MilkIntervalOffset.label>
+<!-- EN: An offset in days to the interval of time needed for this animal to produce milk. -->
+<VRE_MilkIntervalOffset.description>Un décalage en jours par rapport à l'intervalle de temps nécessaire à cet animal pour produire du lait.</VRE_MilkIntervalOffset.description>
+<!-- EN: {0} days -->
+<VRE_MilkIntervalOffset.formatString>{0} jour</VRE_MilkIntervalOffset.formatString>
+
+<!-- EN: milk yield factor -->
+<VRE_MilkYieldFactor.label>facteur de production de lait</VRE_MilkYieldFactor.label>
+<!-- EN: A multiplier on the amount of milk produced by this animal. -->
+<VRE_MilkYieldFactor.description>Un multiplicateur appliqué à la quantité de lait produite par cet animal.</VRE_MilkYieldFactor.description>
+
+<!-- EN: roam interval factor -->
+<VRE_RoamMTBFactor.label>facteur d'intervalle de fuite</VRE_RoamMTBFactor.label>
+<!-- EN: A multiplier on the roam interval of this animal. -->
+<VRE_RoamMTBFactor.description>Un multiplicateur appliqué à l'intervalle de fuite de cet animal.</VRE_RoamMTBFactor.description>
+
+<!-- EN: wool interval factor -->
+<VRE_WoolIntervalFactor.label>facteur d'intervalle de tonte</VRE_WoolIntervalFactor.label>
+<!-- EN: A multiplier on the interval of time needed for this animal to produce wool. -->
+<VRE_WoolIntervalFactor.description>Un multiplicateur appliqué à la durée nécessaire à cet animal pour produire de la laine.</VRE_WoolIntervalFactor.description>
+
+<!-- EN: wool yield factor -->
+<VRE_WoolYieldFactor.label>facteur de rendement en laine</VRE_WoolYieldFactor.label>
+<!-- EN: A multiplier on the amount of wool produced by this animal. -->
+<VRE_WoolYieldFactor.description>Un multiplicateur appliqué à la quantité de laine produite par cet animal.</VRE_WoolYieldFactor.description>
+
+
+</LanguageData>

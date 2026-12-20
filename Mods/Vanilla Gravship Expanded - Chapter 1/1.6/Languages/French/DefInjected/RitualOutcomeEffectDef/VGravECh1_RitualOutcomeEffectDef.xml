@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Quality factors determine the engine's cooldown duration and the chance for a mishap when landing. -->
+<VGE_GravhulkLaunch.description>Les facteurs de qualité déterminent la durée de refroidissement du moteur et le risque d'accident lors de l'atterrissage.</VGE_GravhulkLaunch.description>
+<!-- EN: {PAWN_labelShort}'s piloting ability -->
+<VGE_GravhulkLaunch.comps.0.label>Pilotage de {PAWN_labelShort}</VGE_GravhulkLaunch.comps.0.label>
+<!-- EN: pilot's piloting ability -->
+<VGE_GravhulkLaunch.comps.0.labelAbstract>capacité de pilotage du pilote</VGE_GravhulkLaunch.comps.0.labelAbstract>
+<!-- EN: {PAWN_labelShort}'s piloting ability -->
+<VGE_GravhulkLaunch.comps.1.label>Pilotage de {PAWN_labelShort}</VGE_GravhulkLaunch.comps.1.label>
+<!-- EN: copilot's piloting ability -->
+<VGE_GravhulkLaunch.comps.1.labelAbstract>capacité de pilotage du copilote</VGE_GravhulkLaunch.comps.1.labelAbstract>
+<!-- EN: {PAWN_labelShort}'s research ability -->
+<VGE_GravhulkLaunch.comps.2.label>Recherche de {PAWN_labelShort}</VGE_GravhulkLaunch.comps.2.label>
+<!-- EN: gravtech researcher's research ability -->
+<VGE_GravhulkLaunch.comps.2.labelAbstract>capacité de recherche du chercheur gravtech</VGE_GravhulkLaunch.comps.2.labelAbstract>
+<!-- EN: {PAWN_labelShort}'s maintenance ability -->
+<VGE_GravhulkLaunch.comps.3.label>Maintenance de {PAWN_labelShort}</VGE_GravhulkLaunch.comps.3.label>
+<!-- EN: gravtech engineer's maintenance ability -->
+<VGE_GravhulkLaunch.comps.3.labelAbstract>capacité de maintenance de l'ingénieur gravtech</VGE_GravhulkLaunch.comps.3.labelAbstract>
+<!-- EN: Average maintenance of the gravship -->
+<VGE_GravhulkLaunch.comps.4.label>Maintenance générale du vaisseau</VGE_GravhulkLaunch.comps.4.label>
+<!-- EN: crew count -->
+<VGE_GravhulkLaunch.comps.5.label>nombre d'équipages</VGE_GravhulkLaunch.comps.5.label>
+<!-- EN: small thrusters -->
+<VGE_GravhulkLaunch.comps.6.label>petits propulseurs</VGE_GravhulkLaunch.comps.6.label>
+<!-- EN: large thrusters -->
+<VGE_GravhulkLaunch.comps.7.label>propulseurs</VGE_GravhulkLaunch.comps.7.label>
+<!-- EN: giant thrusters -->
+<VGE_GravhulkLaunch.comps.8.label>grands propulseurs</VGE_GravhulkLaunch.comps.8.label>
+<!-- EN: manned copilot console -->
+<VGE_GravhulkLaunch.comps.9.label>console de copilote</VGE_GravhulkLaunch.comps.9.label>
+<!-- EN: pilot subpersona core -->
+<VGE_GravhulkLaunch.comps.10.label>noyau d'IA pilote</VGE_GravhulkLaunch.comps.10.label>
+<!-- EN: landing near grav anchor -->
+<VGE_GravhulkLaunch.comps.11.label>atterrissage près d'une ancre gravitationnelle</VGE_GravhulkLaunch.comps.11.label>
+<!-- EN: At the current quality, the gravhulk won't be able to launch again for {0_time} after landing. -->
+<VGE_GravhulkLaunch.extraOutcomeDescriptions.0.description>À la qualité actuelle, le vaisseau gravitationnel ne pourra pas redécoller avant {0_time} après l'atterrissage.</VGE_GravhulkLaunch.extraOutcomeDescriptions.0.description>
+<!-- EN: Additionally, there's a {0_percentage} chance of having a minor incident when landing the gravhulk. -->
+<VGE_GravhulkLaunch.extraOutcomeDescriptions.1.description>De plus, il y a {0_percentage} de chance d'avoir un incident mineur lors de l'atterrissage du vaisseau gravitationnel.</VGE_GravhulkLaunch.extraOutcomeDescriptions.1.description>
+
+<!-- EN: Quality factors determine the engine's cooldown duration and the chance for a mishap when landing. -->
+<VGE_GravjumperLaunch.description>Les facteurs de qualité déterminent la durée de refroidissement du moteur et le risque d'accident lors de l'atterrissage.</VGE_GravjumperLaunch.description>
+<!-- EN: {PAWN_labelShort}'s piloting ability -->
+<VGE_GravjumperLaunch.comps.0.label>Pilotage de {PAWN_labelShort}</VGE_GravjumperLaunch.comps.0.label>
+<!-- EN: pilot's piloting ability -->
+<VGE_GravjumperLaunch.comps.0.labelAbstract>capacité de pilotage du pilote</VGE_GravjumperLaunch.comps.0.labelAbstract>
+<!-- EN: {PAWN_labelShort}'s piloting ability -->
+<VGE_GravjumperLaunch.comps.1.label>Pilotage de {PAWN_labelShort}</VGE_GravjumperLaunch.comps.1.label>
+<!-- EN: copilot's piloting ability -->
+<VGE_GravjumperLaunch.comps.1.labelAbstract>capacité de pilotage du copilote</VGE_GravjumperLaunch.comps.1.labelAbstract>
+<!-- EN: Average maintenance of the gravship -->
+<VGE_GravjumperLaunch.comps.2.label>Maintenance générale du vaisseau</VGE_GravjumperLaunch.comps.2.label>
+<!-- EN: crew count -->
+<VGE_GravjumperLaunch.comps.3.label>nombre d'équipages</VGE_GravjumperLaunch.comps.3.label>
+<!-- EN: small thrusters -->
+<VGE_GravjumperLaunch.comps.4.label>petits propulseurs</VGE_GravjumperLaunch.comps.4.label>
+<!-- EN: large thrusters -->
+<VGE_GravjumperLaunch.comps.5.label>propulseurs</VGE_GravjumperLaunch.comps.5.label>
+<!-- EN: giant thrusters -->
+<VGE_GravjumperLaunch.comps.6.label>grands propulseurs</VGE_GravjumperLaunch.comps.6.label>
+<!-- EN: pilot subpersona core -->
+<VGE_GravjumperLaunch.comps.7.label>noyau d'IA pilote</VGE_GravjumperLaunch.comps.7.label>
+<!-- EN: landing near grav anchor -->
+<VGE_GravjumperLaunch.comps.8.label>atterrissage près d'une ancre gravitationnelle</VGE_GravjumperLaunch.comps.8.label>
+<!-- EN: At the current quality, the gravjumper won't be able to launch again for {0_time} after landing. -->
+<VGE_GravjumperLaunch.extraOutcomeDescriptions.0.description>À la qualité actuelle, le vaisseau gravitationnel ne pourra pas redécoller avant {0_time} après l'atterrissage.</VGE_GravjumperLaunch.extraOutcomeDescriptions.0.description>
+<!-- EN: Additionally, there's a {0_percentage} chance of having a minor incident when landing the gravjumper. -->
+<VGE_GravjumperLaunch.extraOutcomeDescriptions.1.description>De plus, il y a {0_percentage} de chance d'avoir un incident mineur lors de l'atterrissage du vaisseau gravitationnel.</VGE_GravjumperLaunch.extraOutcomeDescriptions.1.description>
+
+
+</LanguageData>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Relevant monster attributes -->
+<VQEMH_StatsReport_Attributes>Attributs pertinents du monstre</VQEMH_StatsReport_Attributes>
+<!-- EN: Attribute category -->
+<VQEMH_AttributeCategory>Catégorie d'attributs</VQEMH_AttributeCategory>
+<!-- EN: The category of attributes this particular attribute belongs to -->
+<VQEMH_AttributeCategoryDesc>La catégorie d'attributs à laquelle appartient cet attribut particulier.</VQEMH_AttributeCategoryDesc>
+<!-- EN: Power level -->
+<VQEMH_PowerLevel>Niveau de puissance</VQEMH_PowerLevel>
+<!-- EN: The relative power level of this monster attribute -->
+<VQEMH_PowerLevelDesc>Le niveau de puissance relatif de cet attribut de monstre.</VQEMH_PowerLevelDesc>
+<!-- EN: Power level indicates the total difficulty that the monster will pose. It’s derived from all the attributes present on the monster. -->
+<VQEMH_PowerLevelDesc_Complete>Le niveau de puissance indique le degré de difficulté global que représentera le monstre. Il est calculé à partir de l'ensemble des attributs dont dispose le monstre.</VQEMH_PowerLevelDesc_Complete>
+<!-- EN: Monster -->
+<VQEMH_TabMonster>Monstre</VQEMH_TabMonster>
+<!-- EN: Monster attributes -->
+<VQEMH_MonsterAttributes>Attributs du monstre</VQEMH_MonsterAttributes>
+<!-- EN: A list of the attributes that modify the characteristics of this monster -->
+<VQEMH_MonsterAttributes_Desc>Une liste des attributs qui modifient les caractéristiques de ce monstre.</VQEMH_MonsterAttributes_Desc>
+<!-- EN: Leather type -->
+<VQEMH_LeatherType>Type de cuir</VQEMH_LeatherType>
+<!-- EN: Meat type -->
+<VQEMH_MeatType>Type de viande</VQEMH_MeatType>
+<!-- EN: The meat type that will be produced when the animal is butchered -->
+<VQEMH_MeatType_Desc>Le type de viande qui sera obtenu lors du dépeçage de l'animal.</VQEMH_MeatType_Desc>
+<!-- EN: Additional butchery products -->
+<VQEMH_AdditionalButcherProducts>Autres produits du dépeçage</VQEMH_AdditionalButcherProducts>
+<!-- EN: Additional butchery products (besides leather and meat) that will be produced when the animal is butchered -->
+<VQEMH_AdditionalButcherProducts_Desc>Autres produits issus du dépeçage (outre le cuir et la viande) qui seront obtenus lors du dépeçage de l'animal.</VQEMH_AdditionalButcherProducts_Desc>
+<!-- EN: The monster refuses to be tamed! -->
+<VQEMH_MonsterNotTameable>Le monstre refuse de se laisser apprivoiser !</VQEMH_MonsterNotTameable>
+<!-- EN: Ability added -->
+<VQEMH_AbilityAdded>Capacité ajoutée</VQEMH_AbilityAdded>
+<!-- EN: This attribute will add this ability when present -->
+<VQEMH_AbilityAdded_Desc>Cet attribut ajoutera cette capacité lorsqu'il est présent.</VQEMH_AbilityAdded_Desc>
+<!-- EN: Weapon added -->
+<VQEMH_WeaponAdded>Arme ajoutée</VQEMH_WeaponAdded>
+<!-- EN: This attribute will add this weapon when present -->
+<VQEMH_WeaponAdded_Desc>Cet attribut ajoutera cette arme lorsqu'il est présent.</VQEMH_WeaponAdded_Desc>
+<!-- EN: Crossbreeds with -->
+<VQEMH_CrossbreedsWith>Croisements avec</VQEMH_CrossbreedsWith>
+<!-- EN: Can freely interbreed with these animals -->
+<VQEMH_CrossbreedsWith_Desc>Peut se croiser librement avec ces animaux.</VQEMH_CrossbreedsWith_Desc>
+
+
+</LanguageData>

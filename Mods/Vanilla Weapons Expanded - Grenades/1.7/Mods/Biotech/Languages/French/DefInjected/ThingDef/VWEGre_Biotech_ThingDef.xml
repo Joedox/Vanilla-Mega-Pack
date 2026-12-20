@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: tox grenade belt -->
+<VWE_Apparel_GrenadeToxicBelt.label>ceinture grenades toxique</VWE_Apparel_GrenadeToxicBelt.label>
+<!-- EN: Charge powered lethal gas canister causing toxic buildup over a very short period of time, strapped to a belt. Can be reloaded using tox grenades. -->
+<VWE_Apparel_GrenadeToxicBelt.description>Attachées à la ceinture, ces cartouches de gaz mortel actionnées par une charge, provoquent une forte accumulation de substances toxiques sur une très courte période.\n\nPeut-être rechargées avec une grenade toxique.</VWE_Apparel_GrenadeToxicBelt.description>
+<!-- EN: gas -->
+<VWE_Apparel_GrenadeToxicBelt.comps.CompApparelReloadable.chargeNoun>grenade toxique</VWE_Apparel_GrenadeToxicBelt.comps.CompApparelReloadable.chargeNoun>
+<!-- EN: throw tox grenade -->
+<VWE_Apparel_GrenadeToxicBelt.verbs.throw_tox_grenade.label>lancer une grenade toxique</VWE_Apparel_GrenadeToxicBelt.verbs.throw_tox_grenade.label>
+<!-- EN: on cooldown -->
+<VWE_Apparel_GrenadeToxicBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeToxicBelt.comps.CompApparelReloadable.cooldownGerund>
+
+
+</LanguageData>

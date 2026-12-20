@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: heavy weapons -->
+<VWE_HeavyWeapons.label>armes lourdes</VWE_HeavyWeapons.label>
+<!-- EN: Construct heavy weapons that offer superior firepower, at the cost of being very physically demanding. -->
+<VWE_HeavyWeapons.description>Vous apprend à fabriquer des armes lourdes qui offrent une puissance de feu supérieure, au prix d'un effort physique intense.</VWE_HeavyWeapons.description>
+<!-- EN:
+  <li>subject->the weight of power</li>
+  <li>subject_story->developed weapons that bring unparalleled firepower to the battlefield</li>
+  <li>subject_story->balanced the scales of warfare with heavy, decisive armaments</li>
+  <li>subject_story->created training programs for specialized units to operate these weapons</li>
+  <li>subject_story->engineered mobility solutions to transport and deploy heavy armaments</li>
+  <li>subject_gerund->mastering the art of destruction with heavy weapons</li>
+-->
+<VWE_HeavyWeapons.generalRules.rulesStrings>
+    <li>subject->le poids de la puissance</li>
+    <li>subject_story->a mis au point des armes qui apportent une puissance de feu inégalée sur le champ de bataille</li>
+    <li>subject_story->a équilibré la balance de la guerre avec des armements lourds et décisifs</li>
+    <li>subject_story->a créé des programmes de formation pour des unités spécialisées dans l'utilisation de ces armes</li>
+    <li>subject_story->a conçu des solutions de mobilité pour le transport et le déploiement d'armements lourds</li>
+    <li>subject_gerund->la maîtrise de l'art de la destruction à l'aide d'armes lourdes</li>
+</VWE_HeavyWeapons.generalRules.rulesStrings>
+
+<!-- EN: laser targeting systems -->
+<VWE_LaserTargetingSystems.label>système de visée laser</VWE_LaserTargetingSystems.label>
+<!-- EN: Adapt laser targeting systems for accurate and swift delivery of charged payloads. -->
+<VWE_LaserTargetingSystems.description>Vous permet d'adapter les systèmes de ciblage laser pour une délivrance précise et rapide des charges utiles.</VWE_LaserTargetingSystems.description>
+<!-- EN:
+  <li>subject->pinpoint accuracy</li>
+  <li>subject_story->revolutionized precision strikes with advanced laser guidance</li>
+  <li>subject_story->enabled real-time target acquisition and adjustment</li>
+  <li>subject_story->integrated systems with existing weaponry for enhanced combat effectiveness</li>
+  <li>subject_story->developed compact, portable laser designators for field operations</li>
+  <li>subject_gerund->honing the edge of warfare with technology</li>
+-->
+<VWE_LaserTargetingSystems.generalRules.rulesStrings>
+    <li>subject->la précision du point de vue de l'utilisateur</li>
+    <li>subject_story->a révolutionné les frappes de précision grâce à un guidage laser avancé</li>
+    <li>subject_story->a permis l'acquisition et l'ajustement de la cible en temps réel</li>
+    <li>subject_story->a intégré des systèmes à l'armement existant pour améliorer l'efficacité au combat</li>
+    <li>subject_story->a développé des désignateurs laser compacts et portables pour les opérations sur le terrain</li>
+    <li>subject_gerund->la technologie au service de la guerre</li>
+</VWE_LaserTargetingSystems.generalRules.rulesStrings>
+
+<!-- EN: trench warfare -->
+<VWE_TrenchWarfare.label>guerre des tranchées</VWE_TrenchWarfare.label>
+<!-- EN: Adapt a trench warfare doctrine with a selection of weapons for close-quarters combat. -->
+<VWE_TrenchWarfare.description>Vous permet d'adopter une doctrine de guerre des tranchées avec une sélection d'armes pour le combat rapproché.</VWE_TrenchWarfare.description>
+<!-- EN:
+  <li>subject->entrenched defense</li>
+  <li>subject_story->adopted age-old strategies to modern combat, ensuring survival</li>
+  <li>subject_story->innovated in close-quarters battle tactics within the trenches</li>
+  <li>subject_story->engineered fortifications that blend with the landscape for surprise attacks</li>
+  <li>subject_story->developed communication lines within trenches to coordinate assaults</li>
+  <li>subject_gerund->fortifying positions with strategic ingenuity in warfare</li>
+-->
+<VWE_TrenchWarfare.generalRules.rulesStrings>
+    <li>subject->la défense retranchée</li>
+    <li>subject_story->a adopté des stratégies ancestrales pour le combat moderne, assurant ainsi sa survie</li>
+    <li>subject_story->a innové en matière de tactique de combat rapproché dans les tranchées</li>
+    <li>subject_story->a conçu des fortifications qui se fondent dans le paysage pour permettre des attaques surprises</li>
+    <li>subject_story->a développé des lignes de communication à l'intérieur des tranchées pour coordonner les assauts</li>
+    <li>subject_gerund->la fortification des positions grâce à l'ingéniosité stratégique dans la guerre</li>
+</VWE_TrenchWarfare.generalRules.rulesStrings>
+
+
+</LanguageData>

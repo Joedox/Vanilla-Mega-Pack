@@ -67,6 +67,11 @@
 <!-- EN: {0} in the {1} -->
 <VEF_PermanentBurn.labelNounPretty>une {0} au/à la {1}</VEF_PermanentBurn.labelNounPretty>
 
+<!-- EN: stillborn animal -->
+<VEF_StillbornAnimal.label>animal mort-né</VEF_StillbornAnimal.label>
+<!-- EN: This animal died due to non-specific complications during pregnancy. -->
+<VEF_StillbornAnimal.description>Cet animal est décédé des suites de complications non spécifiques survenues pendant la gestation.</VEF_StillbornAnimal.description>
+
 <!-- EN: toxic buildup -->
 <VEF_ToxicBuildup.label>accumulation toxique</VEF_ToxicBuildup.label>
 <!-- EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.\n\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.\n\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten. -->

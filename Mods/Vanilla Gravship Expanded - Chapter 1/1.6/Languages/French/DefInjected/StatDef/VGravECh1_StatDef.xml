@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: global accuracy -->
+<VGE_AccuracyGlobal.label>précision globale</VGE_AccuracyGlobal.label>
+<!-- EN: Accuracy when firing at targets on the world map. Multiplied by the operator's gravship targeting skill. -->
+<VGE_AccuracyGlobal.description>Précision lors du tir sur des cibles sur la carte monde. Multipliée par la compétence de visée du vaisseau gravitationnel de l'opérateur.</VGE_AccuracyGlobal.description>
+
+<!-- EN: global maintenance sensitivity -->
+<VGE_GlobalMaintenanceSensitivity.label>sensibilité globale de maintenance</VGE_GlobalMaintenanceSensitivity.label>
+<!-- EN: An offset to the maintenance sensitivity of the grav engine and all its linked facilities. -->
+<VGE_GlobalMaintenanceSensitivity.description>Un décalage par rapport à la sensibilité à la maintenance du moteur à graviton et de toutes ses installations reliées.</VGE_GlobalMaintenanceSensitivity.description>
+
+<!-- EN: grav power adjacency -->
+<VGE_GravPowerAdjacency.label>énergie à graviton adjacente</VGE_GravPowerAdjacency.label>
+<!-- EN: A factor on the power produced, influenced by the amount of other gravcore power cells or coils around. -->
+<VGE_GravPowerAdjacency.description>Un facteur influant sur l'énergie produite, qui dépend du nombre des cellules ou bobines énergétiques à graviton présentes à proximité.</VGE_GravPowerAdjacency.description>
+
+<!-- EN: maintenance difficulty -->
+<VGE_MaintenanceDifficulty.label>difficulté de maintenance</VGE_MaintenanceDifficulty.label>
+<!-- EN: A offset to the difficulty to maintain this structure. It has no effect on maintenance depletion rate. -->
+<VGE_MaintenanceDifficulty.description>Une compensation à la difficulté de maintenir cette structure. Elle n'a aucun effet sur le taux de dégradation lié à la maintenance.</VGE_MaintenanceDifficulty.description>
+
+<!-- EN: maintenance sensitivity -->
+<VGE_MaintenanceSensitivity.label>sensibilité de maintenance</VGE_MaintenanceSensitivity.label>
+<!-- EN: A factor of the difficulty to maintain this structure, as well as the speed at which its maintenance will deplete. -->
+<VGE_MaintenanceSensitivity.description>Un facteur de la difficulté à entretenir cette structure, ainsi que la vitesse à laquelle sa maintenance diminuera.</VGE_MaintenanceSensitivity.description>
+
+<!-- EN: substructure support multiplier -->
+<VGE_SubstructureSupportMultiplier.label>multiplicateur de support de sous-structure</VGE_SubstructureSupportMultiplier.label>
+<!-- EN: A multiplier to the maximum substructure supported by the gravship. -->
+<VGE_SubstructureSupportMultiplier.description>Un multiplicateur de la sous-structure maximale prise en charge par le vaisseau gravitationnel.</VGE_SubstructureSupportMultiplier.description>
+
+
+<!-- EN: gravship targeting -->
+<VGE_GravshipTargeting.label>ciblage du vaisseau</VGE_GravshipTargeting.label>
+<!-- EN: How well this person operates the targeting terminal and how accurate their shots with gravship weaponry will be. -->
+<VGE_GravshipTargeting.description>La manière dont cette personne utilise le terminal de ciblage et la précision de ses tirs avec les armes du vaisseau gravitationnel.</VGE_GravshipTargeting.description>
+
+
+<!-- EN: gravship maintenance -->
+<VGE_GravshipMaintenance.label>maintenance du vaisseau</VGE_GravshipMaintenance.label>
+<!-- EN: How well this person can maintain gravship components. -->
+<VGE_GravshipMaintenance.description>La capacité de cette personne à entretenir les composants du vaisseau gravitationnel.</VGE_GravshipMaintenance.description>
+
+<!-- EN: gravship research -->
+<VGE_GravshipResearch.label>recherche sur le vaisseau</VGE_GravshipResearch.label>
+<!-- EN: How well this person understands the raw gravdata. -->
+<VGE_GravshipResearch.description>La capacité de cette personne à comprendre les gravidonnées.</VGE_GravshipResearch.description>
+
+
+</LanguageData>

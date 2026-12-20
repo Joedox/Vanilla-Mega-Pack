@@ -1,0 +1,706 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: abundant predators -->
+<VEE_AbundantPredators.label>prédateurs abondants</VEE_AbundantPredators.label>
+<!-- EN: Animals considered predators appear in greater numbers here. -->
+<VEE_AbundantPredators.description>Les animaux considérés comme des prédateurs sont plus nombreux ici.</VEE_AbundantPredators.description>
+
+<!-- EN: abundant prey -->
+<VEE_AbundantPrey.label>proie abondante</VEE_AbundantPrey.label>
+<!-- EN: Animals considered prey appear in greater numbers here. -->
+<VEE_AbundantPrey.description>Les animaux considérés comme des proies sont plus nombreux ici.</VEE_AbundantPrey.description>
+
+<!-- EN: aggressive herds -->
+<VEE_AggressiveHerds.label>troupeaux agressifs</VEE_AggressiveHerds.label>
+<!-- EN: Animals in this region have increased manhunter on damage chances. -->
+<VEE_AggressiveHerds.description>Les animaux de cette région ont une chance accrue d’entrer en mode chasseur d’hommes après avoir subi des dégâts.</VEE_AggressiveHerds.description>
+
+<!-- EN: alphabeavers -->
+<VEE_Alphabeavers.label>alphacastors</VEE_Alphabeavers.label>
+<!-- EN: Alphabeavers have been spotted in this region. -->
+<VEE_Alphabeavers.description>Des alphacastors ont été aperçus dans cette région.</VEE_Alphabeavers.description>
+
+<!-- EN: colossal fauna -->
+<VEE_ColossalFauna.label>faune colossale</VEE_ColossalFauna.label>
+<!-- EN: All fauna in this area is much larger than usual. -->
+<VEE_ColossalFauna.description>Toute la faune de cette région est beaucoup plus grande que d'habitude.</VEE_ColossalFauna.description>
+
+<!-- EN: distressed wildlife -->
+<VEE_DistressedWildlife.label>faune angoissée</VEE_DistressedWildlife.label>
+<!-- EN: All animals in this region have increased wildness. -->
+<VEE_DistressedWildlife.description>Tous les animaux de cette région sont plus sauvages.</VEE_DistressedWildlife.description>
+
+<!-- EN: domesticated escapees -->
+<VEE_DomesticatedEscapees.label>animaux domestiques échappés</VEE_DomesticatedEscapees.label>
+<!-- EN: Farm animals like chickens, pigs, and cows will appear in the wild in small herds, remnants of lost settlements or farms. -->
+<VEE_DomesticatedEscapees.description>Les animaux de ferme tels que les poulets, les cochons et les vaches apparaîtront à l'état sauvage en petits troupeaux, vestiges d'anciens villages ou fermes abandonnés.</VEE_DomesticatedEscapees.description>
+
+<!-- EN: feral kinship -->
+<VEE_FeralKinship.label>parenté sauvage</VEE_FeralKinship.label>
+<!-- EN: All animals in this region have a decreased wildness. -->
+<VEE_FeralKinship.description>Tous les animaux de cette région ont perdu une partie de leur sauvagerie.</VEE_FeralKinship.description>
+
+<!-- EN: increased infestations -->
+<VEE_IncreasedInfestations.label>infestations accrues</VEE_IncreasedInfestations.label>
+<!-- EN: Insectoid infestations are more common in this region. -->
+<VEE_IncreasedInfestations.description>Les infestations d'insectes sont plus fréquentes dans cette région.</VEE_IncreasedInfestations.description>
+
+<!-- EN: marine sanctuary -->
+<VEE_MarineSanctuary.label>sanctuaire marin</VEE_MarineSanctuary.label>
+<!-- EN: Coastal animals appear in greater numbers here. -->
+<VEE_MarineSanctuary.description>Les animaux côtiers sont plus nombreux ici.</VEE_MarineSanctuary.description>
+
+<!-- EN: abundant megafauna -->
+<VEE_Megafauna.label>mégafaune abondante</VEE_Megafauna.label>
+<!-- EN: This region has an abundance of megafauna, brought back to life by genetic engineering. -->
+<VEE_Megafauna.description>Cette région regorge de mégafaune, ramenée à la vie grâce au génie génétique.</VEE_Megafauna.description>
+
+<!-- EN: microfauna -->
+<VEE_Microfauna.label>microfaune</VEE_Microfauna.label>
+<!-- EN: All fauna in this area is much smaller than usual. -->
+<VEE_Microfauna.description>Toute la faune de cette région est beaucoup plus petite que d'habitude.</VEE_Microfauna.description>
+
+<!-- EN: migratory herds -->
+<VEE_MigratoryHerds.label>troupeaux migrateurs</VEE_MigratoryHerds.label>
+<!-- EN: Groups of herd animals will periodically cross this region. -->
+<VEE_MigratoryHerds.description>Des groupes d'animaux vivant en troupeau traversent régulièrement cette région.</VEE_MigratoryHerds.description>
+
+<!-- EN: natural aerie -->
+<VEE_NaturalAerie.label>nid naturel</VEE_NaturalAerie.label>
+<!-- EN: Flying animals appear in greater numbers here. -->
+<VEE_NaturalAerie.description>Les animaux volants apparaissent en plus grand nombre ici.</VEE_NaturalAerie.description>
+
+<!-- EN: noble steeds -->
+<VEE_NobleSteeds.label>nobles destriers</VEE_NobleSteeds.label>
+<!-- EN: Horses and Donkeys will appear in this area. -->
+<VEE_NobleSteeds.description>Des chevaux et des ânes apparaîtront dans cette zone.</VEE_NobleSteeds.description>
+
+<!-- EN: reduced predators -->
+<VEE_ReducedPredators.label>prédateurs réduits</VEE_ReducedPredators.label>
+<!-- EN: Animals considered predators appear in lesser numbers here. -->
+<VEE_ReducedPredators.description>Les animaux considérés comme des prédateurs sont moins nombreux ici.</VEE_ReducedPredators.description>
+
+<!-- EN: reduced prey -->
+<VEE_ReducedPrey.label>proie réduite</VEE_ReducedPrey.label>
+<!-- EN: Animals considered prey appear in lesser numbers here. -->
+<VEE_ReducedPrey.description>Les animaux considérés comme des proies sont moins nombreux ici.</VEE_ReducedPrey.description>
+
+<!-- EN: rodent plagues -->
+<VEE_RodentPlagues.label>invasions de rongeurs</VEE_RodentPlagues.label>
+<!-- EN: This area is infested with rats. -->
+<VEE_RodentPlagues.description>Cette zone est infestée de rats.</VEE_RodentPlagues.description>
+
+<!-- EN: venomous ecosystem -->
+<VEE_VenomousEcosystem.label>écosystème toxiques</VEE_VenomousEcosystem.label>
+<!-- EN: Venomous animals appear in greater numbers here. -->
+<VEE_VenomousEcosystem.description>Les animaux toxiques sont plus nombreux ici.</VEE_VenomousEcosystem.description>
+
+<!-- EN: wandering companions -->
+<VEE_WanderingCompanions.label>compagnons errants</VEE_WanderingCompanions.label>
+<!-- EN: Animals are more used to humans in this region, making it easier for colonists to bond with them. -->
+<VEE_WanderingCompanions.description>Les animaux sont plus habitués aux humains dans cette région, ce qui facilite les liens entre les colons et eux.</VEE_WanderingCompanions.description>
+
+
+<!-- EN: increased diseases -->
+<VEE_IncreasedDiseases.label>maladies accrues</VEE_IncreasedDiseases.label>
+<!-- EN: Diseases are 25% more common in this region. -->
+<VEE_IncreasedDiseases.description>Les maladies sont 25% plus fréquentes dans cette région.</VEE_IncreasedDiseases.description>
+
+<!-- EN: no diseases -->
+<VEE_NoDiseases.label>aucune maladie</VEE_NoDiseases.label>
+<!-- EN: Diseases very rarely strike in this region, making them almost a nonexistent threat. -->
+<VEE_NoDiseases.description>Les maladies sont très rares dans cette région, ce qui les rend presque inexistantes.</VEE_NoDiseases.description>
+
+<!-- EN: reduced diseases -->
+<VEE_ReducedDiseases.label>maladies réduites</VEE_ReducedDiseases.label>
+<!-- EN: Diseases are 25% less common in this region. -->
+<VEE_ReducedDiseases.description>Les maladies sont 25% moins fréquentes dans cette région.</VEE_ReducedDiseases.description>
+
+
+<!-- EN: deadlife geysers -->
+<VEE_DeadlifeVents.label>geysers de résurrection</VEE_DeadlifeVents.label>
+<!-- EN: Sinister geysers that exhale eerie, ash-like dust—capable of reawakening the dead under its haunting influence. -->
+<VEE_DeadlifeVents.description>Des geysers sinistres qui exhalent une poussière inquiétante semblable à de la cendre, capable de réveiller les morts sous son influence obsédante.</VEE_DeadlifeVents.description>
+
+<!-- EN: no deep ores -->
+<VEE_DeepOreDevoid.label>aucun minerai profond</VEE_DeepOreDevoid.label>
+<!-- EN: This area is so poor in deep ores that they are almost non-existant. -->
+<VEE_DeepOreDevoid.description>Cette région est si pauvre en minerais en profondeur qu'ils sont pratiquement inexistants.</VEE_DeepOreDevoid.description>
+
+<!-- EN: deep ore poor -->
+<VEE_DeepOrePoor.label>minerai profond pauvre</VEE_DeepOrePoor.label>
+<!-- EN: This area is poor in deep ores, decreasing the yield of deep drills by 25%. -->
+<VEE_DeepOrePoor.description>Cette zone est pauvre en minerais profonds, ce qui réduit de 25% le rendement des forages en profondeur.</VEE_DeepOrePoor.description>
+
+<!-- EN: deep ore rich -->
+<VEE_DeepOreRich.label>minerai profond riche</VEE_DeepOreRich.label>
+<!-- EN: This area is rich in deep ores, increasing the yield of deep drills by 25%. -->
+<VEE_DeepOreRich.description>Cette zone est riche en minerais profonds, ce qui augmente de 25% le rendement des forages en profondeur.</VEE_DeepOreRich.description>
+
+<!-- EN: solid snow -->
+<VEE_DeepSnow.label>neige compacte</VEE_DeepSnow.label>
+<!-- EN: This region is covered in heavy, compacted layers of snow that resist movement and muffle sound. -->
+<VEE_DeepSnow.description>Cette région est recouverte de couches de neige épaisses et compactes qui entravent les mouvements et étouffent les sons.</VEE_DeepSnow.description>
+
+<!-- EN: easy to traverse -->
+<VEE_EasyToTraverse.label>facile à traverser</VEE_EasyToTraverse.label>
+<!-- EN: Certain geographical features in this region make it easier to traverse. -->
+<VEE_EasyToTraverse.description>Certaines caractéristiques géographiques de cette région facilitent la traversée.</VEE_EasyToTraverse.description>
+
+<!-- EN: decreased soil fertility -->
+<VEE_Fertility_Reduced.label>fertilité du sol réduite</VEE_Fertility_Reduced.label>
+<!-- EN: This area contains no fertile soils. -->
+<VEE_Fertility_Reduced.description>Cette zone ne contient aucune terre fertile.</VEE_Fertility_Reduced.description>
+
+<!-- EN: hard to traverse -->
+<VEE_HardToTraverse.label>difficile à traverser</VEE_HardToTraverse.label>
+<!-- EN: Certain geographical features in this region make it harder to traverse. -->
+<VEE_HardToTraverse.description>Certaines caractéristiques géographiques de cette région rendent la traversée plus difficile.</VEE_HardToTraverse.description>
+
+<!-- EN: large river banks -->
+<VEE_LargeRiverBanks.label>fleuve</VEE_LargeRiverBanks.label>
+<!-- EN: The river present in this region has larger banks. -->
+<VEE_LargeRiverBanks.description>Un large cours d’eau douce traverse cette zone.</VEE_LargeRiverBanks.description>
+
+<!-- EN: advanced component deposits -->
+<VEE_MineableComponentSpacer.label>dépôts de composants avancés</VEE_MineableComponentSpacer.label>
+<!-- EN: This area has deposits of advanced ancient machinery, which can be mined for advanced components. -->
+<VEE_MineableComponentSpacer.description>Cette zone recèle des gisements d'anciennes machines sophistiquées, qui peuvent être minées pour obtenir des composants avancés.</VEE_MineableComponentSpacer.description>
+
+<!-- EN: mineral devoid -->
+<VEE_MineralDevoid.label>dépourvu de minéraux</VEE_MineralDevoid.label>
+
+<!-- EN: rotstink geysers -->
+<VEE_RotstinkVents.label>geysers de pestilence</VEE_RotstinkVents.label>
+<!-- EN: Foul geysers that intermittently belch clouds of corpse-born miasma, choking the air with the stench of decay. -->
+<VEE_RotstinkVents.description>Des geysers nauséabonds qui crachent par intermittence des nuages de miasmes provenant de cadavres, étouffant l'air avec une odeur de décomposition.</VEE_RotstinkVents.description>
+
+<!-- EN: sinkholes -->
+<VEE_Sinkholes.label>dolines</VEE_Sinkholes.label>
+<!-- EN: This region contains several collapses in the ground forming deep, unstable pits, often exposing bare rock beneath the surface. -->
+<VEE_Sinkholes.description>Cette région présente plusieurs effondrements du sol formant des fosses profondes et instables, qui exposent souvent la roche nue sous la surface.</VEE_Sinkholes.description>
+
+<!-- EN: smoke geysers -->
+<VEE_SmokeVents.label>geysers de fumée</VEE_SmokeVents.label>
+<!-- EN: Smoldering fissures that intermittently exhale thick, acrid smoke, reducing visibility and choking the lungs. -->
+<VEE_SmokeVents.description>Des fissures fumantes qui exhalent par intermittence une fumée épaisse et âcre, réduisant la visibilité et asphyxiant les poumons.</VEE_SmokeVents.description>
+
+<!-- EN: no geothermal activity -->
+<VEE_SteamGeysers_Decreased.label>aucune activité géothermique</VEE_SteamGeysers_Decreased.label>
+<!-- EN: Steam geysers are absent from this area. -->
+<VEE_SteamGeysers_Decreased.description>Aucun geyser n'est présent dans cette région.</VEE_SteamGeysers_Decreased.description>
+
+<!-- EN: toxic geysers -->
+<VEE_ToxicVents.label>geysers toxiques</VEE_ToxicVents.label>
+<!-- EN: Volatile fissures that periodically spew noxious green gas, poisoning the air and sickening anything that breathes it. -->
+<VEE_ToxicVents.description>Des fissures instables qui rejettent périodiquement un gaz vert nocif, empoisonnant l'air et rendant malade tout ce qui le respire.</VEE_ToxicVents.description>
+
+<!-- EN: rich volcanic soil -->
+<VEE_VolcanicRichSoil.label>sol volcanique riche</VEE_VolcanicRichSoil.label>
+<!-- EN: This area has patches of volcanic soil that have higher than average fertility. -->
+<VEE_VolcanicRichSoil.description>Cette région comporte des parcelles de sol volcanique dont la fertilité est supérieure à la moyenne.</VEE_VolcanicRichSoil.description>
+
+
+<!-- EN: abandoned farmland -->
+<VEE_AbandonedFarmland.label>terres agricoles abandonnées</VEE_AbandonedFarmland.label>
+<!-- EN: This region contains ancient farms that were abandoned long ago due to the presence of droughts. -->
+<VEE_AbandonedFarmland.description>Cette région abrite d'anciennes fermes qui ont été abandonnées il y a longtemps en raison de la sécheresse.</VEE_AbandonedFarmland.description>
+
+
+<!-- EN: aluvial fan -->
+<VEE_AlluvialFan.label>cône alluvial</VEE_AlluvialFan.label>
+<!-- EN: A broad, fan-shaped spread of rich sediment deposited where flowing water from a river slows and disperses across the land. -->
+<VEE_AlluvialFan.description>Une large étendue en forme d'éventail composée de sédiments riches déposés là où l'eau d'une rivière ralentit et se disperse sur le terrain.</VEE_AlluvialFan.description>
+
+<!-- EN: anima fauna -->
+<VEE_AnimaFauna.label>faune anima</VEE_AnimaFauna.label>
+<!-- EN: The placid environment of the anima forest attracts some anima-touched animals. -->
+<VEE_AnimaFauna.description>L'environnement paisible de la forêt d'anima attire certains animaux touchés par l'anima.</VEE_AnimaFauna.description>
+
+<!-- EN: anima flora -->
+<VEE_AnimaFlora.label>flore anima</VEE_AnimaFlora.label>
+<!-- EN: This region contains a dense forest with anima trees and lesser anima growths, quietly resonating with psychic energy. The air feels attentive, as if the land itself is listening. -->
+<VEE_AnimaFlora.description>Cette région abrite une forêt dense peuplée d'arbres anima et de petites excroissances anima, qui résonnent silencieusement d'énergie psychique. L'air semble attentif, comme si la terre elle-même était à l'écoute.</VEE_AnimaFlora.description>
+
+<!-- EN: anima soils -->
+<VEE_AnimaSoils.label>sols anima</VEE_AnimaSoils.label>
+<!-- EN: This area contains soil infused with latent anima energy, subtly influencing plants, animals, and minds. -->
+<VEE_AnimaSoils.description>Cette zone contient un sol imprégné d'énergie anima latente, qui influence subtilement les plantes, les animaux et les esprits.</VEE_AnimaSoils.description>
+
+<!-- EN: anima soils -->
+<VEE_AnimaSoils_Coast.label>sols anima</VEE_AnimaSoils_Coast.label>
+<!-- EN: This area contains soil infused with latent anima energy, subtly influencing plants, animals, and minds. -->
+<VEE_AnimaSoils_Coast.description>Cette zone contient un sol imprégné d'énergie anima latente, qui influence subtilement les plantes, les animaux et les esprits.</VEE_AnimaSoils_Coast.description>
+
+<!-- EN: basalt cape -->
+<VEE_BasaltCape.label>cap de basalte</VEE_BasaltCape.label>
+<!-- EN: A jutting headland of dark basalt, fractured into sharp columns by ancient lava flows. Rich in volcanic rocks. -->
+<VEE_BasaltCape.description>Un promontoire saillant de basalte sombre, fracturé en colonnes acérées par d'anciennes coulées de lave. Riche en roches volcaniques.</VEE_BasaltCape.description>
+
+<!-- EN: burned forest -->
+<VEE_BurnedForest.label>forêt brûlée</VEE_BurnedForest.label>
+<!-- EN: A forested area that has been recently affected by a severe wildfire. -->
+<VEE_BurnedForest.description>Une zone boisée récemment touchée par un violent incendie de forêt.</VEE_BurnedForest.description>
+
+<!-- EN: calm basin -->
+<VEE_CalmBasin.label>bassin calme</VEE_CalmBasin.label>
+<!-- EN: A wide, shallow crater filled with fine, undisturbed sand. Shielded from the wind by its sloped rim, the basin remains eerily still. -->
+<VEE_CalmBasin.description>Un cratère large et peu profond rempli de sable fin et immaculé. Protégé du vent par son rebord incliné, le bassin reste étrangement calme.</VEE_CalmBasin.description>
+
+<!-- EN: cenotes -->
+<VEE_Cenotes.label>cénotes</VEE_Cenotes.label>
+<!-- EN: A scattered network of deep, water-filled sinkholes formed by collapsed stone. -->
+<VEE_Cenotes.description>Un réseau dispersé de dolines profondes remplies d'eau, formées par l'effondrement de la roche.</VEE_Cenotes.description>
+
+<!-- EN: contaminated coast -->
+<VEE_ContaminatedCoast.label>côte contaminée</VEE_ContaminatedCoast.label>
+<!-- EN: A stretch of shoreline where irradiated waters lap against the land, poisoning the shallows and disrupting all nearby life. -->
+<VEE_ContaminatedCoast.description>Une portion de littoral où les eaux irradiées viennent s'échouer sur la terre, empoisonnant les eaux peu profondes et perturbant toute vie à proximité.</VEE_ContaminatedCoast.description>
+
+<!-- EN: contaminated reservoir -->
+<VEE_ContaminatedReservoir.label>réservoir contaminé</VEE_ContaminatedReservoir.label>
+<!-- EN: A stagnant body of water saturated with lingering radiation, its depths unsafe for drinking or fishing and its shores hostile to life. -->
+<VEE_ContaminatedReservoir.description>Une étendue d'eau stagnante saturée de radiations persistantes, dont les profondeurs sont impropres à la consommation ou à la pêche et dont les rives sont hostiles à toute forme de vie.</VEE_ContaminatedReservoir.description>
+
+<!-- EN: contaminated river -->
+<VEE_ContaminatedRiver.label>rivière contaminée</VEE_ContaminatedRiver.label>
+<!-- EN: A flowing waterway tainted by lingering radiation, spreading contamination downstream and rendering its waters unsafe for use. -->
+<VEE_ContaminatedRiver.description>Un cours d'eau contaminé par des radiations persistantes, qui répand la contamination en aval et rend ses eaux impropres à la consommation.</VEE_ContaminatedRiver.description>
+
+<!-- EN: coral reef -->
+<VEE_CoralReef.label>récif de corail</VEE_CoralReef.label>
+<!-- EN: A large atoll separated from the shore with a ring of corals growing around it. -->
+<VEE_CoralReef.description>Un grand atoll séparé du rivage par un anneau de coraux qui s'est formé autour de lui.</VEE_CoralReef.description>
+
+<!-- EN: crater lake -->
+<VEE_CraterLake.label>lac de cratère</VEE_CraterLake.label>
+<!-- EN: A vast ring of rocky walls encircles a serene, deep-blue lake. -->
+<VEE_CraterLake.description>Un vaste anneau de parois rocheuses entoure un lac serein d'un bleu profond.</VEE_CraterLake.description>
+
+<!-- EN: detached iceberg -->
+<VEE_DetachedIceberg.label>iceberg détaché</VEE_DetachedIceberg.label>
+<!-- EN: A floating mass of ice, detached from the larger ice sheet and quite distant from the shore. -->
+<VEE_DetachedIceberg.description>Une masse de glace flottante, détachée de la calotte glaciaire et assez éloignée du rivage.</VEE_DetachedIceberg.description>
+
+<!-- EN: driftwood -->
+<VEE_DriftwoodShore.label>bois flotté</VEE_DriftwoodShore.label>
+<!-- EN: A stretch of coastline littered with bleached logs and broken timber, deposited by tides and storms from distant shores. -->
+<VEE_DriftwoodShore.description>Une portion de littoral jonchée de troncs blanchis et de bois brisé, déposés par les marées et les tempêtes venues de rivages lointains.</VEE_DriftwoodShore.description>
+
+<!-- EN: dry river -->
+<VEE_DryRiver.label>rivière asséchée</VEE_DryRiver.label>
+<!-- EN: A section of this river that has dried up, presumably due to absence of precipitation up-river. -->
+<VEE_DryRiver.description>Une partie de cette rivière s'est asséchée, probablement en raison de l'absence de précipitations en amont.</VEE_DryRiver.description>
+
+<!-- EN: dust bowl -->
+<VEE_DustBowl.label>bassin poussiéreux</VEE_DustBowl.label>
+<!-- EN: A sun-scorched wasteland choked with dust and dry winds. Vegetation is nearly gone, and relentless sandstorms make survival harsh and unforgiving. -->
+<VEE_DustBowl.description>Une terre désolée, brûlée par le soleil, étouffée par la poussière et les vents secs. La végétation a presque disparu, et les tempêtes de sable incessantes rendent la survie difficile et impitoyable.</VEE_DustBowl.description>
+
+<!-- EN: firewood trees -->
+<VEE_FirewoodTrees.label>volcatier</VEE_FirewoodTrees.label>
+<!-- EN: This region is rich in firewood trees, adapted to fertile volcanic terrain. -->
+<VEE_FirewoodTrees.description>Cette région est riche en volcatiers, adaptés aux terrains volcaniques fertiles.</VEE_FirewoodTrees.description>
+
+<!-- EN: flesh pits -->
+<VEE_FleshPits.label>fosses à chair</VEE_FleshPits.label>
+<!-- EN: A scattered network of anomalous cave entrances, leading to a subterranean realm of pulsating flesh and grotesque abominations. -->
+<VEE_FleshPits.description>Un réseau dispersé d'entrées de grottes anormales menant à un royaume souterrain peuplé de chair palpitante et d'abominations grotesques.</VEE_FleshPits.description>
+
+<!-- EN: flood plains -->
+<VEE_FloodPlains.label>plaines inondables</VEE_FloodPlains.label>
+<!-- EN: A low-lying stretch of land shaped by seasonal flooding, where nutrient-rich waters periodically spill over the banks and retreat, leaving fertile soil in their wake. -->
+<VEE_FloodPlains.description>Une bande de terre basse façonnée par les crues saisonnières, où des eaux riches en nutriments débordent périodiquement des berges avant de se retirer, laissant derrière elles un sol fertile.</VEE_FloodPlains.description>
+
+<!-- EN: glacial moraine -->
+<VEE_GlacialMoraine.label>moraine glaciaire</VEE_GlacialMoraine.label>
+<!-- EN: Long ridges of rock and sediment left behind by retreating ice. The ground is uneven and unstable, full of ponds of melted glacial water. -->
+<VEE_GlacialMoraine.description>De longues crêtes rocheuses et sédimentaires laissées par le retrait des glaces. Le sol est accidenté et instable, parsemé d'étangs formés par la fonte des glaciers.</VEE_GlacialMoraine.description>
+
+<!-- EN: gravel beach -->
+<VEE_GravelBeach.label>plage de galets</VEE_GravelBeach.label>
+<!-- EN: A harsh shoreline of loose gravel and rounded stones, where waves grind rock against rock. -->
+<VEE_GravelBeach.description>Un littoral accidenté composé de graviers instables et de pierres arrondies, où les vagues broient les rochers les uns contre les autres.</VEE_GravelBeach.description>
+
+<!-- EN: ice and fire -->
+<VEE_IceAndFire.label>glace et feu</VEE_IceAndFire.label>
+<!-- EN: A floating mass of ice, with an active lava lake inside. It doesn't get more metal than this. -->
+<VEE_IceAndFire.description>Une masse de glace flottante, avec un lac de lave actif à l'intérieur. On ne peut pas faire plus métal que ça.</VEE_IceAndFire.description>
+
+<!-- EN: ice spires -->
+<VEE_IceSpires.label>flèches de glace</VEE_IceSpires.label>
+<!-- EN: Tall, narrow columns of ice rise from the frozen ground, shaped by wind and extreme cold. -->
+<VEE_IceSpires.description>De hautes colonnes de glace étroites s'élèvent du sol gelé, façonnées par le vent et le froid extrême.</VEE_IceSpires.description>
+
+<!-- EN: jadeite chunks -->
+<VEE_JadeChunks.label>morceaux de jadéite</VEE_JadeChunks.label>
+<!-- EN: This area contains small deposits of jadeite. -->
+<VEE_JadeChunks.description>Cette zone contient de petits gisements de jadéite.</VEE_JadeChunks.description>
+
+<!-- EN: jadeite mountains -->
+<VEE_JadeiteMountains.label>montagnes de jadéite</VEE_JadeiteMountains.label>
+<!-- EN: The stone found in this region is a jade rich mineral. -->
+<VEE_JadeiteMountains.description>La pierre trouvée dans cette région est un minéral riche en jade.</VEE_JadeiteMountains.description>
+
+<!-- EN: jagged rocks -->
+<VEE_JaggedRocks.label>rochers escarpés</VEE_JaggedRocks.label>
+<!-- EN: Thin rock ridges criss cross this region. -->
+<VEE_JaggedRocks.description>De minces crêtes rocheuses sillonnent cette région.</VEE_JaggedRocks.description>
+
+<!-- EN: laurel forest -->
+<VEE_LaurelForest.label>forêt de lauriers</VEE_LaurelForest.label>
+<!-- EN: A dense evergreen forest thriving in mild temperatures and constant humidity. Broad-leaved trees trap moisture from passing clouds, keeping the ground shaded and damp year-round. -->
+<VEE_LaurelForest.description>Une forêt dense à feuilles persistantes qui prospère grâce à des températures douces et une humidité constante. Les feuillus retiennent l'humidité des nuages qui passent, gardant le sol ombragé et humide toute l'année.</VEE_LaurelForest.description>
+
+<!-- EN: littoral dunes -->
+<VEE_LittoralDunes.label>dunes littorales</VEE_LittoralDunes.label>
+<!-- EN: A band of fertile, wind-shaped dunes running along the shoreline, built from sand pulled inland from the sea. -->
+<VEE_LittoralDunes.description>Une bande de dunes fertiles, façonnées par le vent, qui longe le littoral, formée par le sable poussé vers l'intérieur des terres depuis la mer.</VEE_LittoralDunes.description>
+
+<!-- EN: detached coastal island -->
+<VEE_LoneIsland.label>île côtière isolée</VEE_LoneIsland.label>
+<!-- EN: A large island separated from the shore. -->
+<VEE_LoneIsland.description>Une grande île séparée du rivage.</VEE_LoneIsland.description>
+
+<!-- EN: central lake island -->
+<VEE_LoneIslandWithLake.label>île avec lac central</VEE_LoneIslandWithLake.label>
+<!-- EN: A large island separated from the shore with a freshwater lake inside it. -->
+<VEE_LoneIslandWithLake.description>Une grande île séparée du rivage, avec un lac d'eau douce à l'intérieur.</VEE_LoneIslandWithLake.description>
+
+<!-- EN: resurgent island -->
+<VEE_LoneIslandWithMountain.label>île résurgente</VEE_LoneIslandWithMountain.label>
+<!-- EN: A large island separated from the shore with a tall peak in its center. -->
+<VEE_LoneIslandWithMountain.description>Une grande île séparée du rivage, avec un haut sommet en son centre.</VEE_LoneIslandWithMountain.description>
+
+<!-- EN: lush lava fields -->
+<VEE_LushLavaFields.label>champs de lave luxuriants</VEE_LushLavaFields.label>
+<!-- EN: Ancient lava flows broken by cracks and cooled rock now support dense vegetation. Heat lingers beneath the surface, creating a strange landscape where living growth spreads across black stone. -->
+<VEE_LushLavaFields.description>Les anciennes coulées de lave fissurées et refroidies abritent aujourd'hui une végétation dense. La chaleur persiste sous la surface, créant un paysage étrange où la vie s'étend sur la pierre noire.</VEE_LushLavaFields.description>
+
+<!-- EN: coastal wetland -->
+<VEE_MangroveTerrain.label>zone humide côtière</VEE_MangroveTerrain.label>
+<!-- EN: Large interconnected backish water pools dominate the area. -->
+<VEE_MangroveTerrain.description>De grands bassins d'eau interconnectés dominent la région.</VEE_MangroveTerrain.description>
+
+<!-- EN: meteor crater -->
+<VEE_MeteorCrater.label>cratère de météorite</VEE_MeteorCrater.label>
+<!-- EN: A vast impact site with jagged rocky edges and a debris-littered basin. -->
+<VEE_MeteorCrater.description>Un vaste site d'impact avec des bords rocheux déchiquetés et un bassin jonché de débris.</VEE_MeteorCrater.description>
+
+<!-- EN: moor -->
+<VEE_Moor.label>marais</VEE_Moor.label>
+<!-- EN: An open, windswept landscape of low shrubs and grasses growing over waterlogged soil. The ground is peaty and uneven, shaped by constant exposure and poor drainage. -->
+<VEE_Moor.description>Un paysage ouvert et balayé par le vent, composé d'arbustes bas et d'herbes poussant sur un sol gorgé d'eau. Le sol est tourbeux et irrégulier, façonné par une exposition constante et un mauvais drainage.</VEE_Moor.description>
+
+<!-- EN: moor plants -->
+<VEE_MoorFlora.label>marais végétal</VEE_MoorFlora.label>
+<!-- EN: This region is rich in low, hardy shrubs and grasses mingled with twisted, gnarled pines, all adapted to acidic, waterlogged soil and constant wind. -->
+<VEE_MoorFlora.description>Cette région est riche en arbustes et en herbes bas et résistants, mêlés à des pins tordus et noueux, tous adaptés à un sol acide et gorgé d'eau et à un vent constant.</VEE_MoorFlora.description>
+
+<!-- EN: mossy -->
+<VEE_Mossy.label>moussu</VEE_Mossy.label>
+<!-- EN: This area contains large patches of mossy soil. -->
+<VEE_Mossy.description>Cette zone contient de grandes parcelles de sol moussu.</VEE_Mossy.description>
+
+<!-- EN: obsidian chunks -->
+<VEE_ObsidianChunks.label>morceaux d'obsidienne</VEE_ObsidianChunks.label>
+<!-- EN: This area contains small chunks of obsidian. -->
+<VEE_ObsidianChunks.description>Cette zone contient de petits morceaux d'obsidienne.</VEE_ObsidianChunks.description>
+
+<!-- EN: pebble dunes -->
+<VEE_PebbleDunes.label>dunes de galets</VEE_PebbleDunes.label>
+<!-- EN: Low dunes of rounded pebbles shaped by constant wind and shifting ground. -->
+<VEE_PebbleDunes.description>Dunes basses composées de galets arrondis, façonnées par le vent constant et les mouvements du sol.</VEE_PebbleDunes.description>
+
+<!-- EN: permafrost basin -->
+<VEE_PermafrostBasin.label>bassin de pergélisol</VEE_PermafrostBasin.label>
+<!-- EN: A shallow basin where the ground remains permanently frozen beneath a thin surface thaw. -->
+<VEE_PermafrostBasin.description>Un bassin peu profond où le sol reste gelé en permanence sous une fine couche de dégel en surface.</VEE_PermafrostBasin.description>
+
+<!-- EN: quicksand dunes -->
+<VEE_QuicksandDunes.label>dunes de sables mouvants</VEE_QuicksandDunes.label>
+<!-- EN: A barren expanse of sand and shallow quicksand that impedes movement. This area is extremely inhospitable. -->
+<VEE_QuicksandDunes.description>Une étendue désertique de sable et de sables mouvants peu profonds qui entravent les déplacements. Cette zone est extrêmement inhospitalière.</VEE_QuicksandDunes.description>
+
+<!-- EN: quicksand pits -->
+<VEE_QuicksandPits.label>fosses de sables mouvants</VEE_QuicksandPits.label>
+<!-- EN: This region contains pools of shallow quicksand that impede movement. -->
+<VEE_QuicksandPits.description>Cette région contient des zones de sables mouvants peu profonds qui entravent les déplacements.</VEE_QuicksandPits.description>
+
+<!-- EN: red desert -->
+<VEE_RedDesert.label>désert rouge</VEE_RedDesert.label>
+<!-- EN: A vast desert of iron-rich sand, stained red by the slow grinding of ancient stone. -->
+<VEE_RedDesert.description>Un vaste désert de sable riche en fer, teinté de rouge par le broyage lent de pierres anciennes.</VEE_RedDesert.description>
+
+<!-- EN: red desert cacti -->
+<VEE_RedDesertPlants.label>désert rouge avec cactus</VEE_RedDesertPlants.label>
+<!-- EN: This region contains some cacti adapted to the red sands. -->
+<VEE_RedDesertPlants.description>Cette région abrite quelques cactus adaptés aux sables rouges.</VEE_RedDesertPlants.description>
+
+<!-- EN: relict delta -->
+<VEE_RelictDelta.label>delta relique</VEE_RelictDelta.label>
+<!-- EN: A fan of dried channels and silt deposits, shaped by a river that once split and flowed here long ago. -->
+<VEE_RelictDelta.description>Un éventail de canaux asséchés et de dépôts de limon, façonnés par une rivière qui, il y a longtemps, se divisait et coulait ici.</VEE_RelictDelta.description>
+
+<!-- EN: resurgent caldera -->
+<VEE_ResurgentCaldera.label>caldeira résurgente</VEE_ResurgentCaldera.label>
+<!-- EN: Ancient volcanic collapse zone with steep crater walls, a central rocky dome, and echoes of past eruptions. -->
+<VEE_ResurgentCaldera.description>Ancienne zone d'effondrement volcanique avec des parois de cratère abruptes, un dôme rocheux central et des échos d'éruptions passées.</VEE_ResurgentCaldera.description>
+
+<!-- EN: rising waters -->
+<VEE_RisingWaters.label>montée des eaux</VEE_RisingWaters.label>
+<!-- EN: An extremely flat coastal plain where the tides push far inland. Large stretches of land are regularly submerged. -->
+<VEE_RisingWaters.description>Une plaine côtière extrêmement plate où les marées s'enfoncent loin à l'intérieur des terres. De vastes étendues de terre sont régulièrement submergées.</VEE_RisingWaters.description>
+
+<!-- EN: rock ridge -->
+<VEE_RockRidge.label>crête rocheuse</VEE_RockRidge.label>
+<!-- EN: A rock ridge separating this region in two. -->
+<VEE_RockRidge.description>Une crête rocheuse séparant cette région en deux.</VEE_RockRidge.description>
+
+<!-- EN: salt plains -->
+<VEE_SaltPlains.label>plaine salée</VEE_SaltPlains.label>
+<!-- EN: The dried surface of an inland ocean. Sterile and hard to traverse. -->
+<VEE_SaltPlains.description>La surface asséchée d'un océan intérieur. Stérile et difficile à traverser.</VEE_SaltPlains.description>
+
+<!-- EN: serpentine canyons -->
+<VEE_SerpentineCanyons.label>canyon sinueux</VEE_SerpentineCanyons.label>
+<!-- EN: Geological movement has caused several deep fissures in this mountain. -->
+<VEE_SerpentineCanyons.description>Les mouvements géologiques ont provoqué plusieurs fissures profondes dans cette montagne.</VEE_SerpentineCanyons.description>
+
+<!-- EN: stagnant rivulet -->
+<VEE_StagnantRivulet.label>ruisseau stagnant</VEE_StagnantRivulet.label>
+<!-- EN: A slow-moving river where water barely flows, its course clogged with silt and shallow pools. -->
+<VEE_StagnantRivulet.description>Une rivière au débit lent où l'eau s'écoule à peine, son lit encombré de limon et de bassins peu profonds.</VEE_StagnantRivulet.description>
+
+<!-- EN: stone forest -->
+<VEE_StoneForest.label>forêt de pierre</VEE_StoneForest.label>
+<!-- EN: A strange expanse of towering stone spires and jagged rock formations, rising like gigantic, petrified trees from the ground. -->
+<VEE_StoneForest.description>Une étrange étendue de flèches de pierre imposantes et de formations rocheuses dentelées, s'élevant du sol comme des arbres gigantesques pétrifiés.</VEE_StoneForest.description>
+
+<!-- EN: sulfuric lake -->
+<VEE_SulfuricLake.label>lac sulfureux</VEE_SulfuricLake.label>
+<!-- EN: A stagnant volcanic lake with a strong, foul sulfuric odor. While the water is very mildly toxic, the surrounding soil is rich in nutrients, supporting hardy, sulfur-tolerant plant life. -->
+<VEE_SulfuricLake.description>Un lac volcanique stagnant dégageant une forte odeur nauséabonde de soufre. Bien que l'eau soit très légèrement toxique, le sol environnant est riche en nutriments, ce qui favorise la croissance de plantes résistantes et tolérantes au soufre.</VEE_SulfuricLake.description>
+
+<!-- EN: sulfuric river -->
+<VEE_SulfuricRiver.label>rivière sulfureuse</VEE_SulfuricRiver.label>
+<!-- EN: A foul-smelling river carrying acidic, sulfur-laden waters, its banks scorched and inhospitable to most forms of life. -->
+<VEE_SulfuricRiver.description>Une rivière nauséabonde transportant des eaux acides chargées de soufre, dont les berges sont brûlées et inhospitalières pour la plupart des formes de vie.</VEE_SulfuricRiver.description>
+
+<!-- EN: toxic crater -->
+<VEE_ToxicCrater.label>cratère toxique</VEE_ToxicCrater.label>
+<!-- EN: A blasted ring of stone surrounds a stagnant, foul-smelling pool. The water glows faintly... -->
+<VEE_ToxicCrater.description>Un anneau de pierre détruit entoure un bassin stagnant et nauséabond. L'eau brille faiblement...</VEE_ToxicCrater.description>
+
+<!-- EN: tropical beach -->
+<VEE_TropicalBeach.label>plage tropicale</VEE_TropicalBeach.label>
+<!-- EN: A warm coastal region shaped by steady tides and seasonal storms. Sandy beaches and shallow waters support dense vegetation along the shoreline. -->
+<VEE_TropicalBeach.description>Une région côtière chaude façonnée par des marées régulières et des tempêtes saisonnières. Les plages de sable et les eaux peu profondes favorisent une végétation dense le long du littoral.</VEE_TropicalBeach.description>
+
+<!-- EN: tropical beach flora -->
+<VEE_TropicalBeachFlora.label>plage tropicale boisée</VEE_TropicalBeachFlora.label>
+<!-- EN: This region is rich in palm trees, including cocoa trees, screw pines and date palms. -->
+<VEE_TropicalBeachFlora.description>Cette région est riche en palmiers, comprenant notamment des cacaoyers, des pandaniers et des dattiers.</VEE_TropicalBeachFlora.description>
+
+<!-- EN: volcanic sand desert -->
+<VEE_VolcanicSandDesert.label>désert de sable volcanique</VEE_VolcanicSandDesert.label>
+<!-- EN: A barren desert of black volcanic sand, born from long-dead eruptions. -->
+<VEE_VolcanicSandDesert.description>Un désert aride de sable volcanique noir, né d'éruptions volcaniques disparues depuis longtemps.</VEE_VolcanicSandDesert.description>
+
+<!-- EN: volcanic sand flora -->
+<VEE_VolcanicSandDesertFlora.label>sable volcanique flore</VEE_VolcanicSandDesertFlora.label>
+<!-- EN: This region contains some cacti adapted to the volcanic sands, and an absence of grass. -->
+<VEE_VolcanicSandDesertFlora.description>Cette région abrite quelques cactus adaptés aux sables volcaniques et dépourvus d'herbe.</VEE_VolcanicSandDesertFlora.description>
+
+<!-- EN: volcano -->
+<VEE_Volcano.label>volcan</VEE_Volcano.label>
+<!-- EN: Charred stone ridges form the rim of an ancient caldera, its heart glowing with molten fury. -->
+<VEE_Volcano.description>Des crêtes de pierre calcinée forment le bord d'une ancienne caldeira, dont le cœur brille d'une fureur ardente.</VEE_Volcano.description>
+
+
+<!-- EN: bombarded surface -->
+<VEE_BombardedSurface.label>surface bombardée</VEE_BombardedSurface.label>
+<!-- EN: This region was subject to orbital or artillery bombardment in a past long gone, and the craters from that bombardment are still present. -->
+<VEE_BombardedSurface.description>Cette région a été soumise à des bombardements orbitaux ou d'artillerie dans un passé lointain, et les cratères résultant de ces bombardements sont toujours visibles.</VEE_BombardedSurface.description>
+
+<!-- EN: mechanoid chunks -->
+<VEE_MechanoidShipChunks.label>morceaux de mécanoïdes</VEE_MechanoidShipChunks.label>
+<!-- EN: Chunks of a crashed mechanoid ship are found around this region. -->
+<VEE_MechanoidShipChunks.description>Des morceaux d'un vaisseau mécanoïde qui s'est écrasé ont été retrouvés dans cette région.</VEE_MechanoidShipChunks.description>
+
+
+<!-- EN: larger region -->
+<VEE_LargerRegion.label>grande région</VEE_LargerRegion.label>
+<!-- EN: This region is 30% larger than usual. -->
+<VEE_LargerRegion.description>Cette région est 30% plus grande que d'habitude.</VEE_LargerRegion.description>
+
+<!-- EN: smaller region -->
+<VEE_SmallerRegion.label>petite région</VEE_SmallerRegion.label>
+<!-- EN: This region is 30% smaller than usual. -->
+<VEE_SmallerRegion.description>Cette région est 30% plus petite que d'habitude.</VEE_SmallerRegion.description>
+
+
+<!-- EN: auburn birches -->
+<VEE_AuburnTree_Birches.label>bouleaux rouges</VEE_AuburnTree_Birches.label>
+<!-- EN: In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes. -->
+<VEE_AuburnTree_Birches.description>Dans cette zone boisée, de nombreux arbres restent figés dans des nuances de rouge et d'or, comme si l'automne ne s'en allait jamais complètement.</VEE_AuburnTree_Birches.description>
+
+<!-- EN: auburn maples -->
+<VEE_AuburnTree_Maples.label>érables rouges</VEE_AuburnTree_Maples.label>
+<!-- EN: In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes. -->
+<VEE_AuburnTree_Maples.description>Dans cette zone boisée, de nombreux arbres restent figés dans des nuances de rouge et d'or, comme si l'automne ne s'en allait jamais complètement.</VEE_AuburnTree_Maples.description>
+
+<!-- EN: auburn oaks -->
+<VEE_AuburnTree_Oaks.label>chênes rouges</VEE_AuburnTree_Oaks.label>
+<!-- EN: In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes. -->
+<VEE_AuburnTree_Oaks.description>Dans cette zone boisée, de nombreux arbres restent figés dans des nuances de rouge et d'or, comme si l'automne ne s'en allait jamais complètement.</VEE_AuburnTree_Oaks.description>
+
+<!-- EN: auburn poplars -->
+<VEE_AuburnTree_Poplars.label>peupliers rouges</VEE_AuburnTree_Poplars.label>
+<!-- EN: In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes. -->
+<VEE_AuburnTree_Poplars.description>Dans cette zone boisée, de nombreux arbres restent figés dans des nuances de rouge et d'or, comme si l'automne ne s'en allait jamais complètement.</VEE_AuburnTree_Poplars.description>
+
+<!-- EN: blooming buttercups -->
+<VEE_Blooming_Buttercup.label>boutons d'or fleuris</VEE_Blooming_Buttercup.label>
+<!-- EN: This area can grow a large number of colorful wild buttercups. -->
+<VEE_Blooming_Buttercup.description>Cette région peut cultiver un grand nombre de boutons d'or sauvages colorés.</VEE_Blooming_Buttercup.description>
+
+<!-- EN: blooming forget-me-nots -->
+<VEE_Blooming_ForgetMeNot.label>myosotis fleuris</VEE_Blooming_ForgetMeNot.label>
+<!-- EN: This area can grow a large number of colorful wild forget-me-nots. -->
+<VEE_Blooming_ForgetMeNot.description>Cette région peut cultiver un grand nombre de myosotis sauvages colorés.</VEE_Blooming_ForgetMeNot.description>
+
+<!-- EN: blooming knapweed -->
+<VEE_Blooming_Knapweed.label>centaurées fleuries</VEE_Blooming_Knapweed.label>
+<!-- EN: This area can grow a large number of colorful wild knapweed. -->
+<VEE_Blooming_Knapweed.description>Cette région peut cultiver un grand nombre de centaurées sauvages colorées.</VEE_Blooming_Knapweed.description>
+
+<!-- EN: blooming loosestrife -->
+<VEE_Blooming_Loosestrife.label>salicaires fleuries</VEE_Blooming_Loosestrife.label>
+<!-- EN: This area can grow a large number of colorful wild loosestrife. -->
+<VEE_Blooming_Loosestrife.description>Cette région peut cultiver un grand nombre de salicaires sauvages colorées.</VEE_Blooming_Loosestrife.description>
+
+<!-- EN: barrel cacti -->
+<VEE_Cactus_Barrel.label>cactus tonneau</VEE_Cactus_Barrel.label>
+<!-- EN: This area can grow a large number of wild barrel cacti. -->
+<VEE_Cactus_Barrel.description>Cette région peut cultiver un grand nombre de cactus tonneaux sauvages.</VEE_Cactus_Barrel.description>
+
+<!-- EN: beavertail cacti -->
+<VEE_Cactus_Beavertail.label>cactus queue de castor</VEE_Cactus_Beavertail.label>
+<!-- EN: This area can grow a large number of wild beavertail cacti. -->
+<VEE_Cactus_Beavertail.description>Cette région peut cultiver un grand nombre de cactus à queue de castor sauvages.</VEE_Cactus_Beavertail.description>
+
+<!-- EN: hedgehog cacti -->
+<VEE_Cactus_Hedgehog.label>cactus hérisson</VEE_Cactus_Hedgehog.label>
+<!-- EN: This area can grow a large number of wild hedgehog cacti. -->
+<VEE_Cactus_Hedgehog.description>Cette région peut cultiver un grand nombre de cactus hérissons sauvages.</VEE_Cactus_Hedgehog.description>
+
+<!-- EN: organ pipe cacti -->
+<VEE_Cactus_OrganPipe.label>cactus orgue</VEE_Cactus_OrganPipe.label>
+<!-- EN: This area can grow a large number of wild organ pipe cacti. -->
+<VEE_Cactus_OrganPipe.description>Cette région peut cultiver un grand nombre de cactus orgues sauvages.</VEE_Cactus_OrganPipe.description>
+
+<!-- EN: mangrove trees -->
+<VEE_MangroveTrees.label>mangroves</VEE_MangroveTrees.label>
+<!-- EN: This area is filled with large amounts of mangrove trees whose roots can thrive in brackish water. -->
+<VEE_MangroveTrees.description>Cette zone est peuplée d'une grande quantité de mangroves dont les racines peuvent prospérer dans l'eau saumâtre.</VEE_MangroveTrees.description>
+
+<!-- EN: mycelium -->
+<VEE_Mycelium.label>mycélium</VEE_Mycelium.label>
+<!-- EN: A variety of light-resistant mushrooms similar to the ones growing in glowforests are common in this area. -->
+<VEE_Mycelium.description>Une variété de champignons résistants à la lumière, similaires à ceux qui poussent dans les lumiforêts, sont courants dans cette région.</VEE_Mycelium.description>
+
+<!-- EN: lack of trees -->
+<VEE_NoTrees.label>absence d'arbres</VEE_NoTrees.label>
+<!-- EN: Trees of any kind do not grow here naturally. -->
+<VEE_NoTrees.description>Aucun arbre, quel qu'il soit, ne pousse naturellement ici.</VEE_NoTrees.description>
+
+<!-- EN: decimated -->
+<VEE_PlantLife_Decimated.label>flore décimée</VEE_PlantLife_Decimated.label>
+<!-- EN: Plant life is extremely scarce here. -->
+<VEE_PlantLife_Decimated.description>La végétation est extrêmement rare ici.</VEE_PlantLife_Decimated.description>
+
+<!-- EN: overgrown -->
+<VEE_PlantLife_Overgrown.label>flore envahissante</VEE_PlantLife_Overgrown.label>
+<!-- EN: Plant life is extremely more abundant here. -->
+<VEE_PlantLife_Overgrown.description>La végétation est extrêmement plus abondante ici.</VEE_PlantLife_Overgrown.description>
+
+<!-- EN: plentiful grass -->
+<VEE_PlentifulGrass.label>herbe abondante</VEE_PlentifulGrass.label>
+<!-- EN: Grass is very common in this region. -->
+<VEE_PlentifulGrass.description>L'herbe est très répandue dans cette région.</VEE_PlentifulGrass.description>
+
+<!-- EN: poisonous flora -->
+<VEE_PoisonousFlora.label>flore toxique</VEE_PoisonousFlora.label>
+<!-- EN: Harvesting any flora in this area will cause toxic buildup. Crops planted by colonists won't be affected. -->
+<VEE_PoisonousFlora.description>La récolte de toute flore dans cette zone entraînera une accumulation toxique. Les cultures plantées par les colons ne seront pas affectées.</VEE_PoisonousFlora.description>
+
+<!-- EN: wild rice -->
+<VEE_WildRice.label>riz sauvage</VEE_WildRice.label>
+<!-- EN: This area can grow a large number of wild {0}. -->
+<VEE_WildRice.description>Cette région peut produire un grand nombre de {0} sauvages.</VEE_WildRice.description>
+
+
+<!-- EN: dust storms -->
+<VEE_DustStorms.label>tempêtes de poussière</VEE_DustStorms.label>
+<!-- EN: Dust storms that impede vision are much stronger in this area. -->
+<VEE_DustStorms.description>Les tempêtes de poussière gênant la visibilité sont beaucoup plus fortes dans cette région.</VEE_DustStorms.description>
+
+<!-- EN: fertile rains -->
+<VEE_FertileRains.label>pluies fertiles</VEE_FertileRains.label>
+<!-- EN: This region is subject to unusually nutrient-rich rainfall, boosting plant growth for its duration. -->
+<VEE_FertileRains.description>Cette région bénéficie de précipitations exceptionnellement riches en nutriments, ce qui stimule la croissance des plantes pendant toute leur durée.</VEE_FertileRains.description>
+
+<!-- EN: frequent auroras -->
+<VEE_FrequentAuroras.label>aurores fréquentes</VEE_FrequentAuroras.label>
+<!-- EN: Auroras happen much more often in this region. -->
+<VEE_FrequentAuroras.description>Les aurores boréales sont beaucoup plus fréquentes dans cette région.</VEE_FrequentAuroras.description>
+
+<!-- EN: geomagnetic storm -->
+<VEE_GeomagneticStorm.label>tempête géomagnétique</VEE_GeomagneticStorm.label>
+<!-- EN: An intense geomagnetic event blankets the region, completely disabling all electrical devices. -->
+<VEE_GeomagneticStorm.description>Un intense événement géomagnétique recouvre la région, rendant tous les appareils électriques complètement inutilisables.</VEE_GeomagneticStorm.description>
+
+<!-- EN: reduced solar exposure -->
+<VEE_LessSolarPower.label>exposition solaire réduite</VEE_LessSolarPower.label>
+<!-- EN: Insolation is weaker in this area, reducing the output of solar power by 25%. -->
+<VEE_LessSolarPower.description>L'ensoleillement est plus faible dans cette région, ce qui réduit de 25% la production d'énergie solaire.</VEE_LessSolarPower.description>
+
+<!-- EN: increased solar exposure -->
+<VEE_MoreSolarPower.label>exposition solaire accrue</VEE_MoreSolarPower.label>
+<!-- EN: Insolation is stronger in this area, increasing the output of solar power by 25%. -->
+<VEE_MoreSolarPower.description>L'ensoleillement est plus intense dans cette région, ce qui augmente de 25% la production d'énergie solaire.</VEE_MoreSolarPower.description>
+
+<!-- EN: no wind -->
+<VEE_NoWind.label>pas de vent</VEE_NoWind.label>
+<!-- EN: Winds are virtually absent in this region. -->
+<VEE_NoWind.description>La région est pratiquement dépourvue de vent.</VEE_NoWind.description>
+
+<!-- EN: raging winds -->
+<VEE_RagingWind.label>vents violents</VEE_RagingWind.label>
+<!-- EN: Winds are extraordinarily stronger in this area. -->
+<VEE_RagingWind.description>Le vent souffle extrêmement fort dans cette région.</VEE_RagingWind.description>
+
+<!-- EN: rotten stench -->
+<VEE_RottenStench.label>odeur nauséabonde</VEE_RottenStench.label>
+<!-- EN: Acrid vapors seep from the ground, blanketing the area in a foul smell that burns the lungs and sours the mood. -->
+<VEE_RottenStench.description>Des vapeurs âcres s'échappent du sol, recouvrant la zone d'une odeur nauséabonde qui brûle les poumons et trouble l'humeur.</VEE_RottenStench.description>
+
+<!-- EN: sandstorms -->
+<VEE_Sandstorms.label>tempêtes de sable</VEE_Sandstorms.label>
+<!-- EN: Sandstorms are much more frequent in this area. -->
+<VEE_Sandstorms.description>Les tempêtes de sable sont beaucoup plus fréquentes dans cette région.</VEE_Sandstorms.description>
+
+<!-- EN: skygazing spot -->
+<VEE_SkygazingSpot.label>ciel étoilé</VEE_SkygazingSpot.label>
+<!-- EN: A serene atmospheric phenomenon encourages colonists to spend more time gazing at the sky. Increases the chance of skygazing and boosts the joy it provides. -->
+<VEE_SkygazingSpot.description>Un phénomène atmosphérique serein encourage les colons à passer plus de temps à contempler le ciel. Augmente les chances d'observer le ciel et renforce le plaisir que cela procure.</VEE_SkygazingSpot.description>
+
+<!-- EN: tornado alley -->
+<VEE_TornadoAlley.label>couloir des tornades</VEE_TornadoAlley.label>
+<!-- EN: Frequent and intense tornadoes sweep through this region, threatening the colony. -->
+<VEE_TornadoAlley.description>Des tornades fréquentes et violentes balayent cette région, menaçant la colonie.</VEE_TornadoAlley.description>
+
+
+</LanguageData>

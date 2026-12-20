@@ -17,6 +17,10 @@
 <Burya_MainTurret.label>rampe à roquettes</Burya_MainTurret.label>
 <!-- EN: A powerful multiple launch rocket system usually mounted on Burya, capable of firing powerful barrages of rockets covering a large area. The turret does not fire until someone orders it to fire. It is very effective against large groups of weaker combatants, but less effective against small numbers of armored targets. Extensive firing may overheat and disable the turret. -->
 <Burya_MainTurret.description>Un puissant système de roquettes à lancements multiples généralement monté sur le Burya, pouvant tirer de puissants barrages de roquettes recouvrant une large zone. La tourelle ne fait feu que lorsque quelqu'un lui en donne l'ordre. Ce système est très efficace contre les grands groupes de combattants faibles, mais il l'est moins contre les petits groupes de cibles blindées. Les tirs intensifs peuvent faire surchauffer la tourelle et la mettre hors service.</Burya_MainTurret.description>
+<!-- EN: Burst -->
+<Burya_MainTurret.fireModes.0.label>En rafale</Burya_MainTurret.fireModes.0.label>
+<!-- EN: Single -->
+<Burya_MainTurret.fireModes.1.label>Coup par coup</Burya_MainTurret.fireModes.1.label>
 <!-- EN: Select Target.\n\nFire for effect -->
 <Burya_MainTurret.gizmoDescription>Choisir une cible.\n\nTirer dans la zone.</Burya_MainTurret.gizmoDescription>
 
@@ -25,6 +29,8 @@
 <Goliath_MilitaryTurret.label>tourelle militaire goliath</Goliath_MilitaryTurret.label>
 <!-- EN: A military-grade double barreled automatic turret, usually mounted on Goliath siegepods. Requires steel to refurbish its barrels after heavy use. May explode when damaged. It has a limited angle it can fire in. -->
 <Goliath_MilitaryTurret.description>Une tourelle automatique à double canon de qualité militaire, généralement montée sur les capsules de siège Goliath. Il faut de l'acier pour remettre à neuf ses canons après une utilisation intensive. Elle peut exploser si elle est endommagée. Angle de tir limité.</Goliath_MilitaryTurret.description>
+<!-- EN: Burst -->
+<Goliath_MilitaryTurret.fireModes.0.label>En rafale</Goliath_MilitaryTurret.fireModes.0.label>
 <!-- EN: Select Target.\n\nFire for effect -->
 <Goliath_MilitaryTurret.gizmoDescription>Choisir une cible.\n\nTirer dans la zone.</Goliath_MilitaryTurret.gizmoDescription>
 

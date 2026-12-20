@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Cannot perform work: research, hacking. -->
+<MPX_OccultFaithDisabledWork>Impossible d'effectuer ce travail : recherche, piratage.</MPX_OccultFaithDisabledWork>
+<!-- EN: {PAWN_labelShort}, this humanlike entity, has died. -->
+<MPX_Message_HumanlikeEntityDied>{PAWN_labelShort}, cette entité d'apparence humaine, est décédée.</MPX_Message_HumanlikeEntityDied>
+<!-- EN: The caster is not on a valid map. -->
+<MPX_Message_NoGloomTreeMap>Le lanceur ne se trouve pas sur une carte valide.</MPX_Message_NoGloomTreeMap>
+<!-- EN: The selected location is not valid for summoning a harbinger tree. -->
+<MPX_Message_InvalidGloomTreeTarget>L'emplacement sélectionné n'est pas valide pour invoquer un arbre-héraut.</MPX_Message_InvalidGloomTreeTarget>
+<!-- EN: The vanilla harbinger tree generation step is unavailable. -->
+<MPX_Message_GloomTreeGenerationUnavailable>L'étape de génération de l'arbre-héraut vanilla n'est pas disponible.</MPX_Message_GloomTreeGenerationUnavailable>
+<!-- EN: No valid location was found for summoning a harbinger tree. -->
+<MPX_Message_NoGloomTreeSpawnCell>Aucun emplacement valide n'a été trouvé pour invoquer un arbre-héraut.</MPX_Message_NoGloomTreeSpawnCell>
+<!-- EN: The harbinger tree could not be summoned. -->
+<MPX_Message_GloomTreeGenerationFailed>L'arbre-héraut n'a pas pu être invoqué.</MPX_Message_GloomTreeGenerationFailed>
+<!-- EN: A harbinger tree has been summoned. -->
+<MPX_Message_GloomTreeSummoned>Un arbre-héraut a été invoqué.</MPX_Message_GloomTreeSummoned>
+<!-- EN: No usable harbinger tree target was found. -->
+<MPX_Message_NoGloomTreeTarget>Doit cibler un arbre-héraut.</MPX_Message_NoGloomTreeTarget>
+<!-- EN: The harbinger tree does not have enough nutrition. -->
+<MPX_Message_InsufficientGloomTreeNutrition>L'arbre-héraut ne dispose pas de suffisamment de nutriments.</MPX_Message_InsufficientGloomTreeNutrition>
+<!-- EN: The target is not a valid corpse. -->
+<MPX_Message_InvalidCorpseTarget>La cible n'est pas un cadavre valide.</MPX_Message_InvalidCorpseTarget>
+<!-- EN: The corpse has no usable meat products. -->
+<MPX_Message_NoMeatCorpseTarget>Le cadavre ne contient aucun produit carné comestible.</MPX_Message_NoMeatCorpseTarget>
+<!-- EN: Carrionkin join -->
+<MPX_Letter_DeathTreeWandererJoinLabel>Des nécrophagkins vous rejoignent</MPX_Letter_DeathTreeWandererJoinLabel>
+<!-- EN: {COUNT} xenohuman wanderers are approaching the colony. They do not appear hostile and seem to want to join. They call themselves “carrionkin,” transformed by Horax's harbinger trees. -->
+<MPX_Letter_DeathTreeWandererJoinText>{COUNT} vagabond{COUNT_multiple ? s : } xénohumain{COUNT_multiple ? s : } s'approche{COUNT_multiple ? nt : } de votre colonie. Il{COUNT_multiple ? s : } ne semble{COUNT_multiple ? nt : } pas hostile{COUNT_multiple ? s : } et semble{COUNT_multiple ? nt : } vouloir vous rejoindre. Il{COUNT_multiple ? s : } se {COUNT_multiple ? font : fait } appeler le{COUNT_multiple ? s : } "nécrophagkin{COUNT_multiple ? s : }", transformé{COUNT_multiple ? s : } par les arbres-hérauts d'Horax.</MPX_Letter_DeathTreeWandererJoinText>
+<!-- EN: Harbingerkin guardians of harbinger trees join -->
+<MPX_Letter_DeathTreeGuardianJoinLabel>Des hérautkins, gardiens des arbres-hérauts, vous rejoignent</MPX_Letter_DeathTreeGuardianJoinLabel>
+<!-- EN: “Let them tower. Let them stretch without end. Let them rise from the water, tear open the sky, and end everything.”
+
+{COUNT} harbingerkin are approaching the colony. Knowing that harbinger trees grow here, they have decided to join voluntarily to protect their growth. They delight in seeing the trees dominate the colony, but do not object when colonists cut them down for bioferrite—this is part of the trees' natural lifecycle.
+
+Harbingerkin are a people living in symbiosis with harbinger trees. They possess few phytokin features, feed by drawing nutrition from the trees, and use their considerable combat strength to secure corpses for them. -->
+<MPX_Letter_DeathTreeGuardianJoinText>"Qu’ils s’élèvent vers les cieux. Qu’ils s’étendent à l’infini. Qu’ils surgissent de l’eau, déchirent le ciel et mettent fin à tout."\n\n{COUNT} hérautkins s’approchent de votre colonie. Sachant que des arbres-hérauts y poussent, ils ont décidé de se joindre volontairement à vous pour protéger leur croissance. Ils se réjouissent de voir les arbres dominer la colonie, mais ne s’opposent pas lorsque les colons les abattent pour en extraire de la bioferrite, cela fait partie du cycle de vie naturel des arbres.\n\nLes hérautkins sont un peuple vivant en symbiose avec les arbres-hérauts. Ils possèdent peu de caractéristiques phytokines, se nourrissent en puisant les nutriments des arbres-hérauts et utilisent leur force de combat considérable pour leur procurer des cadavres.</MPX_Letter_DeathTreeGuardianJoinText>
+<!-- EN: Harbingerkin guardians enraged -->
+<MPX_Letter_DeathTreeGuardianRejectedLabel>Gardiens hérautkins furieux</MPX_Letter_DeathTreeGuardianRejectedLabel>
+<!-- EN: These female harbingerkin warriors are enraged. They believe that you must have done something shameful to the harbinger trees, since you refuse to let them approach. They intend to force their way through your defenses to protect the trees! -->
+<MPX_Letter_DeathTreeGuardianRejectedText>Ces guerrières hérautkins sont furieuses. Elles pensent que vous avez dû commettre un acte honteux envers les arbres-hérauts, puisque vous refusez de les laisser s'en approcher. Elles ont l'intention de forcer le passage à travers vos défenses pour protéger les arbres !</MPX_Letter_DeathTreeGuardianRejectedText>
+<!-- EN: A harbinger tree has formed a cocoon containing {COUNT} harbingerkin children. -->
+<MPX_CocoonCreated>Un arbre-héraut a formé un cocon renfermant {COUNT} petit{COUNT_multiple ? s : } hérautkin{COUNT_multiple ? s : }.</MPX_CocoonCreated>
+<!-- EN: Time until hatching: {0} -->
+<MPX_CocoonHatchTime>Temps restant avant l'éclosion : {0}</MPX_CocoonHatchTime>
+<!-- EN: {COUNT} harbingerkin have hatched from the harbinger tree cocoon. -->
+<MPX_CocoonHatched>{COUNT} hérautkin{COUNT_multiple ? s : } {COUNT_multiple ? sont : est } sorti{COUNT_multiple ? s : } du cocon de l'arbre-héraut.</MPX_CocoonHatched>
+<!-- EN: The Horax cult took {COUNT} children: {PAWNS}. -->
+<MPX_HoraxCultTookChild>Le culte d'Horax a enlevé {COUNT} enfant{COUNT_multiple ? s : } : {PAWNS}.</MPX_HoraxCultTookChild>
+<!-- EN: An archean tree has appeared. {COUNT} archeankin have also appeared nearby. -->
+<MPX_SourceSoilTreeSpawned>Un arbre archéen est apparu. {COUNT} archéenkin{COUNT_multiple ? s : } {COUNT_multiple ? sont : est } également apparu{COUNT_multiple ? s : } à proximité.</MPX_SourceSoilTreeSpawned>
+<!-- EN: A harbingerkin child must draw nutrition from a mature harbinger tree until she learns to hunt or is adopted. Time remaining: {0} -->
+<MPX_CocoonChildDependence>Une enfant de la lignée des hérautkins doit puisé sa nourriture dans un arbre-héraut adulte jusqu’à ce qu’elle apprenne à chasser ou qu’elle soit adoptée. Temps restant : {0}</MPX_CocoonChildDependence>
+<!-- EN: What is a harbinger tree? -->
+<MPX_LearnHarbingerTree>Qu'est-ce qu'un arbre-héraut ?</MPX_LearnHarbingerTree>
+<!-- EN: The visiting carrionkin carefully explain this basic entity to you.
+
+The harbinger tree is a creation of the dark archotech intelligence Horax: a towering tree covered in flesh-like growths. It feeds on corpses, raw meat, and skulls placed nearby, and produces bioferrite when mature. The harbinger tree has now been unlocked in your entity codex. -->
+<MPX_HarbingerTreeDiscoveryText>Les nécrophagkins en visite vous expliquent en détail cette entité fondamentale.\n\nL'arbre-héraut est une création de l'intelligence archotechnologie occulte Horax : un arbre imposant recouvert d'excroissances ressemblant à de la chair. Il se nourrit de cadavres, de viande crue et de crânes placés à proximité, et produit de la bioferrite à maturité. L'arbre-héraut est désormais disponible dans votre codex des entités.</MPX_HarbingerTreeDiscoveryText>
+<!-- EN: The visiting harbingerkin carefully explain this basic entity to you.
+
+The harbinger tree is a creation of the dark archotech intelligence Horax: a towering tree covered in flesh-like growths. It feeds on corpses, raw meat, and skulls placed nearby, and produces bioferrite when mature. The harbinger tree has now been unlocked in your entity codex. -->
+<MPX_HarbingerTreeDiscoveryText_Guardian>Les hérautkins en visite vous expliquent en détail cette entité fondamentale.\n\nL'arbre-héraut est une création de l'intelligence archotechnologie occulte Horax : un arbre imposant recouvert d'excroissances ressemblant à de la chair. Il se nourrit de cadavres, de viande crue et de crânes placés à proximité, et produit de la bioferrite à maturité. L'arbre-héraut est désormais disponible dans votre codex des entités.</MPX_HarbingerTreeDiscoveryText_Guardian>
+<!-- EN: Phytok -->
+<MPX_FitokWorldName>Phytok</MPX_FitokWorldName>
+<!-- EN: More Phytokin Xenotypes -->
+<MPX_ModName>More Phytokin Xenotypes</MPX_ModName>
+<!-- EN: Adds more phytokin xenotypes and plant-related mechanics to RimWorld 1.6. -->
+<MPX_ModDescription>Ajoute davantage de xénotypes de phytokines et de mécanismes liés aux plantes à RimWorld 1.6.</MPX_ModDescription>
+
+
+</LanguageData>

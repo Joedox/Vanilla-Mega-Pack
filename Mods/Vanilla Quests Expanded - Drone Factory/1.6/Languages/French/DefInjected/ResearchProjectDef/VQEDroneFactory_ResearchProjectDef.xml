@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: dronetech -->
+<VQE_Dronetech.label>dronetech</VQE_Dronetech.label>
+<!-- EN: Unlocks the ability to construct specialized work drones and the necessary infrastructure to keep them operational. -->
+<VQE_Dronetech.description>Vous permet de construire des drones de travail spécialisés ainsi que les infrastructures nécessaires à leur bon fonctionnement.</VQE_Dronetech.description>
+<!-- EN:
+  <li>subject->autonomous drone networks</li>
+  <li>subject_story->pioneered the first fully synchronized drones</li>
+  <li>subject_story->transformed scattered machines into a unified automated grid</li>
+  <li>subject_story->saw beyond isolated units to the elegance of coordinated autonomy</li>
+  <li>subject_gerund->orchestrating fleets into seamless operational harmony</li>
+-->
+<VQE_Dronetech.generalRules.rulesStrings>
+  <li>subject->réseaux de drones autonomes</li>
+  <li>subject_story->a été le premier à mettre au point des drones entièrement synchronisés</li>
+  <li>subject_story->a transformé des machines dispersées en un réseau automatisé unifié</li>
+  <li>subject_story->a su voir, au-delà des unités isolées, l'élégance d'une autonomie coordonnée</li>
+  <li>subject_gerund->l'orchestration des flottes pour une harmonie opérationnelle sans faille</li>
+</VQE_Dronetech.generalRules.rulesStrings>
+
+
+</LanguageData>

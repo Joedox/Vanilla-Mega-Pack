@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: siegeworm -->
+<VFEI2_Siegeworm.label>ver de siège</VFEI2_Siegeworm.label>
+<!-- EN: A massive, heavily muscled worm anchored deep within a fortified mound of reinforced creep, acting as living siege artillery. The siegeworm regurgitates and forcefully ejects dense, boulder-sized chunks of hardened insectoid biomass and rock. It possesses the necessary strength to launch these projectiles across extreme distances, capable of bombarding adjacent map tiles and even targeting orbiting enemy gravships, provided it’s regularly fed with insect jelly. If starved, the mound will gradually deteriorate. Once completely deteriorated, the siegeworm will retreat back into the deephive tunnels. -->
+<VFEI2_Siegeworm.description>Un ver gigantesque aux muscles puissants, ancré au plus profond d’un monticule fortifié de mucus renforcé, faisant office d’artillerie de siège vivante. Le ver de siège régurgite et éjecte avec force des morceaux denses, de la taille de rochers, composés de biomasse insectoïde durcie et de roche. Il possède la force nécessaire pour propulser ces projectiles sur des distances extrêmes, capable de bombarder les cases adjacentes de la carte et même de viser des vaisseaux gravitationnels ennemis en orbite, à condition d’être régulièrement nourri de gelée d'insecte.\n\nS'il est privé de nourriture, le monticule se détériore progressivement. Une fois complètement détérioré, le ver de siège se retire dans les profondeurs des tunnels de la ruche.</VFEI2_Siegeworm.description>
+<!-- EN: Insect jelly -->
+<VFEI2_Siegeworm.comps.CompRefuelable.fuelGizmoLabel>Gelée d'insecte</VFEI2_Siegeworm.comps.CompRefuelable.fuelGizmoLabel>
+<!-- EN: Insect jelly -->
+<VFEI2_Siegeworm.comps.CompRefuelable.fuelLabel>Gelée d'insecte</VFEI2_Siegeworm.comps.CompRefuelable.fuelLabel>
+
+<!-- EN: siegeworm -->
+<VFEI2_Siegeworm_Gun.label>ver de siège</VFEI2_Siegeworm_Gun.label>
+<!-- EN: A massive, heavily muscled worm anchored deep within a fortified mound of reinforced creep, acting as living siege artillery. The siegeworm regurgitates and forcefully ejects dense, boulder-sized chunks of hardened insectoid biomass and rock. It possesses the necessary strength to launch these projectiles across extreme distances, capable of bombarding adjacent map tiles and even targeting orbiting enemy gravships, provided it’s regularly fed with insect jelly. If starved, the mound will gradually deteriorate. Once completely deteriorated, the siegeworm will retreat back into the deephive tunnels. -->
+<VFEI2_Siegeworm_Gun.description>Un ver gigantesque aux muscles puissants, ancré au plus profond d’un monticule fortifié de mucus renforcé, faisant office d’artillerie de siège vivante. Le ver de siège régurgite et éjecte avec force des morceaux denses, de la taille de rochers, composés de biomasse insectoïde durcie et de roche. Il possède la force nécessaire pour propulser ces projectiles sur des distances extrêmes, capable de bombarder les cases adjacentes de la carte et même de viser des vaisseaux gravitationnels ennemis en orbite, à condition d’être régulièrement nourri de gelée d'insecte.\n\nS'il est privé de nourriture, le monticule se détériore progressivement. Une fois complètement détérioré, le ver de siège se retire dans les profondeurs des tunnels de la ruche.</VFEI2_Siegeworm_Gun.description>
+<!-- EN: siegeworm -->
+<VFEI2_Siegeworm_Gun.verbs.Verb_ShootWithWorldTargeting.label>ver de siège</VFEI2_Siegeworm_Gun.verbs.Verb_ShootWithWorldTargeting.label>
+
+<!-- EN: siegeworm projectile -->
+<VFEI2_Siegeworm_Projectile.label>biomasse durcie</VFEI2_Siegeworm_Projectile.label>
+
+<!-- EN: artificial exo hive -->
+<VFEI2_VGE_ArtificialExoHive.label>exo-ruche artificielle</VFEI2_VGE_ArtificialExoHive.label>
+<!-- EN: An artificially constructed hive of giant insects. It is capable of spawning various exoinsectoids over time, as well as some amount of insect jelly. It requires regular maintenance, and constructing too many hives near each other will increase the maintenance required. -->
+<VFEI2_VGE_ArtificialExoHive.description>Une ruche d'insectes géants construite artificiellement. Elle est capable d'engendrer divers insectoïdes de la lignée Exo au fil du temps, ainsi qu'une certaine quantité de gelée d'insecte. Elle nécessite un entretien régulier, et la construction d'un trop grand nombre de ruches à proximité les unes des autres augmentera les besoins en entretien.</VFEI2_VGE_ArtificialExoHive.description>
+
+<!-- EN: subcreeper -->
+<VFEI2_VGE_Subcreeper.label>sous-muqueuse</VFEI2_VGE_Subcreeper.label>
+<!-- EN: A specialized hive-like structure typically associated with exoinsectoid hives. It acts as an anchor point for subcreep, allowing worker insectoids to cultivate and expand the hive’s influence across gravflight capable vessels. By stabilizing the gravity field's interaction with the subcreep, this structure enables the construction of extensive insectoid platforms that would otherwise collapse in orbit and during launch. -->
+<VFEI2_VGE_Subcreeper.description>Structure spécialisée en forme de ruche, généralement associée aux ruches des exo-insectoïdes. Elle sert de point d'ancrage au sous-mucus, permettant ainsi aux insectoïdes ouvriers de développer et d'étendre l'influence de la ruche à l'ensemble des vaisseaux gravitationnels. En stabilisant l'interaction entre le champ gravitationnel et le sous-mucus, cette structure permet la construction de vastes plateformes insectoïdes qui, sans cela, s'effondreraient en orbite et lors du lancement.</VFEI2_VGE_Subcreeper.description>
+
+
+<!-- EN: nullipede thumper -->
+<VFEI2_Thumper_Nullipede.label>marteleur nullipède</VFEI2_Thumper_Nullipede.label>
+<!-- EN: A vibration-producing thumper device. When activated, it starts emitting powerful thump pulses, which will attract an exoinsectoid nullipede meteor attack with its escorts. If you can defeat it, you can collect a special pherocore from its corpse. The thumps destabilise the thumper, so this building can only be used once. Since it attracts an exoinsectoid attack, it can only be used in orbit. -->
+<VFEI2_Thumper_Nullipede.description>Un appareil produisant des vibrations. Lorsqu'il est activé, il émet de puissantes impulsions qui attireront une attaque météorique menée par un exo-insectoïde nullipède accompagné de ses escortes. Si vous parvenez à la vaincre, vous pourrez récupérer un phérocœur spécial sur son cadavre. Les impacts déstabilisent le marteleur, de sorte que ce bâtiment ne peut être utilisé qu'une seule fois. Comme l'appareil attire une attaque exo-insectoïde, il ne peut être utilisé qu'en orbite.</VFEI2_Thumper_Nullipede.description>
+<!-- EN: Activate thumper -->
+<VFEI2_Thumper_Nullipede.comps.CompUsable.useLabel>Activer le marteleur nullipède</VFEI2_Thumper_Nullipede.comps.CompUsable.useLabel>
+
+
+<!-- EN: exo pherocore -->
+<VFEI2_PherocoreExo.label>exo-phérocœur</VFEI2_PherocoreExo.label>
+<!-- EN: A pheromone controlling micro-organ. It is necessary to construct certain types of insectoid hives. Pherocores have been embedded deep into the brains of geneline leaders which allowed ancient civilizations to control the hives.\n\nThis pherocore belongs to the exoinsectoid geneline that evolved in the vacuum of space, known for their vacuum resistance and endurance. -->
+<VFEI2_PherocoreExo.description>Micro-organisme contrôlant les phéromones. Il est nécessaire pour construire certains types de ruches insectoïdes. Les phérocœurs ont été intégrés profondément dans le cerveau de la lignée des leaders, ce qui a permis à d'anciennes civilisations de contrôler les ruches.\n\nCe phérocœur appartient à la lignée Exo qui ont évolué dans le vide spatial, réputés pour leur résistance au vide et leur endurance.</VFEI2_PherocoreExo.description>
+<!-- EN: Use {0_labelShort} to increase the size of the hive -->
+<VFEI2_PherocoreExo.comps.CompUsable.useLabel>Utiliser l'{0_labelShort} pour augmenter la taille de la ruche.</VFEI2_PherocoreExo.comps.CompUsable.useLabel>
+
+
+</LanguageData>

@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: asteroid shower -->
+<VGE_AsteroidShower.label>pluie d'astéroïdes</VGE_AsteroidShower.label>
+<!-- EN: An asteroid shower has crossed into your gravship’s sector. Countless fragments of vacstone streak across the void, some slamming into the hull with explosive force. Most will burn away or miss, but not all. -->
+<VGE_AsteroidShower.description>Une pluie d'astéroïdes a pénétré dans le secteur de votre vaisseau gravitationnel. D'innombrables fragments de vaccolithe traversent le vide, certains s'écrasant contre la coque avec une force explosive. La plupart brûleront ou passeront à côté, mais pas tous.</VGE_AsteroidShower.description>
+<!-- EN: The asteroid shower has passed. -->
+<VGE_AsteroidShower.endMessage>La pluie d'astéroïdes est passée.</VGE_AsteroidShower.endMessage>
+<!-- EN: An asteroid shower has crossed into your gravship’s sector. Countless fragments of vacstone streak across the void, some slamming into the hull with explosive force. Most will burn away or miss, but not all. -->
+<VGE_AsteroidShower.letterText>Une pluie d'astéroïdes a pénétré dans le secteur de votre vaisseau gravitationnel. D'innombrables fragments de vaccolithe traversent le vide, certains s'écrasant contre la coque avec une force explosive. La plupart brûleront ou passeront à côté, mais pas tous.</VGE_AsteroidShower.letterText>
+
+<!-- EN: comet -->
+<VGE_Comet.label>comète</VGE_Comet.label>
+<!-- EN: A massive comet is passing nearby, its brilliant tail lighting up the void around your gravship. The spectacle inspires awe among the crew, raising their spirits until it will fade from view. -->
+<VGE_Comet.description>Une comète gigantesque passe à proximité, sa queue brillante illuminant le vide autour de votre vaisseau gravitationnel. Le spectacle inspire l'admiration parmi l'équipage, leur remontant le moral jusqu'à ce qu'elle disparaisse de leur vue.</VGE_Comet.description>
+<!-- EN: The comet has passed. -->
+<VGE_Comet.endMessage>La comète est passée.</VGE_Comet.endMessage>
+<!-- EN: A massive comet is passing nearby, its brilliant tail lighting up the void around your gravship. The spectacle inspires awe among the crew, raising their spirits until it will fade from view. -->
+<VGE_Comet.letterText>Une comète gigantesque passe à proximité, sa queue brillante illuminant le vide autour de votre vaisseau gravitationnel. Le spectacle inspire l'admiration parmi l'équipage, leur remontant le moral jusqu'à ce qu'elle disparaisse de leur vue.</VGE_Comet.letterText>
+
+<!-- EN: dust cloud -->
+<VGE_DustCloud.label>nuage de poussière</VGE_DustCloud.label>
+<!-- EN: A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away. -->
+<VGE_DustCloud.description>Un épais nuage de poussière cosmique a dérivé à travers votre secteur, enveloppant votre vaisseau gravitationnel dans un brouillard de particules. La visibilité est quasi nulle et les systèmes de ciblage ont du mal à verrouiller quoi que ce soit. La poussière finira par se dissiper à mesure que le nuage s'éloignera.</VGE_DustCloud.description>
+<!-- EN: The dust cloud started to disperse. -->
+<VGE_DustCloud.endMessage>Le nuage de poussière commence à se dissiper.</VGE_DustCloud.endMessage>
+<!-- EN: A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away. -->
+<VGE_DustCloud.letterText>Un épais nuage de poussière cosmique a dérivé à travers votre secteur, enveloppant votre vaisseau gravitationnel dans un brouillard de particules. La visibilité est quasi nulle et les systèmes de ciblage ont du mal à verrouiller quoi que ce soit. La poussière finira par se dissiper à mesure que le nuage s'éloignera.</VGE_DustCloud.letterText>
+
+<!-- EN: gravitational anomaly -->
+<VGE_GravitationalAnomaly.label>anomalie gravitationnelle</VGE_GravitationalAnomaly.label>
+<!-- EN: A powerful gravity distortion has enveloped your gravship, preventing any kind of launch until it subsides. The anomaly will remain for the next few days before naturally fading away. Until then, all gravship launch rituals are unavailable and the ship will be unable to move from this location.\n\nWhile the anomaly persists, your systems will passively collect gravdata, but only if an active gravship research project is selected. -->
+<VGE_GravitationalAnomaly.description>Une puissante distorsion gravitationnelle a enveloppé votre vaisseau gravitationnel, empêchant tout type de lancement jusqu'à ce qu'elle s'atténue. L'anomalie persistera pendant les prochains jours avant de disparaître naturellement. Jusqu'à ce moment-là, tous les rituels de lancement du vaisseau sont indisponibles et le vaisseau ne pourra pas quitter cet emplacement.\n\nTant que l'anomalie persiste, vos systèmes collecteront passivement des gravidonnées, mais uniquement si un projet de recherche actif sur le vaisseau gravitationnel est sélectionné.</VGE_GravitationalAnomaly.description>
+<!-- EN: The gravitational anomaly is dissipating. -->
+<VGE_GravitationalAnomaly.endMessage>L'anomalie gravitationnelle se dissipe.</VGE_GravitationalAnomaly.endMessage>
+<!-- EN: A powerful gravity distortion has enveloped your gravship, preventing any kind of launch until it subsides. The anomaly will remain for the next few days before naturally fading away. Until then, all gravship launch rituals are unavailable and the ship will be unable to move from this location.\n\nWhile the anomaly persists, your systems will passively collect gravdata, but only if an active gravship research project is selected. -->
+<VGE_GravitationalAnomaly.letterText>Une puissante distorsion gravitationnelle a enveloppé votre vaisseau gravitationnel, empêchant tout type de lancement jusqu'à ce qu'elle s'atténue. L'anomalie persistera pendant les prochains jours avant de disparaître naturellement. Jusqu'à ce moment-là, tous les rituels de lancement du vaisseau sont indisponibles et le vaisseau ne pourra pas quitter cet emplacement.\n\nTant que l'anomalie persiste, vos systèmes collecteront passivement des gravidonnées, mais uniquement si un projet de recherche actif sur le vaisseau gravitationnel est sélectionné.</VGE_GravitationalAnomaly.letterText>
+
+<!-- EN: micrometeor storm -->
+<VGE_MicrometeorStorm.label>tempête de micrométéorites</VGE_MicrometeorStorm.label>
+<!-- EN: A micrometeor storm is pelting the area with tiny, high-velocity debris. Exposed structures and people are slowly damaged by the constant bombardment.\n\nThe storm is expected to last about a day. -->
+<VGE_MicrometeorStorm.description>Une tempête de micrométéorites bombarde la région de minuscules débris à grande vitesse. Les structures exposées et les personnes sont lentement endommagées par ce bombardement constant.\n\nLa tempête devrait durer environ une journée.</VGE_MicrometeorStorm.description>
+<!-- EN: The micrometeor storm has ended. -->
+<VGE_MicrometeorStorm.endMessage>La tempête de micrométéorites est terminée.</VGE_MicrometeorStorm.endMessage>
+<!-- EN: A micrometeor storm is pelting the area with tiny, high-velocity debris. Exposed structures and people are slowly damaged by the constant bombardment.\n\nThe storm is expected to last about a day. -->
+<VGE_MicrometeorStorm.letterText>Une tempête de micrométéorites bombarde la région de minuscules débris à grande vitesse. Les structures exposées et les personnes sont lentement endommagées par ce bombardement constant.\n\nLa tempête devrait durer environ une journée.</VGE_MicrometeorStorm.letterText>
+
+<!-- EN: space debris -->
+<VGE_SpaceDebris.label>débris spatiaux</VGE_SpaceDebris.label>
+<!-- EN: A drifting cloud of ancient wreckage has crossed our flight path. Pieces of metal and scrap hurtle past the ship. Some will miss, others might not.\n\nThe debris will pass us by in about 12 hours. -->
+<VGE_SpaceDebris.description>Un nuage dérivant de débris anciens a croisé notre trajectoire de vol. Des morceaux de métal et de ferraille filent à toute vitesse près du vaisseau. Certains passeront à côté, d'autres peut-être pas.\n\nLes débris nous croiseront dans environ 12 heures.</VGE_SpaceDebris.description>
+<!-- EN: The space debris has passed. -->
+<VGE_SpaceDebris.endMessage>Les débris spatiaux sont passés.</VGE_SpaceDebris.endMessage>
+<!-- EN: A drifting cloud of ancient wreckage has crossed our flight path. Pieces of metal and scrap hurtle past the ship. Some will miss, others might not.\n\nThe debris will pass us by in about 12 hours. -->
+<VGE_SpaceDebris.letterText>Un nuage dérivant de débris anciens a croisé notre trajectoire de vol. Des morceaux de métal et de ferraille filent à toute vitesse près du vaisseau. Certains passeront à côté, d'autres peut-être pas.\n\nLes débris nous croiseront dans environ 12 heures.</VGE_SpaceDebris.letterText>
+
+<!-- EN: solar flare -->
+<VGE_SpaceSolarFlare.label>éruption solaire</VGE_SpaceSolarFlare.label>
+<!-- EN: A solar flare has begun.\n\nWhile this solar flare will not disable electronic devices, it will quickly heat all exposed surfaces, potentially causing heatstroke and fires.\n\nIt should pass in about a day. -->
+<VGE_SpaceSolarFlare.description>Une éruption solaire vient de se produire.\n\nBien que cette éruption solaire ne risque pas d'endommager les appareils électroniques, elle va rapidement chauffer toutes les surfaces exposées, pouvant causer des coups de chaleur et des incendies.\n\nElle devrait s'estomper dans environ une journée.</VGE_SpaceSolarFlare.description>
+<!-- EN: The solar flare is ending. -->
+<VGE_SpaceSolarFlare.endMessage>L'éruption solaire est terminée.</VGE_SpaceSolarFlare.endMessage>
+<!-- EN: A solar flare has begun.\n\nWhile this solar flare will not disable electronic devices, it will quickly heat all exposed surfaces, potentially causing heatstroke and fires.\n\nIt should pass in about a day. -->
+<VGE_SpaceSolarFlare.letterText>Une éruption solaire vient de se produire.\n\nBien que cette éruption solaire ne risque pas d'endommager les appareils électroniques, elle va rapidement chauffer toutes les surfaces exposées, pouvant causer des coups de chaleur et des incendies.\n\nElle devrait s'estomper dans environ une journée.</VGE_SpaceSolarFlare.letterText>
+
+<!-- EN: toxic dust cloud -->
+<VGE_ToxicDustCloud.label>nuage de poussière toxique</VGE_ToxicDustCloud.label>
+<!-- EN: A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew. The dust cloud will persist only briefly, but its effects are immediate and dangerous. -->
+<VGE_ToxicDustCloud.description>Un nuage de poussière cosmique hautement toxique a enveloppé votre vaisseau gravitationnel. Des particules microscopiques s'infiltrent dans tous les espaces exposés, corrodant les surfaces et empoisonnant l'équipage. Le nuage de poussière ne persistera que brièvement, mais ses effets sont immédiats et dangereux.</VGE_ToxicDustCloud.description>
+<!-- EN: The toxic dust cloud started to disperse. -->
+<VGE_ToxicDustCloud.endMessage>Le nuage de poussière toxique commence à se disperser.</VGE_ToxicDustCloud.endMessage>
+<!-- EN: A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew. The dust cloud will persist only briefly, but its effects are immediate and dangerous. -->
+<VGE_ToxicDustCloud.letterText>Un nuage de poussière cosmique hautement toxique a enveloppé votre vaisseau gravitationnel. Des particules microscopiques s'infiltrent dans tous les espaces exposés, corrodant les surfaces et empoisonnant l'équipage. Le nuage de poussière ne persistera que brièvement, mais ses effets sont immédiats et dangereux.</VGE_ToxicDustCloud.letterText>
+
+
+</LanguageData>

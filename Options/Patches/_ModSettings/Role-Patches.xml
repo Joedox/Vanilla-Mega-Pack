@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+<!-- ================ Rôles ================ -->
+	<!-- ================ Ideology ================ -->
+	<Operation Class="ModSettingsFramework.PatchOperationModOption">
+		<defaultValue>False</defaultValue>
+		<label>Désactiver les restrictions des rôles du DLC Ideology</label>
+		<tooltip>Désactive les restrictions des tâches de vos colons pour les rôles :\n - Spécialiste animalier\n - Spécialiste chercheur\n - Spécialiste de la construction\n - Spécialiste de tir\n - Spécialiste des plantes\n - Spécialiste du combat rapproché\n - Spécialiste du minage\n - Spécialiste médical\n(Par défaut : désactivé)\n\nNécessite le redémarrage du jeu.</tooltip>
+		<id>Ideology_Roles</id>
+		<category>Vmemese_Roles</category>
+		<order>0</order>
+		<operations>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_ShootingSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_MeleeSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_ResearchSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_PlantSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_ProductionSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_MiningSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_AnimalsSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="IdeoRole_MedicalSpecialist"]/roleDisabledWorkTags</xpath>
+			</li>
+		</operations>
+	</Operation>
+
+	<!-- ================ Vanilla Ideology Expanded - Memes and Structures ================ -->
+	<Operation Class="ModSettingsFramework.PatchOperationModOption">
+		<defaultValue>False</defaultValue>
+		<label>Désactiver les restrictions des rôles de Vanilla Ideology Expanded - Memes and Structures</label>
+		<tooltip>Désactive les restrictions des tâches de vos colons pour les rôles :\n - Dompteur d'insectoïdes\n - Infirmier\n - Majordome\n - Pompier\n(Par défaut : désactivé)\n\nNécessite le redémarrage du jeu.</tooltip>
+		<id>Vmemese_RolesOff</id>
+		<category>Vmemese_Roles</category>
+		<order>1</order>
+		<operations>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="VME_IdeoRole_FireKeeper"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="VME_IdeoRole_InsectoidHerder"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="VME_IdeoRole_Nurse"]/roleDisabledWorkTags</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/PreceptDef[defName="VME_IdeoRole_Majordomo"]/roleDisabledWorkTags</xpath>
+			</li>
+		</operations>
+	</Operation>
+
+
+</Patch>

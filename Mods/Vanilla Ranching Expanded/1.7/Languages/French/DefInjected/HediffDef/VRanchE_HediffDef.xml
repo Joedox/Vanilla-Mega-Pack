@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: fast metabolism -->
+<VRE_FastMetabolism.label>métabolisme rapide</VRE_FastMetabolism.label>
+<!-- EN: This is a hidden hediff that modifies the animal's hunger depending on animal genes. -->
+<VRE_FastMetabolism.description>Un état de santé caché qui modifie la faim de l'animal en fonction de ses gènes.</VRE_FastMetabolism.description>
+
+<!-- EN: slow metabolism -->
+<VRE_SlowMetabolism.label>métabolisme lent</VRE_SlowMetabolism.label>
+<!-- EN: This is a hidden hediff that modifies the animal's hunger depending on animal genes. -->
+<VRE_SlowMetabolism.description>Un état de santé caché qui modifie la faim de l'animal en fonction de ses gènes.</VRE_SlowMetabolism.description>
+
+<!-- EN: very fast metabolism -->
+<VRE_VeryFastMetabolism.label>métabolisme très rapide</VRE_VeryFastMetabolism.label>
+<!-- EN: This is a hidden hediff that modifies the animal's hunger depending on animal genes. -->
+<VRE_VeryFastMetabolism.description>Un état de santé caché qui modifie la faim de l'animal en fonction de ses gènes.</VRE_VeryFastMetabolism.description>
+
+<!-- EN: very slow metabolism -->
+<VRE_VerySlowMetabolism.label>métabolisme très lent</VRE_VerySlowMetabolism.label>
+<!-- EN: This is a hidden hediff that modifies the animal's hunger depending on animal genes. -->
+<VRE_VerySlowMetabolism.description>Un état de santé caché qui modifie la faim de l'animal en fonction de ses gènes.</VRE_VerySlowMetabolism.description>
+
+<!-- EN: wild -->
+<VRE_Wild.label>sauvage</VRE_Wild.label>
+<!-- EN: This is a hidden hediff that makes the animal get tantrum mental breaks due to high wildness. -->
+<VRE_Wild.description>Un état de santé caché qui provoque chez l'animal des crises de rage dues à un niveau élevé de sauvagerie.</VRE_Wild.description>
+
+
+<!-- EN: gamete extracted -->
+<VRE_GameteExtracted.label>gamète extrait</VRE_GameteExtracted.label>
+<!-- EN: This male recently underwent a gamete extraction procedure. No more gametes can be extracted until some time has passed. -->
+<VRE_GameteExtracted.description>Ce mâle a récemment subi une intervention visant à extraire ses gamètes. Il ne sera plus possible d'extraire d'autres gamètes avant qu'un certain temps se soit écoulé.</VRE_GameteExtracted.description>
+
+
+<!-- EN: old age -->
+<VRE_OldAge.label>vieillesse</VRE_OldAge.label>
+<!-- EN: A degenerative, age-related condition that slowly weakens an animal's constitution as their lifespan draws to a close. -->
+<VRE_OldAge.description>Affection dégénérative liée à l'âge qui affaiblit progressivement la constitution de l'animal à mesure que sa vie touche à sa fin.</VRE_OldAge.description>
+<!-- EN: early -->
+<VRE_OldAge.stages.early.label>initiale</VRE_OldAge.stages.early.label>
+<!-- EN: advanced -->
+<VRE_OldAge.stages.advanced.label>avancée</VRE_OldAge.stages.advanced.label>
+
+<!-- EN: parasites -->
+<VRE_Parasites.label>parasites</VRE_Parasites.label>
+<!-- EN: Parasitic worms in the gut. They cause vomiting. They also consume the animal’s food, which greatly increases hunger. -->
+<VRE_Parasites.description>Vers parasites présents dans l'intestin. Ils provoquent des vomissements. Ils se nourrissent également de la nourriture de l'animal, ce qui accentue considérablement sa faim.</VRE_Parasites.description>
+
+<!-- EN: scaria infection -->
+<VRE_ScariaInfection.label>infection à la scaria</VRE_ScariaInfection.label>
+<!-- EN: An infection caused by scaria bacterium. If not treated, the infection will eventually drive the host into a berserk rage. Animal with scaria infection needs to be put down. -->
+<VRE_ScariaInfection.description>L'infection est due à la bactérie scaria. Si elle n'est pas traitée, cette infection finira par plonger l'hôte dans un état de rage incontrôlable. Tout animal atteint de cette infection doit être euthanasié.</VRE_ScariaInfection.description>
+<!-- EN: Scaria: {PAWN_nameDef} -->
+<VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>Scaria : {PAWN_nameDef}</VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>
+<!-- EN: {PAWN_nameDef} has developed scaria and has been driven into a manhunting rage. -->
+<VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterText>{PAWN_nameDef} a développé une scaria et est désormais pris d'une rage meurtrière.</VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterText>
+<!-- EN: a scaria infection -->
+<VRE_ScariaInfection.labelNoun>une infection à la scaria</VRE_ScariaInfection.labelNoun>
+<!-- EN: minor -->
+<VRE_ScariaInfection.stages.minor.label>légère</VRE_ScariaInfection.stages.minor.label>
+<!-- EN: major -->
+<VRE_ScariaInfection.stages.major.label>importante</VRE_ScariaInfection.stages.major.label>
+<!-- EN: extreme -->
+<VRE_ScariaInfection.stages.extreme.label>extrême</VRE_ScariaInfection.stages.extreme.label>
+
+
+</LanguageData>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: pilot helmet -->
+<LTS_Apparel_UltraPilotHelm.label>casque de pilote</LTS_Apparel_UltraPilotHelm.label>
+<!-- EN: A high-tech armored helmet with a built-in piloting HUD and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial shuttle pilots. -->
+<LTS_Apparel_UltraPilotHelm.description>Un casque blindé high-tech équipé d'un affichage tête haute intégré et d'une plaque de protection en plastacier.\n\nCe type d'armure est souvent utilisé par les pilotes de navettes impériales.</LTS_Apparel_UltraPilotHelm.description>
+
+
+<!-- EN: thruster pack -->
+<LTS_Apparel_PackThruster.label>pack propulseurs</LTS_Apparel_PackThruster.label>
+<!-- EN: A single-person burst rocket for short-ranged flight. With its integrated harness and guidance assistant, the thruster pack allows anyone to leap long distances at high speed, even over obstacles. It must be recharged after several uses. -->
+<LTS_Apparel_PackThruster.description>Une fusée à propulsion instantanée pour une seule personne, conçue pour les déplacements sur de courtes distances. Grâce à son harnais intégré et à son système d'aide au pilotage, ce pack propulseurs permet à n'importe qui de parcourir de longues distances à grande vitesse, même en franchissant des obstacles. Doit être rechargé après plusieurs utilisations.</LTS_Apparel_PackThruster.description>
+<!-- EN: jump -->
+<LTS_Apparel_PackThruster.comps.CompApparelReloadable.chargeNoun>saut</LTS_Apparel_PackThruster.comps.CompApparelReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<LTS_Apparel_PackThruster.comps.CompApparelReloadable.cooldownGerund>en recharge</LTS_Apparel_PackThruster.comps.CompApparelReloadable.cooldownGerund>
+<!-- EN: jump -->
+<LTS_Apparel_PackThruster.verbs.jump.label>saut</LTS_Apparel_PackThruster.verbs.jump.label>
+
+
+<!-- EN: Mote -->
+<LST_Mote_AstroflamerBurst.label>Mote</LST_Mote_AstroflamerBurst.label>
+
+
+<!-- EN: astroflamer -->
+<LTS_Gun_Astroflamer.label>astroflammeur</LTS_Gun_Astroflamer.label>
+<!-- EN: A heavy weapon that can spray a stream of astrofire into an area. It can shoot in an arc over allies without harming them. The flame burns off rapidly, so it will only ignite the most flammable targets.\n\nWhile the main flamethrower can be used without limit, the weapon also comes equipped with an astrofuel-powered mega-burner unit which generates a massive blast of astrofire from a pressurized astrofuel charge. The mega-burner unit must be refueled after each use. -->
+<LTS_Gun_Astroflamer.description>Cette arme lourde projette un jet d'astrofeu sur une zone, avec une trajectoire courbe qui peut passer au-dessus des alliés sans les toucher. Comme les astroflammes s'éteignent rapidement, elles n'embraseront que les cibles les plus inflammables.\n\nEn plus de l'astroflammeur principal qui peut être utilisé sans limites, l'arme est équipée d'un méga-brûleur alimenté par des charges d'astrofuel pressurisées et qui produit un énorme jet d'astroflammes, mais doit être rechargé après chaque utilisation.</LTS_Gun_Astroflamer.description>
+<!-- EN: astroburner charge -->
+<LTS_Gun_Astroflamer.comps.CompEquippableAbilityReloadable.chargeNoun>charge d'astrobrûleur</LTS_Gun_Astroflamer.comps.CompEquippableAbilityReloadable.chargeNoun>
+<!-- EN: on cooldown -->
+<LTS_Gun_Astroflamer.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</LTS_Gun_Astroflamer.comps.CompEquippableAbilityReloadable.cooldownGerund>
+<!-- EN: stock -->
+<LTS_Gun_Astroflamer.tools.stock.label>crosse</LTS_Gun_Astroflamer.tools.stock.label>
+<!-- EN: barrel -->
+<LTS_Gun_Astroflamer.tools.barrel.label>canon</LTS_Gun_Astroflamer.tools.barrel.label>
+<!-- EN: astroflamer -->
+<LTS_Gun_Astroflamer.verbs.LTS_Verb_ArcSprayAstroflamer.label>astroflammeur</LTS_Gun_Astroflamer.verbs.LTS_Verb_ArcSprayAstroflamer.label>
+
+
+</LanguageData>

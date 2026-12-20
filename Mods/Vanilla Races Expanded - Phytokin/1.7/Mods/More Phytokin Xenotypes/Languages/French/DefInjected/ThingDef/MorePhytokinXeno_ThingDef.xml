@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: cooked meat mush -->
+<MPX_CookedMeatMush.label>bouillie de viande cuite</MPX_CookedMeatMush.label>
+<!-- EN: Meat mush cooked into a safer, if still unpleasant, meal. -->
+<MPX_CookedMeatMush.description>Une bouillie de viande transformée en un repas plus sûr, même s'il reste peu appétissant.</MPX_CookedMeatMush.description>
+
+<!-- EN: harbingerkin emergency serum -->
+<MPX_DeathTreeEmergencySerum.label>sérum d'urgence hérautkin</MPX_DeathTreeEmergencySerum.label>
+<!-- EN: An emergency serum for harbingerkin who have fallen into a hunger coma. Harbingerkin cannot eat and can only draw nutrition from harbinger trees, so a hunger coma is extremely dangerous. This serum forcibly relieves the hunger coma for 12 hours, giving the harbingerkin a chance to reach a harbinger tree and absorb nutrition. -->
+<MPX_DeathTreeEmergencySerum.description>Un sérum d'urgence destiné aux hérautkin tombés dans un coma alimentaire. Les hérautkins ne pouvant pas manger et ne pouvant tirer leur nourriture que des arbres-hérauts, un coma alimentaire est extrêmement dangereux. Ce sérum met fin de force au coma alimentaire pendant 12 heures, donnant ainsi aux hérautkins une chance d'atteindre un arbre-héraut et d'en absorber les nutriments.</MPX_DeathTreeEmergencySerum.description>
+<!-- EN: Use {0_label} -->
+<MPX_DeathTreeEmergencySerum.comps.CompUsable.useLabel>Utiliser un {0_label}</MPX_DeathTreeEmergencySerum.comps.CompUsable.useLabel>
+<!-- EN: Ingest {0} -->
+<MPX_DeathTreeEmergencySerum.ingestible.ingestCommandString>Injecter {0}</MPX_DeathTreeEmergencySerum.ingestible.ingestCommandString>
+<!-- EN: Ingesting {0}. -->
+<MPX_DeathTreeEmergencySerum.ingestible.ingestReportString>Injection du {0}.</MPX_DeathTreeEmergencySerum.ingestible.ingestReportString>
+
+<!-- EN: harbingerkin cocoon -->
+<MPX_Entity_Cocoon.label>cocon hérautkin</MPX_Entity_Cocoon.label>
+<!-- EN: A simple organic cocoon that keeps a harbingerkin child safe until it hatches. -->
+<MPX_Entity_Cocoon.description>Un simple cocon naturel qui protège un enfant hérautkin jusqu'à son éclosion.</MPX_Entity_Cocoon.description>
+
+<!-- EN: meat mush -->
+<MPX_MeatMush.label>bouillie de viande</MPX_MeatMush.label>
+<!-- EN: A mass of flesh and skin pounded together into a paste. Colonists may be reluctant to eat it, but a harbinger tree can absorb meat mush more quickly and extract more nutrition from it. -->
+<MPX_MeatMush.description>Une masse de chair et de peau réduite en bouillie. Les colons peuvent être réticents à la manger, mais un arbre-héraut peut absorber cette bouillie de viande plus rapidement et en extraire davantage de nutriments.</MPX_MeatMush.description>
+
+
+</LanguageData>

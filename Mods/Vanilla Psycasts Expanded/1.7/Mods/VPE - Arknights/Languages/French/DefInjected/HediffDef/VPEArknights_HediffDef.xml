@@ -1,0 +1,403 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Shadow Snare -->
+<SlowedInesSTNL.label>piège d'ombre</SlowedInesSTNL.label>
+<!-- EN: This creature is being slowed down by a shadow sentry. -->
+<SlowedInesSTNL.description>Cette créature est ralentie par une sentinelle d'ombre.</SlowedInesSTNL.description>
+
+
+<!-- EN: Mortal Interrogation -->
+<AscalonE1DebuffSTNL.label>interrogatoire mortel</AscalonE1DebuffSTNL.label>
+<!-- EN: This creature is suffering from a condition that will damage them over time until they are downed or the duration expires.\n\nStacks up to 3 times. -->
+<AscalonE1DebuffSTNL.description>Cette créature souffre d'un état qui lui inflige des dégâts sur la durée jusqu'à ce qu'elle soit mise hors de combat ou que la durée de l'effet expire.\n\nCumulable jusqu'à 3 fois.</AscalonE1DebuffSTNL.description>
+<!-- EN: 1 -->
+<AscalonE1DebuffSTNL.stages._1.label>1</AscalonE1DebuffSTNL.stages._1.label>
+<!-- EN: 2 -->
+<AscalonE1DebuffSTNL.stages._2.label>2</AscalonE1DebuffSTNL.stages._2.label>
+<!-- EN: 3 -->
+<AscalonE1DebuffSTNL.stages._3.label>3</AscalonE1DebuffSTNL.stages._3.label>
+
+<!-- EN: Mortal Interrogation -->
+<AscalonE1STNL.label>interrogatoire mortel</AscalonE1STNL.label>
+<!-- EN: Attacks will reduce the target's movement speed and inflict them with a condition that will deal damage over time.\n\nThis condition will not harm downed creatures. -->
+<AscalonE1STNL.description>Les attaques réduiront la vitesse de déplacement de la cible et lui infligeront un état qui lui causera des dégâts sur la durée.\n\nCet état n'affectera pas les créatures au sol.</AscalonE1STNL.description>
+
+<!-- EN: Penumbral Image -->
+<AscalonE2STNL.label>image pénombrale</AscalonE2STNL.label>
+<!-- EN: 8% Attack speed increase, will gain an additional 6% when hostile pawns are within a 3 cells radius around this pawn. -->
+<AscalonE2STNL.description>8% d'augmentation de la vitesse d'attaque, cette valeur augmente de 6% supplémentaires lorsque des unités hostiles se trouvent dans un rayon de 3 cases autour de cette personne.</AscalonE2STNL.description>
+
+<!-- EN: Dust of the Past -->
+<CiviE1StackSTNL.label>poussière du passé</CiviE1StackSTNL.label>
+<!-- EN: This creature will gain increased healing speed. -->
+<CiviE1StackSTNL.description>Cette créature bénéficiera d'une vitesse de régénération accrue.</CiviE1StackSTNL.description>
+
+<!-- EN: Dust of the Past -->
+<CiviE1STNL.label>poussière du passé</CiviE1STNL.label>
+<!-- EN: Will build up to 3 stacks on allies within a 3 cells radius over a duration of 9s to increase their injury healing speed, stacks will decay over time. -->
+<CiviE1STNL.description>Accumule jusqu'à 3 charges sur les alliés situés dans un rayon de 3 cases pendant 9 secondes afin d'augmenter leur vitesse de régénération des dégâts subis, les charges s'estompent progressivement.</CiviE1STNL.description>
+
+<!-- EN: The Echo of Kings -->
+<CiviE2BuffSTNL.label>l'écho des rois</CiviE2BuffSTNL.label>
+<!-- EN: This creature is being protected by The Echo of Kings. -->
+<CiviE2BuffSTNL.description>Cette créature est protégée par l'écho des rois.</CiviE2BuffSTNL.description>
+
+<!-- EN: The Echo of Kings -->
+<CiviE2STNL.label>l'écho des rois</CiviE2STNL.label>
+<!-- EN: Creatures of the same faction as this person will receive 10% less incoming damage. -->
+<CiviE2STNL.description>Les créatures appartenant à la même faction que cette personne subiront 10% de dégâts en moins.</CiviE2STNL.description>
+
+<!-- EN: Swallow Your Suffering -->
+<CrownslayerE1DebuffSTNL.label>endure ta souffrance</CrownslayerE1DebuffSTNL.label>
+<!-- EN: This creature will attack slower than normal. -->
+<CrownslayerE1DebuffSTNL.description>Cette créature attaquera plus lentement que d'habitude.</CrownslayerE1DebuffSTNL.description>
+
+<!-- EN: Swallow Your Suffering -->
+<CrownslayerE1STNL.label>endure ta souffrance</CrownslayerE1STNL.label>
+<!-- EN: Using psycasts will trigger a detonation that will shroud this person in smoke, nearby enemies will have their attack speed reduced by 20%. -->
+<CrownslayerE1STNL.description>L'utilisation de psysorts provoquera une détonation qui enveloppera cette personne de fumée ; la vitesse d'attaque des ennemis proches sera réduite de 20%.</CrownslayerE1STNL.description>
+
+<!-- EN: Crownslayer's Glory Immunity -->
+<CrownslayerE2GotHitSTNL.label>immunité à gloire du régicide</CrownslayerE2GotHitSTNL.label>
+<!-- EN: This person has hit someone with the Crownslayer's Glory condition, it will not function on them. -->
+<CrownslayerE2GotHitSTNL.description>Cette personne a déjà infligé l'état "gloire du régicide" à quelqu'un ; cet effet ne s'appliquera pas sur elle.</CrownslayerE2GotHitSTNL.description>
+
+<!-- EN: Crownslayer's Glory -->
+<CrownslayerE2STNL.label>gloire du régicide</CrownslayerE2STNL.label>
+<!-- EN: This person will deal 20% more damage to creatures that have not dealt damage to them. -->
+<CrownslayerE2STNL.description>Cette personne infligera 20% de dégâts supplémentaires aux créatures qui ne lui ont pas infligé de dégâts.</CrownslayerE2STNL.description>
+
+<!-- EN: Non-Damaging Restructuring -->
+<KaltsitE2BuffSTNL.label>restructuration sans dégâts</KaltsitE2BuffSTNL.label>
+<!-- EN: When Mon3tr dies, all nearby enemies in a 1 cell radius around it will receive 50 damage and be stunned for 3 seconds.\n\nMon3tr will die on down. -->
+<KaltsitE2BuffSTNL.description>Lorsque Mon3tr meurt, tous les ennemis proches situés dans un rayon de 1 case autour de lui subissent 50 points de dégâts et sont étourdis pendant 3 secondes.\n\nMon3tr meurt dès qu'il tombe au sol.</KaltsitE2BuffSTNL.description>
+
+<!-- EN: Non-Damaging Restructuring -->
+<KaltsitE2STNL.label>restructuration sans dégâts</KaltsitE2STNL.label>
+<!-- EN: When Mon3tr dies, all nearby enemies in a 1 cell radius around it will receive 50 damage and be stunned for 3 seconds. -->
+<KaltsitE2STNL.description>Lorsque Mon3tr meurt, tous les ennemis proches situés dans un rayon e 1 case autour de lui subissent 50 points de dégâts et sont étourdis pendant 3 secondes.</KaltsitE2STNL.description>
+
+<!-- EN: Anti-Air Specialist -->
+<MeteorE1STNL.label>spécialiste anti-aérien</MeteorE1STNL.label>
+<!-- EN: This person will inflict 2 times more damage to flying creatures. -->
+<MeteorE1STNL.description>Cette personne infligera deux fois plus de dégâts aux créatures volantes.</MeteorE1STNL.description>
+
+<!-- EN: Ward of the Fertile Soil -->
+<MudrockE1STNL.label>gardien de la terre fertile</MudrockE1STNL.label>
+<!-- EN: This condition will gain a stack every 9 seconds, being hit will consume a stack to instantly heal 4 non permanent wounds.\n\nA maximum of 3 stacks may exist simultaneously. -->
+<MudrockE1STNL.description>Cet état s'accumule à raison d'une charge toutes les 9 secondes ; chaque coup reçu consomme une charge et soigne instantanément 4 blessures non permanentes.\n\nUn maximum de 3 charges peut être actif simultanément.</MudrockE1STNL.description>
+
+<!-- EN: Unshakable Solidarity -->
+<MudrockE2STNL.label>solidarité inébranlable</MudrockE2STNL.label>
+<!-- EN: This person will take reduced damage. -->
+<MudrockE2STNL.description>Cette personne subira moins de dégâts.</MudrockE2STNL.description>
+
+<!-- EN: Unwavering Banner -->
+<SaileachE1BuffSTNL.label>bannière inébranlable</SaileachE1BuffSTNL.label>
+<!-- EN: This person has their attack speed increased by the Unwavering Banner talent. -->
+<SaileachE1BuffSTNL.description>Cette personne bénéficie d'une augmentation de sa vitesse d'attaque grâce à la bannière inébranlable.</SaileachE1BuffSTNL.description>
+
+<!-- EN: Unwavering Banner -->
+<SaileachE1DebuffSTNL.label>bannière inébranlable</SaileachE1DebuffSTNL.label>
+<!-- EN: This person has their attack speed decreased by the Unwavering Banner talent. -->
+<SaileachE1DebuffSTNL.description>Cette personne subit une réduction de sa vitesse d'attaque à cause de la bannière inébranlable.</SaileachE1DebuffSTNL.description>
+
+<!-- EN: Unwavering Banner -->
+<SaileachE1STNL.label>bannière inébranlable</SaileachE1STNL.label>
+<!-- EN: This person has their attack speed increased by their talent. -->
+<SaileachE1STNL.description>Cette personne bénéficie d'une augmentation de sa vitesse d'attaque grâce à son talent.</SaileachE1STNL.description>
+
+<!-- EN: Spiritual Influence -->
+<SaileachE2BuffSTNL.label>influence spirituelle</SaileachE2BuffSTNL.label>
+<!-- EN: This person has their attack speed increased by their talent. -->
+<SaileachE2BuffSTNL.description>Cette personne bénéficie d'une augmentation de sa vitesse d'attaque grâce à son talent.</SaileachE2BuffSTNL.description>
+
+<!-- EN: Spiritual Influence -->
+<SaileachE2STNL.label>influence spirituelle</SaileachE2STNL.label>
+<!-- EN: This person will reduce nearby allies' psyfocus consumption. -->
+<SaileachE2STNL.description>Cette personne réduira la consommation de concentration psychique des alliés situés à proximité.</SaileachE2STNL.description>
+
+<!-- EN: Black Fiend's Protection -->
+<ShiningE1BuffSTNL.label>protection du démon noir</ShiningE1BuffSTNL.label>
+<!-- EN: This person is being protected by a nearby Shining path user. -->
+<ShiningE1BuffSTNL.description>Cette personne est protégée par un adepte du chemin lumineux qui se trouve à proximité.</ShiningE1BuffSTNL.description>
+
+<!-- EN: Black Fiend's Protection -->
+<ShiningE1STNL.label>protection du démon noir</ShiningE1STNL.label>
+<!-- EN: All allies within a 3 cells radius will receive 10% less incoming damage. -->
+<ShiningE1STNL.description>Tous les alliés situés dans un rayon de 3 cases subiront 10% de dégâts en moins.</ShiningE1STNL.description>
+
+<!-- EN: Code of Law -->
+<ShiningE2STNL.label>code de la loi</ShiningE2STNL.label>
+<!-- EN: This person has their attack speed increased by their talent. -->
+<ShiningE2STNL.description>Cette personne bénéficie d'une augmentation de sa vitesse d'attaque grâce à son talent.</ShiningE2STNL.description>
+
+<!-- EN: Shadow Sentry -->
+<SlowedInesPassiveE2STNL.label>sentinelle de l'ombre</SlowedInesPassiveE2STNL.label>
+<!-- EN: This creature is being slowed down. -->
+<SlowedInesPassiveE2STNL.description>Cette créature subit un effet de ralentissement.</SlowedInesPassiveE2STNL.description>
+
+<!-- EN: Shadow Weaver -->
+<VPE_InesElite1STNL.label>tisseuse d'ombre</VPE_InesElite1STNL.label>
+<!-- EN: This person will stun the target enemy for 5 seconds, 5 hours cooldown per individual target. -->
+<VPE_InesElite1STNL.description>Cette personne étourdira l'ennemi ciblé pendant 5 secondes ; le temps de recharge est de 5 heures par cible individuelle.</VPE_InesElite1STNL.description>
+
+<!-- EN: Shadow Sentry -->
+<VPE_InesElite2STNL.label>sentinelle de l'ombre</VPE_InesElite2STNL.label>
+<!-- EN: Enemies within a 3 cells radius will lose invisibility and have -30% movement speed. -->
+<VPE_InesElite2STNL.description>Les ennemis situés dans un rayon de 3 cases perdront leur invisibilité et verront leur vitesse de déplacement réduite de 30%.</VPE_InesElite2STNL.description>
+
+<!-- EN: Shadow Weaver Cooldown -->
+<VPE_ShadowWeaverCooldownSTNL.label>tisseuse d'ombre (en recharge)</VPE_ShadowWeaverCooldownSTNL.label>
+<!-- EN: This creature cannot be affected by Shadow Weaver's effect. -->
+<VPE_ShadowWeaverCooldownSTNL.description>Cette créature ne peut pas être affectée par l'effet tisseuse d'ombre.</VPE_ShadowWeaverCooldownSTNL.description>
+
+<!-- EN: Afterimage -->
+<WalterE1MarkSTNL.label>image rémanente</WalterE1MarkSTNL.label>
+<!-- EN: This condition has has a 15% chance to detonate upon receiving damage, which will deal 75% of the damage to enemies within the blast and stun them for 1 second. -->
+<WalterE1MarkSTNL.description>Cet effet a 15% de chances de se déclencher lorsque la personne subit des dégâts. Il inflige alors 75% de ces dégâts aux ennemis se trouvant dans la zone d'explosion et les étourdit pendant 1 seconde.</WalterE1MarkSTNL.description>
+
+<!-- EN: Souvenir -->
+<WalterE1STNL.label>souvenir</WalterE1STNL.label>
+<!-- EN: Attacks will deal 25% more damage to the target and will inflict them with a stack of afterimage. Afterimage has a 15% chance to detonate upon receiving damage, which will deal 75% of the damage to enemies within the blast and stun them for 1 second. -->
+<WalterE1STNL.description>Les attaques infligeront 25% de dégâts supplémentaires à la cible et lui infligent l'effet image rémanente. Cet effet a 15% de chances de se déclencher lorsque la cible subit des dégâts, infligeant alors 75% de ces dégâts aux ennemis se trouvant dans la zone d'explosion et les étourdissant pendant 1 seconde.</WalterE1STNL.description>
+
+<!-- EN: Camouflage -->
+<WalterE2BuffSTNL.label>camouflage</WalterE2BuffSTNL.label>
+<!-- EN: This person is invisible due to standing next to a revenant's shadow. -->
+<WalterE2BuffSTNL.description>Cette personne est invisible car elle se tient à côté de l'ombre d'un revenant.</WalterE2BuffSTNL.description>
+
+<!-- EN: Revenant's Echo -->
+<WalterE2STNL.label>écho du revenant</WalterE2STNL.label>
+<!-- EN: If an enemy is within a 15 cells radius within line of sight around this person, spawns a revenant shadow at the nearest standable cell.\n\nStanding near a revenant shadow will cause this person to turn invisible.\n\nRevenant shadow spawn cooldown: 104s -->
+<WalterE2STNL.description>Si un ennemi se trouve dans un rayon de 15 cases autour de ce personnage, dans son champ de vision, une ombre de revenant apparaît sur la case accessible la plus proche.\n\nEn se tenant près d'une ombre de revenant, cette personne devient invisible.\n\nTemps de recharge de l'apparition d'une ombre de revenant : 104 s</WalterE2STNL.description>
+
+<!-- EN: Ambush -->
+<WE1BuffSTNL.label>embuscade</WE1BuffSTNL.label>
+<!-- EN: hampter. -->
+<WE1BuffSTNL.description>Hampter.</WE1BuffSTNL.description>
+
+<!-- EN: Ambush -->
+<WE1STNL.label>embuscade</WE1STNL.label>
+<!-- EN: After standing still for 10 seconds, gain invisibility and 50% faster ATK speed for as long as you stand still. -->
+<WE1STNL.description>Après être resté immobile pendant 10 secondes, vous devenez invisible et votre vitesse d'attaque augmente de 50% tant que vous restez immobile.</WE1STNL.description>
+
+<!-- EN: Insult to Injury -->
+<WE2DebuffSTNL.label>blessure aggravée</WE2DebuffSTNL.label>
+<!-- EN: This creature will take increased damage from attacks. -->
+<WE2DebuffSTNL.description>Cette créature subira davantage de dégâts lors des attaques.</WE2DebuffSTNL.description>
+
+<!-- EN: Insult to Injury -->
+<WE2STNL.label>blessure aggravée</WE2STNL.label>
+<!-- EN: Stunned enemies within a 4 cells radius will suffer from 18% more damage from any source. -->
+<WE2STNL.description>Les ennemis étourdis situés dans un rayon de 4 cases subiront 18% de dégâts supplémentaires, quelle que soit la source de ces dégâts.</WE2STNL.description>
+
+
+<!-- EN: Armor Breaker -->
+<ArmorBreakerOneSTNL.label>brise-armure</ArmorBreakerOneSTNL.label>
+<!-- EN: +30% Incoming DMG. -->
+<ArmorBreakerOneSTNL.description>+30% de dégâts entrants.</ArmorBreakerOneSTNL.description>
+
+<!-- EN: Armor Breaker - Spread -->
+<ArmorBreakerTwoSTNL.label>brise-armure (propagation)</ArmorBreakerTwoSTNL.label>
+<!-- EN: +35% Incoming DMG. -->
+<ArmorBreakerTwoSTNL.description>+35% de dégâts entrants.</ArmorBreakerTwoSTNL.description>
+
+<!-- EN: Barrier -->
+<AutoProtectSTNL.label>barrière</AutoProtectSTNL.label>
+<!-- EN: -35% Incoming damage + Healing. -->
+<AutoProtectSTNL.description>-35% de dégâts entrants + Soins.</AutoProtectSTNL.description>
+
+<!-- EN: Creed Field -->
+<CreedFieldOtherSTNL.label>champ de credo</CreedFieldOtherSTNL.label>
+<!-- EN: Incoming DMG -30%. -->
+<CreedFieldOtherSTNL.description>-30% de dégâts entrants.</CreedFieldOtherSTNL.description>
+
+<!-- EN: Creed Field -->
+<CreedFieldSELFSTNL.label>champ de credo</CreedFieldSELFSTNL.label>
+<!-- EN: ATK +40%. -->
+<CreedFieldSELFSTNL.description>+40% d'attaque.</CreedFieldSELFSTNL.description>
+
+<!-- EN: Creed -->
+<CreedSTNL.label>credo</CreedSTNL.label>
+<!-- EN: ATK +67%; ATK SPD +20%. -->
+<CreedSTNL.description>+67% d'attaque et +20% de vitesse d'attaque.</CreedSTNL.description>
+
+<!-- EN: Execution -->
+<CrownExecutionSTNL.label>exécution</CrownExecutionSTNL.label>
+<!-- EN: Melee ATK +500% SPD +25%, invisible until an attack is used or the duration runs out. -->
+<CrownExecutionSTNL.description>+500% d'attaque de mêlée et +25% de vitesse de déplacement, invisible jusqu'à la prochaine attaque ou jusqu'à ce que la durée soit écoulée.</CrownExecutionSTNL.description>
+
+<!-- EN: Smoke and Mirrors -->
+<CrownSmokeSTNL.label>fumée et miroir</CrownSmokeSTNL.label>
+<!-- EN: ATK +50%, 40% Melee dodge chance increase. -->
+<CrownSmokeSTNL.description>+50% d'attaque et +40% de chances d'esquive en mêlée.</CrownSmokeSTNL.description>
+
+<!-- EN: DEF UP -->
+<DEFupmudSTNL.label>défense améliorée</DEFupmudSTNL.label>
+<!-- EN: +60% Def -->
+<DEFupmudSTNL.description>+40% de défense.</DEFupmudSTNL.description>
+
+<!-- EN: Descent -->
+<DescentAscalonSTNL.label>descente</DescentAscalonSTNL.label>
+<!-- EN: ATK +20%, ATK SPD +50%, +30% Melee dodge chance, slow HP regeneration. -->
+<DescentAscalonSTNL.description>+20% d'attaque, +50% de vitesse d'attaque, +30% de chances d'esquive en mêlée, régénération lente des points de vie.</DescentAscalonSTNL.description>
+
+<!-- EN: Desecrated Earth -->
+<DesecratedSTNL.label>terre profanée</DesecratedSTNL.label>
+<!-- EN: This creature is being slowed down by Arts. -->
+<DesecratedSTNL.description>Cette créature est ralentie par les Arts.</DesecratedSTNL.description>
+
+<!-- EN: Discouragement -->
+<DiscouragementSTNL.label>découragement</DiscouragementSTNL.label>
+<!-- EN: -50% Outgoing damage , +100% Incoming damage. -->
+<DiscouragementSTNL.description>-50% d'attaque, +100% de dégâts entrants.</DiscouragementSTNL.description>
+
+<!-- EN: Ying Xiao - Fleeting Night -->
+<FleetingNightSTNL.label>Ying Xiao - Nuit fugace</FleetingNightSTNL.label>
+<!-- EN: This pawn is currently in the Fleeting Night state, granting them increased ATK, ATK SPD and DEF. -->
+<FleetingNightSTNL.description>Cette personne est actuellement dans l'état Nuit fugace, ce qui lui confère une augmentation de son attaque, sa vitesse d'attaque et de sa défense.</FleetingNightSTNL.description>
+
+<!-- EN: Inheritance of Faith -->
+<FocusSupportHealSTNL.label>héritage de la foi</FocusSupportHealSTNL.label>
+<!-- EN: This pawn is regenerating psyfocus and is getting healed by a Saileach path user. -->
+<FocusSupportHealSTNL.description>Cette personne régénère sa concentration psychique et est soignée par un utilisateur de la voie de Saileach.</FocusSupportHealSTNL.description>
+
+<!-- EN: Focus Support -->
+<FocusSupportSTNL.label>soutien de concentration</FocusSupportSTNL.label>
+<!-- EN: This pawn is regenerating psyfocus. -->
+<FocusSupportSTNL.description>Cette personne régénère sa concentration psychique.</FocusSupportSTNL.description>
+
+<!-- EN: Healing Up -->
+<HealingupsilenceSTNL.label>guérison</HealingupsilenceSTNL.label>
+<!-- EN: This creature is being healed by Arts. -->
+<HealingupsilenceSTNL.description>Cette créature est soignée par les Arts.</HealingupsilenceSTNL.description>
+
+<!-- EN: Smokebomb Blast -->
+<HiddenCrownSTNL.label>explosion de fumigènes</HiddenCrownSTNL.label>
+<!-- EN: This creature is temporarily invisible. -->
+<HiddenCrownSTNL.description>Cette créature est temporairement invisible.</HiddenCrownSTNL.description>
+
+<!-- EN: Inspiration -->
+<InspirationSTNL.label>inspiration</InspirationSTNL.label>
+<!-- EN: +50% ATK -->
+<InspirationSTNL.description>+50% d'attaque.</InspirationSTNL.description>
+
+<!-- EN: Command: Tactical Coordination -->
+<KalCoordinationSTNL.label>commandement : Coordination tactique</KalCoordinationSTNL.label>
+<!-- EN: +60% ATK SPD. -->
+<KalCoordinationSTNL.description>+60% de vitesse d'attaque.</KalCoordinationSTNL.description>
+
+<!-- EN: Command: Structural Fortification -->
+<KaltFortificationSTNL.label>commandement : Fortification structurelle</KaltFortificationSTNL.label>
+<!-- EN: Incoming DMG -50%. -->
+<KaltFortificationSTNL.description>-50% de dégâts entrants.</KaltFortificationSTNL.description>
+
+<!-- EN: Marksman's Proficiency -->
+<MarksmanSTNL.label>maîtrise du tireur d'élite</MarksmanSTNL.label>
+<!-- EN: +70% Ranged ATK SPD -->
+<MarksmanSTNL.description>+70% de vitesse d'attaque à distance.</MarksmanSTNL.description>
+
+<!-- EN: Command: Tactical Coordination -->
+<MontrCoordinationSTNL.label>commandement : Coordination tactique</MontrCoordinationSTNL.label>
+<!-- EN: +25% ATK. -->
+<MontrCoordinationSTNL.description>+25% d'attaque.</MontrCoordinationSTNL.description>
+
+<!-- EN: Command: Structural Fortification -->
+<MontrFortificationSTNL.label>commandement : Fortification structurelle</MontrFortificationSTNL.label>
+<!-- EN: Incoming DMG -30%. -->
+<MontrFortificationSTNL.description>-30% de dégâts entrants.</MontrFortificationSTNL.description>
+
+<!-- EN: Command: Meltdown -->
+<MontrMeltdownSTNL.label>commandement : Fusion</MontrMeltdownSTNL.label>
+<!-- EN: Mon3tr is currently under the Meltdown status. ATK x2, DEF +60%, HP Regen over time. -->
+<MontrMeltdownSTNL.description>Mon3tr est actuellement sous le statut Fusion. Attaque x2, +60% de défense, régénération des points de vie sur la durée.</MontrMeltdownSTNL.description>
+
+<!-- EN: Bloodline of Desecrated Earth -->
+<MudrockGodmodeSTNL.label>lignée de la terre profanée</MudrockGodmodeSTNL.label>
+<!-- EN: Immune to damage and stagger. -->
+<MudrockGodmodeSTNL.description>Immunisé contre les dégâts et l'échelonnement.</MudrockGodmodeSTNL.description>
+
+<!-- EN: Murky Night -->
+<MurkyNightSTNL.label>nuit obscure</MurkyNightSTNL.label>
+<!-- EN: This creature is psychically twisting the perceptions of humans, animals, and machines in the vicinity in such a way as to seem invisible. The eye receives their image as normal but the mind cannot perceive it. -->
+<MurkyNightSTNL.description>Cette créature déforme psychiquement les perceptions des humains, des animaux et des machines qui se trouvent à proximité, de telle sorte qu'elle semble invisible. L'œil reçoit son image comme si elle était normale, mais l'esprit ne la perçoit pas.</MurkyNightSTNL.description>
+
+<!-- EN: The Past Lingering -->
+<PastlingeringSTNL.label>le passé perdure</PastlingeringSTNL.label>
+<!-- EN: -50% Stagger duration, -20% Incoming damage. -->
+<PastlingeringSTNL.description>-50% de durée d'échelonnement et -20% de dégâts entrants.</PastlingeringSTNL.description>
+
+<!-- EN: Crag Splitter -->
+<RegenerationMudrockSTNL.label>fendeur de roche</RegenerationMudrockSTNL.label>
+<!-- EN: This creature is being healed by Arts. -->
+<RegenerationMudrockSTNL.description>Cette créature est soignée par les Arts.</RegenerationMudrockSTNL.description>
+
+<!-- EN: Regeneration -->
+<RegenerationSTNL.label>régénération</RegenerationSTNL.label>
+<!-- EN: This creature is being healed by Arts. -->
+<RegenerationSTNL.description>Cette créature est soignée par les Arts.</RegenerationSTNL.description>
+
+<!-- EN: Camouflage -->
+<RevenantInvisWisadelSTNL.label>camouflage</RevenantInvisWisadelSTNL.label>
+<!-- EN: This creature is psychically twisting the perceptions of humans, animals, and machines in the vicinity in such a way as to seem invisible. The eye receives their image as normal but the mind cannot perceive it. -->
+<RevenantInvisWisadelSTNL.description>Cette créature déforme psychiquement les perceptions des humains, des animaux et des machines qui se trouvent à proximité, de telle sorte qu'elle semble invisible. L'œil reçoit son image comme si elle était normale, mais l'esprit ne la perçoit pas.</RevenantInvisWisadelSTNL.description>
+
+<!-- EN: Glorious Banner -->
+<SaileachDebuffSTNL.label>bannière glorieuse</SaileachDebuffSTNL.label>
+<!-- EN: This creature is being slowed down and has twice the stagger factor. -->
+<SaileachDebuffSTNL.description>Cette créature est ralentie et a le facteur d'échelonnement doublé.</SaileachDebuffSTNL.description>
+
+<!-- EN: Ying Xiao - Shadowless -->
+<ShadowlessSTNL.label>Ying Xiao - Sans ombre</ShadowlessSTNL.label>
+<!-- EN: This pawn is currently in the Shadowless state, allowing them to deal twice as much melee damage. -->
+<ShadowlessSTNL.description>Cette personne est actuellement dans l'état sans ombre, ce qui lui permet d'infliger deux fois plus de dégâts en mêlée.</ShadowlessSTNL.description>
+
+<!-- EN: Drone Healing -->
+<SilenceDroneHealSTNL.label>guérison par drone</SilenceDroneHealSTNL.label>
+<!-- EN: This creature is being healed by a nearby medical drone. -->
+<SilenceDroneHealSTNL.description>Cette créature est soignée par un drone médical proche.</SilenceDroneHealSTNL.description>
+
+<!-- EN: Booster Injection -->
+<SilencePassiveSTNL.label>injection de stimulant</SilencePassiveSTNL.label>
+<!-- EN: This pawn possesses faster healing speed due to being a Silence path user. -->
+<SilencePassiveSTNL.description>Cette personne possède une vitesse de guérison plus rapide car elle utilise la voie du Silence.</SilencePassiveSTNL.description>
+
+<!-- EN: Solitary Return -->
+<SolitaryReturnBuffSTNL.label>retour solitaire</SolitaryReturnBuffSTNL.label>
+<!-- EN: This pawn is being enhanced by the solitary return ability. -->
+<SolitaryReturnBuffSTNL.description>Cette personne est améliorée par la capacité de retour solitaire.</SolitaryReturnBuffSTNL.description>
+
+<!-- EN: Stagnation -->
+<StagnationSTNL.label>stagnation</StagnationSTNL.label>
+<!-- EN: This creature is being corrupted by Arts, causing them to lose the ability to heal from their wounds. -->
+<StagnationSTNL.description>Cette créature est corrompue par les Arts, ce qui lui fait perdre la capacité de guérir de ses blessures.</StagnationSTNL.description>
+
+<!-- EN: Pursuit -->
+<VPE_AscalonArtsDOTSTNL.label>poursuite</VPE_AscalonArtsDOTSTNL.label>
+<!-- EN: This creature is taking damage over time and is being slowed down. -->
+<VPE_AscalonArtsDOTSTNL.description>Cette créature subit des dégâts sur la durée et est ralentie.</VPE_AscalonArtsDOTSTNL.description>
+
+<!-- EN: Endowment -->
+<VPE_AscalonEndowmentAllySTNL.label>dotation</VPE_AscalonEndowmentAllySTNL.label>
+<!-- EN: ATK +60%. -->
+<VPE_AscalonEndowmentAllySTNL.description>+60% d'attaque.</VPE_AscalonEndowmentAllySTNL.description>
+
+<!-- EN: Endowment -->
+<VPE_AscalonEndowmentEnemySTNL.label>dotation</VPE_AscalonEndowmentEnemySTNL.label>
+<!-- EN: 60% SPD cap and takes damage over time. -->
+<VPE_AscalonEndowmentEnemySTNL.description>Vitesse de déplacement limitée à 60% + dégâts sur la durée.</VPE_AscalonEndowmentEnemySTNL.description>
+
+<!-- EN: Arts damage over time -->
+<VPE_InesArtsDOTSTNL.label>dégâts d'Arts sur la durée</VPE_InesArtsDOTSTNL.label>
+<!-- EN: This creature is taking damage over time. -->
+<VPE_InesArtsDOTSTNL.description>Cette créature subit des dégâts sur la durée.</VPE_InesArtsDOTSTNL.description>
+
+<!-- EN: Wrathful Cerulean Flame -->
+<WrathSTNL.label>flamme céruléenne courroucée</WrathSTNL.label>
+<!-- EN: This pawn is currently being enhanced by the wrath of the cerulean flame, Granting them increased combat capabilities. -->
+<WrathSTNL.description>Cette personne est actuellement améliorée par la colère de la flamme céruléenne, ce qui lui confère des capacités de combat accrues.</WrathSTNL.description>
+
+
+</LanguageData>

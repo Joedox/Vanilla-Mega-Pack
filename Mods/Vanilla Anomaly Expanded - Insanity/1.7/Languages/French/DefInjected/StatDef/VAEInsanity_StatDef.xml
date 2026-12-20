@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: sanity gain multiplier -->
+<VAEI_SanityGainMultiplier.label>multiplicateur de gain de santé mentale</VAEI_SanityGainMultiplier.label>
+<!-- EN: The amount of sanity that this person will gain per day will be multiplied by this factor. -->
+<VAEI_SanityGainMultiplier.description>La quantité de santé mentale que cette personne gagnera chaque jour sera multipliée par ce facteur.</VAEI_SanityGainMultiplier.description>
+
+<!-- EN: sanity gain per day -->
+<VAEI_SanityGainPerDay.label>gain de santé mentale par jour</VAEI_SanityGainPerDay.label>
+<!-- EN: Amount of sanity that this person will gain per day. -->
+<VAEI_SanityGainPerDay.description>La quantité de santé mentale que cette personne gagnera chaque jour.</VAEI_SanityGainPerDay.description>
+
+<!-- EN: sanity loss multiplier -->
+<VAEI_SanityLossMultiplier.label>multiplicateur de perte de santé mentale</VAEI_SanityLossMultiplier.label>
+<!-- EN: The amount of sanity that this person will lose per day will be multiplied by this factor. -->
+<VAEI_SanityLossMultiplier.description>La quantité de santé mentale que cette personne perdra chaque jour sera multipliée par ce facteur.</VAEI_SanityLossMultiplier.description>
+
+<!-- EN: sanity multiplier -->
+<VAEI_SanityMultiplier.label>multiplicateur de santé mentale</VAEI_SanityMultiplier.label>
+<!-- EN: A flat multiplier to all sanity gains and losses for this person. -->
+<VAEI_SanityMultiplier.description>Un multiplicateur fixe appliqué à tous les gains et pertes de santé mentale de cette personne.</VAEI_SanityMultiplier.description>
+
+
+</LanguageData>

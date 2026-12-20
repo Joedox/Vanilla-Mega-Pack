@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: ancient substructure -->
+<VGE_AncientSubstructure.label>ancienne sous-structure</VGE_AncientSubstructure.label>
+<!-- EN: A foundation of an orbital vessel, now twisted and warped. Doesn't seem to offer anything of value. -->
+<VGE_AncientSubstructure.description>La base d'un vaisseau orbital, désormais tordue et déformée. Elle ne semble pas receler quoi que ce soit de valeur.</VGE_AncientSubstructure.description>
+
+<!-- EN: damaged enemy substructure -->
+<VGE_EnemyDamagedSubstructure.label>sous-structure endommagée ennemie</VGE_EnemyDamagedSubstructure.label>
+<!-- EN: A damaged lightweight truss structure with flooring on top that forms the deck of an enemy gravship. Cannot be claimed or used by anyone but the enemy crew. Can be deconstructed to yield some resources. -->
+<VGE_EnemyDamagedSubstructure.description>Une structure en treillis légère endommagée, surmontée d'un plancher formant le pont d'un vaisseau gravitationnel ennemi. Elle ne peut être revendiquée ni utilisée par personne d'autre que l'équipage ennemi. Elle peut être démantelée pour récupérer quelques ressources.</VGE_EnemyDamagedSubstructure.description>
+
+<!-- EN: enemy gravship subarmor -->
+<VGE_EnemySubarmor.label>sous-armure de vaisseau ennemi</VGE_EnemySubarmor.label>
+<!-- EN: A reinforced structural layer with flooring on top that forms the deck of an enemy gravship. Built from dense grav-hardened alloys, this subarmor is completely indestructible, shielding the vessel from artillery impact. Cannot be claimed or used by anyone but the enemy crew. Can be deconstructed to yield some resources. -->
+<VGE_EnemySubarmor.description>Une couche structurelle renforcée, recouverte d'un revêtement de sol, qui forme le pont d'un vaisseau gravitationnel ennemi. Fabriquée à partir d'alliages denses et durcis par gravition, cette sous-armure est totalement indestructible et protège le vaisseau des impacts d'artillerie. Elle ne peut être revendiquée ni utilisée que par l'équipage ennemi. Elle peut être démantelée pour obtenir quelques ressources.</VGE_EnemySubarmor.description>
+
+<!-- EN: enemy substructure -->
+<VGE_EnemySubstructure.label>sous-structure ennemie</VGE_EnemySubstructure.label>
+<!-- EN: A lightweight truss structure with flooring on top that forms the deck of an enemy gravship. Cannot be claimed or used by anyone but the enemy crew. Can be deconstructed to yield some resources. -->
+<VGE_EnemySubstructure.description>Une structure en treillis légère, recouverte d'un revêtement de sol, qui forme le pont d'un vaisseau gravitationnel ennemi. Elle ne peut être revendiquée ni utilisée par personne d'autre que l'équipage ennemi. Elle peut être démantelée pour récupérer quelques ressources.</VGE_EnemySubstructure.description>
+
+<!-- EN: gravship subarmor -->
+<VGE_GravshipSubarmor.label>sous-armure de vaisseau</VGE_GravshipSubarmor.label>
+<!-- EN: A reinforced structural layer with flooring on top that forms the deck of a gravship. Built from dense grav-hardened alloys, this subarmor is completely indestructible, shielding the vessel from artillery impact and crash landing damage. Only things on top of this substructure can be lifted by the grav engine's levitation field. This floor must be constructed within range of a grav engine. -->
+<VGE_GravshipSubarmor.description>Une couche structurelle renforcée, recouverte d'un revêtement de sol, qui forme le pont d'un vaisseau gravitationnel. Construite à partir d'alliages denses durcis par graviton, cette sous-armure est totalement indestructible et protège le vaisseau des impacts d'artillerie et des dommages causés par un atterrissage forcé. Seules les choses sur cette sous-structure peuvent être soulevées par le champ de lévitation du moteur à graviton. Ce plancher doit être construit à portée d'un moteur à graviton.</VGE_GravshipSubarmor.description>
+
+<!-- EN: subcreep -->
+<VGE_Subcreep.label>sous-mucus</VGE_Subcreep.label>
+<!-- EN: An insectoid-made lightweight sponge-goop structure with creep on top that forms the surface of an exohive. Only things on top of this substructure can be lifted by the grav engine's levitation field. This floor must be constructed within range of a grav engine. Supports insectoid structures and significantly hinders non-insectoid movement. -->
+<VGE_Subcreep.description>Une structure légère, de type pâte éponge, fabriquée par les insectoïdes et recouverte d’une couche glissante, qui forme la surface d’une exo-ruche. Seules les choses sur cette sous-structure peuvent être soulevées par le champ de lévitation du moteur à graviton. Ce plancher doit être construit à portée d'un moteur à graviton. Il soutient les structures insectoïdes et entrave considérablement les déplacements des non-insectoïdes.</VGE_Subcreep.description>
+
+
+</LanguageData>

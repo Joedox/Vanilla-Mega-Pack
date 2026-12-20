@@ -1,0 +1,1118 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: astrofuel refining -->
+<VGE_AstrofuelRefining.label>raffinage d'astrofuel</VGE_AstrofuelRefining.label>
+<!-- EN: Construct astrofuel synthesizers that automatically convert chemfuel into astrofuel for gravship use. -->
+<VGE_AstrofuelRefining.description>Vous permet de construire des synthétiseurs d'astrofuel qui convertissent automatiquement du chemfuel en astrofuel pour le vaisseau gravitationnel.</VGE_AstrofuelRefining.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_AstrofuelRefining.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_AstrofuelRefining.generalRules.rulesStrings>
+
+<!-- EN: compact workspaces -->
+<VGE_CompactWorkspaces.label>espaces de travail compacts</VGE_CompactWorkspaces.label>
+<!-- EN: Unlock smaller variants of workbenches designed for gravships. Compact enough to fit into tight quarters without sacrificing essential functions. -->
+<VGE_CompactWorkspaces.description>Vous permet de débloquer des variantes plus petites des établis conçus pour le vaisseau gravitationnel. Suffisamment compacts pour s'adapter aux espaces restreints sans sacrifier les fonctions essentielles.</VGE_CompactWorkspaces.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_CompactWorkspaces.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_CompactWorkspaces.generalRules.rulesStrings>
+
+<!-- EN: gravship living -->
+<VGE_GravshipLiving.label>vie à bord de vaisseau</VGE_GravshipLiving.label>
+<!-- EN: Build gravship-exclusive furniture such as bunk beds, lockers, and medbay beds to keep crew comfortable and functional in long voyages. -->
+<VGE_GravshipLiving.description>Vous permet de construire des meubles exclusifs au vaisseau gravitationnel, tels que des lits superposés, des casiers et des lits médicaux, afin d'assurer le confort et la fonctionnalité de l'équipage lors de longs voyages.</VGE_GravshipLiving.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_GravshipLiving.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_GravshipLiving.generalRules.rulesStrings>
+
+<!-- EN: gravship power -->
+<VGE_GravshipPower.label>énergie de vaisseau</VGE_GravshipPower.label>
+<!-- EN: Construct gravship solar panelling, gravcore power cells, and astrofuel generators to supply energy for gravship systems. -->
+<VGE_GravshipPower.description>Vous permet de construire des panneaux solaires pour vaisseau gravitationnel, des cellules énergétiques à graviton et des générateurs d'astrofuel afin d'alimenter en énergie les systèmes du vaisseau gravitationnel.</VGE_GravshipPower.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_GravshipPower.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_GravshipPower.generalRules.rulesStrings>
+
+<!-- EN: gravship weaponry -->
+<VGE_GravshipWeaponry.label>armement de vaisseau</VGE_GravshipWeaponry.label>
+<!-- EN: Construct gravship artillery and point defense turrets to fight other ships in orbit or provide bombardments from the sky. -->
+<VGE_GravshipWeaponry.description>Vous permet de construire des tourelles d'artillerie et de défense ponctuelle pour combattre d'autres vaisseaux en orbite ou bombarder depuis le ciel.</VGE_GravshipWeaponry.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_GravshipWeaponry.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_GravshipWeaponry.generalRules.rulesStrings>
+
+<!-- EN: heat dissipation -->
+<VGE_HeatDissipation.label>dissipation thermique</VGE_HeatDissipation.label>
+<!-- EN: Harvest structural heat generated during gravship launches and dissipate it safely. Excess heat can be converted into usable power. -->
+<VGE_HeatDissipation.description>Vous permet de récupérer la chaleur structurelle générée lors des lancements du vaisseau gravitationnel et la dissiper en toute sécurité. La chaleur excédentaire peut être convertie en énergie utilisable.</VGE_HeatDissipation.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_HeatDissipation.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_HeatDissipation.generalRules.rulesStrings>
+
+<!-- EN: oxygen network -->
+<VGE_OxygenNetwork.label>réseau d'oxygène</VGE_OxygenNetwork.label>
+<!-- EN: Harvest and store oxygen for use on gravships. Unlocks construction of vacsuits and other survival gear needed to operate in vacuum. -->
+<VGE_OxygenNetwork.description>Vous permet de récolter et stocker de l'oxygène pour l'utiliser dans le vaisseau gravitationnel. Débloque la fabrication de combinaisons pressurisées et d'autres équipements de survie nécessaires pour opérer dans le vide spatial.</VGE_OxygenNetwork.description>
+<!-- EN:
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+-->
+<VGE_OxygenNetwork.generalRules.rulesStrings>
+  <li>subject->la voie de l'innovation</li>
+  <li>subject_story->a dévoilé des vérités simples derrière des phénomènes complexes</li>
+  <li>subject_story->a simplifié les éléments complexes afin de permettre des applications pratiques</li>
+  <li>subject_story->a exploité des principes de base pour réaliser des exploits remarquables</li>
+  <li>subject_gerund->la rationalisation de l'essence de la découverte</li>
+  <li>subject->les éléments constitutifs du progrès</li>
+  <li>subject_story->a posé les fondements d'une avancée monumentale</li>
+  <li>subject_story->a fait le lien entre les différentes disciplines pour révéler de nouvelles idées</li>
+  <li>subject_story->a construit les fondations sur lesquelles reposeront les innovations futures</li>
+  <li>subject_gerund->la pose des clés de voûte de l'avancement</li>
+  <li>subject->les graines du lendemain</li>
+  <li>subject_story->a fait germer des idées qui se sont transformées en solutions innovantes</li>
+  <li>subject_story->a cultivé un jardin de connaissances, riche en potentiel</li>
+  <li>subject_story->a nourri les racines du changement avec soin et prévoyance</li>
+  <li>subject_gerund->l'ensemencement de l'avenir avec les découvertes d'aujourd'hui</li>
+  <li>subject->l'écho de la curiosité</li>
+  <li>subject_story->a déclenché des vagues d'enquête qui se sont répercutées à travers le temps</li>
+  <li>subject_story->a lancé des galets d'innovation dans l'étang de la connaissance</li>
+  <li>subject_story->a observé qu'une question en entraînait une autre, élargissant le cercle de la compréhension</li>
+  <li>subject_gerund->l'apport de pierres pour créer la vague du progrès</li>
+  <li>subject->l'alchimie du progrès</li>
+  <li>subject_story->a fusionné des disciplines disparates pour ouvrir de nouveaux champs de possibilités</li>
+  <li>subject_story->a transformé l'impossible en inévitable à force d'ingéniosité</li>
+  <li>subject_story->a élaboré des solutions qui ont modifié la compréhension de ce qui est réalisable</li>
+  <li>subject_gerund->la science et la magie se fondent dans le tissu de la réalité</li>
+  <li>subject->la tapisserie de la découverte</li>
+  <li>subject_story->a tissé des fils de connaissances provenant des quatre coins du monde</li>
+  <li>subject_story->a révélé des schémas dans le chaos, traçant la voie vers des innovations sans précédent</li>
+  <li>subject_story->a brodé les annales de l'histoire avec des récits de percées fortuites</li>
+  <li>subject_gerund->l'avenir se tisse sur le métier à tisser du présent</li>
+  <li>subject->le creuset de la création</li>
+  <li>subject_story->a fusionné des éléments bruts pour en faire les éléments constitutifs de demain</li>
+  <li>subject_story->a tempéré les feux de la créativité pour forger des technologies sans précédent</li>
+  <li>subject_story->a étanché la soif de connaissance avec l'élixir de l'invention</li>
+  <li>subject_gerund->la transformation des matières premières d'aujourd'hui en artefacts de l'avenir</li>
+  <li>subject->le phare de l'illumination</li>
+  <li>subject_story->a éclairé les coins sombres de l'ignorance, guidant la voie à suivre</li>
+  <li>subject_story->a éclairé l'inconnu, rendant l'invisible visible aux esprits curieux</li>
+  <li>subject_story->a allumé les flammes de la curiosité, suscitant une quête mondiale de compréhension</li>
+  <li>subject_gerund->les flambeaux du progrès et de la connaissance</li>
+  <li>subject->la frontière de la connaissance</li>
+  <li>subject_story->a franchi de nouveaux horizons dans la recherche de la compréhension</li>
+  <li>subject_story->a remis en question le statu quo avec des théories révolutionnaires</li>
+  <li>subject_story->a fusionné la sagesse ancestrale et la technologie moderne pour trouver des solutions innovantes</li>
+  <li>subject_gerund->les frontières de la science et de l'art sont repoussées</li>
+  <li>subject->l'essence de l'innovation</li>
+  <li>subject_story->a transformé des matériaux quotidiens en outils extraordinaires</li>
+  <li>subject_story->a ouvert la voie aux générations futures grâce à des pratiques durables</li>
+  <li>subject_story->a exploité le pouvoir de la nature pour alimenter de nouvelles avancées</li>
+  <li>subject_gerund->la promotion d'un écosystème de créativité et de progrès</li>
+  <li>subject->les architectes de demain</li>
+  <li>subject_story->a jeté les bases d'une utopie où la technologie est au service de tous</li>
+  <li>subject_story->a imaginé un avenir où l'harmonie entre la technologie et la nature prospère</li>
+  <li>subject_story->a créé des outils qui permettent à l'humanité d'atteindre son plein potentiel</li>
+  <li>subject_gerund->la pose des clés de voûte des paysages de demain</li>
+  <li>subject->les sauts exploratoires</li>
+  <li>subject_story->s'est aventuré avec audace dans les territoires inexplorés de la connaissance</li>
+  <li>subject_story->a comblé le fossé entre le connu et l'inconnu</li>
+  <li>subject_story->s'est aventuré là où la curiosité a osé le mener</li>
+  <li>subject_gerund->l'embarquement pour des voyages de découverte</li>
+  <li>subject->l'essence de l'ingéniosité</li>
+  <li>subject_story->a transformé les défis en opportunités de croissance</li>
+  <li>subject_story->a fait preuve de créativité pour surmonter les obstacles traditionnels</li>
+  <li>subject_story->a élaboré des solutions élégantes grâce à un mélange d'art et de science</li>
+  <li>subject_gerund->la libération du potentiel par l'innovation</li>
+  <li>subject->la récolte de la connaissance</li>
+  <li>subject_story->a recueilli des informations en récoltant les champs au moment de la moisson</li>
+  <li>subject_story->a cultivé une abondance de compréhension à partir des graines d'enquête</li>
+  <li>subject_story->a partagé les fruits de la recherche avec le monde entier</li>
+  <li>subject_gerund->la récolte des fruits d'une curiosité sans relâche</li>
+  <li>subject->l'énigme du progrès</li>
+  <li>subject_story->a assemblé les pièces du mystère pour révéler la vue d'ensemble</li>
+  <li>subject_story->a associé la théorie à la pratique pour résoudre des énigmes de longue date</li>
+  <li>subject_story->a découvert des liens cachés qui ont débloqué de nouvelles possibilités</li>
+  <li>subject_gerund->l'assemblage des éléments de l'avancement</li>
+</VGE_OxygenNetwork.generalRules.rulesStrings>
+
+
+</LanguageData>

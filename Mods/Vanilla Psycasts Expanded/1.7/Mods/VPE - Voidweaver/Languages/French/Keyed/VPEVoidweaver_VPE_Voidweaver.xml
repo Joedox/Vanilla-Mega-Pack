@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: {0} Intruder(s) Found. Engaging Low Threat Response. -->
+<VoidSpireEngagingEasyModeSTNL>{0} intru{0_multiple ? s : } détectés. Déploiement d'une réponse défensive adaptée à une menace faible.</VoidSpireEngagingEasyModeSTNL>
+<!-- EN: {0} Intruders(s) Found. Engaging Moderate Threat Response. -->
+<VoidSpireEngagingNormalModeSTNL>{0} intru{0_multiple ? s : } détectés. Déploiement d'une réponse défensive adaptée à une menace modérée.</VoidSpireEngagingNormalModeSTNL>
+<!-- EN: {0} Intruders(s) Found. Engaging Critical Threat Response. -->
+<VoidSpireEngagingHardModeSTNL>{0} intru{0_multiple ? s : } détectés. Déploiement d'une réponse défensive adaptée à une menace critique.</VoidSpireEngagingHardModeSTNL>
+<!-- EN: {0} Intruders(s) Found. Engaging Threat Reversal Response. -->
+<VoidSpireEngagingCriticalModeSTNL>{0} intru{0_multiple ? s : } détectés. Déploiement d'une réponse défensive de neutralisation à la menace.</VoidSpireEngagingCriticalModeSTNL>
+
+
+</LanguageData>

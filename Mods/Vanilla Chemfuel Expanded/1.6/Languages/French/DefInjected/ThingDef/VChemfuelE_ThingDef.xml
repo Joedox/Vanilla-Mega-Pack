@@ -7,9 +7,9 @@
 <PS_ChemfuelTank.description>Réservoir de stockage de liquide industriel destiné à entreposer le chemfuel livré par le réseau de oléoducs de chemfuel.\n\nLes réservoirs peuvent être désignés pour être siphonnés afin d'obtenir du chemfuel utilisable selon les besoins.\n\nS'ils sont endommagés, même légèrement, les vapeurs qui s'échappent créent très rapidement une boule de feu gazeuse. La taille de l'explosion qui en résulte dépend de la quantité entreposée.</PS_ChemfuelTank.description>
 
 <!-- EN: chemfuel drain -->
-<VCHE_ChemfuelDrain.label>vidange de chemfuel</VCHE_ChemfuelDrain.label>
+<VCHE_ChemfuelDrain.label>entrée de chemfuel</VCHE_ChemfuelDrain.label>
 <!-- EN: A hopper-like storage basin meant to input chemfuel into the network, filling up connected tanks. -->
-<VCHE_ChemfuelDrain.description>Un bassin de stockage en forme de trémie destiné à injecter du chemfuel dans le réseau et à remplir les réservoirs connectés.</VCHE_ChemfuelDrain.description>
+<VCHE_ChemfuelDrain.description>Un bassin de stockage en forme de trémie destiné à injecter du chemfuel dans le réseau et à le stocker dans les réservoirs connectés.</VCHE_ChemfuelDrain.description>
 
 <!-- EN: chemfuel pipe -->
 <VCHE_ChemfuelPipe.label>conduit de chemfuel</VCHE_ChemfuelPipe.label>
@@ -17,9 +17,9 @@
 <VCHE_ChemfuelPipe.description>Oléoduc en acier conçus pour transporter le chemfuel depuis les raffineries deepchem jusqu'aux réservoirs de chemfuel pour le stockage ou jusqu'aux structures consommant du chemfuel pour un remplissage automatique.</VCHE_ChemfuelPipe.description>
 
 <!-- EN: chemfuel tap -->
-<VCHE_ChemfuelTap.label>robinet de chemfuel</VCHE_ChemfuelTap.label>
+<VCHE_ChemfuelTap.label>sortie de chemfuel</VCHE_ChemfuelTap.label>
 <!-- EN: A hopper-like storage basin meant to hold dispensed chemfuel from tanks periodically for use later. -->
-<VCHE_ChemfuelTap.description>Un bassin de stockage en forme de trémie destiné à contenir le chemfuel distribué périodiquement par les réservoirs pour une utilisation ultérieure.</VCHE_ChemfuelTap.description>
+<VCHE_ChemfuelTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition du chemfuel distribué par les réservoirs connectés en vue d'une utilisation ultérieure.</VCHE_ChemfuelTap.description>
 
 <!-- EN: chemfuel valve -->
 <VCHE_ChemfuelValve.label>vanne de chemfuel</VCHE_ChemfuelValve.label>
@@ -35,7 +35,7 @@
 <!-- EN: deepchem refinery -->
 <PS_DeepchemRefinery.label>raffinerie de deepchem</PS_DeepchemRefinery.label>
 <!-- EN: A complex machine capable of refining deepchem delivered via deepchem pipes into usable liquid chemfuel. If no output is detected fuel will automatically be dispensed into cans. If output is connected to a tank or tap via chemfuel pipes the finished product will be transported as such for storage or dispensing. -->
-<PS_DeepchemRefinery.description>Une machine complexe capable de raffiner le deepchem acheminé par oléoducs en chemfuel utilisable. Si aucune sortie n'est détectée, le chemfuel sera automatiquement stocké dans des bidons. Si la sortie est reliée à un réservoir ou à un robinet de chemfuel, le produit fini sera acheminé comme tel pour être stocké ou distribué.</PS_DeepchemRefinery.description>
+<PS_DeepchemRefinery.description>Une machine complexe capable de raffiner le deepchem acheminé par oléoducs en chemfuel utilisable. Si aucune sortie n'est détectée, le chemfuel sera automatiquement stocké dans des bidons. Si la sortie est reliée à un réservoir ou à une sortie de chemfuel, le produit fini sera acheminé comme tel pour être stocké ou distribué.</PS_DeepchemRefinery.description>
 
 <!-- EN: deepchem tank -->
 <PS_DeepchemTank.label>réservoir de deepchem</PS_DeepchemTank.label>
@@ -43,9 +43,9 @@
 <PS_DeepchemTank.description>Un réservoir industriel renforcé de stockage de boues chimiques destiné au stockage de deepchem livré par le réseau de oléoducs de deepchem.\n\nLes réservoirs peuvent être désignés pour être siphonnés selon les besoins.\n\nS'il est endommagé, même légèrement, les fumées qui s'échappent créent très rapidement une boule de feu gazeuse. La taille de l'explosion qui en résulte dépend de la quantité entreposée.</PS_DeepchemTank.description>
 
 <!-- EN: deepchem drain -->
-<VCHE_DeepchemDrain.label>vidange de deepchem</VCHE_DeepchemDrain.label>
+<VCHE_DeepchemDrain.label>entrée de deepchem</VCHE_DeepchemDrain.label>
 <!-- EN: A hopper-like storage basin meant to input deepchem into the network, filling up connected tanks. -->
-<VCHE_DeepchemDrain.description>Un bassin de stockage en forme de trémie destiné à injecter du deepchem dans le réseau et à remplir les réservoirs connectés.</VCHE_DeepchemDrain.description>
+<VCHE_DeepchemDrain.description>Un bassin de stockage en forme de trémie destiné à injecter du deepchem dans le réseau et à le stocker dans les réservoirs connectés.</VCHE_DeepchemDrain.description>
 
 <!-- EN: deepchem pipe -->
 <VCHE_DeepchemPipe.label>conduit de deepchem</VCHE_DeepchemPipe.label>
@@ -58,9 +58,9 @@
 <VCHE_DeepchemPumpjack.description>Une plateforme de forage en profondeur pour extraire le deepchem des profondeurs à la surface. Utilisez un scanner géologique pour détecter les gisements. Le deepchem peut ensuite être raffiné en chemfuel utilisable. Peut être déplacé librement.</VCHE_DeepchemPumpjack.description>
 
 <!-- EN: deepchem tap -->
-<VCHE_DeepchemTap.label>robinet de deepchem</VCHE_DeepchemTap.label>
+<VCHE_DeepchemTap.label>sortie de deepchem</VCHE_DeepchemTap.label>
 <!-- EN: A hopper-like storage basin meant to hold dispensed deepchem from tanks periodically for use later. -->
-<VCHE_DeepchemTap.description>Un bassin de stockage en forme de trémie destiné à contenir du deepchem distribué régulièrement par les réservoirs pour une utilisation ultérieure.</VCHE_DeepchemTap.description>
+<VCHE_DeepchemTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition du deepchem distribué par les réservoirs connectés en vue d'une utilisation ultérieure.</VCHE_DeepchemTap.description>
 
 <!-- EN: deepchem valve -->
 <VCHE_DeepchemValve.label>vanne de deepchem</VCHE_DeepchemValve.label>

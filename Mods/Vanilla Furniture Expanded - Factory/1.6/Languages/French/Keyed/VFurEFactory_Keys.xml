@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: This factory is not working at the moment. -->
+<VFEFactory_FactoryNotWorking>Cette usine ne fonctionne pas pour le moment.</VFEFactory_FactoryNotWorking>
+<!-- EN: Overclock: {0} -->
+<VFEFactory_Overclock>Surcadençage {0}</VFEFactory_Overclock>
+<!-- EN: Overclock production -->
+<VFEFactory_OverclockWindowLabel>Surcadençage de production</VFEFactory_OverclockWindowLabel>
+<!-- EN: Increase energy usage to operate at a faster rate. {0} -->
+<VFEFactory_OverclockDesc>Augmenter la consommation d'énergie pour fonctionner à un rythme plus rapide. {0}</VFEFactory_OverclockDesc>
+<!-- EN: Variable output -->
+<VFEFactory_VariableOutput>Production variable</VFEFactory_VariableOutput>
+<!-- EN: 10 steel per body size -->
+<VFEFactory_SteelPerBodySize>10 d'acier par taille du corps</VFEFactory_SteelPerBodySize>
+<!-- EN: 1 chemfuel per 0.1 nutrition -->
+<VFEFactory_ChemfuelPerNutrition>1 chemfuel pour 0,1 de nutrition</VFEFactory_ChemfuelPerNutrition>
+<!-- EN: 20 blocks of the same stone as the chunk used -->
+<VFEFactory_MasonryBlocks>20 blocs du même type que le gravats</VFEFactory_MasonryBlocks>
+<!-- EN: Meat of the corpse in the form of processed mince -->
+<VFEFactory_Butchery>Viande transformée issue d’un cadavre</VFEFactory_Butchery>
+<!-- EN: Meat of the corpse in the form of human meat -->
+<VFEFactory_ButcheryHuman>Chair humaine issue d’un cadavre</VFEFactory_ButcheryHuman>
+<!-- EN: Meat of the corpse in the form of insect meat -->
+<VFEFactory_ButcheryInsect>Viande d'insecte issue d’un cadavre</VFEFactory_ButcheryInsect>
+<!-- EN: Meat of the corpse in the form of twisted meat -->
+<VFEFactory_ButcheryEntity>Viande difforme issue d’un cadavre</VFEFactory_ButcheryEntity>
+<!-- EN: 24 kibble per 1 nutrition -->
+<VFEFactory_KibbleOutput>24 croquettes pour 1 de nutrition</VFEFactory_KibbleOutput>
+<!-- EN: 32 pemmican per 1 nutrition -->
+<VFEFactory_PemmicanOutput>32 pemmicans pour 1 de nutrition</VFEFactory_PemmicanOutput>
+<!-- EN: 20 cans per 1 nutrition -->
+<VFEFactory_Cans>20 conserves pour 1 de nutrition</VFEFactory_Cans>
+<!-- EN: 4 meals per 2.4 nutrition -->
+<VFEFactory_SurvivalMealOutput>4 repas pour 2,4 de nutrition</VFEFactory_SurvivalMealOutput>
+<!-- EN: 4 meals per 2 nutrition -->
+<VFEFactory_MassProducedMealOutput>4 repas pour 2 de nutrition</VFEFactory_MassProducedMealOutput>
+<!-- EN: 10 baby food per 0.25 nutrition -->
+<VFEFactory_BabyFoodOutput>10 nourritures pour bébés pour 0,25 de nutrition</VFEFactory_BabyFoodOutput>
+<!-- EN: 1 to 3 fish -->
+<VFEFactory_RandomFishAmount>1 à 3 poissons</VFEFactory_RandomFishAmount>
+<!-- EN: Random metals -->
+<VFEFactory_Metals>Métaux aléatoires</VFEFactory_Metals>
+<!-- EN: Change direction -->
+<VFEFactory_ChangeDirection>Changer la direction</VFEFactory_ChangeDirection>
+<!-- EN: Change the direction of this conveyor belt. -->
+<VFEFactory_ChangeDirectionDesc>Change le sens de la direction de ce convoyeur.</VFEFactory_ChangeDirectionDesc>
+<!-- EN: North -->
+<VFEFactory_DirectionNorth>↑ (Nord)</VFEFactory_DirectionNorth>
+<!-- EN: East -->
+<VFEFactory_DirectionEast>→ (Est)</VFEFactory_DirectionEast>
+<!-- EN: South -->
+<VFEFactory_DirectionSouth>↓ (Sud)</VFEFactory_DirectionSouth>
+<!-- EN: West -->
+<VFEFactory_DirectionWest>← (Ouest)</VFEFactory_DirectionWest>
+<!-- EN: Filter -->
+<VFEFactory_TabSplitterFilter>Filtre</VFEFactory_TabSplitterFilter>
+<!-- EN: Create link -->
+<VFEFactory_CommandCreateLink>Créer une connexion</VFEFactory_CommandCreateLink>
+<!-- EN: Link an underground conveyor entrance and exit together to allow items to pass. -->
+<VFEFactory_CommandCreateLinkDesc>Connecte l'entrée et la sortie d'un convoyeur souterrain afin de permettre le passage des objets.</VFEFactory_CommandCreateLinkDesc>
+<!-- EN: Break link -->
+<VFEFactory_CommandBreakLink>Rompre la connexion</VFEFactory_CommandBreakLink>
+<!-- EN: Unlink an underground conveyor entrance and exit, allowing for new links to be established. -->
+<VFEFactory_CommandBreakLinkDesc>Déconnecte l'entrée et la sortie du convoyeur souterrain afin de permettre la mise en place de nouvelles connexions.</VFEFactory_CommandBreakLinkDesc>
+<!-- EN: Select linked -->
+<VFEFactory_CommandSelectLinked>Sélectionner la connexion</VFEFactory_CommandSelectLinked>
+<!-- EN: Show and select the linked structure. -->
+<VFEFactory_CommandSelectLinkedDesc>Affiche et sélectionne la structure connectée.</VFEFactory_CommandSelectLinkedDesc>
+<!-- EN: Doesn't work due to missing link to an underground conveyor exit. -->
+<VFEFactory_ConnectionMissing>Ne fonctionne pas car la connexion vers la sortie du convoyeur souterrain fait défaut.</VFEFactory_ConnectionMissing>
+<!-- EN: Can't link: Already linked. -->
+<VFEFactory_AlreadyLinked>Impossible de connecter : déjà connecté.</VFEFactory_AlreadyLinked>
+<!-- EN: Can't link: Cannot link to self. -->
+<VFEFactory_CantLinkSelf>Impossible de connecter : ne peut se cibler.</VFEFactory_CantLinkSelf>
+<!-- EN: Can't link: {0} is not a valid link target. -->
+<VFEFactory_NotValidTarget>Impossible de connecter : {0} n'est pas une connexion valide.</VFEFactory_NotValidTarget>
+<!-- EN: Items underground: {0} -->
+<VFEFactory_ItemsUnderground>Objet sous terre : {0}</VFEFactory_ItemsUnderground>
+<!-- EN: Increase zone -->
+<VFEFactory_IncreaseZone>Agrandir la zone</VFEFactory_IncreaseZone>
+<!-- EN: Extend the zone in which autofarmer will harvest and sow crops. -->
+<VFEFactory_IncreaseZoneDesc>Agrandit la zone sur laquelle le cultivateur automatisé va récolter et semer les cultures.</VFEFactory_IncreaseZoneDesc>
+<!-- EN: Decrease zone -->
+<VFEFactory_DecreaseZone>Diminuer la zone</VFEFactory_DecreaseZone>
+<!-- EN: Contract the zone in which autofarmer will harvest and sow crops. -->
+<VFEFactory_DecreaseZoneDesc>Diminue la zone sur laquelle le cultivateur automatisé va récolter et semer les cultures.</VFEFactory_DecreaseZoneDesc>
+<!-- EN: Start -->
+<VFEFactory_StartAutofarmer>Démarrer</VFEFactory_StartAutofarmer>
+<!-- EN: Initiate the autofarmer now. It will move through the designated zone, harvesting and sowing crops. It will return back to the autofarmer platform when done. -->
+<VFEFactory_StartAutofarmerDesc>Lance dès maintenant le cultivateur automatisé. Il se déplacera dans la zone désignée pour récolter et semer les cultures. Une fois sa tâche terminée, il retournera à sa plateforme.</VFEFactory_StartAutofarmerDesc>
+<!-- EN: Cancel -->
+<VFEFactory_CancelAutofarmer>Annuler</VFEFactory_CancelAutofarmer>
+<!-- EN: Cancel the process and have the autofarmer return to the platform. -->
+<VFEFactory_CancelAutofarmerDesc>Annule le processus et faites revenir le cultivateur automatisé sur sa plateforme.</VFEFactory_CancelAutofarmerDesc>
+<!-- EN: Autoharvesting -->
+<VFEFactory_Autoharvesting>Récolte auto.</VFEFactory_Autoharvesting>
+<!-- EN: Enable or disable automatic harvesting and plant cutting in the designated zone. -->
+<VFEFactory_AutoharvestingDesc>Active ou désactive la récolte automatique et la coupe des plantes dans la zone désignée.</VFEFactory_AutoharvestingDesc>
+<!-- EN: Autosowing -->
+<VFEFactory_Autosowing>Semis auto.</VFEFactory_Autosowing>
+<!-- EN: Enable or disable automatic sowing of the selected crop. -->
+<VFEFactory_AutosowingDesc>Active ou désactive les semis automatiques de la culture sélectionnée.</VFEFactory_AutosowingDesc>
+<!-- EN: Autocycle when grown -->
+<VFEFactory_AutocycleWhenGrown>Cycle auto.</VFEFactory_AutocycleWhenGrown>
+<!-- EN: Enable or disable an automatic harvesting/sowing cycle when crops in the zone reach 100% maturity. -->
+<VFEFactory_AutocycleWhenGrownDesc>Active ou désactive un cycle automatique de récolte/semis lorsque les cultures de la zone atteignent 100% de maturité.</VFEFactory_AutocycleWhenGrownDesc>
+<!-- EN: Autofarmer cannot initiate due to a large object obstructing its path. -->
+<VFEFactory_AutofarmerObstructed>Le cultivateur automatisé ne peut pas démarrer car un objet volumineux bloque le passage.</VFEFactory_AutofarmerObstructed>
+<!-- EN: Haul from conveyor -->
+<VFEFactory_HaulFromConveyor>Prioriser transport depuis le convoyeur</VFEFactory_HaulFromConveyor>
+<!-- EN: Cannot haul from conveyor -->
+<VFEFactory_CannotHaulFromConveyor>Impossible de transporter depuis le convoyeur.</VFEFactory_CannotHaulFromConveyor>
+<!-- EN: Needs to be built on water -->
+<VFEFactory_NeedsWater>Doit être construit sur l'eau.</VFEFactory_NeedsWater>
+<!-- EN: Needs to be built on water that supports fish -->
+<VFEFactory_NeedsFish>Doit être construit sur l'eau contenant des poissons.</VFEFactory_NeedsFish>
+<!-- EN: Fish farm output needs to be on land -->
+<VFEFactory_OutputOnLand>La sortie de la pisciculture doit être sur la terre ferme.</VFEFactory_OutputOnLand>
+<!-- EN: Allow taking -->
+<VFEFactory_AllowTaking>Autoriser à prendre</VFEFactory_AllowTaking>
+<!-- EN: Allow colonists to take items from this factory hopper. -->
+<VFEFactory_AllowTakingDesc>Autorise les colons à prendre des objets dans cette trémie d'usine.</VFEFactory_AllowTakingDesc>
+<!-- EN: Allow inserting -->
+<VFEFactory_AllowInserting>Autoriser à insérer</VFEFactory_AllowInserting>
+<!-- EN: Allow colonists to manually insert items into this factory hopper. -->
+<VFEFactory_AllowInsertingDesc>Autorise les colons à placer manuellement des objets dans cette trémie d'usine.</VFEFactory_AllowInsertingDesc>
+<!-- EN: Force haul -->
+<VFEFactory_ForceHaul>Forcer le transport</VFEFactory_ForceHaul>
+<!-- EN: Invalid conveyor configuration: A conveyor cannot have 2 or more inputs and 2 or more outputs. -->
+<VFEFactory_InvalidConveyorConfiguration>Configuration de convoyeur invalide : un convoyeur ne peut pas avoir 2 entrées ou plus et 2 sorties ou plus.</VFEFactory_InvalidConveyorConfiguration>
+<!-- EN: filter belt -->
+<VFEFactory_FilterBelt>filtreur</VFEFactory_FilterBelt>
+<!-- EN: splitter belt -->
+<VFEFactory_SplitterBelt>répartiteur</VFEFactory_SplitterBelt>
+<!-- EN: merger belt -->
+<VFEFactory_MergerBelt>fusionneur</VFEFactory_MergerBelt>
+<!-- EN: refueling port -->
+<VFEFactory_RefuelingPort>port de ravitaillement</VFEFactory_RefuelingPort>
+
+
+</LanguageData>

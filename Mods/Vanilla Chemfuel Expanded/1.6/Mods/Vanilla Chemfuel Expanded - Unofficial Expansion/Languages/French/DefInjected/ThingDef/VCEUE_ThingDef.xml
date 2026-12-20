@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: autoclave -->
+<VCEUE_Autoclave.label>autoclave</VCEUE_Autoclave.label>
+<!-- EN: An electric-powered pressure chamber that uses extreme heat and pressure to cure Raw Plasteel into usable Plasteel. This process takes a significant amount of time and energy, but the end result is a durable and versatile material suitable for a wide variety of uses. The autoclave is not affected by rain, but it can short-circuit if exposed to excess moisture or wet conditions. It is important to keep the autoclave indoors or under a roof to prevent damage.\n\nThis building requires a significant amount of power to operate and can produce a lot of heat. Make sure to have enough power and appropriate cooling measures in place before constructing it. -->
+<VCEUE_Autoclave.description>Une chambre à pression électrique qui utilise une chaleur et une pression extrêmes pour transformer les cristaux de plastacier en plastacier utilisable. Ce processus prend beaucoup de temps et d'énergie, mais le résultat final est un matériau durable et polyvalent convenant à une grande variété d'utilisations. L'autoclave n'est pas affecté par la pluie, mais il peut se court-circuiter s'il est exposé à un excès d'humidité ou à des conditions humides. Il est important de garder l'autoclave à l'intérieur ou sous un toit pour éviter tout incident.\n\nCe bâtiment nécessite une quantité importante d'énergie pour fonctionner et peut produire beaucoup de chaleur. Assurez-vous d'avoir suffisamment d'énergie et des systèmes de refroidissement appropriés avant de construire l'autoclave.</VCEUE_Autoclave.description>
+
+<!-- EN: autoweave -->
+<VCEUE_Autoweave.label>auto-tissage</VCEUE_Autoweave.label>
+<!-- EN: An electric-powered machine that automates the weaving process for various threads. This process allows for faster and more efficient production of textiles. The autoweave requires a significant amount of power to operate and produces a moderate amount of heat. It is important to have adequate power and cooling measures in place before constructing it. The autoweave is not affected by rain or moisture, but it should be kept indoors or under a roof to prevent damage. -->
+<VCEUE_Autoweave.description>Machine à moteur électrique qui automatise le processus de tissage de différents fils. Ce processus permet une production plus rapide et plus efficace des textiles.\n\nL'auto-tissage nécessite une quantité importante d'énergie pour fonctionner et produit une quantité modérée de chaleur. Il est important de mettre en place des mesures d'alimentation et de refroidissement adéquates avant de le construire. L'auto-tissage n'est pas affecté par la pluie ou l'humidité, mais il doit être conservé à l'intérieur ou sous un toit afin d'éviter tout incident.</VCEUE_Autoweave.description>
+
+
+<!-- EN: Advanced Automatic Weavery -->
+<VCEUE_AdvancedAutoWeavery.label>tissage automatique avancé</VCEUE_AdvancedAutoWeavery.label>
+<!-- EN: A complex machine capable of automatically weaving a very plastic precursor to fibers. -->
+<VCEUE_AdvancedAutoWeavery.description>Une machine complexe permettant de tisser automatiquement un précurseur très synthétique jusqu'à l'obtention de fibres.</VCEUE_AdvancedAutoWeavery.description>
+
+<!-- EN: Raw Plasteel Refinery -->
+<VCEUE_RawPlasteelRefinery.label>raffinerie de plastacier</VCEUE_RawPlasteelRefinery.label>
+<!-- EN: A complex machine capable of refining raw plasteel from deepchem delivered via deepchem pipes into raw, curable plasteel. -->
+<VCEUE_RawPlasteelRefinery.description>Une machine complexe capable de raffiner les cristaux de plastacier à partir du deepchem fourni par des conduits de deepchem pour en faire du plastacier utilisable.</VCEUE_RawPlasteelRefinery.description>
+
+
+<!-- EN: Dye drain -->
+<VCEUE_DyeDrain.label>entrée de colorant</VCEUE_DyeDrain.label>
+<!-- EN: A hopper-like storage basin meant to input Dye into the network, filling up connected tanks. -->
+<VCEUE_DyeDrain.description>Un bassin de stockage en forme de trémie destiné à injecter du colorant dans le réseau et à le stocker dans les réservoirs connectés.</VCEUE_DyeDrain.description>
+
+<!-- EN: Dye pipe -->
+<VCEUE_DyePipe.label>conduit de colorant</VCEUE_DyePipe.label>
+<!-- EN: Steel pipes designed to transport usable Dye to Dye tanks for storage or to Dye-consuming structures for automatic refilling. -->
+<VCEUE_DyePipe.description>Tuyaux en acier conçus pour transporter le colorant utilisable vers les réservoirs de colorant pour le stockage ou vers les structures consommant du colorant pour le remplissage automatique.</VCEUE_DyePipe.description>
+
+<!-- EN: Dye refinery -->
+<VCEUE_DyeRefinery.label>raffinerie de colorants</VCEUE_DyeRefinery.label>
+<!-- EN: A complex machine capable of refining Dye from neutroamine and other chemicals; the finished product will be transported as such for storage or dispensing. -->
+<VCEUE_DyeRefinery.description>Une machine complexe permettant de raffiner le colorant à partir de neutroamine et d'autres produits chimiques ; le produit fini sera transporté tel quel pour être stocké ou distribué.</VCEUE_DyeRefinery.description>
+
+<!-- EN: Dye tank -->
+<VCEUE_DyeTank.label>réservoir de colorant</VCEUE_DyeTank.label>
+<!-- EN: An industrial liquid storage tank meant for storing Dye delivered via Dye pipe network. Tanks can be designated to be siphoned for usable Dye as needed. If damaged even lightly the escaping fumes will very swiftly create a gaseous fireball, the size of the resulting explosion will depend on the amount stored within. -->
+<VCEUE_DyeTank.description>Réservoir de stockage de liquide industriel destiné à stocker le colorant livré par le réseau de conduits de colorant.\n\nLes réservoirs peuvent être désignés pour être siphonnés afin d'obtenir du colorant en cas de besoin.\n\nS'il est endommagé, même légèrement, les fumées qui s'en échappent créeront très rapidement une boule de feu gazeuse, l'ampleur de l'explosion dépendant de la quantité stockée à l'intérieur.</VCEUE_DyeTank.description>
+
+<!-- EN: Dye tap -->
+<VCEUE_DyeTap.label>sortie de colorant</VCEUE_DyeTap.label>
+<!-- EN: A hopper-like storage basin meant to hold dispensed Dye from tanks periodically for use later. -->
+<VCEUE_DyeTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition du colorant distribué par les réservoirs connectés en vue d'une utilisation ultérieure.</VCEUE_DyeTap.description>
+
+<!-- EN: Dye valve -->
+<VCEUE_DyeValve.label>vanne de colorant</VCEUE_DyeValve.label>
+<!-- EN: Switches Dye flow on/off. -->
+<VCEUE_DyeValve.description>Coupe ou rétablit le flux de colorant.</VCEUE_DyeValve.description>
+
+<!-- EN: subterranean Dye pipe -->
+<VCEUE_UndergroundDyePipe.label>conduit de colorant enterré</VCEUE_UndergroundDyePipe.label>
+<!-- EN: Subterranean steel pipes designed to transport usable Dye to Dye tanks for storage or to Dye-consuming structures for automatic refilling. -->
+<VCEUE_UndergroundDyePipe.description>Tuyaux en acier enterrés conçus pour transporter le colorant utilisable vers les réservoirs de colorant pour le stockage ou vers les structures consommant du colorant pour le remplissage automatique.</VCEUE_UndergroundDyePipe.description>
+
+
+<!-- EN: neutroamine puddle -->
+<Filth_Neutroamine.label>flaque de neutroamine</Filth_Neutroamine.label>
+
+<!-- EN: slime -->
+<Filth_Slime.label>vase</Filth_Slime.label>
+
+
+<!-- EN: raw plasteel -->
+<VCEUE_RawPlasteel.label>cristaux de plastacier</VCEUE_RawPlasteel.label>
+<!-- EN: Unrefined chunks of plasteel. Can be smelted into usable plasteel bars. -->
+<VCEUE_RawPlasteel.description>Cristaux de plastacier non raffinés. Pouvant être fondus en barres de plastacier utilisables.</VCEUE_RawPlasteel.description>
+
+<!-- EN: Unrefined fibers -->
+<VCEUE_RawThread.label>fibre brute</VCEUE_RawThread.label>
+<!-- EN: Unrefined fibers refined from deepchem. They can be weaved into synthread, hyperweave or devilstrand with proper techniques. Due to their plasticity, they are very fragile. -->
+<VCEUE_RawThread.description>Fibres non raffinées, provenant du raffinage du deepchem. Elles peuvent être tissées en hyperfibre, synthé ou diabétoffe avec les techniques appropriées. En raison de leur souplesse, elles sont très fragiles.</VCEUE_RawThread.description>
+
+
+<!-- EN: Neutroamine drain -->
+<VCEUE_NeutroamineDrain.label>entrée de neutroamine</VCEUE_NeutroamineDrain.label>
+<!-- EN: A hopper-like storage basin meant to input Neutroamine into the network, filling up connected tanks. -->
+<VCEUE_NeutroamineDrain.description>Un bassin de stockage en forme de trémie destiné à injecter la neutroamine dans le réseau et à la stocker dans les réservoirs connectés.</VCEUE_NeutroamineDrain.description>
+
+<!-- EN: neutroamine refinery -->
+<VCEUE_NeutroamineRefinery.label>raffinerie de neutroamine</VCEUE_NeutroamineRefinery.label>
+<!-- EN: A complex machine capable of refining neutroamine from deepchem delivered via deepchem pipes into usable chemical components. If no output is detected, the chemical components will automatically be dispensed into cans. If the output is connected to a tank or tap via chemical pipes, the finished product will be transported as such for storage or dispensing. -->
+<VCEUE_NeutroamineRefinery.description>Une machine complexe permettant de raffiner la neutroamine issue du deepchem et acheminée par les conduits de deepchem pour en faire un produit chimique utilisable.\n\nSi aucune sortie n'est détectée, les composants chimiques seront automatiquement distribués dans des boîtes.\nSi la sortie est connectée à un réservoir ou à un robinet via des conduits chimiques, le produit fini sera transporté en tant que tel pour être stocké ou distribué.</VCEUE_NeutroamineRefinery.description>
+
+<!-- EN: Neutroamine tank -->
+<VCEUE_NeutroamineTank.label>réservoir de neutroamine</VCEUE_NeutroamineTank.label>
+<!-- EN: A sterile industrial liquid storage tank meant for storing Neutroamine delivered via Neutroamine pipe network. Tanks can be designated to be siphoned for usable Neutroamine as needed. -->
+<VCEUE_NeutroamineTank.description>Réservoir de stockage de liquide industriel stérile destiné à stocker la neutroamine livrée par le réseau de tuyaux de neutroamine.\n\nLes réservoirs peuvent être désignés pour être siphonnés afin d'obtenir de la neutroamine utilisable en cas de besoin.</VCEUE_NeutroamineTank.description>
+
+<!-- EN: Neutroamine tap -->
+<VCEUE_NeutroamineTap.label>sortie de neutroamine</VCEUE_NeutroamineTap.label>
+<!-- EN: A hopper-like storage basin meant to hold dispensed Neutroamine from tanks periodically for use later. -->
+<VCEUE_NeutroamineTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition la neutroamine distribuée par les réservoirs connectés en vue d'une utilisation ultérieure.</VCEUE_NeutroamineTap.description>
+
+<!-- EN: Neutroamine valve -->
+<VCEUE_NeutroamineValve.label>vanne de neutroamine</VCEUE_NeutroamineValve.label>
+<!-- EN: Switches Neutroamine flow on/off. -->
+<VCEUE_NeutroamineValve.description>Coupe ou rétablit le flux de neutroamine.</VCEUE_NeutroamineValve.description>
+
+<!-- EN: Neutroamine pipe -->
+<VREA_NeutroPipe.label>conduit de neutroamine</VREA_NeutroPipe.label>
+<!-- EN: Sterile pipes designed to transport usable Neutroamine from deepchem refineries to Neutroamine tanks for storage or to Neutroamine-consuming structures for automatic refilling. -->
+<VREA_NeutroPipe.description>Des tuyaux légers et stériles pour le transport de la neutroamine liquide vers ou depuis les réservoirs.</VREA_NeutroPipe.description>
+
+<!-- EN: subterranean Neutroamine pipe -->
+<VREA_SubterraneanNeutroPipe.label>conduit de neutroamine enterré</VREA_SubterraneanNeutroPipe.label>
+<!-- EN: Subterranean sterile pipes designed to transport usable Neutroamine from deepchem refineries to Neutroamine tanks for storage or to Neutroamine-consuming structures for automatic refilling. -->
+<VREA_SubterraneanNeutroPipe.description>Tuyaux légers et stériles pour le transport de la neutroamine liquide vers ou depuis les réservoirs. Ce tuyau est enterré. La construction de ces tuyaux est plus coûteuse que celle des tuyaux ordinaires.</VREA_SubterraneanNeutroPipe.description>
+
+
+<!-- EN: toxic waste drain -->
+<VCEUE_ToxicWasteDrain.label>entrée de déchet</VCEUE_ToxicWasteDrain.label>
+<!-- EN: A hopper-like storage basin meant to input toxic waste into the network, filling up connected tanks. -->
+<VCEUE_ToxicWasteDrain.description>Un bassin de stockage en forme de trémie destiné à injecter des déchets dans le réseau et à les stocker dans les réservoirs connectés.</VCEUE_ToxicWasteDrain.description>
+
+<!-- EN: toxic waste pipe -->
+<VCEUE_ToxicWastePipe.label>conduit de déchet</VCEUE_ToxicWastePipe.label>
+<!-- EN: Steel pipes designed to transport usable toxic waste for storage or to toxic waste-consuming structures for automatic refilling. -->
+<VCEUE_ToxicWastePipe.description>Tuyaux en acier conçus pour transporter les déchets toxiques utilisables vers des réservoirs de stockage ou vers des structures consommant des déchets toxiques en vue d'un remplissage automatique.</VCEUE_ToxicWastePipe.description>
+
+<!-- EN: toxic waste tank -->
+<VCEUE_ToxicWasteTank.label>réservoir de déchet</VCEUE_ToxicWasteTank.label>
+<!-- EN: An industrial liquid storage tank meant for storing toxic waste delivered via toxic waste pipe network. It requires power. When unpowered and filled, will take damage and cause a toxic fallout on destruction. Tanks can be designated to be siphoned for usable toxic waste as needed. If damaged even lightly the escaping fumes will very swiftly create a gaseous toxic fireball, the size of the resulting explosion will depend on the amount stored within. -->
+<VCEUE_ToxicWasteTank.description>Réservoir de stockage industriels destiné à entreposer des déchets toxiques acheminés par un réseau de canalisations de déchets toxiques. Il nécessite une alimentation électrique. Lorsqu'il n'est pas alimenté et qu'il est rempli, il subit des dommages et provoque des retombées toxiques en cas de destruction.\n\nLes réservoirs peuvent être désignés pour être siphonnés afin d'obtenir des déchets toxiques en cas de besoin.\n\nS'ils sont endommagés, même légèrement, les fumées qui s'en échappent créeront rapidement une boule de feu gazeuse et toxique, l'ampleur de l'explosion dépendant de la quantité de déchets stockés.</VCEUE_ToxicWasteTank.description>
+
+<!-- EN: toxic waste tap -->
+<VCEUE_ToxicWasteTap.label>sortie de déchet</VCEUE_ToxicWasteTap.label>
+<!-- EN: A hopper-like storage basin meant to hold dispensed toxic waste from tanks periodically for use later. -->
+<VCEUE_ToxicWasteTap.description>Un bassin de stockage en forme de trémie destiné à mettre à disposition des déchets distribués par les réservoirs connectés en vue d'une utilisation ultérieure.</VCEUE_ToxicWasteTap.description>
+
+<!-- EN: toxic waste valve -->
+<VCEUE_ToxicWasteValve.label>vanne de déchet</VCEUE_ToxicWasteValve.label>
+<!-- EN: Switches toxic waste flow on/off. -->
+<VCEUE_ToxicWasteValve.description>Coupe ou rétablit le flux de déchet toxique.</VCEUE_ToxicWasteValve.description>
+
+<!-- EN: subterranean toxic waste pipe -->
+<VCEUE_UndergroundToxicWastePipe.label>conduit de déchet enterré</VCEUE_UndergroundToxicWastePipe.label>
+<!-- EN: Subterranean steel pipes designed to transport usable toxic waste to tanks for storage or to toxic waste-consuming structures for automatic refilling. -->
+<VCEUE_UndergroundToxicWastePipe.description>Tuyaux en acier enterrés destinés à transporter les déchets toxiques utilisables vers des réservoirs de stockage ou vers des structures consommant des déchets toxiques en vue d'un remplissage automatique.</VCEUE_UndergroundToxicWastePipe.description>
+
+<!-- EN: waste detofixier -->
+<VCEUE_WasteDetofixier.label>détoxifeur de déchets</VCEUE_WasteDetofixier.label>
+<!-- EN: Consumes power to destroy wastepacks. -->
+<VCEUE_WasteDetofixier.description>Consomme de l'énergie pour détruire les déchets toxiques.</VCEUE_WasteDetofixier.description>
+
+
+</LanguageData>

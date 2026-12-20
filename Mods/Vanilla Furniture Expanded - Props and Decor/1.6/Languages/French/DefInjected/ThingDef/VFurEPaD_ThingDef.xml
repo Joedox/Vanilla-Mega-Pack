@@ -3279,6 +3279,707 @@
 <VFEPD_Present.description>Un cadeau festif. En réalité, il s'agit juste d'une boîte en carton peinte. Booooh.</VFEPD_Present.description>
 
 
+<!-- EN: ancient ammo box -->
+<VFEPD_AncientAmmoStack.label>boîte de munitions anciennes</VFEPD_AncientAmmoStack.label>
+<!-- EN: A container of ancient ammunition. It's empty and any remaining rounds are corroded to uselessness. -->
+<VFEPD_AncientAmmoStack.description>Un conteneur de munitions anciennes. Il est vide et les quelques cartouches restantes sont corrodées et inutilisables.</VFEPD_AncientAmmoStack.description>
+
+<!-- EN: ancient antenna -->
+<VFEPD_AncientAntenna.label>ancienne antenne</VFEPD_AncientAntenna.label>
+<!-- EN: A rusted antenna used to transmit long-forgotten communications. -->
+<VFEPD_AncientAntenna.description>Une antenne rouillée utilisée pour transmettre des communications depuis longtemps oubliées.</VFEPD_AncientAntenna.description>
+
+<!-- EN: ancient armchair -->
+<VFEPD_AncientArmchair.label>ancien fauteuil</VFEPD_AncientArmchair.label>
+<!-- EN: A faded and torn armchair. It's unusable in its current state. -->
+<VFEPD_AncientArmchair.description>Un fauteuil décoloré et déchiré. Il est inutilisable dans son état actuel.</VFEPD_AncientArmchair.description>
+
+<!-- EN: broken autocannon turret -->
+<VFEPD_AncientAutocannonTurret.label>tourelle d'autocanon brisée</VFEPD_AncientAutocannonTurret.label>
+<!-- EN: An autocannon turret with a shattered barrel. The targeting system is missing and all the components are rusted and bent to uselessness. -->
+<VFEPD_AncientAutocannonTurret.description>Une tourelle d'autocanon avec un canon brisé. Le système de ciblage est manquant et tous les composants sont rouillés et tordus, les rendant inutilisables.</VFEPD_AncientAutocannonTurret.description>
+
+<!-- EN: large concrete barrier -->
+<VFEPD_AncientBarrierLong.label>grande barrière en béton</VFEPD_AncientBarrierLong.label>
+<!-- EN: A concrete barrier used to block the path of vehicles. -->
+<VFEPD_AncientBarrierLong.description>Une barrière en béton utilisée pour bloquer le passage des véhicules.</VFEPD_AncientBarrierLong.description>
+
+<!-- EN: cracked bathtub -->
+<VFEPD_AncientBathtub.label>baignoire fissurée</VFEPD_AncientBathtub.label>
+<!-- EN: A bathtub with deep cracks and rust stains. It's completely unusable. -->
+<VFEPD_AncientBathtub.description>Une baignoire avec de profondes fissures et des taches de rouille. Elle est complètement inutilisable.</VFEPD_AncientBathtub.description>
+
+<!-- EN: ancient blast door, closed -->
+<VFEPD_AncientBlastDoor.label>ancienne porte blindée fermée</VFEPD_AncientBlastDoor.label>
+<!-- EN: A heavily-reinforced door made of an ultratech polymer, sealed shut. -->
+<VFEPD_AncientBlastDoor.description>Une porte fortement renforcée fabriquée en polymère ultratech, hermétiquement fermée.</VFEPD_AncientBlastDoor.description>
+
+<!-- EN: ancient blast door, frame - Problème avec le nom de la balise, traduction par patch.
+<VFEPD_AncientBlastDoor_Frame.label>ancienne porte blindée cadre</VFEPD_AncientBlastDoor_Frame.label>-->
+<!-- EN: A heavily-reinforced door frame made of an ultratech polymer. - Problème avec le nom de la balise, traduction par patch.
+<VFEPD_AncientBlastDoor_Frame.description>Une porte fortement renforcée fabriquée en polymère ultratech.</VFEPD_AncientBlastDoor_Frame.description>-->
+
+<!-- EN: component box -->
+<VFEPD_AncientBox_ComponentIndustrial.label>boîte de composants</VFEPD_AncientBox_ComponentIndustrial.label>
+<!-- EN: A box filled with fake components. -->
+<VFEPD_AncientBox_ComponentIndustrial.description>Une boîte remplie de faux composants.</VFEPD_AncientBox_ComponentIndustrial.description>
+
+<!-- EN: advanced component box -->
+<VFEPD_AncientBox_ComponentSpacer.label>boîte de composants avancés</VFEPD_AncientBox_ComponentSpacer.label>
+<!-- EN: A box of fake advanced components. -->
+<VFEPD_AncientBox_ComponentSpacer.description>Une boîte remplie de faux composants avancés.</VFEPD_AncientBox_ComponentSpacer.description>
+
+<!-- EN: steel scrap box -->
+<VFEPD_AncientBox_SteelSlag.label>boîte de ferraille d'acier</VFEPD_AncientBox_SteelSlag.label>
+<!-- EN: A box filled with fake steel scrap. It's heavy. -->
+<VFEPD_AncientBox_SteelSlag.description>Une boîte remplie de fausses ferrailles d'acier. Elle est lourde.</VFEPD_AncientBox_SteelSlag.description>
+
+<!-- EN: old cardboard box -->
+<VFEPD_AncientCardboardBox.label>vieille boîte en carton</VFEPD_AncientCardboardBox.label>
+<!-- EN: An soggy cardboard box filled with old detritus. -->
+<VFEPD_AncientCardboardBox.description>Une boîte en carton détrempée remplie de vieux détritus.</VFEPD_AncientCardboardBox.description>
+
+<!-- EN: ancient chembarrel -->
+<VFEPD_AncientChembarrel.label>ancien baril de carburant</VFEPD_AncientChembarrel.label>
+<!-- EN: A rusted barrel that once stored chemfuel. It's empty and corroded. -->
+<VFEPD_AncientChembarrel.description>Un baril rouillé qui stockait autrefois du chemfuel. Il est vide et corrodé.</VFEPD_AncientChembarrel.description>
+
+<!-- EN: ancient chembarrel pallet -->
+<VFEPD_AncientChembarrelPallet.label>ancienne palette de baril de carburant</VFEPD_AncientChembarrelPallet.label>
+<!-- EN: A stack of rusted barrels on a decayed pallet. Any valuable fuel leaked out long ago. -->
+<VFEPD_AncientChembarrelPallet.description>Un empilement de barils rouillés sur une palette en décomposition. Tout carburant précieux s'est échappé depuis longtemps.</VFEPD_AncientChembarrelPallet.description>
+
+<!-- EN: chemfuel canister -->
+<VFEPD_AncientChemfuelCanister.label>bidon de chemfuel</VFEPD_AncientChemfuelCanister.label>
+<!-- EN: A sealed canister of chemfuel. It is empty. -->
+<VFEPD_AncientChemfuelCanister.description>Un bidon scellé de chemfuel. Il est vide.</VFEPD_AncientChemfuelCanister.description>
+
+<!-- EN: ancient chemtruck -->
+<VFEPD_AncientChemtruck.label>ancien camion-citerne de carburant</VFEPD_AncientChemtruck.label>
+<!-- EN: An abandoned chemfuel transport truck. Any usable parts were looted long ago. -->
+<VFEPD_AncientChemtruck.description>Un camion de transport de chemfuel abandonné. Toutes les pièces utilisables ont été pillées depuis longtemps.</VFEPD_AncientChemtruck.description>
+
+<!-- EN: ancient cold storage -->
+<VFEPD_AncientColdStorage.label>ancienne chambre froide</VFEPD_AncientColdStorage.label>
+<!-- EN: An old refrigeration unit, now rusted shut. Any contents have long since decayed to dust. -->
+<VFEPD_AncientColdStorage.description>Une ancienne unité de réfrigération, maintenant rouillée et fermée. Tout contenu s'est depuis longtemps décomposé en poussière.</VFEPD_AncientColdStorage.description>
+
+<!-- EN: ruined crane arm -->
+<VFEPD_AncientCraneArm.label>bras de grue ruiné</VFEPD_AncientCraneArm.label>
+<!-- EN: A rusted crane arm, twisted and broken. -->
+<VFEPD_AncientCraneArm.description>Un bras de grue rouillé, tordu et brisé.</VFEPD_AncientCraneArm.description>
+
+<!-- EN: ruined crane arm -->
+<VFEPD_AncientCraneArmSmall.label>petit bras de grue ruiné</VFEPD_AncientCraneArmSmall.label>
+<!-- EN: A smaller chunk of a crane arm, snapped and rusted. -->
+<VFEPD_AncientCraneArmSmall.description>Un plus petit morceau de bras de grue, cassé et rouillé.</VFEPD_AncientCraneArmSmall.description>
+
+<!-- EN: ruined crane base -->
+<VFEPD_AncientCraneBase.label>base de grue ruinée</VFEPD_AncientCraneBase.label>
+<!-- EN: The base of a large industrial crane. -->
+<VFEPD_AncientCraneBase.description>La base d'une grande grue industrielle.</VFEPD_AncientCraneBase.description>
+
+<!-- EN: ruined crane column -->
+<VFEPD_AncientCraneColumn.label>colonne de grue ruinée</VFEPD_AncientCraneColumn.label>
+<!-- EN: A vertical support column from a ruined crane. It's rusted and no longer stable. -->
+<VFEPD_AncientCraneColumn.description>Une colonne de support vertical d'une grue ruinée. Elle est rouillée et instable.</VFEPD_AncientCraneColumn.description>
+
+<!-- EN: ancient crate pallet -->
+<VFEPD_AncientCratePallet.label>ancienne palette de caisses</VFEPD_AncientCratePallet.label>
+<!-- EN: A pallet for stacking and transporting crates. The contents have been scavenged long ago. -->
+<VFEPD_AncientCratePallet.description>Une palette pour empiler et transporter des caisses. Les contenus ont été récupérés depuis longtemps.</VFEPD_AncientCratePallet.description>
+
+<!-- EN: ancient destroyed console -->
+<VFEPD_AncientDestroyedConsole.label>ancienne console détruite</VFEPD_AncientDestroyedConsole.label>
+<!-- EN: A ruined console. It is now completely inoperable. Its usable parts were smashed or looted long ago. -->
+<VFEPD_AncientDestroyedConsole.description>Une console ruinée. Elle est maintenant complètement inopérable. Ses pièces utilisables ont été brisées ou pillées depuis longtemps.</VFEPD_AncientDestroyedConsole.description>
+
+<!-- EN: ancient destroyed console -->
+<VFEPD_AncientDestroyedConsoleLarge.label>ancienne grande console détruite</VFEPD_AncientDestroyedConsoleLarge.label>
+<!-- EN: A ruined console. It is now completely inoperable. Its usable parts were smashed or looted long ago. -->
+<VFEPD_AncientDestroyedConsoleLarge.description>Une console ruinée. Elle est maintenant complètement inopérable. Ses pièces utilisables ont été brisées ou pillées depuis longtemps.</VFEPD_AncientDestroyedConsoleLarge.description>
+
+<!-- EN: rusted double bed -->
+<VFEPD_AncientDoubleBed.label>lit double rouillé</VFEPD_AncientDoubleBed.label>
+<!-- EN: A double bed with broken springs and a tattered mattress. It barely offers comfort, but two can sleep here if desperate. -->
+<VFEPD_AncientDoubleBed.description>Un lit double avec des ressorts cassés et un matelas en lambeaux. Il n'offre guère de confort, mais deux personnes peuvent y dormir en cas de nécessité.</VFEPD_AncientDoubleBed.description>
+
+<!-- EN: ancient drill rig -->
+<VFEPD_AncientDrillPlatform.label>ancienne foreuse</VFEPD_AncientDrillPlatform.label>
+<!-- EN: A device meant for drilling deep into the earth. Any valuable parts were looted long ago. -->
+<VFEPD_AncientDrillPlatform.description>Un appareil destiné à forer profondément dans la terre. Toutes les pièces précieuses ont été pillées depuis longtemps.</VFEPD_AncientDrillPlatform.description>
+
+<!-- EN: ancient emergency light -->
+<VFEPD_AncientEmergencyLight_Red.label>ancienne lumière de secours</VFEPD_AncientEmergencyLight_Red.label>
+<!-- EN: An ancient light containing a long-lasting battery. Inactive -->
+<VFEPD_AncientEmergencyLight_Red.description>Une ancienne lumière contenant une batterie de longue durée. Inactive.</VFEPD_AncientEmergencyLight_Red.description>
+
+<!-- EN: ancient excavator -->
+<VFEPD_AncientExcavator.label>ancienne excavatrice</VFEPD_AncientExcavator.label>
+<!-- EN: The remains of a mining vehicle. The valuable parts were looted long ago. -->
+<VFEPD_AncientExcavator.description>Les restes d'un véhicule minier. Les pièces précieuses ont été pillées depuis longtemps.</VFEPD_AncientExcavator.description>
+
+<!-- EN: ancient explosives crate -->
+<VFEPD_AncientExplosivesCrate.label>ancienne caisse d'explosifs</VFEPD_AncientExplosivesCrate.label>
+<!-- EN: A container of ancient mining charges. Inactive. -->
+<VFEPD_AncientExplosivesCrate.description>Un conteneur de charges minières anciennes. Inactif.</VFEPD_AncientExplosivesCrate.description>
+
+<!-- EN: rusted filing cabinet -->
+<VFEPD_AncientFilingCabinet.label>armoire à dossiers rouillée</VFEPD_AncientFilingCabinet.label>
+<!-- EN: A corroded filing cabinet. There's nothing useful left inside. -->
+<VFEPD_AncientFilingCabinet.description>Une armoire à dossiers corrodée. Il n'y a plus rien d'utile à l'intérieur.</VFEPD_AncientFilingCabinet.description>
+
+<!-- EN: ruined forklift -->
+<VFEPD_AncientForklift.label>chariot élévateur ruiné</VFEPD_AncientForklift.label>
+<!-- EN: A broken forklift, rusted and missing parts. It's far too damaged to be repaired. -->
+<VFEPD_AncientForklift.description>Un chariot élévateur cassé, rouillé et avec des pièces manquantes. Il est beaucoup trop endommagé pour être réparé.</VFEPD_AncientForklift.description>
+
+<!-- EN: ancient grav engine -->
+<VFEPD_AncientGravEngine.label>ancien moteur à graviton</VFEPD_AncientGravEngine.label>
+<!-- EN: An ultratech engine used to bring large structures and ships into orbit. Nonfunctional for many years. -->
+<VFEPD_AncientGravEngine.description>Un moteur ultratech utilisé pour amener de grandes structures et des vaisseaux en orbite. Bien qu'il soit non fonctionnel depuis de nombreuses années.</VFEPD_AncientGravEngine.description>
+
+<!-- EN: ancient grav reactor -->
+<VFEPD_AncientGravReactor.label>ancien réacteur gravitationnel</VFEPD_AncientGravReactor.label>
+<!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. -->
+<VFEPD_AncientGravReactor.description>Un ancien générateur alimenté par un cœur à graviton. Autrefois capable de produire d'énormes quantités d'énergie, il est maintenant en ruine.</VFEPD_AncientGravReactor.description>
+
+<!-- EN: ancient stockpile entrance -->
+<VFEPD_AncientHatch.label>ancienne entrée d'entrepôt</VFEPD_AncientHatch.label>
+<!-- EN: The entrance to a long-abandoned subterranean facility. Sealed shut. -->
+<VFEPD_AncientHatch.description>L'entrée d'une installation souterraine abandonnée depuis longtemps. Scellée.</VFEPD_AncientHatch.description>
+
+<!-- EN: ancient heat vent -->
+<VFEPD_AncientHeatVent.label>ancien évent thermique</VFEPD_AncientHeatVent.label>
+<!-- EN: A massive duct that drops endlessly into the ground. Permanently inactive. -->
+<VFEPD_AncientHeatVent.description>Un conduit massif qui descend sans fin dans le sol. Inactif en permanence.</VFEPD_AncientHeatVent.description>
+
+<!-- EN: ancient industrial shelf -->
+<VFEPD_AncientIndustrialShelf.label>étagère industrielle</VFEPD_AncientIndustrialShelf.label>
+<!-- EN: An industrial shelf covered in rust. It offers nothing of value. -->
+<VFEPD_AncientIndustrialShelf.description>Une étagère industrielle recouverte de rouille. Elle n'offre rien de valeur.</VFEPD_AncientIndustrialShelf.description>
+
+<!-- EN: rusted industrial truck -->
+<VFEPD_AncientIndustrialTruck.label>camion industriel rouillé</VFEPD_AncientIndustrialTruck.label>
+<!-- EN: An industrial truck, heavily rusted and abandoned. The engine is beyond repair. -->
+<VFEPD_AncientIndustrialTruck.description>Un camion industriel, fortement rouillé et abandonné. Le moteur est irréparable.</VFEPD_AncientIndustrialTruck.description>
+
+<!-- EN: rusted lockers -->
+<VFEPD_AncientLockers.label>casiers rouillés</VFEPD_AncientLockers.label>
+<!-- EN: A set of metal lockers, heavily rusted and bent. They've been thoroughly looted. -->
+<VFEPD_AncientLockers.description>Un ensemble de casiers métalliques, fortement rouillés et tordus. Ils ont été complètement pillés.</VFEPD_AncientLockers.description>
+
+<!-- EN: ancient container -->
+<VFEPD_AncientMediumContainer.label>ancien conteneur</VFEPD_AncientMediumContainer.label>
+<!-- EN: A rusted shipping container. It's completely empty. -->
+<VFEPD_AncientMediumContainer.description>Un conteneur d'expédition rouillé. Il est complètement vide.</VFEPD_AncientMediumContainer.description>
+
+<!-- EN: rusted metal crate -->
+<VFEPD_AncientMetalCrate.label>caisse métallique rouillée</VFEPD_AncientMetalCrate.label>
+<!-- EN: A metal crate, now rusted shut. It's empty and worthless. -->
+<VFEPD_AncientMetalCrate.description>Une caisse métallique, maintenant fermée par la rouille. Elle est vide et sans valeur.</VFEPD_AncientMetalCrate.description>
+
+<!-- EN: ancient military barrier -->
+<VFEPD_AncientMilitaryBarrier.label>ancienne barrière militaire</VFEPD_AncientMilitaryBarrier.label>
+<!-- EN: A concrete barrier once used for military roadblocks. -->
+<VFEPD_AncientMilitaryBarrier.description>Une barrière en béton autrefois utilisée pour les barrages routiers militaires.</VFEPD_AncientMilitaryBarrier.description>
+
+<!-- EN: ancient military generator -->
+<VFEPD_AncientMilitaryGeneratorSmall.label>ancien générateur militaire</VFEPD_AncientMilitaryGeneratorSmall.label>
+<!-- EN: A small rusted generator. The fuel tank is empty and the engine is beyond repair. -->
+<VFEPD_AncientMilitaryGeneratorSmall.description>Un petit générateur rouillé. Le réservoir de carburant est vide et le moteur est irréparable.</VFEPD_AncientMilitaryGeneratorSmall.description>
+
+<!-- EN: ancient mining charge -->
+<VFEPD_AncientMiningCharge.label>ancienne charge minière</VFEPD_AncientMiningCharge.label>
+<!-- EN: An explosive device used to quickly blast through rock. It is made from refined chemfuel. The explosive is old and inert. -->
+<VFEPD_AncientMiningCharge.description>Un dispositif explosif utilisé pour percer rapidement le roc. Il est fabriqué à partir de chemfuel raffiné. L'explosif est ancien et inerte.</VFEPD_AncientMiningCharge.description>
+
+<!-- EN: busted mortar -->
+<VFEPD_AncientMortar.label>mortier cassé</VFEPD_AncientMortar.label>
+<!-- EN: A shattered mortar emplacement. It's smashed and will never work again. -->
+<VFEPD_AncientMortar.description>Un emplacement de mortier fracassé. Il est brisé et ne fonctionnera jamais plus.</VFEPD_AncientMortar.description>
+
+<!-- EN: rusted open container -->
+<VFEPD_AncientOpenContainer.label>conteneur ouvert rouillé</VFEPD_AncientOpenContainer.label>
+<!-- EN: A rusted shipping container. Its contents are worthless. -->
+<VFEPD_AncientOpenContainer.description>Un conteneur d'expédition rouillé. Son contenu est sans valeur.</VFEPD_AncientOpenContainer.description>
+
+<!-- EN: steel scrap pallet -->
+<VFEPD_AncientPallet_SteelSlag.label>palette de ferraille d'acier</VFEPD_AncientPallet_SteelSlag.label>
+<!-- EN: A pallet stacked with fake steel scrap. -->
+<VFEPD_AncientPallet_SteelSlag.description>Une palette empilée de ferraille d'acier.</VFEPD_AncientPallet_SteelSlag.description>
+
+<!-- EN: ancient pipe -->
+<VFEPD_AncientPipes_Odyssey.label>ancien tuyau</VFEPD_AncientPipes_Odyssey.label>
+<!-- EN: Steel pipes. These do not transport anything. -->
+<VFEPD_AncientPipes_Odyssey.description>Tuyaux en acier. Ceux-ci ne transportent rien.</VFEPD_AncientPipes_Odyssey.description>
+
+<!-- EN: ancient plant pot -->
+<VFEPD_AncientPlantPot.label>ancien pot de plante</VFEPD_AncientPlantPot.label>
+<!-- EN: A large cracked pot with dead soil. Nothing can grow here any more. -->
+<VFEPD_AncientPlantPot.description>Un grand pot fissuré avec de la terre morte. Rien ne peut plus y pousser.</VFEPD_AncientPlantPot.description>
+
+<!-- EN: rusted microwave -->
+<VFEPD_AncientRustedMicrowave.label>micro-ondes rouillé</VFEPD_AncientRustedMicrowave.label>
+<!-- EN: An ancient microwave covered in rust. It's beyond repair. -->
+<VFEPD_AncientRustedMicrowave.description>Un micro-ondes ancien couvert de rouille. Il est irréparable.</VFEPD_AncientRustedMicrowave.description>
+
+<!-- EN: rusted safe -->
+<VFEPD_AncientSafe.label>coffre-fort rouillé</VFEPD_AncientSafe.label>
+<!-- EN: A locked safe. It's heavily rusted, and empty. -->
+<VFEPD_AncientSafe.description>Un coffre-fort verrouillé. Il est fortement rouillé et vide.</VFEPD_AncientSafe.description>
+
+<!-- EN: sealed container -->
+<VFEPD_AncientSealedContainer.label>conteneur scellé</VFEPD_AncientSealedContainer.label>
+<!-- EN: A small container that's still sealed. -->
+<VFEPD_AncientSealedContainer.description>Un petit conteneur qui est toujours scellé.</VFEPD_AncientSealedContainer.description>
+
+<!-- EN: open container -->
+<VFEPD_AncientSealedContainer_Open.label>conteneur ouvert</VFEPD_AncientSealedContainer_Open.label>
+<!-- EN: A small container. -->
+<VFEPD_AncientSealedContainer_Open.description>Un petit conteneur.</VFEPD_AncientSealedContainer_Open.description>
+
+<!-- EN: sealed crate -->
+<VFEPD_AncientSealedCrate.label>caisse scellée</VFEPD_AncientSealedCrate.label>
+<!-- EN: A small crate that's still sealed. -->
+<VFEPD_AncientSealedCrate.description>Une petite caisse encore scellée.</VFEPD_AncientSealedCrate.description>
+
+<!-- EN: open crate -->
+<VFEPD_AncientSealedCrate_Open.label>caisse ouverte</VFEPD_AncientSealedCrate_Open.label>
+<!-- EN: A small crate. -->
+<VFEPD_AncientSealedCrate_Open.description>Une petite caisse.</VFEPD_AncientSealedCrate_Open.description>
+
+<!-- EN: ancient shelf -->
+<VFEPD_AncientShelf.label>ancienne étagère</VFEPD_AncientShelf.label>
+<!-- EN: An ancient shelf. It holds nothing of interest. -->
+<VFEPD_AncientShelf.description>Une ancienne étagère. Elle ne contient rien d'intéressant.</VFEPD_AncientShelf.description>
+
+<!-- EN: cracked shower -->
+<VFEPD_AncientShower.label>douche fissurée</VFEPD_AncientShower.label>
+<!-- EN: A broken shower stall. The plumbing is corroded and the ceramics are shattered. -->
+<VFEPD_AncientShower.description>Une cabine de douche brisée. La plomberie est corrodée et la céramique est brisée.</VFEPD_AncientShower.description>
+
+<!-- EN: ancient research bench -->
+<VFEPD_AncientSimpleResearchBench.label>ancien poste de recherche</VFEPD_AncientSimpleResearchBench.label>
+<!-- EN: An old, rudimentary research bench with corroded tools and faded notes. Nothing of value remains. -->
+<VFEPD_AncientSimpleResearchBench.description>Un vieux poste de recherche rudimentaire avec des outils corrodés et des notes défraîchies. Il n'en reste rien de valable.</VFEPD_AncientSimpleResearchBench.description>
+
+<!-- EN: rusted bed -->
+<VFEPD_AncientSingleBed.label>lit simple rouillé</VFEPD_AncientSingleBed.label>
+<!-- EN: A single bed frame with rusted metal and a torn mattress. It's better than sleeping on the ground, but just barely. -->
+<VFEPD_AncientSingleBed.description>Un cadre de lit simple avec du métal rouillé et un matelas déchiré. C'est mieux que de dormir par terre, mais à peine.</VFEPD_AncientSingleBed.description>
+
+<!-- EN: ancient container -->
+<VFEPD_AncientSmallContainer.label>ancien conteneur</VFEPD_AncientSmallContainer.label>
+<!-- EN: A rusted shipping container. It's completely empty. -->
+<VFEPD_AncientSmallContainer.description>Un conteneur d'expédition rouillé. Il est complètement vide.</VFEPD_AncientSmallContainer.description>
+
+<!-- EN: ancient small shelf -->
+<VFEPD_AncientSmallShelf.label>petite étagère</VFEPD_AncientSmallShelf.label>
+<!-- EN: An ancient shelf. There's nothing useful left on it. -->
+<VFEPD_AncientSmallShelf.description>Une étagère ancienne. Il n'y a rien d'utile dessus.</VFEPD_AncientSmallShelf.description>
+
+<!-- EN: ancient smoke vent -->
+<VFEPD_AncientSmokeVent.label>ancien évent cracheur de fumée</VFEPD_AncientSmokeVent.label>
+<!-- EN: The exhaust vent of some long forgotten underground megastructure. Permanently inactive. -->
+<VFEPD_AncientSmokeVent.description>L'évent d'échappement d'une mégastructure souterraine oubliée depuis longtemps. Inactif en permanence.</VFEPD_AncientSmokeVent.description>
+
+<!-- EN: ancient brewery -->
+<VFEPD_AncientTableBrewery.label>ancienne brasserie</VFEPD_AncientTableBrewery.label>
+<!-- EN: A dilapidated brewing table once used for fermentation. The equipment is rusted beyond use. -->
+<VFEPD_AncientTableBrewery.description>Une table de brassage délabrée autrefois utilisée pour la fermentation. L'équipement est rouillé et inutilisable.</VFEPD_AncientTableBrewery.description>
+
+<!-- EN: ancient butcher table -->
+<VFEPD_AncientTableButcher.label>ancien établi de boucher</VFEPD_AncientTableButcher.label>
+<!-- EN: A broken butcher's table littered with old stains. -->
+<VFEPD_AncientTableButcher.description>Un établi de boucher cassé, parsemé de vieilles tâches.</VFEPD_AncientTableButcher.description>
+
+<!-- EN: ancient drug lab -->
+<VFEPD_AncientTableDrugLab.label>ancien laboratoire de drogues</VFEPD_AncientTableDrugLab.label>
+<!-- EN: A crumbling lab table with shattered glassware. The equipment is useless and contaminated. -->
+<VFEPD_AncientTableDrugLab.description>Une table de laboratoire en ruine avec de la verrerie cassée. L'équipement est inutile et contaminé.</VFEPD_AncientTableDrugLab.description>
+
+<!-- EN: ancient machining table -->
+<VFEPD_AncientTableMachining.label>ancien établi d'assemblage</VFEPD_AncientTableMachining.label>
+<!-- EN: A rusted machining table covered in debris. All useful parts have been scavenged. -->
+<VFEPD_AncientTableMachining.description>Un établi d'assemblage rouillée couverte de débris. Toutes les pièces utiles ont été récupérées.</VFEPD_AncientTableMachining.description>
+
+<!-- EN: ancient electric smithy -->
+<VFEPD_AncientTableSmithingElectric.label>ancien établi de forgeron électrique</VFEPD_AncientTableSmithingElectric.label>
+<!-- EN: A ruined electric smithy with frayed wires and scorched surfaces. It's beyond repair. -->
+<VFEPD_AncientTableSmithingElectric.description>Une forge électrique ruinée avec des fils effilochés et des surfaces brûlées. Elle est irréparable.</VFEPD_AncientTableSmithingElectric.description>
+
+<!-- EN: ancient fueled smithy -->
+<VFEPD_AncientTableSmithingFueled.label>ancien établi de forgeron à combustible</VFEPD_AncientTableSmithingFueled.label>
+<!-- EN: An ancient smithy that once burned fuel for crafting. Now, it's covered in soot and rust. -->
+<VFEPD_AncientTableSmithingFueled.description>Une forge ancienne qui brûlait autrefois du carburant pour l'artisanat. Maintenant, elle est couverte de suie et de rouille.</VFEPD_AncientTableSmithingFueled.description>
+
+<!-- EN: ancient electric stove -->
+<VFEPD_AncientTableStoveElectric.label>ancienne cuisinière électrique</VFEPD_AncientTableStoveElectric.label>
+<!-- EN: An old electric stove with shattered heating elements. It's far too damaged to use. -->
+<VFEPD_AncientTableStoveElectric.description>Une vieille cuisinière électrique avec des éléments chauffants brisés. Elle est beaucoup trop endommagée pour être utilisée.</VFEPD_AncientTableStoveElectric.description>
+
+<!-- EN: ancient fueled stove -->
+<VFEPD_AncientTableStoveFueled.label>ancienne cuisinière à bois</VFEPD_AncientTableStoveFueled.label>
+<!-- EN: A rusted cooking stove. It's beyond unusable. -->
+<VFEPD_AncientTableStoveFueled.description>Une cuisinière rouillée. Elle est au-delà de l'inutilisable.</VFEPD_AncientTableStoveFueled.description>
+
+<!-- EN: ancient electric tailor bench -->
+<VFEPD_AncientTableTailorElectric.label>ancien établi de tissage électrique</VFEPD_AncientTableTailorElectric.label>
+<!-- EN: A ruined tailor's bench with torn fabric and broken tools. It's beyond salvage. -->
+<VFEPD_AncientTableTailorElectric.description>Un établi de tailleur ruinée avec du tissu déchiré et des outils cassés. Elle est irrécupérable.</VFEPD_AncientTableTailorElectric.description>
+
+<!-- EN: ancient hand tailor bench -->
+<VFEPD_AncientTableTailorHand.label>ancien établi de tissage manuel</VFEPD_AncientTableTailorHand.label>
+<!-- EN: A simple tailor's bench with splintered wood and rusted needles. Nothing useful remains. -->
+<VFEPD_AncientTableTailorHand.description>Un simple établi de tailleur avec du bois éclaté et des aiguilles rouillées. Rien d'utile ne subsiste.</VFEPD_AncientTableTailorHand.description>
+
+<!-- EN: ancient terraformer -->
+<VFEPD_AncientTerraformer.label>ancien terraformeur</VFEPD_AncientTerraformer.label>
+<!-- EN: An ancient terraforming device powered by a gravcore. It is inert. -->
+<VFEPD_AncientTerraformer.description>An ancient terraforming device powered by a gravcore. Inerte.</VFEPD_AncientTerraformer.description>
+
+<!-- EN: ancient toxic vent -->
+<VFEPD_AncientToxVent.label>ancien évent cracheur de gaz toxique</VFEPD_AncientToxVent.label>
+<!-- EN: A massive duct that vents toxic fumes from an underground megastructure. Permanently inactive. -->
+<VFEPD_AncientToxVent.description>Un conduit massif qui évacue des fumées toxiques d'une mégastructure souterraine. Inactif en permanence.</VFEPD_AncientToxVent.description>
+
+<!-- EN: ancient transport pod -->
+<VFEPD_AncientTransportPod.label>ancienne capsule de transport</VFEPD_AncientTransportPod.label>
+<!-- EN: An ancient cargo pod capable of carrying people, animals, and items. Not in working condition. -->
+<VFEPD_AncientTransportPod.description>Une ancienne capsule de transport capable de transporter des personnes, des animaux et des objets. Elle est encore en état de marche.</VFEPD_AncientTransportPod.description>
+
+<!-- EN: ancient tunneler claw -->
+<VFEPD_AncientTunnelerClaw.label>ancienne griffe de tunnelier</VFEPD_AncientTunnelerClaw.label>
+<!-- EN: The claw of an ancient mining mechanoid. All the parts are degraded to uselessness. -->
+<VFEPD_AncientTunnelerClaw.description>La griffe d'un ancien mécanoïde minier. Toutes les pièces sont dégradées au point d'être inutilisables.</VFEPD_AncientTunnelerClaw.description>
+
+<!-- EN: ancient tunneler husk -->
+<VFEPD_AncientTunnelerHusk.label>ancienne coque de tunnelier</VFEPD_AncientTunnelerHusk.label>
+<!-- EN: The remains of an ancient mining mechanoid. Its complex parts are all degraded to uselessness. -->
+<VFEPD_AncientTunnelerHusk.description>Les restes d'un ancien mécanoïde minier. Ses pièces complexes sont toutes dégradées et inutilisables.</VFEPD_AncientTunnelerHusk.description>
+
+<!-- EN: busted television -->
+<VFEPD_AncientTV.label>télévision cassée</VFEPD_AncientTV.label>
+<!-- EN: A shattered television set. The screen is broken and the electronics are stripped out. -->
+<VFEPD_AncientTV.description>Un téléviseur fracassé. L'écran est cassé et les composants électroniques sont démantelés.</VFEPD_AncientTV.description>
+
+<!-- EN: ancient uplink -->
+<VFEPD_AncientUplink.label>ancienne antenne-relais</VFEPD_AncientUplink.label>
+<!-- EN: An ancient transmitter used for secure communications between the surface and orbit. -->
+<VFEPD_AncientUplink.description>Un ancien transmetteur utilisé pour des communications sécurisées entre la surface et l'orbite.</VFEPD_AncientUplink.description>
+
+<!-- EN: broken uranium slug turret -->
+<VFEPD_AncientUraniumSlugTurret.label>tourelle à obus d'uranium cassée</VFEPD_AncientUraniumSlugTurret.label>
+<!-- EN: A heavy turret designed to fire uranium slugs. The mechanism is smashed and the ammo is depleted. -->
+<VFEPD_AncientUraniumSlugTurret.description>Une tourelle lourde conçue pour tirer des obus d'uranium. Le mécanisme est fracassé et les munitions sont épuisées.</VFEPD_AncientUraniumSlugTurret.description>
+
+<!-- EN: ancient wind turbine -->
+<VFEPD_AncientWindTurbineBody.label>ancienne éolienne</VFEPD_AncientWindTurbineBody.label>
+<!-- EN: A toppled wind turbine with broken blades. It's been scavenged for parts long ago. -->
+<VFEPD_AncientWindTurbineBody.description>Une éolienne renversée avec des pales cassées. Ses pièces ont été récupérées depuis longtemps.</VFEPD_AncientWindTurbineBody.description>
+
+<!-- EN: old wooden crate -->
+<VFEPD_AncientWoodenCrate.label>ancienne caisse en bois</VFEPD_AncientWoodenCrate.label>
+<!-- EN: A weathered wooden crate. It's empty, and the wood is brittle. -->
+<VFEPD_AncientWoodenCrate.description>Une caisse en bois vieillie. Elle est vide, et le bois est cassant.</VFEPD_AncientWoodenCrate.description>
+
+<!-- EN: anticraft beam -->
+<VFEPD_AnticraftBeam.label>faisceau anti-navire</VFEPD_AnticraftBeam.label>
+<!-- EN: A massive anti-ship beam weapon. Pew pew. -->
+<VFEPD_AnticraftBeam.description>Une arme massive à faisceau anti-navire. Pew pew.</VFEPD_AnticraftBeam.description>
+
+<!-- EN: archean tree -->
+<VFEPD_ArcheanTree.label>arbre archéen</VFEPD_ArcheanTree.label>
+<!-- EN: A tree imitating those bioengineered to terraform deadworlds and early-stage rimworlds. This is a non-functional fake. -->
+<VFEPD_ArcheanTree.description>Un arbre bioingénieré pour terraformer des mondes morts et des Rimworlds en début de développement. Il s'agit d'un faux non fonctionnel.</VFEPD_ArcheanTree.description>
+
+<!-- EN: boomshroom -->
+<VFEPD_Boomshroom.label>TchamplosionODO</VFEPD_Boomshroom.label>
+<!-- EN: These mushrooms produce volatile chemicals as a defensive measure. They can be harvested for chemfuel. However, this must be done with extreme caution, as the mushrooms can explode if they're destroyed.\n\nGlitterworld researchers have used genetic material from boomshrooms to bioengineer a number of chemfuel-producing animals.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Boomshroom.description>Ces champignons produisent des produits chimiques volatils comme mesure de défense. Ils peuvent être récoltés pour du chemfuel. Cependant, cela doit être fait avec une extrême prudence, car ces champignons peuvent exploser s'ils sont détruits.\n\nLes chercheurs des mondes avancés ont utilisé du matériel génétique de champlosions pour avoir recours à la bio-ingénierie et rendre ainsi plusieurs animaux producteurs de chemfuel.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Boomshroom.description>
+
+<!-- EN: cerebrex core -->
+<VFEPD_CerebrexCore.label>noyau cérébrex</VFEPD_CerebrexCore.label>
+<!-- EN: The thinking mind of the mechanoid swarm. Powered by Linux. -->
+<VFEPD_CerebrexCore.description>L'esprit pensant de l'essaim mécanoïde. Alimenté par Linux.</VFEPD_CerebrexCore.description>
+
+<!-- EN: destroyed cerebrex core -->
+<VFEPD_CerebrexCore_Destroyed.label>noyau cérébrex détruit</VFEPD_CerebrexCore_Destroyed.label>
+<!-- EN: The smashed neural nexus of the mechanoid swarm that once commanded mechanoids around the planet. -->
+<VFEPD_CerebrexCore_Destroyed.description>Le nexus neural détruit de l'essaim mécanoïde qui commandait autrefois les mécanoïdes autour de la planète.</VFEPD_CerebrexCore_Destroyed.description>
+
+<!-- EN: cerebrex stabilizer -->
+<VFEPD_CerebrexStabilizer.label>stabilisateur de cérébrex</VFEPD_CerebrexStabilizer.label>
+<!-- EN: A remote shield generator that makes the nearby cerebrex core nearly invincible. Or it would, if it wasn't fake. -->
+<VFEPD_CerebrexStabilizer.description>Un générateur de bouclier à distance qui rend le noyau cérébrex à proximité presque invincible. Ou du moins, il le rendrait s'il n'était pas factice.</VFEPD_CerebrexStabilizer.description>
+
+<!-- EN: small chemfuel tank -->
+<VFEPD_ChemfuelTank_Prop.label>petit réservoir de chemfuel</VFEPD_ChemfuelTank_Prop.label>
+<!-- EN: A chemfuel storage tank that supplies fuel for thrusters on a gravship. This tank seems completely inert. -->
+<VFEPD_ChemfuelTank_Prop.description>Un réservoir de stockage de chemfuel qui fournit du carburant pour les propulseurs d'un vaisseau gravitationnel. Ce réservoir semble complètement inerte.</VFEPD_ChemfuelTank_Prop.description>
+
+<!-- EN: locust cocoon -->
+<VFEPD_CocoonLocust.label>cocon de locuste</VFEPD_CocoonLocust.label>
+<!-- EN: A stasis cocoon containing a locust. This one is empty. -->
+<VFEPD_CocoonLocust.description>Un cocon de stase contenant un locuste. Celui-ci est vide.</VFEPD_CocoonLocust.description>
+
+<!-- EN: egg sac -->
+<VFEPD_EggSac.label>sac d'œufs</VFEPD_EggSac.label>
+<!-- EN: A slimy sac containing an insect larva. This one is empty. -->
+<VFEPD_EggSac.description>Un sac visqueux contenant une larve d'insecte. Celui-ci est vide.</VFEPD_EggSac.description>
+
+<!-- EN: chipped ice -->
+<VFEPD_Filth_ChippedIce.label>éclats de glace</VFEPD_Filth_ChippedIce.label>
+<!-- EN: A pile of chipped ice. -->
+<VFEPD_Filth_ChippedIce.description>Une pile d'éclats de glace.</VFEPD_Filth_ChippedIce.description>
+
+<!-- EN: volcanic ash -->
+<VFEPD_Filth_VolcanicAsh.label>cendre volcanique</VFEPD_Filth_VolcanicAsh.label>
+<!-- EN: A pile of volcanic ash. -->
+<VFEPD_Filth_VolcanicAsh.description>Une pile de cendres volcaniques.</VFEPD_Filth_VolcanicAsh.description>
+
+<!-- EN: fuel optimizer -->
+<VFEPD_FuelOptimizer_Prop.label>optimiseur de carburant</VFEPD_FuelOptimizer_Prop.label>
+<!-- EN: A gravtech unit that reduces the fuel needed for gravship flight. This unit seems completely inert. -->
+<VFEPD_FuelOptimizer_Prop.description>Une unité gravtech qui réduit la quantité de carburant nécessaire au vol des vaisseaux gravitationnels. Cette unité semble complètement inerte.</VFEPD_FuelOptimizer_Prop.description>
+
+<!-- EN: gauss cannon -->
+<VFEPD_GaussCannon.label>canon de gauss</VFEPD_GaussCannon.label>
+<!-- EN: A massive anti-ship cannon that uses electromagnets to launch large metallic darts at extreme velocities. Pew pew. -->
+<VFEPD_GaussCannon.description>Un canon massif anti-navire qui utilise des électroaimants pour lancer de grands dards métalliques à des vitesses extrêmes. Pew pew.</VFEPD_GaussCannon.description>
+
+<!-- EN: sulfur spout -->
+<VFEPD_GeothermalVent.label>cheminée de gaz sulfurique</VFEPD_GeothermalVent.label>
+<!-- EN: A naturally-occurring break in the ground from which volcanic gases escape. These vents bring nutrients to the surface from deep underground. Collectively, the fumes they spew are enough to block out the sun. -->
+<VFEPD_GeothermalVent.description>Une rupture naturelle dans le sol d'où s'échappent des gaz volcaniques. Ces cheminées apportent des nutriments à la surface depuis les profondeurs. En somme, les fumées qu'ils rejettent suffisent à bloquer le soleil.</VFEPD_GeothermalVent.description>
+
+<!-- EN: grav anchor -->
+<VFEPD_GravAnchor_Prop.label>ancre gravitationnelle</VFEPD_GravAnchor_Prop.label>
+<!-- EN: Prevents the local map from being destroyed during a gravship launch. This anchor seems completely inert. -->
+<VFEPD_GravAnchor_Prop.description>Empêche la carte locale d'être détruite lors du lancement d'un vaisseau gravitationnel. Cette ancre semble complètement inerte.</VFEPD_GravAnchor_Prop.description>
+
+<!-- EN: gravcore power cell -->
+<VFEPD_GravcorePowerCell_Prop.label>cellules énergétiques à graviton</VFEPD_GravcorePowerCell_Prop.label>
+<!-- EN: A power generator that draws energy from gravitational waves passing through the gravship. This generator seems completely inert. -->
+<VFEPD_GravcorePowerCell_Prop.description>Un générateur d'énergie qui puise passivement une petite quantité d'énergie des ondes gravitationnelles passant à travers le vaisseau gravitationnel. Ce générateur semble complètement inerte.</VFEPD_GravcorePowerCell_Prop.description>
+
+<!-- EN: grav engine -->
+<VFEPD_GravEngine_Prop.label>moteur à graviton</VFEPD_GravEngine_Prop.label>
+<!-- EN: The ultratech heart of a gravship. Generates lift by inverting and intensifying gravity in a field around itself. Upon closer inspection it seems to be made out of cardboard. -->
+<VFEPD_GravEngine_Prop.description>Le cœur ultratech d'un vaisseau gravitationnel. Le moteur à graviton génère une levée en inversant et en intensifiant l'effet de la gravité dans un champ autour de lui. En y regardant de plus près, il semble être fait de carton.</VFEPD_GravEngine_Prop.description>
+
+<!-- EN: grav field extender -->
+<VFEPD_GravFieldExtender_Prop.label>amplificateur de champ gravitationnel</VFEPD_GravFieldExtender_Prop.label>
+<!-- EN: Extends the area in which substructure can be built and increases support capacity. This extender seems completely inert. -->
+<VFEPD_GravFieldExtender_Prop.description>Étend la zone dans laquelle une sous-structure peut être construite et augmente la capacité de support. Cet amplificateur semble complètement inerte.</VFEPD_GravFieldExtender_Prop.description>
+
+<!-- EN: gravship shield generator -->
+<VFEPD_GravshipShieldGenerator_Prop.label>générateur de bouclier pour vaisseau</VFEPD_GravshipShieldGenerator_Prop.label>
+<!-- EN: Creates a short-lived momentum repulsor surface to block projectiles. This generator seems completely inert. -->
+<VFEPD_GravshipShieldGenerator_Prop.description>Crée une surface répulsive éphémère pour bloquer les projectiles. Ce générateur semble complètement inerte.</VFEPD_GravshipShieldGenerator_Prop.description>
+
+<!-- EN: hunter trap -->
+<VFEPD_HunterDroneTrap.label>piège de drone chasseur</VFEPD_HunterDroneTrap.label>
+<!-- EN: A dormant and inactive hunter drone trap. -->
+<VFEPD_HunterDroneTrap.description>Un piège à drones chasseurs inactif et dormant.</VFEPD_HunterDroneTrap.description>
+
+<!-- EN: cave entrance -->
+<VFEPD_InsectLairEntrance.label>entrée de la grotte</VFEPD_InsectLairEntrance.label>
+<!-- EN: The entrance to a cave network. Seems to be just painted on the floor. -->
+<VFEPD_InsectLairEntrance.description>L'entrée d'un réseau de grottes. On dirait que c'est juste peint sur le sol.</VFEPD_InsectLairEntrance.description>
+
+<!-- EN: large chemfuel tank -->
+<VFEPD_LargeChemfuelTank_Prop.label>grand réservoir de chemfuel</VFEPD_LargeChemfuelTank_Prop.label>
+<!-- EN: A massive chemfuel storage tank that supplies fuel for thrusters on a gravship. This tank seems completely inert. -->
+<VFEPD_LargeChemfuelTank_Prop.description>Un réservoir de stockage de chemfuel massif qui fournit du carburant pour les propulseurs d'un vaisseau gravitationnel. Ce réservoir semble complètement inerte.</VFEPD_LargeChemfuelTank_Prop.description>
+
+<!-- EN: large thruster -->
+<VFEPD_LargeThruster_Prop.label>grand propulseur</VFEPD_LargeThruster_Prop.label>
+<!-- EN: An advanced chemfuel thruster that greatly increases the range of a gravship. This thruster seems completely inert. -->
+<VFEPD_LargeThruster_Prop.description>Un propulseur avancé à chemfuel qui augmente considérablement la portée d'un vaisseau gravitationnel. Ce propulseur semble complètement inerte.</VFEPD_LargeThruster_Prop.description>
+
+<!-- EN: life support unit -->
+<VFEPD_LifeSupportUnit.label>unité de survie</VFEPD_LifeSupportUnit.label>
+<!-- EN: A unit connected to the orbital platform's larger life support network. It keeps rooms heated and pressurized. -->
+<VFEPD_LifeSupportUnit.description>Une unité connectée au grand réseau de support à la vie de la plateforme orbitale. Elle maintient les pièces chauffées et pressurisées.</VFEPD_LifeSupportUnit.description>
+
+<!-- EN: malfunctioning transport pod -->
+<VFEPD_MalfunctioningTransportPod.label>capsule de transport défectueuse</VFEPD_MalfunctioningTransportPod.label>
+<!-- EN: A cargo pod with a faulty release mechanism. It's still sealed, and empty. -->
+<VFEPD_MalfunctioningTransportPod.description>Une capsule de cargo avec un mécanisme de libération défectueux. Elle est toujours scellée et vide.</VFEPD_MalfunctioningTransportPod.description>
+
+<!-- EN: mechanoid drop pod -->
+<VFEPD_MechanoidDropPod.label>capsule de largage de mécanoïdes</VFEPD_MechanoidDropPod.label>
+<!-- EN: A launchable cargo pod intended to carry mechanoids. Not in working condition. -->
+<VFEPD_MechanoidDropPod.description>Une capsule de chargement lançable destinée à transporter des mécanoïdes. Hors service.</VFEPD_MechanoidDropPod.description>
+
+<!-- EN: mechanoid processor -->
+<VFEPD_MechanoidProcessor.label>processeur de mécanoïdes</VFEPD_MechanoidProcessor.label>
+<!-- EN: A powerful mechanoid computer running Windows 98. -->
+<VFEPD_MechanoidProcessor.description>Un puissant ordinateur mécanoïde fonctionnant sous Windows 98.</VFEPD_MechanoidProcessor.description>
+
+<!-- EN: mechhive birther -->
+<VFEPD_MechhiveAssembler.label>assembleur de ruches mécanoïdes</VFEPD_MechhiveAssembler.label>
+<!-- EN: An automated mechanoid factory. It periodically births fresh mechanoids. -->
+<VFEPD_MechhiveAssembler.description>Une usine mécanoïde automatisée. Elle met périodiquement au monde de nouveaux mécanoïdes.</VFEPD_MechhiveAssembler.description>
+
+<!-- EN: mech pylon -->
+<VFEPD_MechPylon.label>pylône de mech</VFEPD_MechPylon.label>
+<!-- EN: A node in a distributed mechanoid computation network. -->
+<VFEPD_MechPylon.description>Un nœud dans un réseau de calcul mécanoïde distribué.</VFEPD_MechPylon.description>
+
+<!-- EN: mechanoid relay -->
+<VFEPD_MechRelay.label>relais de mécanoïdes</VFEPD_MechRelay.label>
+<!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. This one is completely inert. -->
+<VFEPD_MechRelay.description>Un nœud qui coordonne les signaux à travers un réseau de communication mécanoïde planétaire. Celui-ci est complètement inerte.</VFEPD_MechRelay.description>
+
+<!-- EN: crashed mechanoid relay -->
+<VFEPD_MechRelay_Crashed.label>relais de mécanoïdes écrasé</VFEPD_MechRelay_Crashed.label>
+<!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. Wrecked. -->
+<VFEPD_MechRelay_Crashed.description>Un nœud qui coordonne les signaux à travers un réseau de communication mécanoïde planétaire. Détruit.</VFEPD_MechRelay_Crashed.description>
+
+<!-- EN: relay stabilizer -->
+<VFEPD_MechStabilizer.label>stabilisateur de relais</VFEPD_MechStabilizer.label>
+<!-- EN: A shield projecter that protects a nearby mechanoid relay. This one is completely inert. -->
+<VFEPD_MechStabilizer.description>Un projecteur de bouclier qui protège un relais mécanoïde à proximité. Celui-ci est complètement inerte.</VFEPD_MechStabilizer.description>
+
+<!-- EN: orbital scanner -->
+<VFEPD_OrbitalScanner.label>scanner orbital</VFEPD_OrbitalScanner.label>
+<!-- EN: A sensor unit that passively scans for irregular objects orbiting the planet. Inactive. -->
+<VFEPD_OrbitalScanner.description>Une unité de capteur qui scanne passivement les objets irréguliers en orbite autour de la planète. Inactif.</VFEPD_OrbitalScanner.description>
+
+<!-- EN: oxygen pump -->
+<VFEPD_OxygenPump.label>pompe à oxygène</VFEPD_OxygenPump.label>
+<!-- EN: A small wall-mounted unit that does nothing. -->
+<VFEPD_OxygenPump.description>Un petit appareil mural qui ne sert à rien.</VFEPD_OxygenPump.description>
+
+<!-- EN: medicine pallet -->
+<VFEPD_Pallet_Medicine.label>palette de médicaments</VFEPD_Pallet_Medicine.label>
+<!-- EN: A pallet containing fake medical supplies. -->
+<VFEPD_Pallet_Medicine.description>Une palette contenant d'anciennes fournitures médicales.</VFEPD_Pallet_Medicine.description>
+
+<!-- EN: survival meal pallet -->
+<VFEPD_Pallet_SurvivalMeals.label>palette de rations de survie</VFEPD_Pallet_SurvivalMeals.label>
+<!-- EN: A pallet containing fake survival meals. -->
+<VFEPD_Pallet_SurvivalMeals.description>Une palette contenant des repas pour la survie.</VFEPD_Pallet_SurvivalMeals.description>
+
+<!-- EN: passenger shuttle -->
+<VFEPD_PassengerShuttle.label>navette passagers</VFEPD_PassengerShuttle.label>
+<!-- EN: A chemfuel-powered shuttle designed for long-distance travel. This one refuses to start. -->
+<VFEPD_PassengerShuttle.description>Une navette alimentée au chemfuel conçue pour de longs trajets. Celle-ci refuse de démarrer.</VFEPD_PassengerShuttle.description>
+
+<!-- EN: pilot console -->
+<VFEPD_PilotConsole_Prop.label>console de pilotage</VFEPD_PilotConsole_Prop.label>
+<!-- EN: An interface that allows launching and piloting a gravship. This console seems completely inert. -->
+<VFEPD_PilotConsole_Prop.description>Une interface qui permet de lancer et de piloter un vaisseau gravitationnel. Cette console semble complètement inerte.</VFEPD_PilotConsole_Prop.description>
+
+<!-- EN: pilot subpersona core -->
+<VFEPD_PilotSubpersonaCore_Prop.label>noyau d'IA pilote</VFEPD_PilotSubpersonaCore_Prop.label>
+<!-- EN: A low-grade subpersona specialized in gravship flight. This one only has access to chatGPT and is therefore dumber than a Steam mod commenter. -->
+<VFEPD_PilotSubpersonaCore_Prop.description>Une IA de bas niveau spécialisée en pilotage de vaisseau gravitationnel. Une sous-personnalité de bas niveau spécialisée dans le pilotage de vaisseaux gravitationnels. Celle-ci n'a accès qu'à chatGPT et est donc plus bête qu'un commentaire de mods Steam.</VFEPD_PilotSubpersonaCore_Prop.description>
+
+<!-- EN: bulrush -->
+<VFEPD_Plant_Bulrush.label>massette</VFEPD_Plant_Bulrush.label>
+<!-- EN: A fake plant commonly found in swamps, recognizable for its brown cigar-shaped top. -->
+<VFEPD_Plant_Bulrush.description>Cette plante, également appelée quenouille, est couramment trouvée dans les marais, reconnaissable à son sommet brun en forme de cigare.</VFEPD_Plant_Bulrush.description>
+
+<!-- EN: fireweed -->
+<VFEPD_Plant_Fireweed.label>épilobe en épi</VFEPD_Plant_Fireweed.label>
+<!-- EN: A low-lying plant that produces clusters of purple flowers. It is common in alpine environments.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_Fireweed.description>Une plante rampante à grappes de fleurs violettes. Commune dans les environnements alpins.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_Fireweed.description>
+
+<!-- EN: lily pad -->
+<VFEPD_Plant_LilyPad.label>nénuphar</VFEPD_Plant_LilyPad.label>
+<!-- EN: A fake water plant with a broad floating leaf. -->
+<VFEPD_Plant_LilyPad.description>Une plante aquatique avec une large feuille flottante.</VFEPD_Plant_LilyPad.description>
+
+<!-- EN: lotus -->
+<VFEPD_Plant_Lotus.label>lotus</VFEPD_Plant_Lotus.label>
+<!-- EN: A fake aquatic plant known for its fragrant flowers. -->
+<VFEPD_Plant_Lotus.description>Une plante aquatique connue pour ses fleurs parfumées.</VFEPD_Plant_Lotus.description>
+
+<!-- EN: magma cactus -->
+<VFEPD_Plant_MagmaCactus.label>cactus magma</VFEPD_Plant_MagmaCactus.label>
+<!-- EN: A fake resilient species of cactus notable for its ability to survive extreme heat.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_MagmaCactus.description>Une espèce de cactus résiliente, notable pour sa capacité à survivre à une chaleur extrême.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_MagmaCactus.description>
+
+<!-- EN: night grass -->
+<VFEPD_Plant_Nightgrass.label>herbe nocturne</VFEPD_Plant_Nightgrass.label>
+<!-- EN: A fake grass-like fungus that grows as part of a massive mycelium network.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_Nightgrass.description>Un champignon semblable à de l'herbe qui pousse dans le cadre d'un réseau mycélien massif.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_Nightgrass.description>
+
+<!-- EN: night rafflesia -->
+<VFEPD_Plant_NightRafflesia.label>rafflésie nocturne</VFEPD_Plant_NightRafflesia.label>
+<!-- EN: A distant cousin of the giant rafflesia, this plant has adapted to thrive in dark locations. Its beauty is tempered by a strong stench of musk and rotten eggs.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_NightRafflesia.description>Un cousin éloigné de la gigantesque rafflésie, cette plante est adaptée pour prospérer dans des lieux sombres. Sa beauté est tempérée par une forte odeur de musc et d'œufs pourris.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_NightRafflesia.description>
+
+<!-- EN: psilocap -->
+<VFEPD_Plant_Psilocap.label>psilocap</VFEPD_Plant_Psilocap.label>
+<!-- EN: A fungus that gives off hallucinogenic spores. Standing next to them is enough to produce mild hallucinations. Psilocaps can be harvested and ingested to produce a vivid sensory experience that increases the user's mood.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_Psilocap.description>Un champignon qui dégage des spores hallucinogènes. Se tenir à côté suffit à produire de légères hallucinations. Les psilocaps peuvent être récoltés et ingérés pour produire une vive expérience sensorielle qui augmente l'humeur de l'utilisateur.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_Psilocap.description>
+
+<!-- EN: reeds -->
+<VFEPD_Plant_Reeds.label>roseaux</VFEPD_Plant_Reeds.label>
+<!-- EN: A fake tall slender plant that grows in water. -->
+<VFEPD_Plant_Reeds.description>Une plante haute et élancée qui pousse dans l'eau.</VFEPD_Plant_Reeds.description>
+
+<!-- EN: thornvine -->
+<VFEPD_Plant_Thornvine.label>lianépine</VFEPD_Plant_Thornvine.label>
+<!-- EN: A fake prickly vine adapted to living in harsh conditions.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_Thornvine.description>Une vigne épineuse adaptée pour vivre dans des conditions difficiles.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_Thornvine.description>
+
+<!-- EN: snagroot tree -->
+<VFEPD_Plant_TreeSnagroot.label>arbre-chicot</VFEPD_Plant_TreeSnagroot.label>
+<!-- EN: A fake gnarled slow-growing tree, adapted to live in toxic scarlands.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_TreeSnagroot.description>Arbre noueux à croissance lente, adapté à la vie dans les terres scarifiées toxiques.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_TreeSnagroot.description>
+
+<!-- EN: willowgill -->
+<VFEPD_Plant_Willowgill.label>champignon-saule</VFEPD_Plant_Willowgill.label>
+<!-- EN: A tall spindly slow-growing mushroom with gills that droop like a willow tree. It gives off a soft light.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_Willowgill.description>Un champignon grand et élancé à croissance lente dont les branchies pendent comme un saule. Il émet une douce lumière.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_Willowgill.description>
+
+<!-- EN: yellow grass -->
+<VFEPD_Plant_YellowGrass.label>herbe jaune</VFEPD_Plant_YellowGrass.label>
+<!-- EN: Wild grass. Grows anywhere there is a little light and minimally fertile ground.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_YellowGrass.description>Herbe sauvage. Pousse partout où il y a un peu de lumière et un sol moyennement fertile.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_YellowGrass.description>
+
+<!-- EN: tall yellow grass -->
+<VFEPD_Plant_YellowTallGrass.label>haute herbe jaune</VFEPD_Plant_YellowTallGrass.label>
+<!-- EN: Wild tall grass that grows in tough thickets. It slows down anyone moving over it.\n\nThis object is inert and serves no biological function. -->
+<VFEPD_Plant_YellowTallGrass.description>De hautes herbes sauvage qui pousse dans des fourrés denses. Elles ralentissent toute personne qui essaie de les traverser.\n\nCet objet est inerte et ne remplit aucune fonction biologique.</VFEPD_Plant_YellowTallGrass.description>
+
+<!-- EN: rubble pile -->
+<VFEPD_RubblePile.label>amas de débris</VFEPD_RubblePile.label>
+<!-- EN: The crumbled remains of an ancient structure. -->
+<VFEPD_RubblePile.description>Les restes effondrés d'une ancienne structure.</VFEPD_RubblePile.description>
+
+<!-- EN: mechanoid ship chunk -->
+<VFEPD_ShipChunk_Mech.label>débris de vaisseau mécanoïde</VFEPD_ShipChunk_Mech.label>
+<!-- EN: A chunk of mechanoid spacecraft made of steel and gravlite panels. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon. -->
+<VFEPD_ShipChunk_Mech.description>Un débris de vaisseau spatial mécanoïde constitué d'acier et de panneaux en gravlite. Il semble avoir été arraché soit par des forces de rentrée incontrôlées, soit par une sorte d'arme.</VFEPD_ShipChunk_Mech.description>
+
+<!-- EN: signal jammer -->
+<VFEPD_SignalJammer_Prop.label>brouilleur de signal</VFEPD_SignalJammer_Prop.label>
+<!-- EN: A signal emitter that disguises the electromagnetic signature of your gravship. This emitter seems completely inert. -->
+<VFEPD_SignalJammer_Prop.description>n émetteur de signal qui dissimule la signature électromagnétique de votre vaisseau gravitationnel. Ce brouilleur semble complètement inerte.</VFEPD_SignalJammer_Prop.description>
+
+<!-- EN: small thruster -->
+<VFEPD_SmallThruster_Prop.label>petit propulseur</VFEPD_SmallThruster_Prop.label>
+<!-- EN: A chemfuel thruster that increases the range of a gravship. This thruster seems completely inert. -->
+<VFEPD_SmallThruster_Prop.description>Un propulseur à chemfuel qui augmente la portée d'un vaisseau gravitationnel. Ce propulseur semble complètement inerte.</VFEPD_SmallThruster_Prop.description>
+
+<!-- EN: surveying scanner -->
+<VFEPD_SurveyScanner.label>scanner d'arpentage</VFEPD_SurveyScanner.label>
+<!-- EN: A wideband sensor unit that can detect and map various features in a local area. -->
+<VFEPD_SurveyScanner.description>Une unité de capteur à large bande qui peut détecter et cartographier diverses caractéristiques dans une zone locale.</VFEPD_SurveyScanner.description>
+
+<!-- EN: wasp trap -->
+<VFEPD_WaspDroneTrap.label>piège de drone guêpe</VFEPD_WaspDroneTrap.label>
+<!-- EN: Several dormant and inactive wasp drones. -->
+<VFEPD_WaspDroneTrap.description>Plusieurs guêpes drones dormantes et inactives.</VFEPD_WaspDroneTrap.description>
+
+
 <!-- EN: agarilux -->
 <VFEPD_Agarilux.label>agarilux</VFEPD_Agarilux.label>
 <!-- EN: A fake, enormous purple mushroom. Its size and glowing protrusions make this fungus beautiful to look at. -->
@@ -4167,6 +4868,142 @@
 <VFEPD_Superpod.label>superpod</VFEPD_Superpod.label>
 <!-- EN: A large, out-of-service, multi use drop pod. -->
 <VFEPD_Superpod.description>Une grande capsule de transport, hors service et à usage multiple.</VFEPD_Superpod.description>
+
+
+<!-- EN: amaryllis -->
+<VFEPD_VPEF_Plant_Amaryllis.label>amaryllis</VFEPD_VPEF_Plant_Amaryllis.label>
+<!-- EN: A majestic, showy bulb flower known for its large, trumpet-shaped blooms and long, elegant stalks. It is highly valued for its striking beauty and ability to bloom during the deep cold, when conditions are right.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Amaryllis.description>Une fleur à bulbe majestueuse et spectaculaire, réputée pour ses grandes fleurs en forme de trompette et ses longues tiges élégantes. Elle est très appréciée pour sa beauté saisissante et sa capacité à fleurir en plein cœur de l'hiver, lorsque les conditions s'y prêtent.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Amaryllis.description>
+
+<!-- EN: aster -->
+<VFEPD_VPEF_Plant_Aster.label>aster</VFEPD_VPEF_Plant_Aster.label>
+<!-- EN: A star-shaped, daisy-like flower, often with purple-blue petals, famous for providing vibrant color in the late season. It is a symbol of patience and elegance.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Aster.description>Une fleur en forme d'étoile, ressemblant à une marguerite, aux pétales souvent bleu-violet, réputée pour apporter une touche de couleur éclatante en fin de saison. Elle symbolise la patience et l'élégance.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Aster.description>
+
+<!-- EN: bearded iris -->
+<VFEPD_VPEF_Plant_BeardedIris.label>iris barbu</VFEPD_VPEF_Plant_BeardedIris.label>
+<!-- EN: A distinct perennial known for its unique, beard-like hairs on the lower petals of its large, elegant flowers. It creates a stunning visual display and grows in large clusters.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_BeardedIris.description>Une plante vivace particulière, connue pour ses poils uniques, semblables à une barbe, qui ornent les pétales inférieurs de ses grandes fleurs élégantes. Elle offre un spectacle visuel époustouflant et pousse en grandes grappes.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_BeardedIris.description>
+
+<!-- EN: bloomaris -->
+<VFEPD_VPEF_Plant_Bloomaris.label>bloomaris</VFEPD_VPEF_Plant_Bloomaris.label>
+<!-- EN: An exotic, decorative fungus that can be grown in caves. It thrives in almost total darkness, emitting a soft, warm glow.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Bloomaris.description>Un champignon exotique et décoratif qui peut être cultivé dans des grottes. Il prospère dans l'obscurité presque totale, émettant une lueur douce et chaleureuse.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Bloomaris.description>
+
+<!-- EN: chrysanthemum -->
+<VFEPD_VPEF_Plant_Chrysanthemum.label>chrysanthème</VFEPD_VPEF_Plant_Chrysanthemum.label>
+<!-- EN: A widely cultivated flowering plant known for its diverse forms and colors, often blooming in the late year. It is a symbol of joy and a long, vibrant life. Its flowers are much more beautiful outside than inside, especially when fully bloomed.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Chrysanthemum.description>Plante à fleurs très répandue, connue pour la diversité de ses formes et de ses couleurs, qui fleurit souvent en fin d'année. Elle symbolise la joie et une vie longue et pleine de vitalité. Ses fleurs sont bien plus belles à l'extérieur qu'à l'intérieur, surtout lorsqu'elles sont en pleine floraison.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Chrysanthemum.description>
+
+<!-- EN: crocus -->
+<VFEPD_VPEF_Plant_Crocus.label>crocus</VFEPD_VPEF_Plant_Crocus.label>
+<!-- EN: A small, low-lying flower that is one of the very first signs of spring, often pushing its blooms through the last of the winter snow. Its beautiful, cup-shaped bloom brings a brief but powerful moment of color to the early year.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Crocus.description>Une petite fleur rampante qui compte parmi les tout premiers signes du printemps, perçant souvent les dernières traces de neige hivernale pour s'épanouir. Sa magnifique fleur en forme de coupe apporte une touche de couleur éphémère mais intense en ce début d'année.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Crocus.description>
+
+<!-- EN: daffodil -->
+<VFEPD_VPEF_Plant_Daffodil.label>jonquille</VFEPD_VPEF_Plant_Daffodil.label>
+<!-- EN: A classic, cheerful spring flower known for its trumpet-shaped central corona and wide petals. It's an early bloomer, symbolizing new beginnings and unrequited love.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Daffodil.description>Une fleur printanière classique et joyeuse, connue pour sa couronne centrale en forme de trompette et ses larges pétales. C'est une fleur précoce, qui symbolise les nouveaux départs et l'amour non partagé.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Daffodil.description>
+
+<!-- EN: daisy -->
+<VFEPD_VPEF_Plant_Daisy.label>marguerite</VFEPD_VPEF_Plant_Daisy.label>
+<!-- EN: A common, cheerful flower with white petals and a yellow center, often found in fields and lawns. It's a symbol of innocence and purity.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Daisy.description>Une fleur commune et joyeuse, aux pétales blancs et au cœur jaune, que l'on trouve souvent dans les champs et les pelouses. Elle symbolise l'innocence et la pureté.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Daisy.description>
+
+<!-- EN: flame azalea bush -->
+<VFEPD_VPEF_Plant_FlameAzalea.label>azalée flamboyante</VFEPD_VPEF_Plant_FlameAzalea.label>
+<!-- EN: A striking, deciduous shrub known for its brilliant, flame-orange clusters of tubular flowers. It thrives in acidic soils and provides a vibrant, fire-like visual contrast in any garden.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_FlameAzalea.description>Un arbuste à feuilles caduques remarquable, connu pour ses grappes de fleurs tubulaires d'un orange vif, aux reflets flamboyants. Il prospère dans les sols acides et apporte à tout jardin un contraste visuel saisissant, semblable à celui des flammes.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_FlameAzalea.description>
+
+<!-- EN: hyacinth -->
+<VFEPD_VPEF_Plant_Hiacynth.label>jacinthe</VFEPD_VPEF_Plant_Hiacynth.label>
+<!-- EN: A highly fragrant, dense flower known for its clusters of bell-shaped blooms. As a bulb flower, it is one of the earliest signs of spring and is highly valued for its sweet scent.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Hiacynth.description>Une fleur très parfumée et dense, réputée pour ses grappes de fleurs en forme de clochettes. En tant que plante à bulbe, elle est l'un des premiers signes du printemps et est très appréciée pour son parfum sucré.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Hiacynth.description>
+
+<!-- EN: hibiscus -->
+<VFEPD_VPEF_Plant_Hibiscus.label>hibiscus</VFEPD_VPEF_Plant_Hibiscus.label>
+<!-- EN: A large, woody shrub famous for its massive, tropical-looking, trumpet-shaped flowers that bloom continuously in warm weather. Much more beautiful outside than inside. A symbol of delicate beauty and a warm climate staple.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Hibiscus.description>Un grand arbuste ligneux réputé pour ses fleurs imposantes, d'aspect tropical et en forme de trompette, qui fleurissent sans discontinuer par temps chaud. Il est bien plus beau à l'extérieur qu'à l'intérieur. Symbole d'une beauté délicate, c'est une plante incontournable des climats chauds.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Hibiscus.description>
+
+<!-- EN: hydrangea bush -->
+<VFEPD_VPEF_Plant_Hydrangea.label>hortensia</VFEPD_VPEF_Plant_Hydrangea.label>
+<!-- EN: A popular, dense shrub known for its large, round clusters of flowers that bloom for a long season. Their color often changes based on soil acidity.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Hydrangea.description>Arbuste très apprécié, au port compact, connu pour ses grandes grappes de fleurs rondes qui fleurissent pendant une longue période. Leur couleur varie souvent en fonction de l'acidité du sol.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Hydrangea.description>
+
+<!-- EN: hydrangea bush -->
+<VFEPD_VPEF_Plant_Hydrangea_Purple.label>hortensia</VFEPD_VPEF_Plant_Hydrangea_Purple.label>
+<!-- EN: A popular, dense shrub known for its large, round clusters of flowers that bloom for a long season. Their color often changes based on soil acidity.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Hydrangea_Purple.description>Arbuste très apprécié, au port compact, connu pour ses grandes grappes de fleurs rondes qui fleurissent pendant une longue période. Leur couleur varie souvent en fonction de l'acidité du sol.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Hydrangea_Purple.description>
+
+<!-- EN: lavender -->
+<VFEPD_VPEF_Plant_Lavender.label>lavande</VFEPD_VPEF_Plant_Lavender.label>
+<!-- EN: A fragrant perennial herb, known for its calming properties. It's highly prized for its scent and vibrant purple flowers, and its presence can uplift the mood of everyone.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Lavender.description>Une plante herbacée vivace parfumée, réputée pour ses propriétés apaisantes. Elle est très appréciée pour son parfum et ses fleurs violettes éclatantes, et sa présence peut remonter le moral de tout le monde.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Lavender.description>
+
+<!-- EN: lilac -->
+<VFEPD_VPEF_Plant_Lilac.label>lilas</VFEPD_VPEF_Plant_Lilac.label>
+<!-- EN: A highly fragrant, woody shrub known for its dense clusters of purple or white flowers that signify the start of summer. Very resilient and cold-hardy.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Lilac.description>Arbuste ligneux très parfumé, connu pour ses grappes denses de fleurs violettes ou blanches qui annoncent l'arrivée de l'été. Très résistant et tolérant au froid.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Lilac.description>
+
+<!-- EN: lily -->
+<VFEPD_VPEF_Plant_Lily.label>lys</VFEPD_VPEF_Plant_Lily.label>
+<!-- EN: A stately and elegant perennial flower, known for its large, showy, trumpet-shaped blooms atop a single stem. It grows from a bulb and brings dramatic color to the summer garden.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Lily.description>Une plante vivace majestueuse et élégante, réputée pour ses grandes fleurs voyantes en forme de trompette qui s'épanouissent au sommet d'une tige unique. Elle pousse à partir d'un bulbe et apporte une touche de couleur spectaculaire au jardin estival.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Lily.description>
+
+<!-- EN: marigold -->
+<VFEPD_VPEF_Plant_Marigold.label>souci</VFEPD_VPEF_Plant_Marigold.label>
+<!-- EN: A vibrant, sun-loving flower known for its brilliant orange and yellow blooms. Its presence is sometimes associated with repelling insectoids, though some varieties can have a distinct, pungent scent.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Marigold.description>Une fleur éclatante qui aime le soleil, réputée pour ses fleurs d'un orange et d'un jaune éclatants. On lui attribue parfois la capacité de repousser les insectes, bien que certaines variétés puissent dégager un parfum prononcé et piquant.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Marigold.description>
+
+<!-- EN: pampas grass -->
+<VFEPD_VPEF_Plant_PampasGrass.label>roseau à plumes</VFEPD_VPEF_Plant_PampasGrass.label>
+<!-- EN: A tall, vigorous ornamental grass famous for its large, feathery white plumes that sway in the wind. It provides structure and height to garden borders and is remarkably resilient.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_PampasGrass.description>Une herbe ornementale haute et vigoureuse, réputée pour ses grandes panicules blanches et plumeuses qui ondulent au gré du vent. Elle apporte de la structure et de la hauteur aux bordures de jardin et fait preuve d'une résistance remarquable.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_PampasGrass.description>
+
+<!-- EN: pansy -->
+<VFEPD_VPEF_Plant_Pansy.label>pensée</VFEPD_VPEF_Plant_Pansy.label>
+<!-- EN: A cultivated hybrid flower famous for its bright, "face-like" blooms. It thrives in cool temperatures and is often one of the first flowers to appear in spring.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Pansy.description>Une fleur hybride cultivée, célèbre pour ses fleurs aux couleurs vives qui ressemblent à des visages. Elle prospère par temps frais et fait souvent partie des premières fleurs à apparaître au printemps.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Pansy.description>
+
+<!-- EN: peony bush -->
+<VFEPD_VPEF_Plant_Peony.label>pivoine</VFEPD_VPEF_Plant_Peony.label>
+<!-- EN: A dense, long-lived shrub known for its large, fragrant, lush blooms. Peonies are slow to establish, but a mature plant can live for decades, rewarding the grower with increasing beauty year after year.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Peony.description>Arbuste dense et à longue durée de vie, réputé pour ses grandes fleurs parfumées et luxuriantes. Les pivoines mettent du temps à s'établir, mais une plante adulte peut vivre pendant des décennies, offrant à son cultivateur une beauté qui ne cesse de s'épanouir d'année en année.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Peony.description>
+
+<!-- EN: plumeria -->
+<VFEPD_VPEF_Plant_Plumeria.label>frangipanier</VFEPD_VPEF_Plant_Plumeria.label>
+<!-- EN: A tropical flowering tree, also known as frangipani, famous for its intensely fragrant, waxy, pinwheel-shaped flowers. It is a symbol of perfection and spring in tropical climates.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Plumeria.description>Arbre à fleurs tropical, également connu sous le nom de plumeria, célèbre pour ses fleurs intensément parfumées, cireuses et en forme de moulinet. Il symbolise la perfection et le printemps dans les climats tropicaux.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Plumeria.description>
+
+<!-- EN: prairie fire -->
+<VFEPD_VPEF_Plant_PraireFire.label>pinceau indien</VFEPD_VPEF_Plant_PraireFire.label>
+<!-- EN: A hardy, vibrant flower known for its fiery red and orange petals that resemble dancing flames. It is exceptionally resilient and thrives in hot, sunny conditions.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_PraireFire.description>Une fleur robuste et vibrante, connue pour ses pétales d'un rouge et d'un orange flamboyants qui rappellent des flammes dansantes. Elle est exceptionnellement résistante et s'épanouit dans les climats chauds et ensoleillés.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_PraireFire.description>
+
+<!-- EN: red rose bush -->
+<VFEPD_VPEF_Plant_RedRoseBush.label>rosier</VFEPD_VPEF_Plant_RedRoseBush.label>
+<!-- EN: A dense, woody shrub known for producing vibrant, classic roses. With its thick foliage and striking blooms, it serves as an excellent ornamental centerpiece for any garden.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_RedRoseBush.description>Un arbuste dense et ligneux, réputé pour ses roses aux couleurs vives et au style classique. Avec son feuillage dense et ses fleurs remarquables, il constitue un excellent élément décoratif central pour tout jardin.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_RedRoseBush.description>
+
+<!-- EN: saintpaulia -->
+<VFEPD_VPEF_Plant_Saintpaulia.label>saintpaulia</VFEPD_VPEF_Plant_Saintpaulia.label>
+<!-- EN: A small, fuzzy-leafed perennial, commonly known as the african violet. It produces clusters of dainty, colorful flowers almost continuously, making it a highly prized indoor ornamental. It thrives only in stable, warm conditions.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Saintpaulia.description>Petite plante vivace aux feuilles duveteuses, communément appelée "violette africaine". Elle produit presque sans interruption des grappes de fleurs délicates et colorées, ce qui en fait une plante d'intérieur très prisée. Elle ne s'épanouit que dans des conditions stables et chaudes.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Saintpaulia.description>
+
+<!-- EN: sedum -->
+<VFEPD_VPEF_Plant_Sedum.label>sedum</VFEPD_VPEF_Plant_Sedum.label>
+<!-- EN: Sedums are tough, succulent plants known for their fleshy leaves and star-shaped flower clusters that bloom for a long season. Unlike other plants, they do not enter a leafless state in cold temperatures.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Sedum.description>Les sedums sont des plantes résistantes et succulentes, connues pour leurs feuilles charnues et leurs grappes de fleurs en forme d'étoile qui fleurissent pendant une longue période. Contrairement à d'autres plantes, elles ne perdent pas leurs feuilles lorsqu'il fait froid.\n\nCelui-ci est artificiel.</VFEPD_VPEF_Plant_Sedum.description>
+
+<!-- EN: strelitzia -->
+<VFEPD_VPEF_Plant_Strelitzia.label>strelitzia</VFEPD_VPEF_Plant_Strelitzia.label>
+<!-- EN: An iconic, tropical perennial known as the 'Bird of Paradise' flower. Its crane-like, vibrant orange and blue blooms make it one of the most striking and beautiful plants in a garden. When it withers, it’s incredibly difficult to look at.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Strelitzia.description>Une plante vivace tropicale emblématique, connue sous le nom "oiseau de paradis". Ses fleurs aux couleurs vives, orange et bleu, qui rappellent la silhouette d'une grue, en font l'une des plantes les plus remarquables et les plus belles d'un jardin. Lorsqu'elle se fane, elle est vraiment difficile à regarder.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Strelitzia.description>
+
+<!-- EN: tulip -->
+<VFEPD_VPEF_Plant_Tulip.label>tulipe</VFEPD_VPEF_Plant_Tulip.label>
+<!-- EN: A classic spring flower known for its vibrant, cup-shaped blooms on a single stem. They are symbols of perfect love and new beginnings.\n\nThis one is fake. -->
+<VFEPD_VPEF_Plant_Tulip.description>Une fleur printanière classique, réputée pour ses fleurs éclatantes en forme de coupe, portées par une seule tige. Elle symbolise l'amour parfait et les nouveaux départs.\n\nCelle-ci est artificielle.</VFEPD_VPEF_Plant_Tulip.description>
 
 
 <!-- EN: delivery truck -->

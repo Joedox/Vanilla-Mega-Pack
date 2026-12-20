@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: asteroid discovery -->
+<VGE_AsteroidDiscovery.label>découverte d'astéroïde</VGE_AsteroidDiscovery.label>
+<!-- EN: asteroid discovery -->
+<VGE_AsteroidDiscovery.letterLabel>Découverte d'astéroïde</VGE_AsteroidDiscovery.letterLabel>
+<!-- EN: While traveling, {GRAVSHIP}'s sensors picked up a drifting asteroid rich in valuable materials. -->
+<VGE_AsteroidDiscovery.letterText>Au cours de son voyage, les capteurs du {GRAVSHIP} ont détecté un astéroïde à la dérive riche en matériaux précieux.</VGE_AsteroidDiscovery.letterText>
+
+<!-- EN: caravan encounter -->
+<VGE_CaravanEncounter.label>rencontre de caravanes</VGE_CaravanEncounter.label>
+<!-- EN: caravan encounter -->
+<VGE_CaravanEncounter.letterLabel>Rencontre de caravanes</VGE_CaravanEncounter.letterLabel>
+<!-- EN: While landing {GRAVSHIP}, a nearby travelling caravan noticed the ship and approached out of curiosity. They're looking to trade. -->
+<VGE_CaravanEncounter.letterText>Alors que {GRAVSHIP} atterrissait, une caravane qui passait par là a remarqué le vaisseau et s'est approchée par curiosité. Ils cherchent à faire du commerce.</VGE_CaravanEncounter.letterText>
+
+<!-- EN: crew euphoria -->
+<VGE_CrewEuphoria.label>euphorie de l'équipage</VGE_CrewEuphoria.label>
+<!-- EN: crew euphoria -->
+<VGE_CrewEuphoria.letterLabel>Euphorie de l'équipage</VGE_CrewEuphoria.letterLabel>
+<!-- EN: The launch of {GRAVSHIP} was so smooth that it left the crew in high spirits. Laughter and celebration echo through the ship's corridors. -->
+<VGE_CrewEuphoria.letterText>Le lancement du {GRAVSHIP} s'est déroulé sans encombre, ce qui a mis l'équipage de bonne humeur. Les rires et les célébrations résonnent dans les couloirs du vaisseau.</VGE_CrewEuphoria.letterText>
+
+<!-- EN: gravframe harmony -->
+<VGE_GravframeHarmony.label>harmonie structurelle</VGE_GravframeHarmony.label>
+<!-- EN: gravframe harmony -->
+<VGE_GravframeHarmony.letterLabel>Harmonie structurelle</VGE_GravframeHarmony.letterLabel>
+<!-- EN: {GRAVSHIP}’s structural frame experienced minimal stress during launch. The gravfield alignment was perfect, placing no extra strain on the ship’s components. -->
+<VGE_GravframeHarmony.letterText>La structure du {GRAVSHIP} n'a subi qu'une contrainte minimale lors du lancement. L'alignement du champ gravitationnel était parfait, n'imposant aucune contrainte supplémentaire aux composants du vaisseau.</VGE_GravframeHarmony.letterText>
+
+<!-- EN: landmark spotted -->
+<VGE_LandmarkSpotted.label>point de repère aperçu</VGE_LandmarkSpotted.label>
+<!-- EN: landmark spotted -->
+<VGE_LandmarkSpotted.letterLabel>Point de repère aperçu</VGE_LandmarkSpotted.letterLabel>
+<!-- EN: While landing {GRAVSHIP}, your crew noticed unusual location in the surrounding area. Their curiosity might lead to valuable discoveries. {LANDMARK} has been spotted nearby. -->
+<VGE_LandmarkSpotted.letterText>Lors de l'atterrissage du {GRAVSHIP}, votre équipage a remarqué un endroit inhabituel dans les environs. Leur curiosité pourrait mener à des découvertes précieuses. {LANDMARK} a été repéré à proximité.</VGE_LandmarkSpotted.letterText>
+
+<!-- EN: perfect trajectory -->
+<VGE_PerfectTrajectory.label>trajectoire parfaite</VGE_PerfectTrajectory.label>
+<!-- EN: perfect trajectory -->
+<VGE_PerfectTrajectory.letterLabel>Trajectoire parfaite</VGE_PerfectTrajectory.letterLabel>
+<!-- EN: During the launch of {GRAVSHIP}, {PILOT} executed a flawless flight path calculation, ensuring the ship wasted no motion on its journey. The precise maneuvering drastically reduced fuel usage. -->
+<VGE_PerfectTrajectory.letterText>Lors du lancement du {GRAVSHIP}, {PILOT} a effectué un calcul de trajectoire de vol impeccable, garantissant ainsi une utilisation optimale de l'énergie cinétique du vaisseau. Ces manœuvres précises ont permis de réduire considérablement la consommation de carburant.</VGE_PerfectTrajectory.letterText>
+
+<!-- EN: quest offered -->
+<VGE_QuestOffered.label>quête proposée</VGE_QuestOffered.label>
+<!-- EN: quest offered -->
+<VGE_QuestOffered.letterLabel>Quête proposée</VGE_QuestOffered.letterLabel>
+<!-- EN: As {GRAVSHIP} executed its landing sequence, it was spotted by {LEADER}, a leader from the friendly {FACTION}. Impressed by the display of technology, they reached out and offered a quest. -->
+<VGE_QuestOffered.letterText>Alors que {GRAVSHIP} effectuait sa séquence d'atterrissage, votre vaisseau a été repéré par {LEADER}, le chef de {FACTION}, une faction amicale. Impressionné{LEADER_gender ? : e } par cette démonstration de technologie, {LEADER} vous a contacté pour vous proposer une quête.</VGE_QuestOffered.letterText>
+
+<!-- EN: rich deposit detected -->
+<VGE_RichDepositDetected.label>gisement riche détecté</VGE_RichDepositDetected.label>
+<!-- EN: rich deposit detected -->
+<VGE_RichDepositDetected.letterLabel>Gisement riche détecté</VGE_RichDepositDetected.letterLabel>
+<!-- EN: While landing {GRAVSHIP}, automated sensors picked up strong readings of rare and valuable resources deep beneath the surface. -->
+<VGE_RichDepositDetected.letterText>Lors de l'atterrissage du {GRAVSHIP}, des capteurs automatisés ont détecté des concentrations importantes de ressources rares et précieuses enfouies profondément sous la surface.</VGE_RichDepositDetected.letterText>
+
+
+</LanguageData>

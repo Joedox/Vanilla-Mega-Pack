@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- Animal transport pod crash -->
+<!-- EN: Animal pod crash -->
+<VEE_AnimalPodCrashLabel>Capsule de sauvetage d'animal</VEE_AnimalPodCrashLabel>
+<!-- EN: A transport pod carrying a {PAWN_kind} called {PAWN_nameDef} is crashing nearby. If it survives the crash, it will be badly wounded.\n\nIf you tend to its wounds, it may decide to stick around. -->
+<VEE_AnimalPodCrashDesc>Une capsule transportant un {PAWN_kind} nommé {PAWN_nameDef} s'est écrasée à proximité. Si l'animal survit à l'accident, il sera gravement blessé.\n\nSi vous soignez ses blessures, il se peut qu'il décide de rester dans les environs.</VEE_AnimalPodCrashDesc>
+<!-- EN: Rescued animal joined -->
+<VEE_AnimalPodCrashLabel_AceptedJoining>L'animal sauvé vous rejoint</VEE_AnimalPodCrashLabel_AceptedJoining>
+<!-- EN: The animal you rescued is joining the colony. -->
+<VEE_AnimalPodCrashDesc_AceptedJoining>L'animal que vous avez sauvé rejoint votre colonie.</VEE_AnimalPodCrashDesc_AceptedJoining>
+<!-- EN: Rescued animal didn't join -->
+<VEE_AnimalPodCrashLabel_RefusedJoining>L'animal sauvé ne vous rejoint pas</VEE_AnimalPodCrashLabel_RefusedJoining>
+<!-- EN: The animal you rescued isn't joining the colony. -->
+<VEE_AnimalPodCrashDesc_RefusedJoining>L'animal que vous avez sauvé ne rejoint pas votre colonie.</VEE_AnimalPodCrashDesc_RefusedJoining>
+
+<!-- Traitor -->
+<!-- EN: Traitor: {PAWN_nameDef} -->
+<VEE_TraitorLabel>Traître : {PAWN_nameDef}</VEE_TraitorLabel>
+<!-- EN: {PAWN_nameDef} has revealed {PAWN_possessive} true colors!\n\n{PAWN_pronoun} was an agent of {Hostile_FactionName} sent to infiltrate your colony. {PAWN_pronoun} has violently turned against you and is now attacking your settlement from the inside. You can subdue or kill {PAWN_objective}! -->
+<VEE_TraitorDesc>{PAWN_nameDef} a montré son vrai visage !\n\nC'est un agent de {Hostile_FactionName} envoyé pour infiltrer votre colonie. {PAWN_pronoun} s'est violemment retourné{PAWN_gender ? : e } contre vous et attaque désormais votre colonie de l'intérieur. Vous pouvez {PAWN_gender ? le : la } maîtriser ou {PAWN_gender ? le : la } tuer !</VEE_TraitorDesc>
+<!-- EN: Raid (Visitors) -->
+<VEE_TraitorGroupLabel>Raid (visiteurs)</VEE_TraitorGroupLabel>
+<!-- EN: The visitors turned out to be a deceptive raid from {0}. They are attacking immediately. -->
+<VEE_TraitorGroupDesc>Les visiteurs se sont avérés être une incursion trompeuse venue de {0}. Ils passent immédiatement à l'attaque.</VEE_TraitorGroupDesc>
+
+<!-- Orbital ship crash -->
+<!-- EN: Orbital ship crash -->
+<VEE_OrbitalCrashLabel>Crash d'un vaisseau orbital</VEE_OrbitalCrashLabel>
+<!-- EN: A massive orbital ship from {0} has suffered a catastrophic structural failure in orbit directly above your region!\n\nFor the next several hours, massive chunks of hull, volatile engine components, cargo bays, and escape pods will rain down across the area.\n\nKeep your colonists under roofs or carefully dodge the falling debris. Once the shower ends, there will be a lot of resources to salvage, and likely survivors to rescue from the wreckage. -->
+<VEE_OrbitalCrashDesc>Un immense vaisseau orbital provenant de {0} a subi une défaillance structurelle catastrophique en orbite, juste au-dessus de votre région !\n\nAu cours des prochaines heures, d’énormes morceaux de coque, des composants de moteurs explosifs, des soutes et des capsules de sauvetage vont pleuvoir sur toute la zone.\n\nVeillez à ce que vos colons restent à l’abri ou esquivez avec précaution les débris qui tombent. Une fois la pluie de débris terminée, il y aura de nombreuses ressources à récupérer, ainsi que probablement des survivants à secourir parmi les décombres.</VEE_OrbitalCrashDesc>
+
+<!-- Shuttle Crash -->
+<!-- EN: Shuttle crash -->
+<VEE_ShuttleCrashLabel>Crash d'une navette</VEE_ShuttleCrashLabel>
+<!-- EN: A heavily damaged shuttle is plummeting from the sky and will violently crash nearby.\n\nThe impact will scatter chemfuel and ignite a dangerous fire.\n\nCargo and passengers will be found among the wreckage.\n\nYou must act quickly if you want to rescue the survivors, salvage the cargo, and stop the fire from spreading out of control. -->
+<VEE_ShuttleCrashDesc>Une navette gravement endommagée est en train de tomber du ciel et va s'écraser violemment à proximité.\n\nL'impact va disperser du chemfuel et déclencher un dangereux incendie.\n\nLa cargaison et les passagers se trouveront parmi les débris.\n\nVous devez agir rapidement si vous voulez secourir les survivants, récupérer la cargaison et empêcher l'incendie de se propager de manière incontrôlable.</VEE_ShuttleCrashDesc>
+
+<!-- Earthquake -->
+<!-- EN: Earthquake (magnitude {0}) -->
+<VEE_EarthquakeLabel>Tremblement de terre (magnitude {0})</VEE_EarthquakeLabel>
+<!-- EN: A magnitude {0} earthquake has struck the region!\n\nThe violent shaking has ruptured the ground and caused severe structural damage near the epicenter. Repairs may be required. -->
+<VEE_EarthquakeDesc>Un tremblement de terre de magnitude {0} a frappé la région !\n\nLes violentes secousses ont fissuré le sol et causé de graves dégâts structurels à proximité de l'épicentre. Des réparations pourraient s'avérer nécessaires.</VEE_EarthquakeDesc>
+
+<!-- Cargo pods (weapons) -->
+<!-- EN: Cargo pods (weapon) -->
+<VEE_WeaponCargoPodLabel>Capsule cargo (arme)</VEE_WeaponCargoPodLabel>
+<!-- EN: You have detected a cargo pod landing nearby!\n\nIt seems to have carried some weapon, which you can retrieve from the wreckage. -->
+<VEE_WeaponCargoPodDesc>Vous avez détecté l'atterrissage d'une capsule cargo à proximité !\n\nIl semblerait qu'elle transportait une arme, que vous pouvez récupérer dans les débris.</VEE_WeaponCargoPodDesc>
+
+<!-- Cargo pods (apparel) -->
+<!-- EN: Cargo pods (apparel) -->
+<VEE_ApparelCargoPodLabel>Capsule cargo (équipement)</VEE_ApparelCargoPodLabel>
+<!-- EN: You have detected a cluster of cargo pods landing nearby!\n\nThey seem to contain random apparel, which you can retrieve from the wreckage. -->
+<VEE_ApparelCargoPodDesc>Vous avez détecté un groupe de capsules cargos atterrissant à proximité !\n\nElles semblent contenir des vêtements aléatoires, que vous pouvez récupérer dans les débris.</VEE_ApparelCargoPodDesc>
+
+<!-- Caravan animals wander in -->
+<!-- EN: Caravan animals wander in -->
+<VEE_CaravanAnimalsWanderLabel>Animaux d'une caravane</VEE_CaravanAnimalsWanderLabel>
+<!-- EN: A small group of {0} has wandered into the area from the wilderness.\n\nThey appear to be the remnants of a lost or destroyed merchant caravan, as they are burdened with packs full of trading goods.\n\nYou can attempt to tame the animals to claim them and their cargo safely, or you can hunt them down to forcibly take the supplies. -->
+<VEE_CaravanAnimalsWanderDesc>Un petit groupe de {0} s'est aventuré dans la région depuis les contrées sauvages.\n\nIl semble s'agir des survivants d'une caravane de marchands égarée ou détruite, car ils sont chargés de sacs remplis de marchandises.\n\nVous pouvez tenter d'apprivoiser les animaux pour vous emparer d'eux et de leur cargaison en toute sécurité, ou bien les traquer pour vous emparer de force de leurs marchandises.</VEE_CaravanAnimalsWanderDesc>
+
+<!-- Crop sprout -->
+<!-- EN: Wild {0} sprout -->
+<VEE_CropSproutLabel>{0} sauvage</VEE_CropSproutLabel>
+<!-- EN: A grove of wild {0} has sprouted nearby!\n\nIf you wait for the plants to grow, you'll be able to harvest them. -->
+<VEE_CropSproutDesc>Un champ de {0} sauvage a poussé à proximité !\n\nSi vous attendez que les plantes poussent, vous pourrez les récolter.</VEE_CropSproutDesc>
+
+<!-- Battle animals wander in -->
+<!-- EN: Battle animals wander in -->
+<VEE_BattleAnimalsWanderLabel>Animaux domestique</VEE_BattleAnimalsWanderLabel>
+<!-- EN: A small pack of {0} has wandered into the area from the wilderness.\n\nThey appear to be accustomed to human presence, and have immediately bonded with the colony. \n\nGiven their natural combat capabilities, they will make excellent defensive pets if you assign a handler to train them. Alternatively, if you cannot afford to feed them, they can be slaughtered for food. -->
+<VEE_BattleAnimalsWanderDesc>Une petite meute de {0} s'est aventurée dans la région depuis les contrées sauvages.\n\nIls semblent habitués à la présence humaine et se sont immédiatement intégrés à la colonie.\n\nCompte tenu de leurs capacités naturelles au combat, ils feront d'excellents animaux de compagnie défensifs si vous confiez leur dressage à un dresseur. Par ailleurs, si vous n'avez pas les moyens de les nourrir, vous pouvez les abattre pour vous nourrir.</VEE_BattleAnimalsWanderDesc>
+
+<!-- wild men wander in -->
+<!-- EN: Wild men wander in -->
+<VEE_WildMenWanderLabel>Hommes sauvages</VEE_WildMenWanderLabel>
+<!-- EN: A small tribe of humans living among wild animals has wandered into the area.\n\nThey are primitive and hungry, and will actively forage for food, which includes eating your crops or raiding unsecured food stockpiles.\n\nYou can attempt to tame them one by one to add them to your colony, arrest them, or deal with them by force if they become too much of a nuisance. -->
+<VEE_WildMenWanderDesc>Une petite tribu d'humains vivant parmi les animaux sauvages s'est aventurée dans la région.\n\nCes individus sont primitifs et affamés ; ils chercheront activement de quoi se nourrir, n'hésitant pas à dévorer vos récoltes ou à piller vos réserves alimentaires non sécurisées.\n\nVous pouvez tenter de les apprivoiser un par un pour les intégrer à votre colonie, les arrêter, ou recourir à la force s'ils deviennent trop gênants.</VEE_WildMenWanderDesc>
+
+<!-- Hunting party -->
+<!-- EN: Hunting party -->
+<VEE_HuntingPartyLabel>Partie de chasse</VEE_HuntingPartyLabel>
+<!-- EN: A small hunting party from {0} has entered the area.\n\nThey have come to hunt the local wildlife for meat and leather. They are peaceful and will not attack your colonists, but they may deplete the local game. Once each hunter bags an animal, they will pack up their kills and leave. -->
+<VEE_HuntingPartyDesc>Un petit groupe de chasseurs venu de {0} est arrivé dans la région.\n\nIls sont venus chasser le gibier local pour sa viande et son cuir. Ils sont pacifiques et n'attaqueront pas vos colons, mais ils risquent d'épuiser les ressources cynégétiques locales. Dès qu'un chasseur aura abattu un animal, il ramassera sa proie et s'en ira.</VEE_HuntingPartyDesc>
+
+<!-- EN: Decaying due to drought. -->
+<VEE_Decay>En décomposition à cause de la sécheresse.</VEE_Decay>
+<!-- EN: Adjusted fertility due to drought: {0} -->
+<VEE_DroughtGui>Fertilité ajustée à cause de la sécheresse : {0}</VEE_DroughtGui>
+
+<!--Single manhunter-->
+<!-- EN: Manhunter: {0} -->
+<VEE_ManhunterSingleArrivalLabel>Chasseur d'hommes : {0}</VEE_ManhunterSingleArrivalLabel>
+<!-- EN: A lone, scaria-infected {0} has entered the area from the wilderness.\n\nIt is entirely rabid and will aggressively attack any human it sees. Keep your colonists inside or draft them to deal with the threat.\n\nBecause of the disease, it will likely die on its own in a few days. -->
+<VEE_ManhunterSingleArrivalDesc>Un {0} solitaire, infecté par la scaria, a pénétré dans la zone depuis les contrées sauvages.\n\nL'animal est complètement enragé et attaquera agressivement tout humain qu'il apercevra. Gardez vos colons à l'intérieur ou mobilisez-les pour faire face à cette menace.\n\nEn raison de la maladie, il mourra probablement de lui-même d'ici quelques jours.</VEE_ManhunterSingleArrivalDesc>
+
+<!--Crashlanded-->
+<!-- EN: Crashlanded -->
+<VEE_CrashlandedLabel>Rescapés</VEE_CrashlandedLabel>
+<!-- EN:  Three escape pods have slammed into the ground nearby. \n\nThree survivors have emerged from the wreckage, looking dazed and lost. They appear to have barely escaped a ship being torn apart in orbit. They will likely rest here to recover from cryptosleep sickness before moving on. -->
+<VEE_CrashlandedDesc>Trois capsules de sauvetage se sont écrasées au sol à proximité.\n\nTrois survivants sont sortis des débris, l'air hébété et désorienté. Ils semblent avoir échappé de justesse à la destruction de leur vaisseau en orbite. Ils vont probablement se reposer ici pour se remettre du mal du caisson avant de reprendre la route.</VEE_CrashlandedDesc>
+<!-- EN: Survivors offer to join -->
+<VEE_CrashlandedChoiceLabel>Les rescapés proposent de se joindre à vous</VEE_CrashlandedChoiceLabel>
+<!-- EN: The crashlanded survivors have noticed your colony's struggling numbers. Realizing that survival on the rim is nearly impossible alone, they have offered to join your settlement, bringing their pet and supplies with them.\n\nDo you accept their offer? -->
+<VEE_CrashlandedChoiceText>Les rescapés du crash ont remarqué que votre colonie était en sous-effectif. Conscients qu'il est pratiquement impossible de survivre seuls sur la Bordure, ils vous ont proposé de rejoindre votre colonie, en apportant avec eux leur animal de compagnie et leurs provisions.\n\nAcceptez-vous leur proposition ?</VEE_CrashlandedChoiceText>
+<!-- EN: Crashlanding survivors are packing their things and leaving. -->
+<VEE_CrashlandedLeaving>Les rescapés du crash font leurs bagages et s'en vont.</VEE_CrashlandedLeaving>
+
+<!-- Whiteout Refugees -->
+<!-- EN: Desperate refugees -->
+<VEE_WhiteoutRefugees>Réfugiés désespérés</VEE_WhiteoutRefugees>
+<!-- EN: A small group of {0} freezing survivors has appeared at the edge of your settlement.\n\nThey are severely hypothermic and starving due to the ongoing whiteout. They are begging you to open your doors and share your warmth and food.\n\nBe warned: they have the wild look of desperate people. If you turn them away to freeze in the snow, they will likely try to take your shelter by force.\n\nWill you accept them? -->
+<VEE_WhiteoutRefugeesText>Un petit groupe de {0} survivants transis de froid est apparu aux abords de votre colonie.\n\nIls souffrent d'une grave hypothermie et meurent de faim à cause du voile blanc qui fait rage. Ils vous supplient de leur ouvrir vos portes et de partager avec eux votre chaleur et votre nourriture.\n\nAttention : ils ont le regard hagard de ceux qui sont au bout du rouleau. Si vous les renvoyez dehors pour qu'ils meurent de froid dans la neige, ils tenteront probablement de s'emparer de votre refuge par la force.\n\nAllez-vous les accueillir ?</VEE_WhiteoutRefugeesText>
+<!-- EN: The refugees are grateful for your mercy and have joined the colony to recover from their ordeal. -->
+<VEE_WhiteoutRefugees_Accepted>Les réfugiés vous sont reconnaissants de votre clémence et ont rejoint votre colonie pour se remettre de leur épreuve.</VEE_WhiteoutRefugees_Accepted>
+<!-- EN: The refugees have turned on you! Betrayed and desperate, they have sworn to take your shelter by force.\n\nThey are attacking immediately. -->
+<VEE_WhiteoutRefugees_Rejected>Les réfugiés se sont retournés contre vous ! Trahis et désespérés, ils ont juré de s'emparer de votre refuge par la force. Ils attaquent immédiatement.</VEE_WhiteoutRefugees_Rejected>
+
+<!-- Psychic stimulation -->
+
+<!-- EN: Young -->
+<VEE_Young>jeune</VEE_Young>
+<!-- EN: Elder -->
+<VEE_Elder>âgé</VEE_Elder>
+
+<!-- Psychic overdrive -->
+
+<!-- EN: Male -->
+<VEE_Male>mâle</VEE_Male>
+<!-- EN: Female -->
+<VEE_Female>femelle</VEE_Female>
+
+<!-- All stage incidents -->
+<!-- EN: Current stage: {0}. Stage has been active for {1} -->
+<VEE_CurrentStage>Étape actuelle : {0}. L'étape est active depuis {1}</VEE_CurrentStage>
+
+
+</LanguageData>
